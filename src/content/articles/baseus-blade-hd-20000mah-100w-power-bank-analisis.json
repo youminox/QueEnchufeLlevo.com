@@ -19,34 +19,34 @@
     "UGREEN Nexode 20000mAh 145W"
   ],
   "plugSpecBadge": {
-    "plugTypes": "2x USB-C PD + 2x USB-A QC (recarga universal USB-C 60W)",
-    "voltage": "5V / 9V / 12V / 15V / 20V DC (USB Power Delivery 3.0)",
+    "plugTypes": "2x USB-C PD + 2x USB-A QC (recarga USB-C 60W)",
+    "voltage": "5V / 9V / 12V / 15V / 20V DC (USB-PD 3.0)",
     "frequency": "Corriente Continua (CC)",
-    "adapterNeededFromSpain": "Ninguno para usar la batería; cargador USB-C de 65W+ para recargarla",
-    "adapterNeededFromLatamUS": "Ninguno para usar la batería; cargador USB-C de 65W+ para recargarla",
-    "keyAlert": "Capacidad certificada de 74Wh (20,000 mAh): cumple el límite internacional de 100Wh para viajar en cabina de avión sin permiso especial."
+    "adapterNeededFromSpain": "Ninguno para usarla; cargador USB-C de 65W+ para recargarla",
+    "adapterNeededFromLatamUS": "Ninguno para usarla; cargador USB-C de 65W+ para recargarla",
+    "keyAlert": "Capacidad certificada de 74Wh (20,000 mAh): cumple el límite internacional de 100Wh para cabina de avión."
   },
   "seoStatus": "vault",
   "releaseAt": "2027-03-30",
   "publishedAt": "2027-03-30",
   "updatedAt": "2027-03-30",
-  "readTime": "9 min de lectura",
-  "wordCount": 1821,
+  "readTime": "6 min de lectura",
+  "wordCount": 1181,
   "requiresImage": false,
   "image": null,
   "imageAlt": null,
   "imageWidth": null,
   "imageHeight": null,
-  "directAnswer": "La Baseus Blade HD de 20,000 mAh y 100W merece la pena si viajas con mochila plana o funda de portátil y odias el bulto de las baterías cilíndricas tradicionales. Con 18 mm de grosor, pantalla de vatios en tiempo real y 74Wh aptos para avión, entrega 100W reales por USB-C a un precio inferior al de la Anker 737 o la UGREEN Nexode 145W.",
+  "directAnswer": "La Baseus Blade HD de 20,000 mAh y 100W merece la pena si viajas con mochila plana o funda de portátil y quieres evitar el bulto de las baterías gruesas. Con 18 mm de grosor, pantalla de vatios en tiempo real y 74Wh aptos para avión, entrega 100W reales por USB-C a mejor precio que la Anker 737 o la UGREEN Nexode 145W.",
   "comparisonTable": {
-    "caption": "Baseus Blade HD 20000mAh 100W frente a sus dos rivales directos en Amazon",
+    "caption": "Baseus Blade HD 20000mAh 100W frente a sus rivales directos en Amazon",
     "headers": [
       "Modelo",
-      "Capacidad real (Wh)",
-      "Potencia máx. 1 puerto",
-      "Entrada de recarga",
-      "Formato y grosor",
-      "Peso aprox."
+      "Capacidad (Wh)",
+      "Salida máx.",
+      "Recarga",
+      "Grosor",
+      "Peso"
     ],
     "rows": [
       [
@@ -54,23 +54,23 @@
         "20,000 mAh (74Wh)",
         "100W USB-C",
         "60W USB-C",
-        "Lámina plana (18 mm)",
+        "18 mm (plana)",
         "445 g"
       ],
       [
         "Anker 737 PowerCore 24K",
         "24,000 mAh (86.4Wh)",
-        "140W USB-C (PD 3.1)",
         "140W USB-C",
-        "Prisma grueso (49.5 mm)",
+        "140W USB-C",
+        "49.5 mm (prisma)",
         "630 g"
       ],
       [
         "UGREEN Nexode 20000mAh 145W",
         "20,000 mAh (72Wh)",
-        "100W USB-C (145W comb.)",
+        "100W (145W comb.)",
         "65W USB-C",
-        "Bloque compacto (27 mm)",
+        "27 mm (bloque)",
         "410 g"
       ]
     ]
@@ -78,82 +78,82 @@
   "products": [
     {
       "name": "Baseus Blade HD 20000mAh 100W",
-      "badge": "Modelo analizado — Mejor formato plano",
-      "bestFor": "Viajeros con mochila delgada de portátil que priorizan ergonomía plana y 100W reales en cabina",
+      "badge": "Modelo analizado — Formato plano",
+      "bestFor": "Viajeros con mochila delgada que priorizan ergonomía plana y 100W en cabina",
       "plugStandard": "2x USB-C + 2x USB-A",
-      "voltage": "5V / 9V / 12V / 15V / 20V (USB-PD 3.0 + PPS)",
-      "powerOrCapacity": "20,000 mAh / 74Wh | 100W salida máx. | 60W recarga",
+      "voltage": "5V – 20V (USB-PD 3.0 + PPS)",
+      "powerOrCapacity": "20,000 mAh / 74Wh | 100W salida | 60W recarga",
       "priceRange": "59€ – 79€ / $65 – $85 USD",
       "keySpecs": [
-        "Diseño ultrafino de 18 mm con acabado mate y patas de goma",
-        "Pantalla digital LED con porcentaje, potencia (W) y tiempo estimado",
-        "Modo de baja corriente para relojes y auriculares",
-        "Incluye cable USB-C de 100W y funda blanda en la caja"
+        "Diseño ultrafino de 18 mm con patas de goma",
+        "Pantalla LED con porcentaje, vatios y tiempo",
+        "Modo de baja corriente para auriculares",
+        "Incluye cable USB-C 100W y funda"
       ],
       "pros": [
-        "Se desliza en el compartimento del portátil sin abultar la mochila",
-        "Sostiene 100W continuos (20V/5A) para cargar un MacBook Pro o Dell XPS",
-        "Precio notablemente más bajo que las alternativas de 140W"
+        "Se desliza en el bolsillo del portátil sin abultar",
+        "Sostiene 100W continuos (20V/5A) para MacBook Pro",
+        "Precio inferior al de alternativas de 140W"
       ],
       "cons": [
-        "Su silueta ancha (13.4 x 13.4 cm) ocupa más superficie sobre mesas diminutas",
-        "La recarga máxima está limitada a 60W (unas 1h 45m), más lenta que la Anker 737"
+        "Silueta ancha (13.4 x 13.4 cm) en mesas pequeñas",
+        "Recarga limitada a 60W (~1h 45m)"
       ],
-      "analysis": "La Baseus Blade HD destaca por replantear la ergonomía de las baterías de 20,000 mAh. Mientras casi todas las power banks de 100W adoptan forma de ladrillo grueso que se clava en la espalda dentro de una mochila de cabina, la Blade HD reparte sus celdas de polímero de litio en una placa cuadrada de apenas 18 mm de grosor. En el uso diario entrega los 100W prometidos por cualquiera de sus dos puertos USB-C —o 65W + 30W si conectas portátil y móvil a la vez— con una lectura clara en pantalla que confirma al instante si tu cable tiene chip E-Marker o está limitando la carga.",
+      "analysis": "La Baseus Blade HD replantea la ergonomía de las baterías de 20,000 mAh repartiendo las celdas en una placa de 18 mm que no deforma la mochila. Entrega 100W por cualquiera de sus dos USB-C —o 65W + 30W en uso doble— y su pantalla confirma al instante si tu cable tiene chip E-Marker.",
       "queryES": "Baseus Blade HD 20000mAh 100W",
       "queryUS": "Baseus Blade HD 20000mAh 100W power bank"
     },
     {
       "name": "Anker 737 PowerCore 24K",
-      "badge": "Rival con 140W y mayor capacidad",
-      "bestFor": "Usuarios de MacBook Pro 16 o quienes necesitan recargar la batería en menos de una hora",
+      "badge": "Rival 140W y mayor capacidad",
+      "bestFor": "Usuarios de MacBook Pro 16 o quienes necesitan recargarla en 50 minutos",
       "plugStandard": "2x USB-C + 1x USB-A",
       "voltage": "Hasta 28V DC (USB-PD 3.1)",
       "powerOrCapacity": "24,000 mAh / 86.4Wh | 140W bidireccional",
       "priceRange": "99€ – 139€ / $99 – $149 USD",
       "keySpecs": [
-        "Potencia USB-PD 3.1 de 140W de salida y 140W de entrada",
-        "Pantalla inteligente a color con temperatura y ciclos de batería",
-        "86.4Wh aptos para cabina de avión (bajo el límite de 100Wh)",
-        "Construcción sólida de referencia en el sector"
+        "USB-PD 3.1 de 140W de salida y entrada",
+        "Pantalla a color con temperatura y ciclos",
+        "86.4Wh aptos para cabina",
+        "Construcción de referencia"
       ],
       "pros": [
-        "Recarga completa en unos 50 minutos con un cargador de 140W",
-        "Entrega 4,000 mAh extra y 140W reales para portátiles muy exigentes",
-        "Excelente estabilidad térmica y gestión de celdas"
+        "Recarga completa en ~50 minutos a 140W",
+        "4,000 mAh extra y 140W para portátiles grandes",
+        "Excelente estabilidad térmica"
       ],
       "cons": [
-        "Pesa 630 gramos y su forma gruesa de prisma abulta mucho en mochilas pequeñas",
-        "Cuesta casi el doble que la Baseus Blade HD en la mayoría de ofertas"
+        "Pesa 630 g y abulta casi 5 cm de grosor",
+        "Cuesta casi el doble que la Blade HD"
       ],
-      "analysis": "La Anker 737 PowerCore 24K es la alternativa superior si el presupuesto y el peso no son un freno. Frente a la Baseus Blade HD, ofrece un 20 % más de capacidad energética real (86.4Wh frente a 74Wh) y soporta el estándar PD 3.1 de 140W tanto para alimentar portátiles grandes como para autorecargarse en menos de una hora durante una escala rápida. Sin embargo, sus 630 gramos y casi cinco centímetros de grosor la hacen mucho menos cómoda que la Blade HD en desplazamientos ligeros.",
+      "analysis": "La Anker 737 PowerCore 24K ofrece un 20 % más de capacidad (86.4Wh) y 140W bidireccionales para portátiles muy exigentes. Sin embargo, sus 630 gramos y forma gruesa la hacen mucho menos cómoda que la Blade HD en equipaje ligero.",
       "queryES": "Anker 737 PowerCore 24K 140W",
       "queryUS": "Anker 737 Power Bank 24K 140W"
     },
     {
       "name": "UGREEN Nexode 20000mAh 145W",
-      "badge": "Rival más compacto y ligero",
-      "bestFor": "Quienes buscan 20,000 mAh más estrechos para llevar en bolsillo de chaqueta o bolso pequeño",
+      "badge": "Rival compacto y ligero",
+      "bestFor": "Quienes buscan 20,000 mAh estrechos para bolso pequeño",
       "plugStandard": "2x USB-C + 1x USB-A",
       "voltage": "5V – 20V DC (PD 3.0)",
-      "powerOrCapacity": "20,000 mAh / 72Wh | 100W en C1 (145W combinados)",
+      "powerOrCapacity": "20,000 mAh / 72Wh | 100W C1 (145W comb.)",
       "priceRange": "65€ – 89€ / $69 – $95 USD",
       "keySpecs": [
-        "Hasta 145W combinados (100W + 45W en los dos puertos USB-C)",
-        "Formato rectangular compacto de 27 mm de grosor",
-        "Peso ligero de unos 410 gramos",
-        "Recarga rápida a 65W por USB-C"
+        "Hasta 145W combinados (100W + 45W)",
+        "Formato rectangular de 27 mm",
+        "Peso ligero de 410 gramos",
+        "Recarga rápida a 65W"
       ],
       "pros": [
-        "Permite cargar un portátil a 100W y una tablet o móvil a 45W a la vez",
-        "Ligera y estrecha, fácil de sujetar junto al teléfono en la mano",
-        "Excelente relación potencia-peso"
+        "Carga portátil a 100W y tablet a 45W a la vez",
+        "Ligera y fácil de sujetar en mano",
+        "Gran relación potencia-peso"
       ],
       "cons": [
-        "Pantalla numérica básica que solo muestra porcentaje sin vatios en vivo",
-        "El acabado gris oscuro puede marcarse con roces si va suelta sin funda"
+        "Pantalla básica sin vatios en vivo",
+        "Acabado sensible a roces sin funda"
       ],
-      "analysis": "La UGREEN Nexode 145W comparte los 20,000 mAh (~72Wh) con la Baseus Blade HD, pero apuesta por un formato rectangular tradicional más estrecho y ligeramente más ligero. Su principal ventaja técnica sobre la Blade HD es la potencia combinada: cuando conectas dos equipos exigentes a la vez, la UGREEN entrega hasta 100W + 45W (145W totales), mientras que la Baseus reparte hasta 65W + 30W (95W totales). A cambio, la Baseus gana en perfil ultrafino de 18 mm y en información detallada en pantalla.",
+      "analysis": "La UGREEN Nexode 145W iguala los 20,000 mAh en un bloque más estrecho y entrega 100W + 45W simultáneos frente a los 65W + 30W de la Baseus, aunque la Blade HD gana en grosor ultrafino de 18 mm y pantalla informativa.",
       "queryES": "UGREEN Nexode Power Bank 20000mAh 145W",
       "queryUS": "UGREEN Nexode 20000mAh 145W power bank"
     }
@@ -161,71 +161,69 @@
   "sections": [
     {
       "id": "diseno-y-construccion-blade-hd",
-      "heading": "Diseño ultrafino de 18 mm y construcción pensada para mochila",
+      "heading": "Diseño ultrafino de 18 mm y construcción para mochila",
       "paragraphs": [
-        "La Baseus Blade HD rompe con la estética de bloque cilíndrico que domina el mercado de baterías de alta capacidad. Con unas dimensiones aproximadas de 13.4 x 13.4 cm y apenas 1.8 cm de grosor (alrededor de un 30 % más compacta que la Blade original de primera generación), su carcasa de policarbonato mate con textura antideslizante se siente sólida y no cruje al presionarla.",
-        "En la parte inferior incorpora cuatro pequeñas patas de goma que evitan que resbale sobre mesas plegables de tren o avión, y en el frontal integra una pantalla LED oculta bajo el acabado oscuro. Al pulsar el botón lateral, muestra el porcentaje exacto de carga restante, el voltaje y amperaje en tiempo real (o los vatios combinados) y el tiempo estimado hasta vaciarse o completarse."
+        "La Baseus Blade HD rompe con el bloque cilíndrico clásico de las baterías de alta capacidad. Con 13.4 x 13.4 cm y apenas 1.8 cm de grosor (un 30 % más compacta que la Blade original), se desliza en la funda acolchada del portátil sin deformar la mochila ni clavarse en la espalda.",
+        "Su carcasa de policarbonato mate incorpora cuatro patas de goma antideslizantes para mesas plegables de avión o tren, junto a una pantalla LED oculta que muestra porcentaje, vatios en vivo y tiempo restante."
       ],
       "bullets": [
-        "Peso medido de ~445 gramos, bien distribuido en superficie amplia.",
-        "Incluye funda de tela suave y cable USB-C a USB-C de 100W de serie.",
-        "Compatible con normativa aérea: lleva grabados «74Wh / 20,000 mAh» de forma legible para controles de seguridad."
+        "Peso medido de ~445 g bien repartido en superficie plana.",
+        "Incluye funda blanda de tela y cable USB-C de 100W con E-Marker.",
+        "Marcado legible de «74Wh / 20,000 mAh» para controles aeroportuarios."
       ]
     },
     {
       "id": "pruebas-potencia-puertos-capacidad-real",
-      "heading": "Pruebas prácticas de potencia, reparto de puertos y capacidad útil",
+      "heading": "Pruebas prácticas de potencia, puertos y capacidad útil",
       "paragraphs": [
-        "En pruebas de descarga continua, ambos puertos USB-C de la Baseus Blade HD son simétricos y capaces de entregar hasta 100W individuales (20V a 5A). Esto permite cargar un MacBook Pro de 14 pulgadas o un Dell XPS del 0 % al 50 % en unos 35 minutos mientras trabajas. Si conectas dos dispositivos por USB-C, la controladora ajusta el reparto a 65W + 30W, suficiente para mantener encendido un ultrabook y cargar rápido un iPhone o Samsung Galaxy por PPS.",
-        "Como ocurre en cualquier batería de 20,000 mAh (74Wh a 3.7V nominales), la capacidad útil real tras las pérdidas de conversión a 20V ronda entre los 58Wh y 62Wh. En la práctica, esto equivale a casi una carga completa de un MacBook Air M2/M3 (52.6Wh), alrededor del 80 % de un portátil Windows estándar de 65Wh, o entre 3.5 y 4 cargas completas de un smartphone actual."
+        "Ambos puertos USB-C son simétricos y entregan hasta 100W individuales (20V a 5A), suficientes para cargar un MacBook Pro 14 o Dell XPS del 0 al 50 % en unos 35 minutos. Al conectar dos equipos por USB-C, reparte 65W + 30W de forma estable.",
+        "Tras las pérdidas lógicas de conversión a 20V, la capacidad útil real ronda los 58–62Wh: prácticamente una carga completa de MacBook Air M2/M3 o entre 3.5 y 4 cargas completas de un smartphone actual."
       ],
       "callout": {
-        "label": "Modo de baja corriente integrado",
-        "text": "Si mantienes pulsado el botón de encendido unos 3 segundos, la Blade HD activa el modo de baja potencia para cargar auriculares inalámbricos o relojes inteligentes sin que la batería se apague automáticamente por detectar poco consumo."
+        "label": "Modo baja corriente",
+        "text": "Mantén pulsado el botón 3 segundos para activar el modo de baja potencia y cargar auriculares o relojes sin autoapagado."
       }
     },
     {
       "id": "compatibilidad-avion-y-carga-pasante",
       "heading": "Normativa de avión (74Wh), recarga a 60W y carga pasante",
       "paragraphs": [
-        "Para volar sin sobresaltos, el límite universal de la IATA y la TSA para baterías externas en equipaje de mano es de 100Wh (unos 27,000 mAh a 3.7V). Con 74Wh impresos claramente en la base, la Baseus Blade HD pasa cualquier control aeroportuario en Europa, Estados Unidos y Latinoamérica sin necesidad de permisos de aerolínea. Recuerda siempre llevarla contigo en cabina y jamás en la maleta facturada.",
-        "Respecto a la recarga de la propia batería, admite hasta 60W por cualquiera de sus puertos USB-C, completando el 0 al 100 % en aproximadamente 1 hora y 40 minutos con un cargador GaN de 65W o 100W. También soporta carga pasante (pass-through), por lo que puedes dejarla enchufada en el hotel cargando mientras alimenta tu teléfono o reloj durante la noche."
+        "Sus 74Wh quedan muy por debajo del límite internacional IATA y TSA de 100Wh para equipaje de mano, por lo que pasa sin permisos especiales en cualquier aeropuerto (nunca debe ir en maleta facturada en bodega).",
+        "Admite recarga rápida de hasta 60W por USB-C, completando el 0 al 100 % en aproximadamente 1 hora y 40 minutos con un cargador GaN de 65W+, además de soportar carga pasante nocturna para alimentar tu móvil mientras se recarga en el hotel."
       ]
     },
     {
       "id": "para-quien-si-y-para-quien-no",
-      "heading": "Para quién sí merece la pena la Baseus Blade HD (y cuándo elegir un rival)",
+      "heading": "Para quién sí merece la pena y cuándo elegir un rival",
       "paragraphs": [
-        "La Baseus Blade HD es la compra más lógica si viajas con mochilas delgadas, maletines ejecutivos o equipaje de mano muy optimizado donde una batería gruesa deforma la funda del portátil. También convence si valoras ver los vatios reales en pantalla y quieres gastar entre 60€ y 80€ en lugar de superar los 100€.",
-        "En cambio, no es tu mejor opción si usas un portátil workstation de 140W–160W bajo carga máxima constante (donde la Anker 737 de 140W rinde mejor y se recarga en la mitad de tiempo) o si necesitas cargar dos dispositivos de alto consumo a la vez por encima de 95W combinados, terreno en el que la UGREEN Nexode 145W saca ventaja."
+        "Merece totalmente la pena si viajas con mochilas delgadas de portátil, valoras ver los vatios reales en pantalla y quieres gastar entre 60€ y 80€ sin cargar un bloque grueso.",
+        "No es tu mejor opción si usas portátiles de 140W bajo carga máxima o buscas recargar la batería en 50 minutos (donde gana la Anker 737), ni si necesitas 100W + 45W simultáneos en dos equipos (terreno de la UGREEN Nexode 145W)."
       ]
     }
   ],
   "buyersGuide": {
-    "heading": "Guía de compra: qué revisar antes de comprar la Baseus Blade HD en Amazon",
+    "heading": "Guía de compra: qué revisar antes de comprar la Baseus Blade HD",
     "paragraphs": [
-      "Lo primero es asegurarte de que estás comprando la versión «Blade HD» (segunda generación, más compacta, 13.4 x 13.4 cm) y no la Blade original más grande si prefieres ahorrar espacio, aunque ambas comparten los 20,000 mAh y 100W de salida.",
-      "En segundo lugar, comprueba qué cargador de pared tienes en casa. Si solo cuentas con un cargador antiguo de móvil de 18W o 20W, la Baseus Blade HD tardará más de cinco horas en llenarse. Para aprovechar su entrada rápida de 60W, combínala con un cargador GaN de 65W o 100W.",
-      "En tercer lugar, recuerda que para exprimir los 100W de salida en un portátil debes usar el cable de 100W con chip E-Marker que viene en la caja (o un repuesto certificado de 100W/240W). Con un cable USB-C genérico de 60W, la batería limitará la entrega a 60W automáticamente.",
-      "Por último, compara el precio en Amazon España o Amazon USA con la UGREEN Nexode 145W y la Anker 737: cuando la Blade HD ronda los 60€–70€ ($65–$75 USD), ofrece una relación entre portabilidad plana, potencia y precio muy difícil de igualar."
+      "Confirma que el anuncio indique «Blade HD» (segunda generación más compacta de 13.4 x 13.4 cm) y no la Blade original más ancha. Combínala con un cargador GaN de pared de 65W o 100W; con un cargador antiguo de 20W tardará más de cinco horas en llenarse y perderás la ventaja de su entrada rápida de 60W.",
+      "Usa siempre el cable de 100W con chip E-Marker incluido en la caja (o un repuesto certificado de 100W/240W) para no quedar limitado a 60W en tu portátil. Por último, compara su precio frente a la UGREEN 145W y la Anker 737 antes de decidir: cuando ronda los 60€–70€, es difícil de batir en formato plano."
     ]
   },
   "faqs": [
     {
       "question": "¿Puedo subir la Baseus Blade HD 20000mAh 100W al avión?",
-      "answer": "Sí, sin ningún problema. Su capacidad energética es de 74Wh, muy por debajo del límite máximo de 100Wh permitido en cabina por la IATA, AESA y la TSA. Debes llevarla siempre en tu equipaje de mano o mochila personal."
+      "answer": "Sí, sus 74Wh cumplen el límite de 100Wh permitido en cabina por la IATA y la TSA. Llévala siempre en el equipaje de mano y nunca en la maleta facturada."
     },
     {
       "question": "¿Cuántas veces carga un MacBook Air o un iPhone?",
-      "answer": "Considerando la eficiencia real de conversión de voltaje, ofrece aproximadamente una carga completa para un MacBook Air (del 0 % al 90–100 %) o entre 3.5 y 4 cargas completas para un iPhone o móvil Android estándar de 4,500–5,000 mAh."
+      "answer": "Ofrece alrededor de una carga completa para un MacBook Air (90–100 %) o entre 3.5 y 4 cargas completas para un smartphone estándar de 4,500–5,000 mAh."
     },
     {
       "question": "¿Se calienta mucho al entregar 100W continuos?",
-      "answer": "Como toda batería entregando 100W, se entibia de forma notable hacia la mitad de la descarga, pero su superficie amplia de disipación y sensores térmicos mantienen la temperatura dentro de rangos seguros sin quemar al tacto."
+      "answer": "Como toda batería entregando 100W, se entibia hacia la mitad de la descarga, pero su amplia superficie de disipación y sensores térmicos la mantienen en rangos seguros."
     },
     {
       "question": "¿Viene incluido el cargador de pared en la caja?",
-      "answer": "No. La caja incluye la power bank Baseus Blade HD, una funda de transporte y un cable USB-C a USB-C de 100W. Necesitarás tu propio cargador USB-C de pared (recomendable de 65W o superior) para recargarla a máxima velocidad."
+      "answer": "No, incluye la batería, funda de transporte y cable USB-C de 100W. Necesitarás tu propio cargador USB-C de 65W o superior para recargarla rápido."
     }
   ],
   "relatedSlugs": [

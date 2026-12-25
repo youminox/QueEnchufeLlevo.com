@@ -30,7 +30,7 @@
   "publishedAt": "2027-03-28",
   "updatedAt": "2027-03-28",
   "readTime": "5 min de lectura",
-  "wordCount": 1100,
+  "wordCount": 910,
   "requiresImage": false,
   "image": null,
   "imageAlt": null,
@@ -184,8 +184,8 @@
       "id": "secadores-planchas-portatiles-kenia",
       "heading": "Qué pasa con secadores, planchas Dyson/GHD y portátiles en Kenia",
       "paragraphs": [
-        "Los cargadores de portátiles (MacBook, Dell, Lenovo, HP) y cargadores GaN USB-C funcionan sin problemas a 240V y 50Hz. Si llevas regleta múltiple desde tu país, comprueba que no tenga protector de sobretensión limitado a 120V.",
-        "Con secadores y planchas de pelo (Dyson Airwrap, Dyson Corrale, GHD), los modelos europeos (220–240V) trabajan bien con un adaptador Tipo G de 10A/13A. En cambio, un aparato comprado en EE. UU., México o Colombia marcado solo como «120V» se dañará de inmediato salvo que sea Dual Voltage."
+        "Los cargadores de portátiles (MacBook, Dell, Lenovo, HP) y cargadores GaN USB-C funcionan sin problemas en Kenia a 240V y 50Hz, tanto si los compraste en Europa como en América. Si llevas regleta múltiple desde tu país, comprueba que no tenga protector de sobretensión limitado a 120V, ya que podría dispararse.",
+        "Con secadores y planchas de pelo (Dyson Airwrap, Dyson Corrale, GHD), los modelos europeos (220–240V) trabajan bien con un adaptador Tipo G de 10A/13A. En cambio, un aparato comprado en EE. UU., México o Colombia marcado solo como «120V» se dañará de inmediato salvo que sea Dual Voltage certificado."
       ]
     }
   ],

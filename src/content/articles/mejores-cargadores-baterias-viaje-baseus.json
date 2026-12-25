@@ -22,68 +22,68 @@
   ],
   "plugSpecBadge": {
     "plugTypes": "Tipo C/F (EU) en Amazon ES | Tipo A plegable (US) en Amazon USA",
-    "voltage": "100–240V AC, 50/60Hz (Dual Voltage en cargadores GaN5)",
+    "voltage": "100–240V AC, 50/60Hz (Dual Voltage en GaN5)",
     "frequency": "50 / 60 Hz",
     "adapterNeededFromSpain": "Adaptador de clavija simple al salir de Europa",
-    "adapterNeededFromLatamUS": "Adaptador de clavija simple al viajar a Europa, UK o Asia",
-    "keyAlert": "La regleta Baseus PowerCombo 65W incluye toma AC física: verifica que la versión comprada coincida con tu voltaje o usa solo sus puertos USB-C en el extranjero."
+    "adapterNeededFromLatamUS": "Adaptador de clavija simple en Europa, UK o Asia",
+    "keyAlert": "La regleta Baseus PowerCombo 65W tiene toma AC física: en países de distinto voltaje usa solo sus puertos USB-C o verifica la tensión del aparato conectado."
   },
   "seoStatus": "vault",
   "releaseAt": "2027-03-29",
   "publishedAt": "2027-03-29",
   "updatedAt": "2027-03-29",
-  "readTime": "11 min de lectura",
-  "wordCount": 2113,
+  "readTime": "6 min de lectura",
+  "wordCount": 1205,
   "requiresImage": false,
   "image": null,
   "imageAlt": null,
   "imageWidth": null,
   "imageHeight": null,
-  "directAnswer": "Los mejores equipos de viaje de Baseus combinan su quinta generación de nitruro de galio (GaN5 Pro de 65W y 100W) con la batería externa ultrafina Baseus Blade HD de 20,000 mAh (100W, 74Wh apta para avión) y cables retráctiles o de 100W como el Free2Pull. Ofrecen alta densidad de potencia, compatibilidad USB-PD/PPS y precios más contenidos que Anker o Belkin.",
+  "directAnswer": "Los mejores equipos de viaje Baseus combinan cargadores GaN5 Pro de 65W y 100W con la batería externa ultrafina Baseus Blade HD de 20,000 mAh (100W, 74Wh apta para avión) y cables retráctiles de 100W como el Free2Pull. Destacan por su alta densidad de potencia, soporte USB-PD/PPS y precios más ajustados que Anker o Belkin.",
   "comparisonTable": {
-    "caption": "Comparativa de la gama de viaje Baseus disponible en Amazon ES y USA/Latam",
+    "caption": "Comparativa de la gama de viaje Baseus en Amazon ES y USA/Latam",
     "headers": [
       "Modelo Baseus",
       "Categoría",
       "Potencia / Capacidad",
       "Puertos",
-      "Uso recomendado en viaje"
+      "Uso recomendado"
     ],
     "rows": [
       [
         "Baseus GaN5 Pro 65W",
-        "Cargador pared GaN",
-        "65W máx. (100–240V)",
+        "Cargador pared",
+        "65W (100–240V)",
         "2x USB-C + 1x USB-A",
-        "Equipaje ligero: ultrabook + móvil"
+        "Ultrabook + móvil"
       ],
       [
         "Baseus GaN5 Pro 100W",
-        "Cargador pared GaN",
-        "100W máx. (100–240V)",
+        "Cargador pared",
+        "100W (100–240V)",
         "2x USB-C + 2x USB-A",
-        "Nómada digital: MacBook Pro + tablet + móvil"
+        "MacBook Pro + tablet + móvil"
       ],
       [
         "Baseus Blade HD 20000mAh 100W",
         "Power Bank plana",
         "20,000 mAh / 74Wh (100W)",
         "2x USB-C + 2x USB-A",
-        "Vuelos y jornadas sin enchufe con laptop"
+        "Vuelos y jornadas sin enchufe"
       ],
       [
         "Baseus PowerCombo 65W",
-        "Regleta GaN escritorio",
+        "Regleta GaN",
         "65W USB + toma AC",
         "2x AC + 2x USB-C + 2x USB-A",
-        "Mesita de noche de hotel con pocos enchufes"
+        "Mesita de noche de hotel"
       ],
       [
         "Baseus Free2Pull 100W",
-        "Cable retráctil USB-C",
+        "Cable retráctil",
         "100W (5A E-Marker)",
         "USB-C a USB-C (1 m)",
-        "Mochila ordenada sin enredos"
+        "Mochila sin enredos"
       ]
     ]
   },
@@ -91,135 +91,135 @@
     {
       "name": "Baseus GaN5 Pro 65W",
       "badge": "Superventas calidad-precio",
-      "bestFor": "Viajeros con mochila pequeña que necesitan cargar portátil ligero y smartphone a la vez",
+      "bestFor": "Viajeros ligeros que cargan portátil ultrabook y móvil simultáneamente",
       "plugStandard": "Tipo C (EU) o Tipo A plegable (USA)",
       "voltage": "100–240V AC, 50/60Hz",
-      "powerOrCapacity": "65W totales (USB-C1/C2 hasta 65W solo, 45W+20W en doble uso)",
+      "powerOrCapacity": "65W totales (45W+20W en doble uso)",
       "priceRange": "28€ – 38€ / $29 – $39 USD",
       "keySpecs": [
-        "Arquitectura GaN5 de quinta generación con menor calor",
-        "Tres puertos: 2x USB-C Power Delivery + 1x USB-A QC",
-        "Incluye cable USB-C de 100W de 1 metro en la mayoría de packs",
-        "Compatible con PPS 45W para Samsung Galaxy"
+        "Chip GaN5 de quinta generación",
+        "2x USB-C PD + 1x USB-A QC",
+        "Incluye cable USB-C de 100W",
+        "Soporte PPS 45W para Samsung"
       ],
       "pros": [
-        "Tamaño muy reducido y peso ligero frente a cargadores de fábrica",
-        "Suele incluir cable de 100W en la caja, ahorrando una compra extra",
-        "Reparto estable 45W + 20W para MacBook Air e iPhone simultáneos"
+        "Muy compacto frente a cargadores de fábrica",
+        "Incluye cable de 100W en la caja",
+        "Reparto estable 45W + 20W para MacBook Air e iPhone"
       ],
       "cons": [
-        "Al conectar o desconectar un segundo dispositivo reinicia brevemente la negociación",
-        "La versión europea Tipo C no tiene patillas plegables"
+        "Breve reinicio de negociación al conectar un segundo cable",
+        "Patillas fijas en la versión europea"
       ],
-      "analysis": "El Baseus GaN5 Pro 65W es el punto de partida más equilibrado de la marca para viajar ligero. Con una potencia de 65W reales en cualquiera de sus dos puertos USB-C, alimenta sin problemas un MacBook Air, un Dell XPS 13 o una Nintendo Switch mientras reserva 20W para el móvil si usas ambos USB-C a la vez. Su control térmico BCT (Baseus Cooling Technology) mantiene la carcasa templada incluso tras dos horas de carga continua en habitaciones cálidas.",
+      "analysis": "El Baseus GaN5 Pro 65W es el punto de partida más equilibrado de la marca. Con 65W reales en USB-C alimenta un MacBook Air o Dell XPS 13 mientras reserva 20W para el teléfono si usas dos puertos a la vez, manteniendo temperaturas contenidas en habitaciones cálidas.",
       "queryES": "Baseus GaN5 Pro 65W cargador USB C",
       "queryUS": "Baseus GaN5 Pro 65W USB C charger"
     },
     {
       "name": "Baseus GaN5 Pro 100W",
       "badge": "Mejor para portátiles potentes",
-      "bestFor": "Creadores y trabajadores remotos que llevan MacBook Pro 14/16, cámara y varios móviles",
+      "bestFor": "Trabajadores remotos con MacBook Pro 14/16, cámara y varios móviles",
       "plugStandard": "Tipo C/F (EU) o Tipo A plegable (USA)",
       "voltage": "100–240V AC, 50/60Hz",
-      "powerOrCapacity": "100W totales (USB-C1 100W; 65W+30W en doble puerto)",
+      "powerOrCapacity": "100W totales (65W+30W en doble USB-C)",
       "priceRange": "42€ – 58€ / $45 – $59 USD",
       "keySpecs": [
-        "Cuatro puertos simultáneos (2x USB-C + 2x USB-A)",
-        "Entrega hasta 100W en un único puerto USB-C (20V/5A)",
-        "Tecnología BPS II de asignación dinámica de potencia",
-        "Incluye cable Baseus 100W con chip E-Marker en la caja"
+        "Cuatro puertos (2x USB-C + 2x USB-A)",
+        "100W en un único USB-C (20V/5A)",
+        "Tecnología BPS II de reparto dinámico",
+        "Cable 100W E-Marker incluido"
       ],
       "pros": [
-        "Permite cargar un portátil de 65W y un segundo portátil o tablet de 30W a la vez",
-        "Cuatro puertos eliminan la necesidad de llevar ladrón adicional para USB",
-        "Excelente precio por vatio frente a marcas de gama alta"
+        "Carga portátil de 65W y tablet de 30W a la vez",
+        "Cuatro puertos eliminan regletas USB",
+        "Excelente precio por vatio"
       ],
       "cons": [
-        "Algo más pesado (~230 g), puede tender a inclinarse en enchufes de pared flojos",
-        "Los dos puertos USB-A comparten un máximo de 15W si se usan juntos"
+        "Pesa ~230 g, puede inclinarse en enchufes flojos",
+        "Los dos USB-A comparten 15W máximos"
       ],
-      "analysis": "Cuando 65W se quedan cortos porque trabajas con un portátil de alto rendimiento o compartes habitación en pareja, el Baseus GaN5 Pro 100W sube el techo térmico y eléctrico sin disparar el volumen. Su combinación estrella es 65W + 30W en los dos puertos USB-C, lo que permite mantener un portátil principal al máximo rendimiento mientras cargas rápidamente una tablet o teléfono. Al igual que su hermano menor, trabaja de 100V a 240V para cruzar fronteras con un simple adaptador de patillas.",
+      "analysis": "Cuando 65W se quedan cortos para un portátil potente o viajes en pareja, el Baseus GaN5 Pro 100W entrega 65W + 30W en sus dos USB-C manteniendo entrada universal de 100V a 240V para viajar con un simple adaptador de patillas.",
       "queryES": "Baseus GaN5 Pro 100W cargador",
       "queryUS": "Baseus GaN5 Pro 100W USB C charger"
     },
     {
       "name": "Baseus Blade HD 20000mAh 100W",
-      "badge": "Power Bank más fina para portátil",
-      "bestFor": "Guardar en el bolsillo plano de la funda del portátil y cumplir la norma aérea de 100Wh",
-      "plugStandard": "USB-C entrada/salida (se recarga con cualquier cargador PD)",
-      "voltage": "5V / 9V / 12V / 15V / 20V DC (USB-PD 3.0)",
-      "powerOrCapacity": "20,000 mAh / 74Wh | Salida máx. 100W",
+      "badge": "Power Bank más fina",
+      "bestFor": "Guardar en la funda del portátil cumpliendo la norma aérea de 100Wh",
+      "plugStandard": "USB-C entrada/salida",
+      "voltage": "5V – 20V DC (USB-PD 3.0)",
+      "powerOrCapacity": "20,000 mAh / 74Wh | 100W máx.",
       "priceRange": "59€ – 79€ / $65 – $85 USD",
       "keySpecs": [
-        "Grosor ultrafino de apenas 18 mm (formato libro/carpeta)",
-        "Pantalla digital con porcentaje, vatios en vivo y tiempo restante",
-        "Entrada de recarga rápida a 60W/65W por USB-C",
-        "74Wh certificados: apta para equipaje de mano IATA/TSA"
+        "Grosor ultrafino de 18 mm",
+        "Pantalla digital con vatios en vivo",
+        "Recarga rápida a 60W por USB-C",
+        "74Wh aptos para cabina IATA/TSA"
       ],
       "pros": [
-        "Reparte el peso plano en la mochila en lugar de hacer un bulto cilíndrico",
-        "La pantalla muestra exactamente a cuántos vatios carga cada equipo",
-        "Recarga completa en menos de 1 hora y 40 minutos con cargador de 65W+"
+        "Se desliza plana en la mochila sin abultar",
+        "Muestra los vatios exactos en pantalla",
+        "Recarga completa en ~1h 40m con cargador 65W+"
       ],
       "cons": [
-        "Su superficie amplia ocupa más área sobre mesas pequeñas de tren o avión",
-        "Al usar múltiples puertos a la vez la salida máxima se divide (ej. 65W + 30W)"
+        "Superficie ancha sobre mesas diminutas",
+        "En uso múltiple divide la salida (65W + 30W)"
       ],
-      "analysis": "La Baseus Blade HD es probablemente el producto más reconocible de la marca en aeropuertos. Al sustituir el clásico bloque grueso por una lámina plana de menos de dos centímetros de grosor, se desliza junto al portátil en la funda acolchada sin deformar la mochila. Con 74Wh cumple holgadamente el límite aéreo de 100Wh y entrega 100W reales por USB-C, suficientes para dar una carga de emergencia completa a un MacBook Air o alargar cuatro horas la jornada en un portátil Windows.",
+      "analysis": "La Baseus Blade HD sustituye el bloque grueso tradicional por una lámina de 18 mm que cabe en el bolsillo del portátil. Sus 74Wh cumplen el límite aéreo de 100Wh y entregan 100W reales por USB-C para cargar un MacBook Air o alargar cuatro horas la jornada en ruta.",
       "queryES": "Baseus Blade HD 20000mAh 100W",
       "queryUS": "Baseus Blade HD 20000mAh 100W power bank"
     },
     {
       "name": "Baseus PowerCombo 65W",
-      "badge": "Estación de carga de hotel",
-      "bestFor": "Habitaciones de hotel con un solo enchufe libre donde necesitas USB-C y tomas AC a la vez",
-      "plugStandard": "Cable integrado Tipo F (EU) o Tipo B (USA) según región",
-      "voltage": "100–240V en USB | Toma AC pasante según red local",
-      "powerOrCapacity": "65W GaN USB-C + hasta 2500W/4000W en tomas AC",
+      "badge": "Estación de hotel",
+      "bestFor": "Habitaciones con un solo enchufe libre donde necesitas USB-C y tomas AC",
+      "plugStandard": "Cable Tipo F (EU) o Tipo B (USA)",
+      "voltage": "100–240V en USB | Toma AC pasante",
+      "powerOrCapacity": "65W GaN USB-C + tomas AC",
       "priceRange": "36€ – 49€ / $39 – $52 USD",
       "keySpecs": [
-        "Cable de alimentación integrado de 1,5 metros",
-        "2 tomas AC + 2 USB-C (65W máx.) + 2 USB-A",
-        "Protección contra sobretensiones en modelos con circuito digital",
-        "Formato compacto de escritorio para mesita de noche"
+        "Cable integrado de 1,5 metros",
+        "2 tomas AC + 2 USB-C + 2 USB-A",
+        "Formato compacto de escritorio",
+        "Protección digital integrada"
       ],
       "pros": [
-        "Resuelve el problema típico de enchufes lejos de la cama en hoteles",
-        "Evita llevar un cargador GaN aparte cuando viajas dentro de tu misma región",
-        "Ordena todos los cables en un único punto sobre la mesa"
+        "Resuelve enchufes escondidos detrás de la cama",
+        "Ordena todos los cables sobre la mesa",
+        "Evita llevar cargador GaN aparte"
       ],
       "cons": [
-        "Más pesada (~420 g) que un cargador GaN de pared puro",
-        "Si viajas a un país de distinto voltaje (120V vs 230V), sus tomas AC no transforman tensión"
+        "Más pesada (~420 g) que un cargador de pared",
+        "Las tomas AC no convierten voltaje"
       ],
-      "analysis": "La serie Baseus PowerCombo 65W funciona como una mini regleta de viaje con cargador GaN integrado. Su gran ventaja frente a un cargador de pared tradicional es el cable de 1,5 metros: aunque el enchufe del hotel esté escondido detrás del cabecero o a ras de suelo, puedes subir la estación completa a la mesita de noche. Solo debes recordar que, si la compras en Europa (230V) y viajas a Norteamérica (120V), sus puertos USB funcionarán perfecto con adaptador, pero conviene no usar sus tomas AC si lleva varistor de protección de voltaje específico.",
+      "analysis": "La Baseus PowerCombo 65W actúa como mini regleta de viaje con cargador GaN integrado. Su cable de 1,5 metros permite subir la estación a la mesita de noche incluso si el único enchufe libre está lejos.",
       "queryES": "Baseus PowerCombo 65W regleta GaN",
       "queryUS": "Baseus PowerCombo 65W power strip"
     },
     {
       "name": "Baseus Free2Pull 100W",
-      "badge": "Mejor cable sin enredos",
-      "bestFor": "Mantener el bolso de mano ordenado con un cable retráctil que soporta carga de portátil",
+      "badge": "Cable sin enredos",
+      "bestFor": "Mantener el bolso ordenado con un cable retráctil apto para portátil",
       "plugStandard": "USB-C a USB-C",
       "voltage": "Hasta 20V / 5A",
-      "powerOrCapacity": "100W Power Delivery con chip E-Marker integrado",
+      "powerOrCapacity": "100W PD con chip E-Marker",
       "priceRange": "12€ – 17€ / $13 – $18 USD",
       "keySpecs": [
-        "Mecanismo retráctil de doble tracción hasta 1 metro",
-        "Chip E-Marker certificado para 100W (5A)",
-        "Cabezal plano fácil de guardar en estuches técnicos",
-        "Transferencia de datos USB 2.0 (480 Mbps)"
+        "Mecanismo retráctil hasta 1 metro",
+        "Chip E-Marker certificado 5A",
+        "Cabezal plano para estuches",
+        "Datos USB 2.0 (480 Mbps)"
       ],
       "pros": [
-        "Elimina los nudos de cables largos en la mochila o en el asiento del avión",
-        "Soporta 100W reales tanto para el GaN5 Pro como para la Blade HD",
-        "Permite fijar la longitud exacta en varios pasos intermedios"
+        "Elimina nudos de cables en la mochila",
+        "Soporta 100W reales en GaN5 y Blade HD",
+        "Ajustable en varias longitudes"
       ],
       "cons": [
-        "El carrete central abulta un poco más que un cable trenzado suelto",
-        "Limitado a 1 metro de extensión máxima"
+        "El carrete central abulta más que un cable suelto",
+        "Extensión máxima de 1 metro"
       ],
-      "analysis": "Un cargador de 100W no sirve de nada si lo conectas con un cable básico limitado a 60W (3A). El Baseus Free2Pull 100W incorpora chip E-Marker en un carrete retráctil muy resistente pensado para viajar. Puedes sacar solo 30 centímetros para conectar tu móvil a la power bank en el bolsillo o extender el metro completo hasta el enchufe del tren, guardándolo después en dos segundos sin enrollar nada.",
+      "analysis": "Un cargador de 100W queda capado a 60W con un cable básico. El Baseus Free2Pull 100W integra chip E-Marker en un carrete retráctil práctico para extraer solo la longitud necesaria en el asiento del avión.",
       "queryES": "Baseus cable retractil USB C 100W Free2Pull",
       "queryUS": "Baseus Free2Pull 100W retractable USB C cable"
     }
@@ -229,61 +229,50 @@
       "id": "ecosistema-baseus-gan5-viaje",
       "heading": "Qué aporta la tecnología GaN5 de Baseus frente a cargadores convencionales",
       "paragraphs": [
-        "Baseus ha centrado su catálogo reciente en chips de nitruro de galio de quinta generación (GaN5), que conmutan a frecuencias más altas con menor resistencia interna que el silicio tradicional. En la práctica de viaje, esto se traduce en cargadores de 65W y 100W que ocupan entre un 35 % y un 45 % menos que el ladrillo original de un portátil y disipan mejor el calor cuando trabajan a plena carga.",
-        "Otro punto diferencial de la marca es su sistema de reparto de potencia BPS II (Baseus Power Split), que recalcula automáticamente cuántos vatios necesita cada puerto conectado. Además, la mayoría de sus cargadores GaN5 incluyen en la caja un cable USB-C certificado para 100W, un detalle que reduce el coste total frente a competidores directos que venden el cargador solo."
-      ],
-      "bullets": [
-        "Todos los cargadores de pared GaN5 Pro operan en rango universal 100–240V (50/60Hz).",
-        "Compatibilidad amplia con USB-PD 3.0, PPS (Samsung), QC 4+ y carga estándar Apple.",
-        "Construcción sólida disponible tanto con clavija europea Tipo C/F como con clavija americana plegable Tipo A."
+        "Los chips GaN5 de quinta generación conmutan a mayor frecuencia con menor pérdida térmica, reduciendo el tamaño entre un 35 % y un 45 % frente a cargadores de silicio originales.",
+        "Su sistema BPS II reparte la potencia automáticamente y casi todos los GaN5 Pro incluyen un cable certificado de 100W en la caja, operando en rango universal 100–240V."
       ]
     },
     {
       "id": "como-combinar-cargador-power-bank-cable",
       "heading": "Combinaciones ideales según tu tipo de viaje y equipaje",
       "paragraphs": [
-        "Si viajas en aerolíneas low-cost con una sola mochila bajo el asiento, la dupla más ligera es el Baseus GaN5 Pro 65W junto con el cable retráctil Free2Pull 100W. Con menos de 170 gramos en total cubres móvil, auriculares, reloj y ordenador portátil ligero en cualquier país usando un adaptador de clavija simple.",
-        "Para viajes transoceánicos o trabajo remoto intenso, conviene dar el salto al Baseus GaN5 Pro 100W combinado con la batería externa Baseus Blade HD 20000mAh. Al soportar 60W–65W de entrada, puedes recargar por completo la Blade HD durante una escala corta en el aeropuerto o durante la noche en el hotel mientras cargas simultáneamente el teléfono."
+        "Si viajas en aerolíneas low-cost con una sola mochila bajo el asiento, la pareja GaN5 Pro 65W + Free2Pull 100W pesa menos de 170 gramos y cubre portátil ligero, móvil y auriculares en cualquier continente.",
+        "Para trabajo remoto o vuelos transoceánicos, combinar el GaN5 Pro 100W con la Baseus Blade HD 20000mAh te permite recargar la batería externa al 100 % durante escalas cortas gracias a su entrada de 60W por USB-C."
       ],
       "callout": {
-        "label": "Nota sobre enchufes flojos",
-        "text": "Los cargadores de 100W en formato vertical (como el GaN5 Pro 100W) pesan más de 200 gramos. En enchufes de pared desgastados de hoteles o aviones, un adaptador universal firme o la regleta PowerCombo evita que el cargador se desconecte por su propio peso."
+        "label": "Enchufes flojos",
+        "text": "Los cargadores de 100W verticales pesan más de 200 g; en tomas desgastadas de hotel un adaptador firme o la regleta PowerCombo evita desconexiones."
       }
     },
     {
       "id": "diferencias-baseus-vs-anker-ugreen",
       "heading": "Baseus frente a Anker y UGREEN: dónde gana y dónde cede",
       "paragraphs": [
-        "En comparativas directas de laboratorio y uso real, Baseus suele situarse entre un 15 % y un 30 % por debajo del precio de Anker en potencias equivalentes de 65W y 100W, ofreciendo además formatos únicos como la batería plana Blade HD o los cables retráctiles de 100W. Para la mayoría de viajeros, la relación prestaciones-precio de Baseus es difícil de superar.",
-        "Donde Anker y UGREEN mantienen una ligera ventaja es en la estabilidad de ciertos modelos sin microcortes al enchufar un segundo cable (algunos Baseus GaN5 renegocian durante un segundo todos los puertos) y en una garantía posventa algo más ágil en Europa y Estados Unidos. Aun así, en rendimiento eléctrico y eficiencia térmica, la serie GaN5 Pro compite de tú a tú."
+        "Baseus suele costar entre un 15 % y un 30 % menos que Anker en potencias de 65W–100W y ofrece formatos únicos como la Blade HD plana o los cables retráctiles de 100W.",
+        "Anker y UGREEN mantienen una ligera ventaja en evitar microcortes de renegociación al conectar un segundo cable, pero en eficiencia térmica, densidad de potencia y precio por vatio la serie GaN5 Pro compite al mismo nivel."
       ]
     }
   ],
   "buyersGuide": {
-    "heading": "Guía de compra: cómo elegir el equipo Baseus adecuado para tu próximo vuelo",
+    "heading": "Guía de compra: cómo elegir tu equipo Baseus para viajar",
     "paragraphs": [
-      "Empieza calculando el consumo real de tu dispositivo principal. Si solo llevas teléfono, tablet y un ultrabook tipo MacBook Air o ThinkPad X1, el Baseus GaN5 Pro 65W te sobra y ahorra peso. Si editas vídeo, usas un MacBook Pro de 14 o 16 pulgadas o necesitas cargar dos ordenadores ligeros en pareja, elige directamente el Baseus GaN5 Pro 100W.",
-      "Si planeas añadir una batería externa a tu equipaje de mano, comprueba siempre la cifra en vatios-hora (Wh) impresa en la carcasa. La Baseus Blade HD marca 74Wh (20,000 mAh a 3.7V nominales), por debajo del límite internacional de 100Wh permitido en cabina sin autorización especial de la aerolínea.",
-      "Ten muy presente la región donde compras el cargador en Amazon. En Amazon España recibirás la clavija europea Tipo C/F; en Amazon Estados Unidos o México recibirás la clavija plana Tipo A plegable. La electrónica interna 100–240V es idéntica, pero conviene elegir la clavija de tu país habitual para evitar adaptadores en casa.",
-      "Por último, acompaña cualquier cargador de 65W o 100W con un cable USB-C certificado para 100W (5A con chip E-Marker), ya sea el incluido en la caja del GaN5 Pro o el retráctil Free2Pull, para no quedar limitado a 60W por culpa de un cable genérico."
+      "Calcula primero tu consumo real: para ultrabooks tipo MacBook Air y móviles basta el GaN5 Pro 65W; para MacBook Pro 14/16 o dos equipos medianos a la vez, elige directamente el GaN5 Pro 100W.",
+      "Si añades power bank, verifica sus vatios-hora: la Blade HD marca 74Wh, apta para cabina IATA (<100Wh). Elige la versión europea (Tipo C/F) o americana (Tipo A) en Amazon según tu clavija habitual, y acompaña siempre tu cargador con cables certificados de 100W con chip E-Marker para no quedar limitado a 60W."
     ]
   },
   "faqs": [
     {
-      "question": "¿La Baseus Blade HD 20000mAh 100W está permitida en la cabina del avión?",
-      "answer": "Sí. Su capacidad energética es de 74Wh, muy por debajo del tope estándar de 100Wh establecido por la IATA y la TSA para baterías de litio portátiles. Recuerda llevarla siempre en el equipaje de mano y nunca en la maleta facturada en bodega."
+      "question": "¿La Baseus Blade HD 20000mAh 100W está permitida en cabina?",
+      "answer": "Sí. Marca 74Wh, por debajo del límite internacional de 100Wh de la IATA y TSA. Llévala siempre en el equipaje de mano y nunca facturada."
     },
     {
-      "question": "¿Puedo usar un cargador Baseus GaN5 Pro comprado en España en Estados Unidos o México?",
-      "answer": "Sí, sin transformador de voltaje. Todos los cargadores Baseus GaN5 Pro admiten entrada universal de 100V a 240V y 50/60Hz. Solo necesitarás un adaptador físico simple de clavija europea Tipo C a americana Tipo A."
+      "question": "¿Puedo usar un Baseus GaN5 Pro comprado en España en México o EE. UU.?",
+      "answer": "Sí, sin convertidor. Admite 100–240V y 50/60Hz; solo necesitas un adaptador físico simple de clavija Tipo C a Tipo A."
     },
     {
-      "question": "¿Por qué mi cargador Baseus deja de cargar un segundo cuando conecto otro cable?",
-      "answer": "Es un comportamiento normal del protocolo de seguridad BPS II. Cuando conectas o desconectas un segundo dispositivo, el controlador interno corta brevemente la alimentación durante un segundo para renegociar de forma segura los voltajes (por ejemplo, pasar de 65W a 45W + 20W) sin dañar la batería."
-    },
-    {
-      "question": "¿Qué diferencia hay entre la Baseus Blade original y la Blade HD?",
-      "answer": "La Baseus Blade HD mantiene el mismo diseño ultrafino y los 100W de salida con 20,000 mAh, pero mejora ligeramente las dimensiones compactas, la eficiencia térmica de sus celdas y la legibilidad de la pantalla digital de estado en tiempo real."
+      "question": "¿Por qué el cargador Baseus se detiene un segundo al enchufar otro cable?",
+      "answer": "Es parte del sistema de seguridad BPS II, que renegocia el reparto de voltajes (por ejemplo de 65W a 45W+20W) sin picos dañinos."
     }
   ],
   "relatedSlugs": [

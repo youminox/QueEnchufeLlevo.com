@@ -30,7 +30,7 @@
   "publishedAt": "2027-03-29",
   "updatedAt": "2027-03-29",
   "readTime": "5 min de lectura",
-  "wordCount": 1100,
+  "wordCount": 918,
   "requiresImage": false,
   "image": null,
   "imageAlt": null,
@@ -163,8 +163,13 @@
       "id": "diferencia-100w-vs-240w-epr",
       "heading": "Cables de 100W frente a 240W (PD 3.1 EPR): cuál conviene comprar",
       "paragraphs": [
-        "Con el estándar USB-PD 3.1 Extended Power Range (EPR), los cargadores modernos suben a 28V, 36V y 48V manteniendo 5 amperios para entregar 140W y 240W.",
-        "Comprar hoy un cable de 240W con E-Marker EPR cuesta apenas unos euros más que uno de 100W, es retrocompatible con equipos de 20W a 100W y te servirá durante años."
+        "Hasta hace poco el techo USB-C era de 100W (20V x 5A). Con el estándar USB-PD 3.1 Extended Power Range (EPR), los cargadores modernos de portátiles potentes suben la tensión a 28V, 36V y 48V manteniendo 5 amperios para entregar 140W y hasta 240W.",
+        "Aunque hoy tu portátil sea de 65W o 100W, comprar directamente un cable certificado de 240W con chip E-Marker EPR cuesta apenas unos euros más que uno de 100W. Es totalmente retrocompatible con equipos de 20W a 100W y evita renovar cables cuando cambies de ordenador o cargador en próximos viajes."
+      ],
+      "bullets": [
+        "Cable 60W (sin E-Marker): válido para móviles, tablets y MacBook Air.",
+        "Cable 100W (E-Marker 20V/5A): mínimo para cargadores GaN y power banks de 100W.",
+        "Cable 240W (E-Marker EPR 50V/5A): la compra más duradera para tu estuche de viaje."
       ]
     }
   ],
