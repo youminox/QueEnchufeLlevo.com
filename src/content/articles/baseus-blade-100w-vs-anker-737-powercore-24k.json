@@ -1,0 +1,216 @@
+{
+  "id": 223,
+  "slug": "baseus-blade-100w-vs-anker-737-powercore-24k",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "baterias-externas-avion",
+  "title": "Baseus Blade HD 100W vs Anker 737 PowerCore 24K: Perfil Ultrafino vs 140W PD 3.1",
+  "metaDescription": "Comparativa cara a cara Baseus Blade HD 100W vs Anker 737 PowerCore 24K: tabla de especificaciones, pruebas reales de viaje, pros/contras y cuál comprar según tu presupuesto.",
+  "primaryKeyword": "baseus blade 100w vs anker 737 powercore comparativa",
+  "secondaryKeywords": [
+    "baseus blade 100w vs anker 737 powercore",
+    "baseus blade hd 20000mah 100w vs anker 737 powercore 24k 140w",
+    "cual comprar amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en baseus blade 100w vs anker 737 powercore comparativa con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "Baseus Blade HD 20000mAh 100W",
+    "Anker 737 PowerCore 24K 140W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Batería externa USB-C/USB-A (se recarga con cualquier cargador GaN 100-240V)",
+    "voltage": "Entrada/Salida USB-C PD 5V-28V (Anker 737) / 5V-20V (Baseus Blade HD)",
+    "frequency": "No aplica (corriente continua DC)",
+    "adapterNeededFromSpain": "Apta para cabina de avión (74 Wh Baseus / 86.4 Wh Anker, ambas bajo el límite IATA de 100 Wh).",
+    "adapterNeededFromLatamUS": "Apta para vuelos internacionales en EE. UU. (TSA) y Latinoamérica dentro del equipaje de mano.",
+    "keyAlert": "Prohibido facturarlas en bodega: toda batería de litio debe viajar en cabina contigo y mostrar claramente su capacidad en Wh en el chasis."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "9 min de lectura",
+  "wordCount": 1843,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Baseus Blade HD de 100W es la batería externa ganadora si priorizas el formato ultrafino de 18 mm para deslizarla en el compartimento del portátil de tu mochila. La Anker 737 PowerCore 24K supera a la Baseus en capacidad real (86.4 Wh frente a 74 Wh), velocidad de recarga bidireccional de 140W PD 3.1 y durabilidad térmica.",
+  "comparisonTable": {
+    "caption": "Baseus Blade HD 20000mAh 100W vs Anker 737 PowerCore 24K 140W: ficha técnica",
+    "headers": [
+      "Especificación",
+      "Baseus Blade HD (100W)",
+      "Anker 737 PowerCore 24K (140W)"
+    ],
+    "rows": [
+      [
+        "Capacidad nominal / Energía IATA",
+        "20,000 mAh / 74 Wh (apta avión)",
+        "24,000 mAh / 86.4 Wh (apta avión)"
+      ],
+      [
+        "Salida máxima USB-C",
+        "100W (PD 3.0, hasta 20V/5A)",
+        "140W (PD 3.1, hasta 28V/5A)"
+      ],
+      [
+        "Recarga máxima (Input)",
+        "65W USB-C (~1 h 50 min)",
+        "140W USB-C (~52 minutos al 100 %)"
+      ],
+      [
+        "Puertos disponibles",
+        "2x USB-C + 2x USB-A",
+        "2x USB-C + 1x USB-A"
+      ],
+      [
+        "Dimensiones y grosor",
+        "134 x 134 x 18 mm (plana)",
+        "155 x 54.6 x 49.5 mm (prisma)"
+      ],
+      [
+        "Peso real",
+        "~445 gramos",
+        "~630 gramos"
+      ],
+      [
+        "Pantalla informativa",
+        "Display LED digital (W, %, tiempo)",
+        "Pantalla TFT a color con telemetría"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker 737 PowerCore 24K 140W",
+      "badge": "Mejor Potencia PD 3.1 y Recarga",
+      "bestFor": "Usuarios de MacBook Pro 16, portátiles gaming ligeros o creadores que necesitan recargar la batería en una escala corta.",
+      "plugStandard": "2x USB-C bidireccionales + 1x USB-A",
+      "voltage": "PD 3.1 hasta 28V / 5A (140W)",
+      "powerOrCapacity": "24,000 mAh (86.4 Wh) / 140W",
+      "priceRange": "109 € - 149 € / $105 - $139 USD",
+      "keySpecs": [
+        "Soporte real USB-C PD 3.1 de 140W tanto de salida como de entrada",
+        "Pantalla inteligente con lectura de vatios por puerto, temperatura y ciclos",
+        "86.4 Wh aprobados por IATA/TSA para volar en cabina sin permisos",
+        "Recarga completa del 0 al 100 % en unos 52 minutos con cargador de 140W"
+      ],
+      "pros": [
+        "Recarga ultrarrápida a 140W ideal para aprovechar 30 minutos de enchufe en sala VIP o cafetería",
+        "Entrega 140W sostenidos para un MacBook Pro 16 o divide 100W + 40W para portátil y móvil",
+        "Mayor capacidad útil (86.4 Wh) que da una carga extra frente a modelos de 74 Wh",
+        "Pantalla muy clara que muestra exactamente cuántos vatios entran y salen en tiempo real"
+      ],
+      "cons": [
+        "Su forma de ladrillo grueso (5 cm) abulta bastante en mochilas delgadas",
+        "Pesa 630 gramos, casi 200 gramos más que la Baseus Blade HD",
+        "Precio notablemente más alto, especialmente si aún no tienes cargador de 100W-140W"
+      ],
+      "analysis": "La Anker 737 PowerCore 24K es una referencia técnica en baterías de cabina. Su gran baza frente a casi cualquier competidor plano es el protocolo bidireccional Power Delivery 3.1 de 140W. En un aeropuerto con escalas ajustadas, poder inyectar 140W de vuelta a la batería significa recuperar cerca del 70 % de carga en apenas media hora, algo imposible en baterías limitadas a 65W de entrada. Además, sus 24,000 mAh (86.4 Wh) exprimen muy bien el límite legal de 100 Wh de las aerolíneas sin necesidad de autorización previa. La pantalla TFT aporta tranquilidad real en viaje porque permite verificar de un vistazo si tu cable USB-C está negociando 100W o si ha caído a 15W por un fallo de conexión. El peaje por esa potencia y autonomía extra es su ergonomía: es un prisma sólido de 630 gramos pensado para ir en el fondo de la mochila o sobre la mesa del tren.",
+      "queryES": "Anker 737 PowerCore 24K 140W",
+      "queryUS": "Anker 737 PowerCore 24K 140W"
+    },
+    {
+      "name": "Baseus Blade HD 20000mAh 100W",
+      "badge": "Mejor Diseño Ultrafino de Mochila",
+      "bestFor": "Viajeros de negocios, estudiantes y mochileros minimalistas que guardan la batería en la funda del portátil.",
+      "plugStandard": "2x USB-C + 2x USB-A",
+      "voltage": "PD 3.0 hasta 20V / 5A (100W) + PPS",
+      "powerOrCapacity": "20,000 mAh (74 Wh) / 100W",
+      "priceRange": "59 € - 79 € / $65 - $85 USD",
+      "keySpecs": [
+        "Perfil plano de apenas 18 mm de grosor con base antideslizante",
+        "4 puertos totales (2 USB-C de hasta 100W + 2 USB-A de 30W)",
+        "74 Wh impresos en el chasis para pasar controles aeroportuarios sin dudas",
+        "Display LED integrado que indica porcentaje, voltaje y tiempo restante"
+      ],
+      "pros": [
+        "Se desliza junto al portátil en cualquier funda o bolsillo plano sin deformar la mochila",
+        "185 gramos más ligera que la Anker 737, diferencia muy notable al caminar todo el día",
+        "Cuatro puertos físicos que permiten cargar portátil, móvil, reloj y cámara a la vez",
+        "Excelente relación potencia-precio por debajo de los 80 euros/dólares"
+      ],
+      "cons": [
+        "La recarga por USB-C está limitada a 65W, tardando casi dos horas en llenarse por completo",
+        "Sus 74 Wh ofrecen menos autonomía real bajo cargas pesadas de portátil",
+        "Al usar dos puertos USB-C simultáneos la salida se reparte a 65W + 30W (suficiente pero menor que Anker)"
+      ],
+      "analysis": "La Baseus Blade HD 100W resuelve el mayor defecto de las baterías de alta potencia: lo incómodas que resultan dentro de una mochila urbana o un maletín delgado. Con solo 18 milímetros de grosor y formato cuadrado de 13.4 centímetros, ocupa el espacio de una libreta fina y distribuye el peso de forma plana contra la espalda en lugar de crear un bulto en la base. Sus 100W máximos por USB-C cubren sin problemas cualquier ultrabook, MacBook Air, MacBook Pro de 14 pulgadas o consola portátil tipo Steam Deck y ROG Ally. Aunque sus 65W de recarga requieren algo más de paciencia frente a los 140W de Anker, por la noche en el hotel ese detalle deja de importar y a cambio ahorras dinero, espacio y casi 200 gramos en la espalda.",
+      "queryES": "Baseus Blade HD 20000mAh 100W",
+      "queryUS": "Baseus Blade HD 20000mAh 100W"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Ergonomía en mochila de cabina: ladrillo prismático vs perfil plano",
+      "paragraphs": [
+        "Cuando pasas diez horas caminando por una ciudad o haciendo transbordos entre terminales, la geometría de una power bank importa tanto como sus miliamperios. La Baseus Blade HD mide solo 18 mm de grosor, por lo que encaja en el mismo bolsillo acolchado que tu ordenador portátil o tablet sin abultar ni presionar la pantalla.",
+        "La Anker 737 PowerCore 24K adopta un diseño vertical tipo columna de casi 5 cm por lado y 630 gramos de peso. Ocupa poco espacio de huella sobre la mesa plegable de un avión, pero en mochilas compactas de 20 litros obliga a reservarle un hueco específico en la base para que no desequilibre la carga."
+      ],
+      "callout": {
+        "label": "Normativa aérea IATA",
+        "text": "Tanto los 74 Wh de la Baseus Blade HD como los 86.4 Wh de la Anker 737 cumplen con creces el límite máximo de 100 Wh por batería en equipaje de mano en Europa, EE. UU. y Latinoamérica."
+      }
+    },
+    {
+      "heading": "Autonomía real en vatios-hora y recarga bidireccional de 140W",
+      "paragraphs": [
+        "En baterías externas, comparar solo los mAh engaña si no miras los vatios-hora (Wh). La Baseus Blade HD almacena 74 Wh y la Anker 737 llega a 86.4 Wh, lo que supone alrededor de un 16 % más de energía bruta disponible. En la práctica, tras descontar las pérdidas de conversión DC-DC (alrededor del 15-20 %), la Anker entrega unos 70 Wh útiles frente a los 60 Wh útiles de Baseus.",
+        "Donde la diferencia se vuelve abismal es al rellenar la propia batería. Si enchufas la Anker 737 a un cargador GaN de 140W, pasa del 0 % al 100 % en menos de una hora. La Baseus Blade HD acepta un máximo de 65W de entrada, necesitando cerca de 1 hora y 50 minutos para completar el ciclo."
+      ]
+    },
+    {
+      "heading": "Comportamiento con portátiles, consolas y carga simultánea",
+      "paragraphs": [
+        "Ambas baterías superan con soltura la barrera de los 100W necesaria para mantener encendido y cargando un portátil profesional mientras trabajas. Sin embargo, si usas un MacBook Pro de 16 pulgadas con chip M-Pro/Max bajo carga intensa de vídeo, los 140W PD 3.1 de la Anker 737 alimentan el equipo a máxima velocidad sin agotar su batería interna.",
+        "En uso multipuerto, Baseus ofrece cuatro salidas (dos USB-C y dos USB-A) frente a las tres de Anker, entregando 65W + 30W en sus dos USB-C. Anker mantiene 140W combinados con repartos como 100W + 40W o 70W + 70W si conectas dos portátiles ligeros al mismo tiempo."
+      ],
+      "bullets": [
+        "Baseus Blade HD: perfecta si llevas mochila plana, quieres gastar menos y cargas la batería durante la noche.",
+        "Anker 737 24K: imbatible si tienes escalas cortas en aeropuertos, usas MacBook Pro 16 o necesitas recarga de 140W.",
+        "Para aprovechar los 100W o 140W necesitas cables USB-C certificados (5A / E-Marker), preferiblemente de 240W para PD 3.1."
+      ]
+    },
+    {
+      "heading": "Pantallas de telemetría y seguridad térmica en vuelo",
+      "paragraphs": [
+        "Tanto Baseus como Anker integran pantallas digitales que eliminan las conjeturas de los clásicos cuatro puntitos LED. La Baseus Blade HD muestra en números grandes el porcentaje restante, el voltaje/amperaje activo y una estimación de horas y minutos hasta vaciarse o llenarse.",
+        "Anker da un paso más con una pantalla TFT a color que desglosa la potencia exacta de entrada y salida en cada puerto individual, además de mostrar la temperatura interna de las celdas y la salud de la batería. Para detectar cables defectuosos que limitan la carga a 15W durante un viaje, esa telemetría vale oro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuál llevar en tu próximo vuelo",
+    "paragraphs": [
+      "La elección entre la Baseus Blade HD 100W y la Anker 737 PowerCore 24K se reduce a un equilibrio claro entre portabilidad física y velocidad eléctrica. Antes de decidirte, abre tu mochila de viaje y comprueba cómo organizas tu equipo. Si ya viajas justo de espacio y llevas el portátil en un compartimento ceñido, la Baseus Blade HD de 18 mm y 445 gramos se integra sin estorbar y cuesta casi la mitad.",
+      "Por otro lado, si tu prioridad es la autonomía máxima permitida en cabina sin complicaciones y necesitas recuperar energía rápido entre vuelos, trenes o reuniones, la Anker 737 PowerCore 24K justifica cada euro adicional. Sus 86.4 Wh añaden ese margen extra para cargar el móvil un par de veces más después de haber alimentado el portátil, y su entrada de 140W convierte cualquier enchufe libre durante 25 minutos en media jornada de trabajo asegurada.",
+      "Recuerda comprobar qué cargador de pared llevas en tu neceser tecnológico: no tiene sentido comprar la Anker 737 por su recarga rápida si tu cargador GaN de viaje solo entrega 30W o 45W. Acompáñala de un cargador GaN de 100W o 140W y un cable USB-C de 240W para exprimirla al máximo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo subir tanto la Baseus Blade HD como la Anker 737 al avión?",
+      "answer": "Sí, ambas cumplen sobradamente la normativa internacional IATA y TSA, que fija el límite en 100 Wh por batería sin permiso especial. La Baseus declara 74 Wh y la Anker 86.4 Wh. Debes llevarlas siempre en el equipaje de mano en cabina, nunca en la maleta facturada."
+    },
+    {
+      "question": "¿Cuántas veces cargan un iPhone o un MacBook Air?",
+      "answer": "La Baseus Blade HD (74 Wh) aporta alrededor de 1 carga completa a un MacBook Air M2/M3 o entre 3.5 y 4 cargas a un teléfono móvil estándar. La Anker 737 (86.4 Wh) suma aproximadamente 1.2 cargas a un MacBook Air o entre 4.5 y 5 cargas completas a un smartphone moderno."
+    },
+    {
+      "question": "¿Por qué la Anker 737 necesita un cable especial para llegar a 140W?",
+      "answer": "El estándar USB-C PD 3.0 convencional tiene un tope de 100W (20V/5A). Para alcanzar los 140W (28V/5A) del protocolo PD 3.1 EPR hace falta un cable USB-C a USB-C certificado para 240W (como el cable incluido en la caja de Anker o modelos de Belkin/Anker 240W)."
+    },
+    {
+      "question": "¿Se calienta mucho la Baseus Blade HD al ser tan delgada?",
+      "answer": "Al repartir las celdas en una superficie amplia y plana, la disipación pasiva de la Baseus Blade HD es bastante buena. Bajo descarga sostenida de 100W alcanza temperaturas templadas normales en su cara trasera, pero gracias a su control térmico mantiene la potencia sin cortes bruscos en ambientes interiores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-externas-power-bank-avion-100wh",
+    "ugreen-nexode-power-bank-20000mah-145w-avion-analisis",
+    "anker-prime-power-bank-20000mah-200w-a1336-analisis",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": 142,
+  "slug": "diferencia-enchufe-tipo-i-australia-china-argentina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Enchufe Tipo I: Diferencias de Polaridad entre Australia, China y Argentina",
+  "metaDescription": "Guía técnica clara y verificada sobre diferencia enchufe tipo i australia china argentina: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "diferencia enchufe tipo i australia china argentina",
+  "secondaryKeywords": [
+    "diferencia enchufe tipo i",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre diferencia enchufe tipo i australia china argentina con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Tipo I Australia/China",
+    "SKROSS Country Adapter Tipo I"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo I (AS/NZS 3112, GB 2099.1, IRAM 2073)",
+    "voltage": "220 V - 230 V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "Sí (de Tipo C/F a Tipo I)",
+    "adapterNeededFromLatamUS": "Sí (excepto Argentina/Uruguay hacia Tipo I compatible)",
+    "keyAlert": "Australia y Argentina tienen la fase y el neutro invertidos en la toma de pared: nunca fuerces aparatos con polaridad sensible sin adaptador certificado."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1532,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque Australia, China y Argentina utilizan clavijas Tipo I con dos patas planas en forma de V y una tercera de tierra, no son idénticos: Argentina (IRAM 2073) invierte la posición de fase y neutro respecto a Australia (AS/NZS 3112), mientras que en China la toma suele montarse boca abajo y convive con el Tipo A. La forma física encaja, pero la polaridad cambia.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del enchufe Tipo I en Australia, Nueva Zelanda, China y Argentina",
+    "headers": [
+      "País / Región",
+      "Norma oficial",
+      "Voltaje / Frecuencia",
+      "Polaridad (mirando la pared)",
+      "Particularidades prácticas"
+    ],
+    "rows": [
+      [
+        "Australia y Nueva Zelanda",
+        "AS/NZS 3112",
+        "230 V / 50 Hz",
+        "Izquierda: Fase (L) · Derecha: Neutro (N)",
+        "Incluye fundas aislantes obligatorias en las patas y suele llevar interruptor."
+      ],
+      [
+        "China continental",
+        "GB 2099.1 / GB 1002",
+        "220 V / 50 Hz",
+        "Similar a AU, pero montaje invertido (tierra arriba)",
+        "Convive con tomas combinadas Tipo A + Tipo I en hoteles y aeropuertos."
+      ],
+      [
+        "Argentina",
+        "IRAM 2073",
+        "220 V / 50 Hz",
+        "Izquierda: Neutro (N) · Derecha: Fase (L)",
+        "Polaridad opuesta a Australia. Coexiste con Tipo C antiguo en casas viejas."
+      ],
+      [
+        "Uruguay",
+        "UNIT / IRAM 2073",
+        "230 V / 50 Hz",
+        "Izquierda: Neutro (N) · Derecha: Fase (L)",
+        "Misma inversión de polaridad que Argentina; también usa Tipo F/L en zonas antiguas."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador de Enchufe Tipo I (Australia, China y Argentina)",
+      "badge": "Compacto Multipuerto",
+      "bestFor": "Viajeros que buscan un adaptador Tipo I con toma europea/americana frontal y puertos USB para cargar varios dispositivos.",
+      "plugStandard": "Salida Tipo I (3 patas en V con tierra) · Entrada universal A/B/C/E/F",
+      "voltage": "100-250 V (máx. 2,500 W / 10 A)",
+      "powerOrCapacity": "1 toma CA + 2 USB-A + 1 USB-C (15 W total USB)",
+      "priceRange": "14 € - 20 € / $15 - $22 USD",
+      "keySpecs": [
+        "Patas planas inclinadas a 30° compatibles con Australia, China y Argentina",
+        "Toma frontal apta para clavijas europeas Tipo C/F y americanas A/B",
+        "Peso ligero de 105 g con indicador LED discreto"
+      ],
+      "pros": [
+        "Soluciona el encaje en bases australianas, chinas y argentinas con un solo cuerpo",
+        "Permite conectar un portátil y cargar el móvil a la vez",
+        "Carcasa de policarbonato resistente a 750 °C"
+      ],
+      "cons": [
+        "Los puertos USB no ofrecen carga rápida PD de alta potencia",
+        "No realiza conversión de voltaje"
+      ],
+      "analysis": "El adaptador Tipo I de TESSAN es una solución directa y económica cuando viajas a Sídney, Pekín o Buenos Aires. Su conector trasero respeta el ángulo exacto de 30 grados en V y el grosor plano de 1.6 mm exigido por las normas AS/NZS 3112 e IRAM 2073, por lo que queda sujeto sin bailar en la pared. Para teléfonos, cámaras y cargadores de portátil multivoltaje —que no dependen de qué pata sea fase o neutro— funciona con total normalidad en los tres países.",
+      "queryES": "TESSAN adaptador tipo I Australia China Argentina",
+      "queryUS": "TESSAN Type I Australia China Argentina adapter"
+    },
+    {
+      "name": "SKROSS Country Adapter Europe to Australia/China (Tipo I)",
+      "badge": "Estándar Suizo Certificado",
+      "bestFor": "Viajeros desde España o Europa que priorizan certificación de seguridad suiza y toma de tierra Schuko real.",
+      "plugStandard": "Entrada Tipo C/F (Schuko) → Salida Tipo I con tierra",
+      "voltage": "100-250 V (hasta 2,500 W / 10 A)",
+      "powerOrCapacity": "1 toma CA Schuko con toma de tierra",
+      "priceRange": "18 € - 26 € / $20 - $28 USD",
+      "keySpecs": [
+        "Diseño suizo con contactos de latón de alta conductividad",
+        "Soporta hasta 10 A continuos para equipos con toma de tierra (Tipo F)",
+        "Construcción muy sólida sin holguras mecánicas"
+      ],
+      "pros": [
+        "Mantiene la conexión a tierra en cargadores de portátil con enchufe Schuko",
+        "Tamaño mínimo ideal para llevar siempre en la funda del laptop",
+        "Cumple con las tolerancias estrictas de enchufes australianos"
+      ],
+      "cons": [
+        "No incluye puertos USB integrados",
+        "Solo acepta clavijas europeas (no sirve para enchufes planos de EE. UU. o México)"
+      ],
+      "analysis": "Cuando necesitas conectar un portátil con carcasa metálica o un secador europeo de 230 V en Australia o Argentina, la calidad del contacto metálico marca la diferencia. Este adaptador específico de SKROSS evita los contactos endebles de los adaptadores genéricos y conserva la continuidad de la toma de tierra desde el enchufe Schuko hasta la clavija Tipo I. No tiene puertos USB, pero compensa con fiabilidad térmica y cero chispazos al enchufar.",
+      "queryES": "SKROSS adaptador Europa a Australia China Tipo I",
+      "queryUS": "SKROSS Country Adapter Australia China Type I"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué existen tres versiones del enchufe Tipo I",
+      "paragraphs": [
+        "A primera vista, un enchufe australiano, uno chino y uno argentino parecen intercambiables: los tres presentan dos clavijas planas inclinadas formando una V invertida y una tercera clavija plana vertical para la tierra. Sin embargo, cada región desarrolló su propia norma técnica nacional —AS/NZS 3112 en Australia y Nueva Zelanda, GB 2099.1 en China e IRAM 2073 en Argentina— introduciendo diferencias sutiles en polaridad, orientación física y aislamiento.",
+        "La buena noticia es que las dimensiones geométricas básicas coinciden: las dos patas activas miden 6.35 mm de ancho por 1.6 mm de grosor y están inclinadas a 30 grados respecto a la vertical. Eso significa que un adaptador de viaje Tipo I estándar encajará físicamente en la pared de cualquiera de estos países sin necesidad de forzarlo."
+      ]
+    },
+    {
+      "heading": "La diferencia clave de polaridad entre Australia y Argentina",
+      "paragraphs": [
+        "El detalle técnico más importante está oculto en el cableado interno de la toma de pared. Si miras de frente un tomacorriente australiano (con la ranura de tierra abajo), la ranura izquierda corresponde a la fase (Active/Live) y la derecha al neutro (Neutral). En cambio, en un tomacorriente argentino bajo norma IRAM 2073 ocurre exactamente lo contrario: la ranura izquierda es el neutro y la derecha es la fase.",
+        "¿Afecta esto a tu móvil o a tu portátil? En absoluto. Todos los cargadores USB-C, fuentes de alimentación de laptops, baterías de cámara y adaptadores de viaje modernos operan con corriente alterna rectificada sin exigir polaridad fija. Donde sí importa esta inversión es en electrodomésticos antiguos, equipos médicos o regletas con interruptor unipolar que cortan solo la fase: si conectas una regleta australiana en Argentina, el interruptor cortará el neutro en lugar de la fase, dejando el circuito energizado respecto a tierra aunque parezca apagado."
+      ],
+      "callout": {
+        "label": "Precaución con regletas y aparatos con interruptor",
+        "text": "Si viajas entre Argentina y Australia llevando tu propia regleta (zapatilla/multicontacto) con interruptor luminoso, recuerda que la polaridad quedará invertida. Desenchúfala de la pared cuando no la uses en lugar de confiar solo en el botón de encendido."
+      }
+    },
+    {
+      "heading": "Particularidades de China: enchufes al revés y sin fundas aislantes",
+      "paragraphs": [
+        "En China continental el estándar Tipo I (GB 2099.1) tiene dos peculiaridades visibles nada más entrar a una habitación de hotel. La primera es que las tomas suelen instalarse con la clavija de tierra hacia arriba, al revés que en Australia y Argentina. Si utilizas un cargador grande o un adaptador con puertos USB en la parte inferior, es posible que quede colgando hacia arriba o tape el enchufe superior de una toma doble.",
+        "La segunda diferencia está en el aislamiento de las patas. Australia exige por ley desde 2005 que las clavijas Tipo I lleven la mitad de las patas de fase y neutro recubiertas de plástico negro aislante para evitar descargas si alguien toca el enchufe a medio insertar. China y Argentina no siempre exigen ese recubrimiento en clavijas antiguas, aunque los adaptadores modernos de marcas serias ya lo incorporan por defecto."
+      ],
+      "bullets": [
+        "En China, casi todas las paredes combinan un enchufe Tipo I de tres patas abajo y un enchufe Tipo A/C de dos patas paralelas arriba.",
+        "En Australia y Nueva Zelanda no existe esa toma combinada: todas las bases son exclusivamente Tipo I (de 10 A estándar o de 15 A con pin de tierra más ancho para autocaravanas).",
+        "En Argentina todavía sobreviven tomas antiguas Tipo C de dos patas redondas en edificios anteriores a los años 90, aunque la norma vigente es Tipo I."
+      ]
+    },
+    {
+      "heading": "Qué adaptador elegir según tu ruta de viaje",
+      "paragraphs": [
+        "Si viajas desde España o Europa (230 V / 50 Hz) hacia Australia, China o Argentina, el voltaje es totalmente compatible y solo necesitas un adaptador físico Tipo I. Asegúrate de que no sea un adaptador simple de dos patas sin tierra si vas a conectar un portátil con cargador Schuko grueso, ya que el enchufe europeo no entrará bien o quedará sin protección.",
+        "Si viajas desde México, Colombia o Estados Unidos (110-127 V / 60 Hz), recuerda que además del adaptador Tipo I debes comprobar que cada aparato indique 100-240 V en su etiqueta. Ninguno de los países Tipo I utiliza 110 V: Australia trabaja a 230 V, y tanto China como Argentina operan a 220 V."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un adaptador de Australia sirve para Argentina y China?",
+      "answer": "Sí, en la gran mayoría de dispositivos de viaje. Físicamente las clavijas Tipo I de Australia, China y Argentina tienen el mismo ángulo y separación. Aunque la polaridad de fase y neutro está invertida entre Australia y Argentina, los cargadores de móvil, tablet, cámara y portátil funcionan sin ningún problema."
+    },
+    {
+      "question": "¿Por qué las clavijas Tipo I de Australia tienen plástico negro en la base?",
+      "answer": "Es un requisito de seguridad de la norma australiana AS/NZS 3112. Las fundas aislantes impiden que los dedos toquen metal energizado si el enchufe queda parcialmente salido de la pared. Un enchufe con patas completamente metálicas puede entrar, pero los adaptadores certificados actuales incluyen ese aislamiento."
+    },
+    {
+      "question": "¿Puedo usar un enchufe argentino de dos patas inclinadas sin tierra en China?",
+      "answer": "Sí, las tomas chinas Tipo I aceptan tanto clavijas de tres patas como clavijas de dos patas planas en V sin pin de tierra. Eso sí, en China la toma suele estar orientada con la tierra hacia arriba, por lo que el adaptador quedará invertido respecto a como se coloca en Argentina."
+    },
+    {
+      "question": "¿Cambia el voltaje entre Australia, China y Argentina?",
+      "answer": "Apenas hay diferencia práctica: Australia funciona a 230 V / 50 Hz, mientras que China y Argentina operan a 220 V / 50 Hz. Todos los aparatos diseñados para Europa (230 V) o para Latinoamérica de 220 V trabajan con normalidad en los tres destinos sin convertidor."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

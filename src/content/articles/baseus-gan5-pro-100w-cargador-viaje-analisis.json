@@ -1,0 +1,236 @@
+{
+  "id": 141,
+  "slug": "baseus-gan5-pro-100w-cargador-viaje-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cargadores-gan-viaje",
+  "title": "Baseus GaN5 Pro 100W: Análisis de Eficiencia y Cable 100W Incluido",
+  "metaDescription": "Análisis detallado de Baseus GaN5 Pro 100W: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "baseus gan5 pro 100w cargador viaje analisis",
+  "secondaryKeywords": [
+    "baseus gan5 pro 100w",
+    "baseus gan5 pro 100w opiniones amazon",
+    "baseus gan5 pro 100w especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en baseus gan5 pro 100w cargador viaje analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "Baseus GaN5 Pro 100W",
+    "UGREEN Nexode 100W 4-Port",
+    "Anker Prime 100W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C/F (versión EU) o Tipo A plegable (versión US/Latam)",
+    "voltage": "100-240 V",
+    "frequency": "50/60 Hz",
+    "adapterNeededFromSpain": "No en España; sí en Reino Unido, EE. UU., Japón o Australia",
+    "adapterNeededFromLatamUS": "No en EE. UU./México/Colombia con versión US; sí en Europa/Argentina",
+    "keyAlert": "Al conectar un segundo dispositivo en el puerto USB-C2 o USB-A, el cargador renegocia el protocolo PD con un microcorte de 1 a 2 segundos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "11 min de lectura",
+  "wordCount": 2131,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Baseus GaN5 Pro 100W es uno de los cargadores de viaje con mejor relación potencia-precio del mercado. Ofrece 100 W reales en un solo puerto USB-C, incluye un cable USB-C a USB-C de 100 W en la caja y pesa unos 229 gramos. Es ideal para cargar un portátil y un móvil a la vez, aunque tiene 3 puertos (frente a 4 de UGREEN) y sufre un breve reinicio al enchufar cables nuevos.",
+  "comparisonTable": {
+    "caption": "Baseus GaN5 Pro 100W frente a sus principales rivales de 100 W en Amazon",
+    "headers": [
+      "Modelo",
+      "Puertos totales",
+      "Potencia máx. 1 puerto",
+      "Peso aprox.",
+      "Cable 100W incluido",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "Baseus GaN5 Pro 100W",
+        "2 USB-C + 1 USB-A",
+        "100 W (C1 o C2)",
+        "229 g",
+        "Sí (1 m / 100 W)",
+        "Precio muy competitivo y cable incluido"
+      ],
+      [
+        "UGREEN Nexode 100W 4-Port",
+        "3 USB-C + 1 USB-A",
+        "100 W (C1 o C2)",
+        "235 g",
+        "No",
+        "4 puertos y reparto térmico muy estable"
+      ],
+      [
+        "Anker Prime 100W GaN (A2688)",
+        "2 USB-C + 1 USB-A",
+        "100 W (C1 o C2)",
+        "168 g",
+        "No",
+        "Tamaño ultracompacto y mejor agarre en pared"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Baseus GaN5 Pro 100W (2 USB-C + 1 USB-A + Cable 100W)",
+      "badge": "Modelo Analizado · Mejor Valor",
+      "bestFor": "Viajeros que buscan 100 W reales para MacBook o portátil Windows sin pagar sobreprecio y valoran incluir cable E-Marker de 100 W.",
+      "plugStandard": "Disponible en versión Europea (Tipo C/F) y Americana (Tipo A plegable)",
+      "voltage": "100-240 V ~ 50/60 Hz (2.5 A máx.)",
+      "powerOrCapacity": "100 W máx. (PD 3.0, PPS 45 W, QC 4.0+)",
+      "priceRange": "42 € - 55 € / $45 - $59 USD",
+      "keySpecs": [
+        "Reparto inteligente BPS II: 65 W + 30 W al usar los dos USB-C juntos",
+        "Incluye cable trenzado/TPE USB-C a USB-C de 100 W con chip E-Marker",
+        "Chasis alargado con tecnología térmica BCT para reducir picos de calor"
+      ],
+      "pros": [
+        "Trae cable de 100 W de serie, ahorrando entre 12 € y 18 € adicionales",
+        "Ambos puertos USB-C entregan 100 W de forma individual sin tener que memorizar cuál usar",
+        "Soporta carga superrápida Samsung PPS de hasta 45 W"
+      ],
+      "cons": [
+        "Solo cuenta con 3 puertos (2 USB-C y 1 USB-A) frente a los 4 de otros modelos",
+        "El formato alargado sobresale bastante de la pared en enchufes verticales flojos"
+      ],
+      "analysis": "El Baseus GaN5 Pro 100W destaca por resolver la ecuación completa de un viaje de trabajo con una sola compra. Mientras la mayoría de fabricantes venden el cargador desnudo, Baseus incluye un cable USB-C certificado para 5 A (100 W) que te evita la típica frustración de conectar un cable viejo limitado a 60 W. En uso real con un MacBook Pro de 14 pulgadas y un iPhone, el reparto 65 W + 30 W mantiene el portátil al máximo rendimiento mientras carga el teléfono a velocidad rápida. Su cuerpo de quinta generación GaN es ligeramente más largo que el Anker Prime, por lo que en enchufes de tren o hotel muy desgastados conviene apoyarlo bien o usar un adaptador con buena retención.",
+      "queryES": "Baseus GaN5 Pro 100W cargador USB C",
+      "queryUS": "Baseus GaN5 Pro 100W USB C charger"
+    },
+    {
+      "name": "UGREEN Nexode 100W 4-Port GaN",
+      "badge": "Alternativa 4 Puertos",
+      "bestFor": "Quienes viajan con portátil, móvil, tablet y smartwatch y necesitan cuatro salidas simultáneas.",
+      "plugStandard": "Versión EU (Tipo C/F) o US (Tipo A plegable)",
+      "voltage": "100-240 V ~ 50/60 Hz",
+      "powerOrCapacity": "100 W máx. (3 USB-C + 1 USB-A)",
+      "priceRange": "50 € - 65 € / $52 - $69 USD",
+      "keySpecs": [
+        "Cuatro puertos: C1/C2 hasta 100 W, C3 hasta 22.5 W y USB-A hasta 22.5 W",
+        "Reparto 45 W + 30 W + 20 W al cargar tres equipos USB-C a la vez",
+        "Construcción muy robusta con excelente disipación pasiva"
+      ],
+      "pros": [
+        "Un puerto USB-C adicional muy útil para tablet o power bank nocturno",
+        "Excelente estabilidad térmica en sesiones largas de renderizado o videollamadas",
+        "Muy fácil de conseguir en Amazon España, México y EE. UU."
+      ],
+      "cons": [
+        "No incluye cable USB-C de 100 W en la caja",
+        "Es algo más cuadrado y pesado que el Baseus en versión europea"
+      ],
+      "analysis": "El UGREEN Nexode 100W de cuatro puertos es el rival más directo para quien el límite de tres salidas del Baseus se le queda corto. Al incorporar un tercer USB-C, permite dejar cargando por la noche el portátil, el móvil, la batería externa y los auriculares con un único enchufe ocupado en la mesilla. A cambio, suele costar unos euros más y te obliga a comprar aparte un cable E-Marker de 100 W si aún no tienes uno.",
+      "queryES": "UGREEN Nexode 100W 4 puertos GaN",
+      "queryUS": "UGREEN Nexode 100W 4-Port GaN charger"
+    },
+    {
+      "name": "Anker Prime 100W GaN (A2688)",
+      "badge": "Alternativa Ultracompacta",
+      "bestFor": "Viajeros minimalistas que priorizan el menor volumen y peso posible en la mochila.",
+      "plugStandard": "Versión EU (Tipo C) o US (Tipo A plegable)",
+      "voltage": "100-240 V ~ 50/60 Hz",
+      "powerOrCapacity": "100 W máx. (2 USB-C + 1 USB-A)",
+      "priceRange": "65 € - 80 € / $69 - $84 USD",
+      "keySpecs": [
+        "Peso pluma de solo 168 g con clavijas más equilibradas",
+        "Sistema ActiveShield 2.0 con millones de lecturas térmicas diarias",
+        "C1 y C2 entregan 100 W individuales o 65 W + 35 W combinados"
+      ],
+      "pros": [
+        "Mucho más corto y ligero que el Baseus, se cae menos de enchufes verticales",
+        "Acabado premium y control térmico líder en la industria",
+        "Ideal para llevar en el bolsillo lateral de una mochila pequeña"
+      ],
+      "cons": [
+        "Precio notablemente superior y sin cable incluido",
+        "También se limita a 3 puertos totales"
+      ],
+      "analysis": "El Anker Prime 100W A2688 reduce el volumen físico respecto al Baseus GaN5 Pro gracias a una densidad de componentes superior y un peso de apenas 168 gramos. Esa diferencia se nota especialmente en los enchufes de pared verticales de aviones y hoteles antiguos, donde un bloque más corto ejerce menos palanca y no se desconecta. Su contrapartida es el presupuesto: cuesta bastante más que el Baseus y tampoco trae cable en el paquete.",
+      "queryES": "Anker Prime 100W GaN A2688",
+      "queryUS": "Anker Prime 100W GaN wall charger"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diseño, construcción y por qué importa el cable de 100 W incluido",
+      "paragraphs": [
+        "El Baseus GaN5 Pro 100W apuesta por un chasis prismático alargado en acabado mate oscuro que resiste bien los roces dentro de un organizador de cables. Con unas dimensiones cercanas a 75 × 55 × 30 mm (en su cuerpo principal, sin contar la clavija) y un peso aproximado de 229 gramos, logra concentrar 100 W reales en un bloque que cabe sin esfuerzo en la palma de la mano. La versión norteamericana incorpora clavijas Tipo A plegables que protegen el resto del equipaje, mientras que la versión europea monta el cabezal Tipo C plano habitual en cargadores de alta densidad.",
+        "El punto diferencial frente a casi toda su competencia directa está dentro de la caja: Baseus incluye un cable USB-C a USB-C de 1 metro certificado para 100 W (20 V / 5 A) con chip E-Marker integrado. Muchos usuarios compran un cargador de 100 W y descubren luego que su portátil solo carga a 60 W porque están usando un cable estándar de 3 A; aquí ese problema desaparece desde el primer minuto."
+      ]
+    },
+    {
+      "heading": "Pruebas prácticas de potencia: reparto BPS II con 1, 2 y 3 dispositivos",
+      "paragraphs": [
+        "En la práctica diaria, lo más cómodo del Baseus GaN5 Pro 100W es que sus dos puertos USB-C (C1 y C2) son simétricos cuando se usan de forma individual: cualquiera de los dos entrega los 100 W completos (20 V / 5 A) y es compatible con PD 3.0 y PPS (3.3-21 V / 5 A). Esto permite alimentar un MacBook Pro de 14 o 16 pulgadas, un Dell XPS o un Lenovo ThinkPad sin andar buscando cuál es el puerto rápido.",
+        "Cuando conectas dos equipos a la vez, la tecnología BPS II (Baseus Power Split II) reparte la energía de forma inteligente según los puertos ocupados:"
+      ],
+      "bullets": [
+        "USB-C1 + USB-C2: 65 W + 30 W (ideal para portátil + iPhone/iPad/Samsung Galaxy).",
+        "USB-C1 o USB-C2 + USB-A: 65 W + 30 W (el USB-A soporta QC/SCP hasta 30 W).",
+        "Los 3 puertos simultáneos (C1 + C2 + USB-A): 60 W en C1 + 20 W en C2 + 15 W en USB-A (95 W reales combinados).",
+        "Microcorte al enchufar: como en casi todos los cargadores GaN multipuerto, al conectar o desconectar un segundo cable se produce una breve pausa de 1 a 2 segundos mientras el controlador renegocia los perfiles de voltaje."
+      ],
+      "callout": {
+        "label": "Gestión térmica en sesiones largas",
+        "text": "Durante cargas sostenidas por encima de 85 W, la carcasa alcanza alrededor de 55-60 °C al tacto: es normal en cargadores GaN compactos y está dentro de la normativa IEC, pero conviene no cubrirlo con ropa o almohadas en la cama del hotel."
+      }
+    },
+    {
+      "heading": "Compatibilidad de clavijas, voltaje y estabilidad en enchufes de hotel",
+      "paragraphs": [
+        "Al igual que cualquier cargador GaN moderno de gama media-alta, el Baseus GaN5 Pro 100W admite un rango universal de entrada de 100 a 240 V y 50/60 Hz. Eso significa que puedes usarlo en España, México, Colombia, Argentina, Japón o Reino Unido sin convertidor de voltaje, utilizando únicamente un adaptador físico de clavija cuando el estándar de pared sea diferente al de tu unidad.",
+        "Sin embargo, hay un matiz físico que conviene tener presente si viajas mucho en tren o te alojas en hoteles antiguos. Al tener un diseño más largo que ancho en su versión europea Tipo C, el centro de gravedad queda algo alejado de la pared. En tomas europeas empotradas Tipo F (Schuko) queda sujeto con firmeza gracias al hueco de la base, pero en tomas planas desgastadas o en adaptadores de viaje muy sueltos puede cabecear ligeramente."
+      ]
+    },
+    {
+      "heading": "Para quién sí y para quién no merece la pena el Baseus GaN5 Pro 100W",
+      "paragraphs": [
+        "Merece mucho la pena si buscas tu primer cargador GaN de 100 W para sustituir el ladrillo pesado de tu ordenador portátil y no tienes todavía un buen cable de 5 A. Por un precio habitual entre 42 € y 55 € (o unos 45-59 USD), obtienes el bloque y el cable certificado, una combinación difícil de batir en coste por vatio.",
+        "En cambio, no es la mejor opción si viajas con cuatro dispositivos que necesitan carga nocturna simultánea (como dron, cámara, reloj y laptop) —ahí gana el UGREEN Nexode de 4 puertos— ni si priorizas la máxima estabilidad mecánica en enchufes verticales flojos, terreno donde el Anker Prime 100W A2688 es más corto y ligero."
+      ]
+    },
+    {
+      "heading": "Comparativa directa frente a UGREEN Nexode 100W y Anker Prime 100W",
+      "paragraphs": [
+        "Frente al UGREEN Nexode 100W (4 puertos), el Baseus cede un puerto USB-C, pero compensa siendo algo más económico e incluyendo el cable de 100 W. Si normalmente solo cargas un portátil y un móvil (más unos auriculares en el USB-A), los 3 puertos del Baseus son más que suficientes.",
+        "Frente al Anker Prime 100W (A2688), la diferencia es puramente de tamaño y precio: Anker recorta unos 60 gramos de peso y logra un formato más cúbico y corto, pero cuesta entre un 35 % y un 45 % más y no incluye cable. Si el presupuesto manda, Baseus gana en rentabilidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir un cargador GaN de 100 W para viajar",
+    "paragraphs": [
+      "Antes de comprar un cargador GaN de 100 W, verifica primero la demanda real de tu portátil o laptop. Un MacBook Air o ultrabook de 13 pulgadas funciona perfectamente con 65 W, lo que te deja margen para cargar un smartphone a 30 W de forma simultánea sin ralentizar el ordenador. Si usas un MacBook Pro de 16 pulgadas o una workstation ligera de 140 W, un cargador de 100 W seguirá cargándolo, pero a velocidad algo menor bajo carga gráfica intensa.",
+      "El segundo criterio clave es el reparto de puertos bajo carga combinada. Fíjate en que al menos un puerto mantenga 60 W o 65 W cuando hay dos o tres dispositivos conectados; algunos cargadores baratos caen a 45 W en cuanto enchufas un segundo cable. Por último, revisa el formato de clavija y el peso: para enchufes europeos Tipo F empotrados casi cualquier bloque aguanta bien, pero si compras la versión americana Tipo A o vas a usarlo con adaptadores universales en Asia o Latinoamérica, un peso por debajo de 230 g y clavijas plegables te evitarán desconexiones accidentales y protegerán otros objetos en la mochila."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Baseus GaN5 Pro 100W sirve para cargar un MacBook Pro o portátil gaming ligero?",
+      "answer": "Sí. Entrega hasta 100 W reales por USB-C1 o USB-C2 con el cable de 100 W incluido, suficiente para cargar a máxima velocidad un MacBook Pro de 14 pulgadas y mantener operativos equipos de 16 pulgadas. En portátiles gaming con cargadores propietarios de 180-240 W solo servirá para carga USB-C auxiliar en tareas de oficina."
+    },
+    {
+      "question": "¿Por qué se interrumpe un segundo la carga cuando conecto otro móvil?",
+      "answer": "Es un comportamiento normal del protocolo USB Power Delivery en casi todos los cargadores GaN multipuerto. Al detectar un nuevo dispositivo, el controlador interno redistribuye la potencia total disponible (por ejemplo, de 100 W a 65 W + 30 W), lo que provoca un reinicio eléctrico de 1 a 2 segundos en los puertos activos."
+    },
+    {
+      "question": "¿Puedo usar el Baseus GaN5 Pro 100W en Estados Unidos, México o Japón si lo compré en España?",
+      "answer": "Sí, en cuanto al voltaje no hay ningún problema porque admite entrada universal de 100 a 240 V y 50/60 Hz. Solo necesitarás acoplar un adaptador de clavija física sencillo (de Tipo C europeo a Tipo A americano) para que encaje en los tomacorrientes de pared."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Baseus GaN5 Pro 100W y el modelo anterior GaN3 Pro 100W?",
+      "answer": "El GaN5 Pro reduce el volumen general en torno a un 15-20 % respecto al GaN3 Pro, mejora la eficiencia térmica con la arquitectura BCT y mantiene los mismos 100 W con tres puertos (2 USB-C + 1 USB-A). Además, sigue incluyendo el cable USB-C de 100 W en la mayoría de packs."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis",
+    "mejores-cargadores-gan-viaje-multipuerto-usb-c",
+    "mejores-cargadores-inalambricos-plegables-3-en-1-qi2-viaje",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

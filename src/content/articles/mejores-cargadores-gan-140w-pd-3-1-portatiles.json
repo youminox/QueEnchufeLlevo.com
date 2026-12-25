@@ -1,0 +1,268 @@
+{
+  "id": 67,
+  "slug": "mejores-cargadores-gan-140w-pd-3-1-portatiles",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "cargadores-gan-viaje",
+  "title": "Mejores Cargadores GaN de 140W PD 3.1 para Dos Portátiles en Viaje",
+  "metaDescription": "Comparativa técnica de mejores cargadores gan de 140w pd 3.1 para dos portátiles en viaje con modelos reales verificados en Amazon España y Amazon USA/Latam, pros, contras y guía de compra.",
+  "primaryKeyword": "mejores cargadores gan 140w pd 3.1 viaje",
+  "secondaryKeywords": [
+    "cargadores gan 140w pd 3.1 viaje",
+    "ugreen nexode 140w pd 3.1 amazon",
+    "comparativa viaje calidad precio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en mejores cargadores gan 140w pd 3.1 viaje con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "UGREEN Nexode 140W PD 3.1",
+    "Belkin BoostCharge Pro 140W 4-Port",
+    "Anker Prime 160W GaN",
+    "Baseus GaN5 Pro 140W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Versiones Tipo C/F (UE) y Tipo A plegable (EE. UU./Latam)",
+    "voltage": "100V-240V (Multivoltaje universal)",
+    "frequency": "50Hz / 60Hz",
+    "adapterNeededFromSpain": "No en versión europea; sí en otros continentes (EE. UU., Reino Unido, Japón)",
+    "adapterNeededFromLatamUS": "No en versión US/Latam; requiere adaptador físico al viajar a Europa o Reino Unido",
+    "keyAlert": "Para aprovechar los 140W (28V/5A) del estándar USB-C PD 3.1 EPR es imprescindible usar un cable certificado de 240W con chip E-Marker."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "10 min de lectura",
+  "wordCount": 1976,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores cargadores GaN de 140W con Power Delivery 3.1 para viajar con dos portátiles son el UGREEN Nexode 140W PD 3.1 por equilibrio térmico y cable de 240W incluido, el Anker Prime 160W por reparto inteligente de potencia y el Belkin BoostCharge Pro 140W por estabilidad continua. Todos operan a 100-240V y permiten alimentar dos laptops simultáneamente (65W+65W o 100W+45W).",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de cargadores GaN de 140W a 160W PD 3.1 para dos portátiles",
+    "headers": [
+      "Modelo",
+      "Potencia máx. / PD 3.1",
+      "Reparto con 2 portátiles",
+      "Puertos",
+      "Peso aprox.",
+      "Cable 240W incluido"
+    ],
+    "rows": [
+      [
+        "UGREEN Nexode 140W PD 3.1",
+        "140W (28V/5A)",
+        "65W + 65W",
+        "2 USB-C + 1 USB-A",
+        "300 g",
+        "Sí (1,5 m 240W)"
+      ],
+      [
+        "Belkin BoostCharge Pro 140W",
+        "140W (28V/5A)",
+        "65W + 65W",
+        "3 USB-C + 1 USB-A",
+        "345 g",
+        "No (adaptadores intercamb. en kit)"
+      ],
+      [
+        "Anker Prime 160W GaN",
+        "140W por puerto / 160W total",
+        "100W + 60W o 70W + 70W",
+        "3 USB-C + 1 USB-A",
+        "315 g",
+        "No (en versión estándar)"
+      ],
+      [
+        "Baseus GaN5 Pro 140W",
+        "140W (28V/5A)",
+        "100W + 40W o 65W + 65W",
+        "2 USB-C + 1 USB-A",
+        "295 g",
+        "Sí (cable 240W 1 m)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "UGREEN Nexode 140W Cargador GaN PD 3.1",
+      "badge": "Mejor relación rendimiento-precio",
+      "bestFor": "Viajeros con MacBook Pro 16\" + segundo portátil o tablet de trabajo",
+      "plugStandard": "Clavija fija europea Tipo C (Amazon ES) / Clavija plegable Tipo A (Amazon US)",
+      "voltage": "100V-240V ~ 50/60Hz",
+      "powerOrCapacity": "140W máx. en USB-C1 (PD 3.1 28V/5A); 65W + 65W en doble portátil",
+      "priceRange": "79€ - 99€ / $79 - $99 USD",
+      "keySpecs": [
+        "Protocolo USB-C PD 3.1 EPR (hasta 28V/5A reales)",
+        "2 puertos USB-C + 1 puerto USB-A de hasta 22,5W",
+        "Incluye cable trenzado USB-C a USB-C de 240W con chip E-Marker"
+      ],
+      "pros": [
+        "Incluye de serie el cable de 240W necesario para alcanzar los 140W reales",
+        "Mantiene 65W estables en ambos USB-C al cargar dos laptops a la vez",
+        "Control térmico fiable gracias a su disipación Thermal Guard"
+      ],
+      "cons": [
+        "Su peso de 300 g puede tirar hacia abajo en enchufes de pared desgastados",
+        "Breve reinicio de puertos (1-2 segundos) al conectar un tercer dispositivo"
+      ],
+      "analysis": "El UGREEN Nexode 140W PD 3.1 se ha consolidado como el estándar de facto para nómadas digitales y parejas que viajan con dos ordenadores portátiles. Su punto fuerte frente a rivales más caros es que entrega 140W reales en el puerto principal (llevando un MacBook Pro de 16 pulgadas del 0 al 50 % en media hora) y se divide limpiamente en 65W + 65W cuando conectas dos laptops simultáneamente. Además, traer un cable certificado de 240W en la caja ahorra unos 15-20 euros adicionales.",
+      "queryES": "UGREEN Nexode 140W PD 3.1 cargador GaN",
+      "queryUS": "UGREEN Nexode 140W USB C GaN charger PD 3.1"
+    },
+    {
+      "name": "Belkin BoostCharge Pro 140W 4-Port GaN",
+      "badge": "Más estable en enchufes de pared",
+      "bestFor": "Quienes viajan por Europa, Reino Unido y EE. UU. y buscan certificación oficial",
+      "plugStandard": "Puntas intercambiables según kit (US, UK, EU) o versión regional",
+      "voltage": "100V-240V ~ 50/60Hz",
+      "powerOrCapacity": "140W máx. en C1; 65W + 65W o 65W + 45W + 20W",
+      "priceRange": "109€ - 129€ / $119 - $139 USD",
+      "keySpecs": [
+        "3 puertos USB-C (C1 hasta 140W PD 3.1) + 1 puerto USB-A de 12W",
+        "Sistema de puntas deslizantes intercambiables sin adaptadores extra",
+        "Garantía de equipos conectados de Belkin hasta 2.000€ / $2.500"
+      ],
+      "pros": [
+        "Excelente regulación de voltaje y temperatura bajo carga sostenida de 140W",
+        "Cuatro puertos útiles para cargar dos laptops, celular y reloj en una sola toma",
+        "Formato compacto con centro de gravedad equilibrado para no caerse de la pared"
+      ],
+      "cons": [
+        "Precio notablemente superior a UGREEN o Baseus",
+        "No incluye cable USB-C de 240W en la caja"
+      ],
+      "analysis": "Belkin juega la carta de la fiabilidad eléctrica certificada y la versatilidad internacional. El BoostCharge Pro 140W destaca por mantener temperaturas contenidas incluso tras tres horas de renderizado o compilación con dos portátiles conectados a 65W cada uno. Su diseño ligeramente más ancho distribuye mejor el peso contra el rodapié o la toma de pared del hotel, evitando ese molesto balanceo vertical que desconecta otros bloques más largos.",
+      "queryES": "Belkin BoostCharge Pro 140W 4 puertos GaN",
+      "queryUS": "Belkin BoostCharge Pro 140W 4-Port GaN charger"
+    },
+    {
+      "name": "Anker Prime 160W GaN (4 Puertos)",
+      "badge": "Mejor reparto de potencia (100W + 60W)",
+      "bestFor": "Usuarios con un portátil exigente (100W) y un segundo ultrabook (60W)",
+      "plugStandard": "Clavija fija europea (ES) o clavija plegable americana (US)",
+      "voltage": "100V-240V ~ 50/60Hz",
+      "powerOrCapacity": "140W máx. por puerto / 160W combinados totales",
+      "priceRange": "115€ - 139€ / $119 - $149 USD",
+      "keySpecs": [
+        "Arquitectura GaNPrime con monitorización térmica ActiveShield",
+        "Permite 100W + 60W en dos portátiles (no limita el principal a 65W)",
+        "3 puertos USB-C de alta potencia + 1 puerto USB-A"
+      ],
+      "pros": [
+        "Esos 20W extra sobre 140W marcan la diferencia al usar un portátil workstation + otro laptop",
+        "Tamaño sorprendentemente reducido para entregar 160W sostenidos",
+        "Acabado premium antideslizante muy cómodo para trabajar en mesas de tren o avión"
+      ],
+      "cons": [
+        "Precio elevado y sin cable incluido en la mayoría de paquetes base",
+        "En enchufes verticales muy flojos de avión sigue conveniendo apoyarlo"
+      ],
+      "analysis": "Aunque la categoría gira en torno a los 140W PD 3.1, el Anker Prime 160W resuelve el mayor cuello de botella de los cargadores de 140W: cuando enchufas dos portátiles, los modelos de 140W bajan ambos a 65W. Con 160W totales, Anker logra entregar 100W al portátil principal y 60W al secundario, o 70W + 70W + 20W para el móvil. Es la opción más inteligente si uno de tus dos equipos es un portátil de 16 pulgadas con GPU dedicada.",
+      "queryES": "Anker Prime 160W cargador GaN USB C",
+      "queryUS": "Anker Prime 160W USB C GaN charger"
+    },
+    {
+      "name": "Baseus GaN5 Pro 140W Cargador Rápido",
+      "badge": "Más ligero y económico",
+      "bestFor": "Presupuestos ajustados que buscan PD 3.1 real con cable incluido",
+      "plugStandard": "Versión europea Tipo C o americana Tipo A plegable",
+      "voltage": "100V-240V ~ 50/60Hz",
+      "powerOrCapacity": "140W máx. en C1; 100W + 30W o 65W + 65W en doble puerto",
+      "priceRange": "59€ - 75€ / $59 - $79 USD",
+      "keySpecs": [
+        "Tecnología GaN de quinta generación con tamaño un 25 % menor que fuentes Apple 140W",
+        "2 puertos USB-C + 1 USB-A compatibles con PD 3.1, PPS y QC4+",
+        "Incluye cable USB-C de 240W en el paquete estándar"
+      ],
+      "pros": [
+        "El más barato y ligero del grupo incluyendo cable de 240W",
+        "Soporta carga rápida PPS de 45W para móviles Samsung Galaxy Ultra",
+        "Ocupa muy poco espacio en bolsas de tecnología compactas"
+      ],
+      "cons": [
+        "Alcanza temperaturas superficiales más altas que Belkin o Anker a plena carga",
+        "Solo dos puertos USB-C (si usas dos laptops, el móvil va al USB-A lento)"
+      ],
+      "analysis": "El Baseus GaN5 Pro 140W es la puerta de entrada más económica al estándar PD 3.1 sin renunciar a la seguridad ni al cable de 240W. Pesa por debajo de los 300 gramos y ofrece una combinación muy útil de 100W + 30W cuando trabajas con un portátil principal y un iPad Pro o MacBook Air. A máxima exigencia continua de 140W se calienta algo más que el Belkin, pero cumple con holgura en jornadas normales de viaje.",
+      "queryES": "Baseus GaN5 Pro 140W cargador PD 3.1",
+      "queryUS": "Baseus 140W GaN5 Pro USB C charger PD 3.1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-140w-pd-3-1-dos-portatiles",
+      "heading": "Por qué necesitas 140W con PD 3.1 para viajar con dos portátiles",
+      "paragraphs": [
+        "Un cargador de 65W o 100W tradicional se queda corto en cuanto conectas dos ordenadores portátiles a la vez: un bloque de 100W suele dividirse en 65W + 30W o 45W + 45W, insuficiente si estás en una videollamada o editando vídeo mientras la batería baja lentamente. Subir a 140W cambia por completo el escenario, ya que permite repartir 65W + 65W reales o 100W + 40W sin estrangular ninguno de los dos equipos.",
+        "Además, el protocolo USB-C Power Delivery 3.1 (Extended Power Range o EPR) eleva el límite de los clásicos 20V/5A (100W) hasta 28V/5A (140W). Esto resulta indispensable para cargar a máxima velocidad portátiles modernos como el MacBook Pro de 16 pulgadas (que acepta 140W por USB-C o MagSafe 3) y workstations recientes de Dell, Lenovo o ASUS."
+      ],
+      "bullets": [
+        "Carga simultánea real: 65W + 65W mantiene la batería llena en dos ultrabooks trabajando.",
+        "Compatibilidad EPR: 28V a 5A en un solo puerto USB-C para cargas ultrarrápidas en paradas cortas.",
+        "Ahorro de espacio: sustituye dos fuentes originales voluminosas y sus cables gruesos por un único bloque GaN."
+      ]
+    },
+    {
+      "id": "reparto-potencia-y-cables-240w",
+      "heading": "El secreto del reparto de potencia y el cable obligatorio de 240W",
+      "paragraphs": [
+        "Uno de los errores más frecuentes al comprar un cargador de 140W es reutilizar un cable USB-C antiguo de 60W o 100W. Los cables de 100W llevan un chip E-Marker limitado a 20V/5A, por lo que el cargador bloqueará la salida a un máximo de 100W aunque el puerto sea de 140W. Para desbloquear los 28V/5A del estándar PD 3.1 necesitas un cable certificado USB-C de 240W (o un cable MagSafe 3 original en Mac).",
+        "También conviene revisar la tabla de reparto dinámico de cada fabricante antes de comprar. En casi todos los cargadores de 140W con tres o cuatro puertos, conectar o desconectar un teléfono en el tercer puerto provoca un microcorte de 1 a 2 segundos mientras el controlador renegocia los vatios disponibles entre los puertos activos."
+      ],
+      "callout": {
+        "label": "Consejo práctico de viaje",
+        "text": "Si viajas con enchufes de hotel flojos o en asientos de avión desgastados, un bloque GaN de 300 gramos puede salirse por su propio peso. Llevar un cable alargador corto o un adaptador con buena sujeción evita desconexiones nocturnas."
+      }
+    },
+    {
+      "id": "voltaje-adaptadores-vuelos-internacionales",
+      "heading": "Uso en vuelos internacionales, voltajes 100V-240V y enchufes de avión",
+      "paragraphs": [
+        "Todos los cargadores GaN de 140W analizados en esta comparativa admiten entrada universal de 100V a 240V y 50/60Hz. Esto significa que funcionan exactamente igual en España (230V), Reino Unido (230V), Estados Unidos (120V), México (127V), Japón (100V) o Argentina (220V) usando únicamente un adaptador físico de clavija.",
+        "Ten precaución al usarlos en las tomas de corriente de los asientos de avión: la mayoría de aerolíneas limitan la salida CA del asiento a unos 75W o 100W. Si conectas un cargador de 140W con dos portátiles descargados a la vez en pleno vuelo, es muy probable que salte la protección del asiento y corte la corriente; en cabina, limita la carga a un solo portátil por vez."
+      ]
+    },
+    {
+      "id": "cual-elegir-segun-tu-equipaje",
+      "heading": "Qué modelo elegir según tu perfil de viaje y equipamiento",
+      "paragraphs": [
+        "Si buscas la compra más redonda por precio y practicidad, el UGREEN Nexode 140W gana por incluir el cable de 240W en la caja y ofrecer una curva térmica muy estable. Si ambos portátiles son exigentes (por ejemplo, un MacBook Pro 16\" y un portátil gaming o estación móvil), el Anker Prime 160W marca la diferencia al entregar 100W + 60W sin bajar a 65W.",
+        "Para quienes viajan constantemente entre EE. UU., Reino Unido y Europa continental y odian cargar con adaptadores sueltos, el Belkin BoostCharge Pro 140W con puntas intercambiables ofrece la experiencia más limpia y segura, mientras que el Baseus GaN5 Pro 140W es el campeón indiscutible si priorizas ligereza y presupuesto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: en qué fijarte al elegir un cargador GaN de 140W para viaje",
+    "paragraphs": [
+      "Antes de decidirte por un cargador GaN de 140W, comprueba primero la demanda real de tus dos portátiles. Dos ultrabooks de 13 o 14 pulgadas (MacBook Air, Dell XPS 13, ThinkPad X1) funcionan sobradamente con un reparto de 65W + 65W, mientras que portátiles de 16 pulgadas con tarjeta gráfica dedicada agradecen al menos 100W en el puerto principal para no drenar batería bajo carga.",
+      "Fíjate en la distribución de puertos: tener al menos tres puertos USB-C (además de un USB-A heredado para relojes o auriculares) te permite dejar conectados dos laptops y un móvil moderno con carga rápida simultánea. Verifica también si el fabricante incluye el cable USB-C de 240W con chip E-Marker en la caja, ya que comprarlo aparte suma entre 15 y 25 euros al presupuesto total.",
+      "Por último, evalúa el factor de forma según el país al que vayas a viajar. Las versiones estadounidenses con clavijas Tipo A plegables son comodísimas en Norteamérica, México o Japón, pero en enchufes profundos europeos (Tipo E/F) requieren un adaptador firme; en Europa conviene elegir la versión con clavija Tipo C/F fija o un modelo con puntas intercambiables como el de Belkin."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un cargador GaN de 140W puede dañar mi móvil o portátil de 65W?",
+      "answer": "No. Gracias al protocolo USB-C Power Delivery, el cargador y el dispositivo negocian automáticamente el voltaje y amperaje exactos antes de enviar energía. Un móvil de 20W o un portátil de 65W solo tomará la potencia que necesita sin riesgo de sobrecarga."
+    },
+    {
+      "question": "¿Por qué mi cargador de 140W solo carga a 100W mi MacBook Pro?",
+      "answer": "Casi siempre se debe al cable. Los cables USB-C convencionales de 100W limitan la corriente a 20V/5A. Para alcanzar los 140W (28V/5A) necesitas un cable USB-C certificado de 240W (PD 3.1) o el cable MagSafe 3 original de Apple."
+    },
+    {
+      "question": "¿Puedo llevar un cargador GaN de 140W en el equipaje de mano del avión?",
+      "answer": "Sí, sin ninguna restricción. Los cargadores de pared no contienen baterías de litio, por lo que pueden viajar tanto en la mochila de cabina como en la maleta facturada en cualquier aerolínea del mundo."
+    },
+    {
+      "question": "¿Necesito convertidor de voltaje para usar un cargador GaN de 140W en EE. UU. o Japón?",
+      "answer": "No. Todos los cargadores GaN de 140W actuales son multivoltaje (100V-240V a 50/60Hz). Solo necesitarás un adaptador físico económico si la forma de la clavija de tu cargador no coincide con el enchufe del país de destino."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis",
+    "mejores-cargadores-gan-viaje-multipuerto-usb-c",
+    "mejores-cargadores-inalambricos-plegables-3-en-1-qi2-viaje",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

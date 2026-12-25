@@ -1,0 +1,212 @@
+{
+  "id": 164,
+  "slug": "que-enchufe-se-usa-en-arabia-saudita",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Arabia Saudita: Tipo G (230V 60Hz)",
+  "metaDescription": "Descubre que enchufe se usa en arabia saudita: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en arabia saudita",
+  "secondaryKeywords": [
+    "adaptador enchufe arabia saudita",
+    "voltaje en arabia saudita",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en arabia saudita con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Tipo G UK",
+    "LENCENT PA055W 65W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo G (estándar oficial único en construcciones modernas)",
+    "voltage": "230V AC",
+    "frequency": "60 Hz",
+    "adapterNeededFromSpain": "Sí, necesitas adaptador de Tipo C/F (español) a Tipo G (británico de 3 pines rectangulares)",
+    "adapterNeededFromLatamUS": "Sí, necesitas adaptador a Tipo G; además revisa el voltaje si vienes de EE. UU., México o Colombia (110-120V)",
+    "keyAlert": "Arabia Saudita estandarizó su red a 230V y 60 Hz con clavija Tipo G; los viejos enchufes de 127V Tipo A/B han desaparecido casi por completo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1435,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Arabia Saudita se utiliza el enchufe Tipo G (tres clavijas rectangulares dispuestas en triángulo, idéntico al del Reino Unido) con un voltaje estándar de 230V y una frecuencia de 60 Hz. Tanto si viajas desde España como desde cualquier país de Latinoamérica o Estados Unidos, necesitarás un adaptador físico a Tipo G. Si traes aparatos de 110V-120V sin doble voltaje, también requerirás un convertidor.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Arabia Saudita según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe origen / Voltaje",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (230V, 50Hz)",
+        "Sí (de C/F a Tipo G)",
+        "No (mismo voltaje; revisa solo motores 50Hz)"
+      ],
+      [
+        "México",
+        "Tipo A / B (127V, 60Hz)",
+        "Sí (de A/B a Tipo G)",
+        "Solo en equipos de 127V fijos (ej. secadores)"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B (110V, 60Hz)",
+        "Sí (de A/B a Tipo G)",
+        "Solo en equipos de 110V sin multivoltaje"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C (220V, 50Hz)",
+        "Sí (de I/C a Tipo G)",
+        "No (voltaje compatible 220-230V)"
+      ],
+      [
+        "Chile",
+        "Tipo C / L (220V, 50Hz)",
+        "Sí (de C/L a Tipo G)",
+        "No (voltaje compatible 220-230V)"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C (220V, 60Hz)",
+        "Sí (a Tipo G)",
+        "No (220V 60Hz compatible)"
+      ],
+      [
+        "EE. UU.",
+        "Tipo A / B (120V, 60Hz)",
+        "Sí (de A/B a Tipo G)",
+        "Solo en electrodomésticos de 120V fijos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Tipo G UK",
+      "badge": "Recomendado",
+      "bestFor": "Viajeros que buscan un adaptador compacto con varios USB para Riad o Yeda",
+      "plugStandard": "Salida Tipo G (BS 1363) con toma universal frontal",
+      "voltage": "100-250V (no convierte voltaje)",
+      "powerOrCapacity": "Hasta 3250W (13A) + 2× USB-A + 1× USB-C (15W)",
+      "priceRange": "15€ – 20€ / $16 – $22 USD",
+      "keySpecs": [
+        "Clavija Tipo G con fusible interno de 13A homologado",
+        "Acepta enchufes de España (C/F), Latinoamérica (A/B) y Reino Unido",
+        "3 puertos USB integrados para cargar móvil y reloj a la vez",
+        "Tamaño reducido sin cables que estorben en la mochila"
+      ],
+      "pros": [
+        "Sujeción muy firme en tomacorrientes saudíes sin holguras",
+        "Permite enchufar el cargador del portátil y tres dispositivos USB simultáneamente",
+        "Precio económico y alta disponibilidad en Amazon"
+      ],
+      "cons": [
+        "No incluye carga rápida Power Delivery de alto vataje en el USB-C",
+        "No reduce ni eleva el voltaje de 230V"
+      ],
+      "analysis": "El adaptador TESSAN Tipo G es la opción más práctica y segura para aterrizar en Arabia Saudita sin complicaciones. Al incorporar una toma frontal híbrida, acepta sin problemas tanto las clavijas redondas europeas (Tipo C y Schuko F) como las planas americanas (Tipo A y B), lo que lo hace válido tanto si sales de Madrid como de Ciudad de México o Bogotá. Su capacidad nominal de 13 amperios (hasta 3250W a 230V) soporta perfectamente cualquier cargador de portátil o regleta de viaje sin calentarse. Además, sus tres puertos USB integrados liberan la toma principal para tu laptop durante la noche en el hotel. Es compacto, ligero y cumple con las protecciones de obturación infantil exigidas en las tomas británicas y saudíes.",
+      "queryES": "TESSAN adaptador enchufe Tipo G UK USB",
+      "queryUS": "TESSAN UK Type G travel plug adapter"
+    },
+    {
+      "name": "LENCENT PA055W 65W GaN",
+      "badge": "Todo en uno GaN",
+      "bestFor": "Viajeros con MacBook, tablet y móvil que quieren un solo cargador universal",
+      "plugStandard": "Universal deslizante (Tipo G, C, A, I)",
+      "voltage": "Entrada 100-240V 50/60Hz",
+      "powerOrCapacity": "65W GaN (2× USB-C + 2× USB-A) + toma AC 2500W",
+      "priceRange": "32€ – 42€ / $35 – $45 USD",
+      "keySpecs": [
+        "Tecnología GaN de 65W capaz de cargar portátiles por USB-C",
+        "Clavija Tipo G retráctil con doble fusible de 10A incluido",
+        "4 puertos USB simultáneos más toma AC universal",
+        "Compatible en más de 150 países si haces escala en Dubái o Europa"
+      ],
+      "pros": [
+        "Sustituye al cargador original del portátil ahorrando peso",
+        "Ideal si tu vuelo a Arabia Saudita hace escala en otro país",
+        "Doble fusible de protección ante subidas de tensión"
+      ],
+      "cons": [
+        "Más voluminoso que un adaptador pasivo simple",
+        "En tomas de pared con interruptor muy pegado puede rozar ligeramente"
+      ],
+      "analysis": "Si viajas por trabajo a Riad, Dammam o Yeda con un portátil USB-C, el LENCENT PA055W 65W GaN simplifica enormemente tu equipaje. En lugar de llevar un adaptador pasivo más el ladrillo de carga de tu laptop y el del móvil, este bloque integra un cargador GaN de 65W reales con clavija Tipo G desplegable. Puede alimentar un MacBook Air o un ThinkPad mientras recarga un smartphone en el segundo puerto USB-C. Además, si vuelas con escala en Europa, Turquía o Catar, sus clavijas retráctiles cubren también esos estándares. Mantiene una toma AC frontal de hasta 2500W para conectar una cámara o un dispositivo adicional, todo protegido por un fusible sustituible.",
+      "queryES": "LENCENT adaptador viaje 65W GaN universal",
+      "queryUS": "LENCENT 65W GaN universal travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipo-enchufe-arabia-saudita",
+      "heading": "Tipo de clavija oficial en Arabia Saudita: adiós a la confusión de los 127V",
+      "paragraphs": [
+        "Durante décadas, Arabia Saudita fue un rompecabezas eléctrico porque convivían redes de 127V con enchufes americanos Tipo A/B y redes de 220V con tomas europeas Tipo C. Sin embargo, la Organización Saudí de Normas, Metrología y Calidad (SASO) completó la transición nacional hacia un estándar único: la toma Tipo G de 230V a 60 Hz.",
+        "Hoy en día, prácticamente todos los hoteles, aeropuertos (como Riad RUH o Yeda JED), cafeterías y edificios modernos cuentan exclusivamente con tomacorrientes Tipo G de tres pines rectangulares con interruptor individual de encendido en la propia pared. Solo en viviendas muy antiguas o alojamientos rurales sin reformar podrías toparte con alguna toma híbrida residual, por lo que viajar con un adaptador Tipo G es obligatorio."
+      ],
+      "callout": {
+        "label": "Detalle práctico en hoteles",
+        "text": "Las tomas Tipo G en Arabia Saudita suelen llevar un pequeño interruptor basculante justo al lado de los tres orificios. Si enchufas el cargador y no llega corriente, comprueba que el interruptor esté pulsado hacia abajo."
+      }
+    },
+    {
+      "id": "voltaje-frecuencia-riesgos",
+      "heading": "Voltaje a 230V y frecuencia a 60 Hz: qué riesgos reales existen",
+      "paragraphs": [
+        "La combinación de 230 voltios con 60 hercios es poco habitual a nivel mundial (la comparten sobre todo Arabia Saudita y Perú), y conviene entender qué implica según tu lugar de origen. Si viajas desde España, Argentina o Chile (países de 220V-230V a 50 Hz), el voltaje es idéntico y tus cargadores electrónicos funcionarán sin riesgo alguno.",
+        "Si viajas desde México, Colombia o Estados Unidos (110V-127V a 60 Hz), la frecuencia coincide pero el voltaje saudí es casi el doble. Cualquier aparato que no sea multivoltaje (100-240V) se quemará al instante si lo conectas con un simple adaptador de clavija."
+      ],
+      "bullets": [
+        "Móviles, tablets, cámaras y portátiles: 99% compatibles en todo el mundo (100-240V 50/60Hz). Solo requieren adaptador Tipo G.",
+        "Relojes despertadores o equipos con motor síncrono de 50 Hz traídos de Europa: pueden funcionar ligeramente más rápido por los 60 Hz, aunque los cargadores conmutados no se ven afectados.",
+        "Regletas o multicontactos con protector de sobretensión de 110V (comprados en EE. UU. o México): ¡Peligro! Pueden incendiarse o dispararse al conectarlos a 230V."
+      ]
+    },
+    {
+      "id": "espana-vs-latinoamerica-matriz",
+      "heading": "Comparativa rápida: qué llevar si sales desde España o desde América",
+      "paragraphs": [
+        "Para viajeros españoles, el equipaje eléctrico hacia Arabia Saudita es muy sencillo: basta con llevar uno o dos adaptadores pasivos a Tipo G (o una regleta española conectada a un buen adaptador Tipo G de 13A) para tener varios enchufes disponibles en la habitación. No necesitas ningún transformador de voltaje.",
+        "En cambio, quienes vuelan desde México, Colombia o Estados Unidos deben revisar cada etiqueta antes de hacer la maleta. Tus cargadores de iPhone, Samsung, MacBook o cámaras Sony admiten 100-240V sin problemas, pero tus aparatos de calor personal comprados en casa probablemente sean de 110V fijos."
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles-arabia",
+      "heading": "Secadores de pelo, planchas Dyson/GHD y portátiles en Arabia Saudita",
+      "paragraphs": [
+        "En el caso de las laptops, no hay ningún inconveniente: todos los bloques de alimentación modernos son de doble voltaje (100-240V, 50/60Hz) y solo te pedirán el adaptador Tipo G para encajar en la pared. Si usas un cargador GaN potente con enchufe británico intercambiado, ni siquiera necesitarás adaptador adicional.",
+        "Con los secadores de pelo y planchas de pelo (incluyendo Dyson Supersonic o planchas GHD), la situación cambia por completo. Si tu equipo fue comprado en España, Argentina, Chile o Perú (220V-230V), funcionará perfectamente en Arabia Saudita usando un adaptador Tipo G capaz de soportar 13A (hasta 2990W). Pero si tu secador o plancha es de 110V-120V de EE. UU., México o Colombia, déjalo en casa: los hoteles de 3 a 5 estrellas en Arabia Saudita incluyen secador en el baño, y usar un convertidor compacto con planchas digitales puede dañarlas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El adaptador de Reino Unido sirve exactamente igual para Arabia Saudita?",
+      "answer": "Sí, al 100%. Arabia Saudita utiliza el mismo enchufe estándar Tipo G (BS 1363) de tres clavijas rectangulares que el Reino Unido, Irlanda, Singapur o Dubái. Cualquier adaptador etiquetado como UK Type G encajará perfectamente."
+    },
+    {
+      "question": "¿Puedo usar mi secador de pelo de España o Argentina en un hotel de Riad?",
+      "answer": "Sí. Tanto España como Argentina operan a 220V-230V, igual que Arabia Saudita. Solo necesitas un adaptador pasivo a Tipo G con fusible de 13A (nunca uses adaptadores baratos de 2.5A pensados solo para maquinillas de afeitar)."
+    },
+    {
+      "question": "¿Necesito convertidor de voltaje si viajo desde México o Colombia a Arabia Saudita?",
+      "answer": "Para móviles, portátiles y cámaras no necesitas convertidor porque sus cargadores admiten 100-240V. Solo necesitarías un convertidor si llevaras aparatos exclusivos de 110V-127V como un secador tradicional, una cafetera portátil o una plancha sin doble voltaje."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

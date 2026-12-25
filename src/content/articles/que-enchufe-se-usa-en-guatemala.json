@@ -1,0 +1,232 @@
+{
+  "id": 112,
+  "slug": "que-enchufe-se-usa-en-guatemala",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Guatemala: Tipo A y B (120V 60Hz)",
+  "metaDescription": "Descubre que enchufe se usa en guatemala: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en guatemala",
+  "secondaryKeywords": [
+    "adaptador enchufe guatemala",
+    "voltaje en guatemala",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en guatemala con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa a USA Tipo B",
+    "EPICKA TA-105 Universal"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo A (2 clavijas planas) y Tipo B (2 planas + 1 redonda de tierra)",
+    "voltage": "120 V",
+    "frequency": "60 Hz",
+    "adapterNeededFromSpain": "Sí, obligatorio (clavija europea Tipo C/F no entra)",
+    "adapterNeededFromLatamUS": "No desde México, Colombia, Perú o EE. UU. / Sí desde Argentina y Chile",
+    "keyAlert": "Red de 120V 60Hz: los secadores y planchas de 230V de Europa, Argentina o Chile perderán potencia o no calentarán."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1447,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Guatemala se utilizan enchufes Tipo A (dos patas planas paralelas) y Tipo B (dos patas planas más toma de tierra redonda), con un voltaje estándar de 120V y frecuencia de 60Hz. Si viajas desde España, Argentina o Chile necesitarás un adaptador físico obligatorio; si llegas desde México, Colombia, Perú o EE. UU., tus cargadores funcionarán directamente.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de enchufes y voltaje para viajar a Guatemala según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Clavija de origen",
+      "Voltaje y frecuencia",
+      "¿Necesitas adaptador físico?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (Schuko)",
+        "230V / 50Hz",
+        "Sí, obligatorio a Tipo A/B",
+        "Solo para secadores o planchas de 230V"
+      ],
+      [
+        "México",
+        "Tipo A / B",
+        "127V / 60Hz",
+        "No, encaja directo",
+        "No"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B",
+        "110V / 60Hz",
+        "No, encaja directo",
+        "No"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C",
+        "220V / 50Hz",
+        "Sí, obligatorio a Tipo A/B",
+        "Solo en aparatos de resistencia de 220V"
+      ],
+      [
+        "Chile",
+        "Tipo C / L",
+        "220V / 50Hz",
+        "Sí, obligatorio a Tipo A/B",
+        "Solo en aparatos de resistencia de 220V"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C",
+        "220V / 60Hz",
+        "No si es Tipo A/B; sí si es Tipo C",
+        "Solo en aparatos exclusivos de 220V"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B",
+        "120V / 60Hz",
+        "No, estándar idéntico",
+        "No"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa a USA Tipo B",
+      "badge": "Mejor para España y Cono Sur",
+      "bestFor": "Viajeros desde España, Argentina o Chile que buscan un adaptador compacto con puertos USB",
+      "plugStandard": "Entrada Europea (Tipo C/E/F) a Salida Tipo B (NEMA 5-15)",
+      "voltage": "100V – 250V (no convierte voltaje)",
+      "powerOrCapacity": "Hasta 1,875W (15A / 125V) + 3 puertos USB (2 USB-A, 1 USB-C)",
+      "priceRange": "15€ - 22€ / $16 - $24 USD",
+      "keySpecs": [
+        "1 toma AC Schuko/Europlug compatible con clavija española",
+        "1 puerto USB-C + 2 puertos USB-A integrados (hasta 15W compartidos)",
+        "Construcción rígida sin piezas móviles sueltas",
+        "Toma de tierra física Tipo B para mayor sujeción en la pared"
+      ],
+      "pros": [
+        "Sujeción firme gracias al tercer pin de tierra, evitando que se caiga en enchufes desgastados",
+        "Permite cargar móvil, reloj y portátil desde una sola toma de hotel",
+        "Tamaño compacto ideal para mochilas de cabina"
+      ],
+      "cons": [
+        "No sirve para clavijas Tipo I de Argentina sin adaptador previo",
+        "El puerto USB-C no ofrece carga rápida PD de alta potencia para portátiles"
+      ],
+      "analysis": "El TESSAN Tipo B es la solución más fiable y económica si viajas a Guatemala desde España o si tus equipos usan clavija europea Tipo C o F. Al prescindir de mecanismos deslizantes universales, su contacto metálico interno ofrece menos holgura en las tomas antiguas de Antigua Guatemala o Panajachel. Aunque sus puertos USB integrados están pensados para teléfonos y auriculares durante la noche, su toma principal soporta sin problemas la fuente de alimentación de cualquier portátil moderno.",
+      "queryES": "TESSAN adaptador enchufe americano tipo B",
+      "queryUS": "TESSAN European to US plug adapter Type B"
+    },
+    {
+      "name": "EPICKA TA-105 Universal",
+      "badge": "Más versátil multi-país",
+      "bestFor": "Viajeros que combinan Guatemala con otros destinos internacionales o llevan clavijas Tipo I/L",
+      "plugStandard": "Universal (US/UK/EU/AU) con clavija retráctil Tipo A",
+      "voltage": "100V – 240V (no convierte voltaje)",
+      "powerOrCapacity": "Hasta 1,000W a 110V (fusible 10A) + 4 USB-A y 1 USB-C",
+      "priceRange": "20€ - 28€ / $20 - $26 USD",
+      "keySpecs": [
+        "Compatible con clavijas Tipo C, F, I (Argentina) y L (Chile)",
+        "5 puertos USB integrados (hasta 5.6A totales)",
+        "Doble fusible de 10A de repuesto integrado",
+        "Obturadores de seguridad infantil en la toma principal"
+      ],
+      "pros": [
+        "Acepta directamente enchufes de Argentina y Chile sin adaptadores intermedios",
+        "Carga hasta seis dispositivos de forma simultánea",
+        "Incluye fusible reemplazable ante picos de tensión"
+      ],
+      "cons": [
+        "Al usar solo dos patas planas (Tipo A), puede colgar ligeramente en tomas flojas",
+        "Límite de 1,000W a 120V; no apto para electrodomésticos de alto consumo"
+      ],
+      "analysis": "Si tu vuelo sale desde Argentina, Chile o planeas continuar ruta hacia Belice o Europa, el EPICKA TA-105 resuelve la compatibilidad de entrada en un solo bloque. A diferencia de los adaptadores simples, su receptáculo frontal admite patas anguladas Tipo I y las tres patas en línea Tipo L chilenas. En Guatemala trabaja a 120V con un límite máximo de 1,000W, más que suficiente para cargadores GaN, cámaras fotográficas y drones.",
+      "queryES": "EPICKA TA-105 adaptador viaje universal",
+      "queryUS": "EPICKA Universal Travel Adapter TA-105"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-de-clavija-guatemala",
+      "heading": "Tipos de enchufe exactos que encontrarás en Guatemala",
+      "paragraphs": [
+        "La infraestructura eléctrica guatemalteca sigue el estándar norteamericano NEMA, por lo que en hoteles, cafeterías y alojamientos de Ciudad de Guatemala, Antigua o Flores encontrarás dos variantes físicas: el enchufe Tipo A y el enchufe Tipo B.",
+        "El Tipo A consta de dos clavijas planas paralelas sin toma de tierra y es habitual en lámparas, cargadores pequeños y construcciones antiguas. El Tipo B añade una tercera clavija cilíndrica o semicircular en la parte inferior dedicada a la descarga a tierra, siendo el estándar obligatorio en instalaciones modernas, oficinas y habitaciones renovadas."
+      ],
+      "bullets": [
+        "Tipo A (NEMA 1-15): dos patas planas; admite enchufes simétricos y polarizados (una pata ligeramente más ancha).",
+        "Tipo B (NEMA 5-15): tres patas (dos planas + tierra); acepta tanto clavijas Tipo A como Tipo B.",
+        "En zonas rurales o alojamientos económicos del Lago Atitlán todavía abundan tomas exclusivamente Tipo A de dos ranuras."
+      ],
+      "callout": {
+        "label": "Consejo práctico de viaje",
+        "text": "Si compras un adaptador con clavija Tipo B (de tres patas), lleva también un pequeño adaptador simple Tipo A de dos patas en la mochila por si tu habitación en zonas rurales no tiene el tercer orificio de tierra."
+      }
+    },
+    {
+      "id": "voltaje-frecuencia-riesgos",
+      "heading": "Voltaje de 120V y frecuencia de 60Hz: qué debes vigilar",
+      "paragraphs": [
+        "Guatemala opera a una tensión nominal de 120 voltios con una frecuencia de 60 hercios, exactamente igual que Estados Unidos, Canadá o Colombia. Para la electrónica portátil moderna —teléfonos móviles, tabletas, portátiles, lectores electrónicos y baterías de cámara— este dato no supone ningún problema porque sus transformadores son multivoltaje (100-240V, 50/60Hz).",
+        "El único riesgo real en Guatemala no viene del voltaje estándar, sino de las fluctuaciones eléctricas en temporada de lluvias o en redes rurales de Petén y Alta Verapaz. Aunque los equipos actuales toleran pequeñas variaciones, conviene desconectar el portátil durante tormentas eléctricas intensas o utilizar un cargador con protección contra sobretensiones."
+      ],
+      "bullets": [
+        "Revisa la etiqueta 'INPUT' de tu cargador: si indica 100-240V ~ 50/60Hz, es 100% seguro sin transformador.",
+        "Los cargadores USB-C GaN modernos regulan la entrada automáticamente entre 100V y 240V."
+      ]
+    },
+    {
+      "id": "espana-vs-latinoamerica",
+      "heading": "Diferencias según tu país de origen: España frente a América",
+      "paragraphs": [
+        "Quienes viajan desde México, Colombia, Ecuador o Estados Unidos disfrutan de compatibilidad total: sus clavijas planas Tipo A y B entran directamente en los tomacorrientes guatemaltecos y trabajan bajo el mismo rango de voltaje.",
+        "Por el contrario, los viajeros procedentes de España, Argentina, Chile o Uruguay se enfrentan a una incompatibilidad física total. La clavija europea Tipo C o Schuko Tipo F tiene patas redondas de 4 mm o 4.8 mm que jamás entrarán en una ranura plana americana. En el caso de Perú, donde conviven tomas A/B y C con una red de 220V, solo entrarás directo si tu cargador ya lleva patas planas."
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles",
+      "heading": "Secadores de pelo, planchas Dyson/GHD y portátiles en Guatemala",
+      "paragraphs": [
+        "Aquí es donde se producen la mayoría de incidentes en viaje. Un secador de pelo o una plancha Dyson Airwrap o Corrale comprada en España, Argentina o Chile está fabricada exclusivamente para trabajar a 220V–240V. Al enchufarla mediante un simple adaptador físico a los 120V de Guatemala, no se quemará por exceso de tensión, pero recibirá la mitad del voltaje necesario: el motor girará muy lento y apenas generará calor, o directamente bloqueará su placa electrónica por subtensión.",
+        "La única excepción son las planchas de viaje de doble voltaje (como algunos modelos GHD Platinum+ universales o rizadores con selector 110V/230V). En cuanto a los ordenadores portátiles, MacBook, Dell XPS o ThinkPad funcionan a pleno rendimiento a 120V sin pérdida de velocidad de carga."
+      ],
+      "callout": {
+        "label": "Regla para aparatos térmicos",
+        "text": "No cargues con un convertidor de voltaje pesado (1,800W) solo para el secador: la mayoría de hoteles en Guatemala ya incluyen uno en el baño o puedes comprar un secador básico de 120V al llegar."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito un convertidor de voltaje para cargar el móvil o el portátil en Guatemala?",
+      "answer": "No. Todos los cargadores originales de smartphones, cámaras, tablets y ordenadores portátiles actuales soportan un rango de entrada de 100V a 240V y 50/60Hz. Solo necesitas un adaptador de clavija físico si vienes de un país con enchufes redondos o angulados como España, Argentina o Chile."
+    },
+    {
+      "question": "¿Sirve un adaptador de dos patas planas (Tipo A) en enchufes Tipo B?",
+      "answer": "Sí. Las tomas de pared Tipo B de tres orificios están diseñadas para aceptar perfectamente tanto clavijas Tipo B (con pin de tierra) como clavijas Tipo A de dos patas planas. Sin embargo, al revés no es posible: un adaptador Tipo B de tres patas no entrará en un enchufe antiguo de dos ranuras."
+    },
+    {
+      "question": "¿Puedo usar mi secador o plancha de pelo de España en Guatemala?",
+      "answer": "Solo si tu aparato indica explícitamente en su etiqueta que es multivoltaje (100-240V) o tiene un selector manual de 110V/220V. Los secadores estándar europeos de 230V no funcionan correctamente a 120V: calientan poquísimo o se apagan por protección interna."
+    },
+    {
+      "question": "¿Es fácil comprar un adaptador de enchufe al llegar a Guatemala?",
+      "answer": "En el Aeropuerto Internacional La Aurora y en centros comerciales de Ciudad de Guatemala o Antigua puedes encontrar adaptadores básicos, aunque suelen ser más caros y de menor calidad que los modelos con toma de tierra y puertos USB de marcas verificadas que puedes llevar desde casa."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

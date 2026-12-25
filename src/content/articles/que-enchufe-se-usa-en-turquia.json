@@ -1,0 +1,218 @@
+{
+  "id": 62,
+  "slug": "que-enchufe-se-usa-en-turquia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Turquía y Estambul: Tipo C y F (230V 50Hz)",
+  "metaDescription": "Descubre que enchufe se usa en turquia: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en turquia",
+  "secondaryKeywords": [
+    "adaptador enchufe turquia",
+    "voltaje en turquia",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en turquia con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa Tipo E/F",
+    "UGREEN Nexode 65W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C (Europlug) y Tipo F (Schuko)",
+    "voltage": "230 V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "No necesitas adaptador (enchufes idénticos a España)",
+    "adapterNeededFromLatamUS": "Sí desde México, Colombia, Perú, EE. UU. y Argentina; no en clavija C fina desde Chile",
+    "keyAlert": "En hoteles cueva de Capadocia o barcos del Bósforo puede haber pocos tomacorrientes por habitación; lleva un cargador GaN multipuerto o regleta compacta."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "7 min de lectura",
+  "wordCount": 1437,
+  "directAnswer": "En Turquía se utilizan los enchufes Tipo C (dos pines redondos finos sin toma de tierra) y Tipo F o Schuko (dos pines redondos gruesos con clips laterales de tierra), operando a 230 V y 50 Hz. Si viajas desde España no necesitas adaptador. Si viajas desde México, Colombia, Perú, EE. UU. o Argentina, necesitarás un adaptador físico hacia Tipo C o F.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Turquía según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Clavija / Voltaje origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor de voltaje?",
+      "Recomendación práctica"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (230V 50Hz)",
+        "No",
+        "No",
+        "Conexión directa en Estambul, Capadocia y la costa turca; útil llevar cargador multipuerto."
+      ],
+      [
+        "México",
+        "Tipo A / B (127V 60Hz)",
+        "Sí (hacia Tipo F / C)",
+        "Solo en aparatos de 110-127V fijos",
+        "Adaptador Schuko Tipo F para portátiles y celulares; no enchufes secadores mexicanos de 127V."
+      ],
+      [
+        "Colombia",
+        "Tipo A / B (110V 60Hz)",
+        "Sí (hacia Tipo F / C)",
+        "Solo en aparatos de 110-120V fijos",
+        "Equipos electrónicos 100-240V cargan con adaptador simple; evita planchas o rizadores de 110V."
+      ],
+      [
+        "Argentina",
+        "Tipo I / C (220V 50Hz)",
+        "Sí para Tipo I; no para Tipo C",
+        "No (220V compatible con 230V)",
+        "Lleva adaptador de Tipo I a Tipo F para notebooks o cargadores con tres patas en diagonal."
+      ],
+      [
+        "Chile",
+        "Tipo C / L (220V 50Hz)",
+        "No en Tipo C; sí en Tipo L grueso",
+        "No (220V compatible con 230V)",
+        "Los cargadores de 2 pines finos (Tipo C) entran directo; el tercer pin central de Tipo L no."
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C (220V 60Hz)",
+        "Sí para A/B; no para C",
+        "No (220V compatible con 230V)",
+        "Si tus enchufes son de patas planas americanas, necesitarás adaptador europeo Tipo F."
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B (120V 60Hz)",
+        "Sí (hacia Tipo F / C)",
+        "Sí en equipos de 120V exclusivamente",
+        "Usa adaptador Tipo F con tierra y confirma la etiqueta INPUT 100-240V antes de conectar."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador de Enchufe Europeo Tipo E/F con 2 USB-A y 1 USB-C",
+      "badge": "Recomendado desde América",
+      "bestFor": "Viajeros de México, Colombia, Perú, EE. UU. o Argentina que necesitan adaptar clavijas al estándar turco Tipo F y sumar puertos USB",
+      "plugStandard": "Entrada universal / Salida Tipo E/F (Schuko)",
+      "voltage": "100-250V AC (solo adaptador físico)",
+      "powerOrCapacity": "2500W máx. AC + 15W USB compartidos",
+      "priceRange": "15 € - 22 € / $16 - $24 USD",
+      "keySpecs": [
+        "Clavija Schuko Tipo E/F compatible al 100% con tomas turcas",
+        "1 toma AC frontal + 2 USB-A + 1 USB-C (5V/3A)",
+        "Soporte hasta 2500W (10A a 250V)"
+      ],
+      "pros": [
+        "Encaje firme y sin holguras en bases Schuko de hoteles en Estambul",
+        "Permite cargar móvil, power bank y cámara a la vez en una sola toma",
+        "Incluye toma de tierra lateral en el conector Schuko"
+      ],
+      "cons": [
+        "Su USB-C es de 15W y no carga portátiles rápido",
+        "No transforma voltaje de 230V a 110V"
+      ],
+      "analysis": "En circuitos por Turquía —especialmente al combinar Estambul, Capadocia y Pamukkale— es frecuente encontrar habitaciones boutique con un único enchufe libre cerca del escritorio o la mesita de noche. Este adaptador TESSAN Tipo E/F soluciona la incompatibilidad física para viajeros americanos y multiplica esa única toma en una salida AC para el portátil más tres puertos USB para teléfonos, relojes y baterías externas. Su cuerpo compacto evita que se desconecte por el peso de los cables.",
+      "queryES": "TESSAN Adaptador Enchufe Europeo Tipo E F USB C",
+      "queryUS": "TESSAN European Travel Plug Adapter Type E F USB C"
+    },
+    {
+      "name": "UGREEN Nexode 65W GaN Cargador USB-C (3 Puertos)",
+      "badge": "Ideal desde España y Europa",
+      "bestFor": "Viajeros españoles (o con adaptador) que buscan cargar portátil, móvil y cámara desde un único enchufe europeo",
+      "plugStandard": "Clavija europea Tipo C (versión UE) o Tipo A (versión US)",
+      "voltage": "100-240V AC 50/60Hz",
+      "powerOrCapacity": "65W GaN (2 USB-C + 1 USB-A)",
+      "priceRange": "32 € - 45 € / $34 - $48 USD",
+      "keySpecs": [
+        "Puerto USB-C1 de hasta 65W PD para portátiles y tablets",
+        "Reparto inteligente 45W + 20W al cargar laptop y smartphone",
+        "Tecnología GaN de tamaño reducido y baja temperatura"
+      ],
+      "pros": [
+        "En versión europea enchufa directo en Turquía sin adaptador adicional",
+        "Sustituye tres cargadores independientes en la mochila",
+        "Protección integrada frente a picos de tensión y sobrecalentamiento"
+      ],
+      "cons": [
+        "Si compras la versión americana de patas planas, necesitarás adaptador Tipo C/F",
+        "No incluye cable USB-C en algunas configuraciones básicas"
+      ],
+      "analysis": "Si viajas a Turquía desde España, no necesitas adaptador de clavija, pero sí agradecerás llevar un cargador GaN multipuerto como el UGREEN Nexode 65W. En hoteles históricos de Sultanahmet o cuevas adaptadas de Göreme, donde los enchufes escasean, este pequeño bloque alimenta un portátil ultrabook, un móvil y una cámara mirrorless desde una sola toma de pared. Además, sus protecciones térmicas y de sobretensión cuidan tus dispositivos ante eventuales variaciones en la red.",
+      "queryES": "UGREEN Nexode 65W GaN 3 Puertos",
+      "queryUS": "UGREEN Nexode 65W GaN 3 Port Charger"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tipos de clavija exactos en Turquía: Tipo C y Tipo F (Schuko)",
+      "paragraphs": [
+        "Turquía utiliza exactamente el mismo sistema de enchufes que la Europa continental: tomas Tipo C (Europlug de dos clavijas redondas finas de 4 mm sin toma de tierra) y, de forma predominante en hoteles, apartamentos y aeropuertos como el nuevo Aeropuerto de Estambul (IST), bases empotradas Tipo F o Schuko (dos clavijas redondas de 4,8 mm con clips metálicos laterales de tierra).",
+        "A diferencia de destinos como Reino Unido o Suiza, en Turquía no existen clavijas exclusivas ni configuraciones raras. Cualquier enchufe español o europeo estándar encaja de forma nativa en todo el país, desde la parte europea y asiática de Estambul hasta Capadocia, Esmirna o Antalya."
+      ],
+      "bullets": [
+        "Tipo C: clavija plana de dos pines redondos, habitual en cargadores de móvil, afeitadoras y lámparas.",
+        "Tipo F (Schuko): base circular profunda con toma de tierra lateral, estándar para portátiles, secadores y electrodomésticos.",
+        "En hoteles antiguos de barrios históricos es común ver tomas Tipo C superficiales junto a la cama y Tipo F en el baño o escritorio."
+      ]
+    },
+    {
+      "heading": "Voltaje, frecuencia y estabilidad eléctrica en el país",
+      "paragraphs": [
+        "El suministro eléctrico en Turquía opera a 230 V y 50 Hz, valores idénticos a los de la Unión Europea. Para quienes llegan desde España, Argentina, Chile o Perú, el voltaje es totalmente compatible y no exige convertidor ni transformador.",
+        "La infraestructura eléctrica en Estambul, Ankara y las zonas turísticas principales es moderna y estable. No obstante, en alojamientos rurales de Anatolia o durante excursiones en globo y hoteles cueva de Capadocia, pueden producirse breves bajadas de tensión o cortes puntuales en horas pico, por lo que conviene usar cargadores de marcas fiables con protección contra picos."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de viajar",
+        "text": "Si tu cargador o dispositivo indica INPUT 100-240V ~ 50/60Hz, es compatible con la red de 230V de Turquía y solo requiere un adaptador físico si tus patas son planas (Tipo A/B) o en V (Tipo I)."
+      }
+    },
+    {
+      "heading": "Matriz práctica para viajeros desde España vs. América",
+      "paragraphs": [
+        "Para los viajeros españoles, Turquía es un destino de cero complicaciones eléctricas: puedes usar todos tus cargadores, regletas y pequeños electrodomésticos directamente en la pared. Lo único recomendable es llevar un ladrón compacto o cargador multipuerto si viajas en pareja o con varios gadgets.",
+        "Quienes viajan desde México, Colombia o Estados Unidos deben empacar obligatoriamente un adaptador de clavija plana americana (Tipo A/B) a europea (Tipo F o C). En el caso de Argentina, las clavijas Tipo I requieren adaptador hacia Tipo F; mientras que en Chile los cargadores de dos patas redondas Tipo C entran directo, pero los enchufes Tipo L de tres pines en línea necesitan adaptador Schuko."
+      ]
+    },
+    {
+      "heading": "Secadores, planchas Dyson/GHD y portátiles en Turquía",
+      "paragraphs": [
+        "Los ordenadores portátiles, tabletas, smartphones, drones y cámaras fotográficas actuales son multivoltaje (100-240 V) de fábrica. Tanto si tu equipo fue comprado en Madrid como en Ciudad de México, Bogotá o Buenos Aires, funcionará sin riesgo en Turquía usando únicamente el adaptador de clavija correspondiente cuando sea necesario.",
+        "Con secadores de pelo, rizadores y planchas Dyson Airwrap o GHD la historia cambia: los modelos adquiridos en España, Argentina o Chile (220-240 V) trabajan con total normalidad en Turquía. Por el contrario, los modelos comprados en EE. UU., México o Colombia suelen ser exclusivos de 120 V; enchufarlos a los 230 V turcos mediante un simple adaptador dañará el motor o la resistencia en segundos. En ese caso, utiliza el secador del hotel."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador de enchufe para viajar a Turquía desde España?",
+      "answer": "No. Turquía emplea los mismos enchufes Tipo C y Tipo F (Schuko) a 230 V y 50 Hz que España, por lo que todos tus cargadores y aparatos españoles se conectan directamente."
+    },
+    {
+      "question": "¿Qué adaptador necesito si viajo a Turquía desde México o Colombia?",
+      "answer": "Necesitas un adaptador físico de clavija americana (Tipo A/B) a enchufe europeo Tipo C o Tipo F (Schuko). Asegúrate además de que tus aparatos soporten 100-240V."
+    },
+    {
+      "question": "¿Puedo usar mi plancha de pelo o Dyson comprado en Estados Unidos en Turquía?",
+      "answer": "No sin un convertidor de voltaje de alta potencia. La mayoría de planchas y secadores Dyson vendidos en EE. UU. funcionan solo a 120 V y no son compatibles con los 230 V de Turquía."
+    },
+    {
+      "question": "¿Hay enchufes disponibles en el Aeropuerto de Estambul (IST)?",
+      "answer": "Sí, el Aeropuerto de Estambul cuenta con numerosas zonas de carga equipadas con tomas Schuko Tipo F y puertos USB-A integrados en bancos y mesas de las puertas de embarque."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

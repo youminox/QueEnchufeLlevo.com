@@ -1,0 +1,196 @@
+{
+  "id": 44,
+  "slug": "por-que-cruceros-prohiben-regletas-protector-sobretension",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Por Qué los Cruceros Confiscan Regletas con Protector de Sobretensión (y Cuáles Sí Pasan)",
+  "metaDescription": "Guía técnica clara y verificada sobre por que cruceros prohiben regletas con protector de sobretension: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "por que cruceros prohiben regletas con protector de sobretension",
+  "secondaryKeywords": [
+    "por que cruceros prohiben",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre por que cruceros prohiben regletas con protector de sobretension con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "Anker 321 Power Strip Cube A9135",
+    "TESSAN TS-105 Cruise Power Strip"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Camarotes suelen tener Tipo A/B (110V) + Tipo C/F (220V)",
+    "voltage": "Red marina flotante (sin neutro a tierra convencional)",
+    "frequency": "60 Hz en la mayoría de flotas internacionales",
+    "adapterNeededFromSpain": "Lleva adaptador US (Tipo A/B) para aprovechar la toma extra de 110V en tu camarote",
+    "adapterNeededFromLatamUS": "Lleva adaptador EU (Tipo C) para aprovechar la toma de 220V del escritorio",
+    "keyAlert": "Los varistores MOV de los protectores de sobretensión se recalientan e incendian en sistemas eléctricos navales flotantes: usa regletas SIN protección contra picos o hubs solo USB."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1438,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cruceros prohíben las regletas con protector de sobretensión (surge protectors) porque la red eléctrica de un barco no tiene conexión física a tierra como una casa, sino un sistema flotante aislado. En ese entorno, los varistores (MOV) internos del protector detectan falsas diferencias de potencial, se calientan de forma continua y pueden provocar un incendio grave en el camarote.",
+  "comparisonTable": {
+    "caption": "Qué permiten y qué confiscan las navieras en el embarque (Royal Caribbean, MSC, NCL, Carnival)",
+    "headers": [
+      "Accesorio eléctrico",
+      "¿Lleva protector de sobretensión?",
+      "Política habitual en cruceros",
+      "Alternativa segura recomendada"
+    ],
+    "rows": [
+      [
+        "Regleta clásica con botón reset y 'Surge Protection'",
+        "Sí (varistores MOV)",
+        "Confiscada en el escáner hasta fin del viaje",
+        "Regleta certificada 'Non-Surge / Cruise Approved'"
+      ],
+      [
+        "Cubo multiplicador con tomas AC + USB sin supresor",
+        "No",
+        "Permitida en casi todas (revisar Royal Caribbean*)",
+        "Anker 321 Power Strip Cube / TESSAN TS-105"
+      ],
+      [
+        "Cargador multipuerto solo USB / USB-C GaN",
+        "No (solo rectificación USB)",
+        "100% permitido en todas las navieras",
+        "Cargador GaN 65W–100W con 3–4 puertos USB"
+      ],
+      [
+        "Alargador simple sin tomas múltiples ni supresor",
+        "No",
+        "Permitido para equipos médicos (CPAP) bajo aviso",
+        "Solicitar alargador gratuito en recepción a bordo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN TS-105 Cruise Power Strip",
+      "badge": "Sin protector de sobretensión",
+      "bestFor": "Multiplicar enchufes en camarotes con pocas tomas sin riesgo de confiscación",
+      "plugStandard": "Enchufe plano Tipo A (US) — compatible con toma 110V del camarote",
+      "voltage": "100–250V AC (sin supresor de picos MOV)",
+      "powerOrCapacity": "3 tomas AC (1,250W máx.) + 3 puertos USB (2 USB-A + 1 USB-C)",
+      "priceRange": "18 € – 25 € / $19 – $26 USD",
+      "keySpecs": [
+        "Diseño específicamente libre de varistores de sobretensión (Non-Surge Protected)",
+        "Cable corto de 1.5 m flexible y enchufe plano en ángulo de 45°",
+        "3 tomas AC bien separadas + 3 puertos USB para teléfonos y relojes"
+      ],
+      "pros": [
+        "Cumple los requisitos técnicos de navieras como Carnival, MSC o Norwegian",
+        "Cable enrollable compacto que cabe en cualquier bolsillo de la maleta",
+        "Permite cargar móviles y cámaras a la vez desde el único enchufe del tocador"
+      ],
+      "cons": [
+        "Royal Caribbean endureció en 2024 su veto a multiplicadores AC; allí es mejor llevar solo USB",
+        "No ofrece carga rápida de alta potencia (65W+) para portátiles por USB-C"
+      ],
+      "analysis": "El TESSAN TS-105 está fabricado expresamente sin circuitos de supresión de picos (Non-Surge) para funcionar de forma segura en la red eléctrica flotante de los barcos. Al no contener varistores MOV entre fase, neutro y tierra, elimina el riesgo de calentamiento continuo en alta mar. Con sus tres tomas americanas y tres salidas USB resuelve el eterno problema de los camarotes antiguos que apenas ofrecen un enchufe en el escritorio. Eso sí, si navegas con Royal Caribbean, recuerda que desde finales de 2024 priorizan exclusivamente cargadores multi-USB sin tomas de corriente alterna adicionales.",
+      "queryES": "TESSAN regleta crucero sin protector sobretension",
+      "queryUS": "TESSAN cruise ship power strip non surge"
+    },
+    {
+      "name": "Anker 321 Power Strip Cube A9135",
+      "badge": "Cubo compacto USB-C + AC",
+      "bestFor": "Viajeros que buscan un cubo mínimo para hotel y crucero (no RCL AC)",
+      "plugStandard": "Enchufe plano Tipo A (US) con cable de 1.5 m",
+      "voltage": "125V AC (mercado US) sin protector de sobretensión",
+      "powerOrCapacity": "3 tomas AC + 1 USB-C (20W) + 2 USB-A",
+      "priceRange": "20 € – 27 € / $22 – $29 USD",
+      "keySpecs": [
+        "Sin protección contra sobretensiones (Non-Surge) apto para barcos",
+        "Puerto USB-C de 20W Power Delivery para carga rápida de iPhone/Android",
+        "Formato cúbico ultracompacto de 6 × 6 × 6 cm"
+      ],
+      "pros": [
+        "Ocupa un espacio mínimo sobre la mesita de noche del camarote",
+        "Carga rápida USB-C de 20W real sin necesitar cargador adicional",
+        "Materiales ignífugos de alta calidad certificados por Anker"
+      ],
+      "cons": [
+        "Las tomas AC son de tipo estadounidense (Tipo A/B) a 125V",
+        "20W en USB-C resultan justos para ordenadores portátiles"
+      ],
+      "analysis": "El Anker 321 Power Strip Cube A9135 combina la seguridad de una marca líder con la ausencia total de varistores MOV, lo que lo hace compatible con las redes eléctricas marítimas. Su forma de cubo evita que los adaptadores de cámara o las bases de relojes choquen entre sí al enchufarse, mientras que su puerto USB-C de 20W carga un teléfono del 0 al 50% en media hora. Es una pieza muy práctica para cruceros de MSC, Costa, Princess o Carnival, además de resultar comodísimo en hoteles con enchufes detrás de la cama.",
+      "queryES": "Anker 321 Power Strip Cube A9135",
+      "queryUS": "Anker 321 Power Strip Cube cruise approved"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-tierra-casa-vs-barco",
+      "heading": "La explicación eléctrica: tierra convencional frente a red marina flotante",
+      "paragraphs": [
+        "En una vivienda o un hotel en tierra firme, la instalación eléctrica tiene una pica metálica clavada literalmente en el suelo (tierra física) que mantiene el cable neutro y el de tierra a 0 voltios. Un protector de sobretensión doméstico funciona mediante unos pequeños discos semiconductores llamados varistores de óxido metálico (MOV) conectados entre la fase, el neutro y la tierra.",
+        "Cuando cae un rayo o hay un pico de tensión en tierra, el varistor desvía ese exceso de voltaje hacia el cable de tierra para salvar tu televisor. Sin embargo, un crucero flota sobre agua salada y sus generadores diésel-eléctricos utilizan un sistema 'flotante' aislado (IT / Delta sin neutro a tierra). En ese sistema, tanto un polo como el otro pueden presentar voltajes flotantes respecto al casco metálico del barco."
+      ],
+      "callout": {
+        "label": "Por qué ocurre el incendio",
+        "text": "Al enchufar una regleta con varistores MOV en un camarote, esos componentes interpretan el voltaje flotante normal del barco como una sobretensión permanente. Empiezan a conducir corriente de forma continua, se recalientan en silencio dentro del plástico y pueden arder aunque no haya nada conectado a la regleta."
+      }
+    },
+    {
+      "id": "como-saber-si-tu-regleta-tiene-sobretension",
+      "heading": "Cómo saber si tu regleta lleva protector de sobretensión antes de embarcar",
+      "paragraphs": [
+        "Si el personal de seguridad del puerto ve una regleta en tu maleta durante el escáner de rayos X, la inspeccionará o la retendrá directamente por precaución si tiene dudas. Las pistas visuales que delatan un supresor de picos prohibido son muy claras.",
+        "Busca en la parte trasera o en el embalaje palabras como 'Surge Protection', 'Supresor de Picos', 'Protección contra sobretensiones' o una cifra expresada en julios (por ejemplo, '900 Joules' o '1800J'). También suelen incorporar un pequeño LED verde o rojo etiquetado como 'Protected' o 'Grounded'."
+      ],
+      "bullets": [
+        "Si indica Joules (J) o 'Surge Protector': NO la lleves, te la confiscarán al subir al barco.",
+        "Si solo indica 'Power Strip / Extension Cord' sin mención a julios ni MOV: es una regleta simple sin supresor.",
+        "La opción más segura ante cualquier naviera: llevar un cargador multipuerto que solo tenga salidas USB/USB-C (sin enchufes AC)."
+      ]
+    },
+    {
+      "id": "reglas-royal-caribbean-msc-norwegian",
+      "heading": "Qué pasa con Royal Caribbean, MSC, Carnival y Norwegian en la actualidad",
+      "paragraphs": [
+        "Aunque durante años bastaba con llevar una regleta marcada como 'Non-Surge', las navieras han endurecido sus listas de artículos prohibidos. Royal Caribbean actualizó su política prohibiendo no solo las regletas con sobretensión, sino cualquier ladrón o regleta con múltiples tomas de corriente alterna (AC), permitiendo únicamente cargadores con múltiples puertos USB.",
+        "Por su parte, MSC Cruceros, Carnival, Norwegian Cruise Line y Disney Cruise Line prohíben tajantemente los protectores contra sobretensiones y los alargadores largos sin certificar, aunque en muchos casos toleran hubs USB y pequeños adaptadores simples. Si viajas con una máquina CPAP médica, informa siempre al departamento de accesibilidad de la naviera: te proporcionarán un alargador marino homologado y agua destilada gratis en tu camarote."
+      ]
+    },
+    {
+      "id": "truco-del-enchufe-oculto-en-camarotes",
+      "heading": "El truco del doble enchufe en el camarote (110V + 220V)",
+      "paragraphs": [
+        "Casi todos los camarotes de cruceros modernos incorporan en el escritorio o tocador dos enchufes distintos uno al lado del otro: uno americano de patas planas (Tipo A/B a 110V) y otro europeo de clavijas redondas (Tipo C/F a 220V). Muchos viajeros solo llevan adaptadores de su país y desaprovechan la segunda toma.",
+        "Si viajas desde España, mete en la maleta un adaptador simple americano Tipo A para conectar tu cargador USB 100–240V en la toma de 110V del camarote, dejando libre la toma europea de 220V para otro dispositivo. Así duplicas la capacidad de carga sin usar regletas prohibidas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si me confiscan una regleta en el crucero la pierdo para siempre?",
+      "answer": "No la pierdes, pero te la retienen durante todo el crucero. Al pasar el escáner del equipaje facturado o de mano, seguridad deja una nota en tu maleta o te llama a la cubierta de recogida, etiqueta la regleta con el número de tu camarote y te la devuelve el último día al desembarcar."
+    },
+    {
+      "question": "¿Puedo llevar un cargador Anker o UGREEN con 4 puertos USB-C al crucero?",
+      "answer": "Sí, al 100%. Los cargadores GaN multipuerto que se conectan directamente a la pared y solo tienen salidas USB-A o USB-C no contienen varistores MOV entre fase y tierra ni multiplican tomas de corriente alterna, por lo que están permitidos en todas las navieras incluidas Royal Caribbean y MSC."
+    },
+    {
+      "question": "¿Los adaptadores universales de viaje (como TESSAN o Epicka) pasan en cruceros?",
+      "answer": "La mayoría sí pasan porque llevan un fusible cerámico de sobrecarga (10A) en lugar de un protector de sobretensión MOV, siempre que no tengan múltiples tomas AC en cascada. Para evitar discusiones en el escáner de Royal Caribbean, es preferible llevar un adaptador simple de una sola toma más un cargador multi-USB."
+    },
+    {
+      "question": "¿Cómo cargo la batería de mi cámara, dos móviles y un reloj a la vez?",
+      "answer": "Con un cargador GaN de 65W o 100W con cuatro puertos USB (3 USB-C + 1 USB-A). Desde un único enchufe del camarote cargarás los dos teléfonos, el reloj y la batería de la cámara (mediante cargador USB-C) de forma simultánea y totalmente legal a bordo."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

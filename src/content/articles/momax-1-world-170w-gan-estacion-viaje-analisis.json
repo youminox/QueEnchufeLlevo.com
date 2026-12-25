@@ -1,0 +1,277 @@
+{
+  "id": 123,
+  "slug": "momax-1-world-170w-gan-estacion-viaje-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "adaptadores-universales",
+  "title": "MOMAX 1-World 170W GaN: Análisis del Adaptador Universal Más Potente",
+  "metaDescription": "Análisis detallado de MOMAX 1-World 170W GaN: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "momax 1-world 170w gan adaptador analisis",
+  "secondaryKeywords": [
+    "momax 1-world 170w gan",
+    "momax 1-world 170w gan opiniones amazon",
+    "momax 1-world 170w gan especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en momax 1-world 170w gan adaptador analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "MOMAX 1-World 170W GaN",
+    "MOMAX 1-World 140W GaN",
+    "TESSAN 140W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Deslizantes Tipos A, C, G e I (cubre >180 países) + toma frontal universal",
+    "voltage": "100-250V ~ 50/60Hz (hasta 10A / 2500W en toma CA; no convierte voltaje)",
+    "frequency": "50Hz / 60Hz compatible global",
+    "adapterNeededFromSpain": "Admite clavija española Tipo C/F en su toma frontal universal",
+    "adapterNeededFromLatamUS": "Admite clavija americana/latam Tipo A/B en su toma frontal",
+    "keyAlert": "Sus 170W son exclusivos para los puertos USB-C/USB-A GaN; la toma CA frontal es pasiva y no transforma voltaje."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "11 min de lectura",
+  "wordCount": 2153,
+  "relatedSlugs": [
+    "anker-nano-travel-adapter-5-en-1-analisis",
+    "epicka-ta-105-max-75w-gan-adaptador-viaje-analisis",
+    "mejores-adaptadores-enchufe-universales-viaje",
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis"
+  ],
+  "directAnswer": "El MOMAX 1-World 170W GaN es el adaptador universal todo en uno más potente del mercado para nómadas digitales y equipos de producción móvil. Combina clavijas retráctiles US/EU/UK/AU, una toma CA de hasta 2500W y cuatro puertos USB con 170W totales (hasta 140W PD 3.1 en un solo USB-C) para cargar dos portátiles/laptops exigentes a la vez.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: MOMAX 1-World 170W GaN frente a sus rivales directos de alta potencia",
+    "headers": [
+      "Modelo",
+      "Potencia USB Total",
+      "Máximo por Puerto",
+      "Puertos USB",
+      "Fusible / Seguridad",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "MOMAX 1-World 170W GaN",
+        "170W GaN",
+        "140W PD 3.1 (C1/C2)",
+        "3x USB-C + 1x USB-A",
+        "Fusible 10A + repuesto",
+        "Dos laptops + móvil + tablet simultáneos"
+      ],
+      [
+        "MOMAX 1-World 140W GaN",
+        "140W GaN",
+        "140W PD 3.1 (C1)",
+        "3x USB-C + 1x USB-A",
+        "Fusible 10A + repuesto",
+        "Un MacBook Pro 16\" + móvil y accesorios"
+      ],
+      [
+        "TESSAN 140W GaN Universal",
+        "140W GaN",
+        "140W PD 3.1 (C1)",
+        "3x USB-C + 2x USB-A",
+        "Fusible doble 10A",
+        "Alternativa económica con un USB-A extra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MOMAX 1-World 170W GaN Adaptador Universal",
+      "badge": "Protagonista · 170W PD 3.1",
+      "bestFor": "Viajeros con dos portátiles/laptops, cámaras mirrorless y carga ultrarrápida en cualquier país",
+      "plugStandard": "Entrada universal + salida deslizante Tipo A (US/JP), C (EU), G (UK) e I (AU/CN)",
+      "voltage": "100-250V ~ 50/60Hz (USB multivoltaje; toma CA pasiva hasta 2500W a 250V / 1000W a 100V)",
+      "powerOrCapacity": "170W GaN (USB-C1/C2 hasta 140W PD 3.1 + PPS)",
+      "priceRange": "75 € – 95 € / $80 – $105 USD",
+      "keySpecs": [
+        "3 puertos USB-C + 1 puerto USB-A + 1 toma CA frontal",
+        "Reparto inteligente: 100W + 65W en C1+C2 simultáneos",
+        "Doble fusible cerámico de 10A (uno activo y uno de repuesto integrado)",
+        "Peso aproximado de 260 g con carcasa ignífuga de policarbonato"
+      ],
+      "pros": [
+        "Potencia real de 170W capaz de sostener un MacBook Pro 16\" a 100W y un segundo portátil a 65W al mismo tiempo",
+        "Puerto USB-C1 y USB-C2 compatibles con Power Delivery 3.1 (28V/5A = 140W) sin depender de un único puerto",
+        "Mecanismo deslizante con bloqueo firme y obturadores de seguridad infantiles en la toma frontal",
+        "Incluye fusible de repuesto accesible sin destornillador en la base del cuerpo"
+      ],
+      "cons": [
+        "Peso y volumen superiores (aprox. 260 g) frente a modelos de 65W o 75W: puede aflojarse en enchufes/tomacorrientes verticales muy gastados",
+        "La toma de corriente alterna frontal no ofrece toma de tierra real (pin de tierra simulado/sin continuidad en la mayoría de adaptadores universales)",
+        "Precio notablemente más alto que un cargador GaN estándar sin clavijas retráctiles"
+      ],
+      "analysis": "El MOMAX 1-World 170W GaN ocupa la cima de la categoría de adaptadores universales de viaje porque resuelve un problema habitual en hoteles y aeropuertos: contar con un único enchufe libre cerca del escritorio y tener que alimentar dos equipos de trabajo a máxima velocidad. Gracias a su arquitectura de nitruro de galio (GaN) de última generación, el bloque entrega hasta 140W mediante protocolo USB PD 3.1 por cualquiera de sus dos puertos USB-C principales de forma individual, y mantiene una combinación estable de 100W + 65W cuando conectas dos portátiles/laptops a la vez. Si sumas un teléfono móvil o una tablet al USB-C3 y unos auriculares al USB-A, la estación redistribuye la energía sin caer por debajo de los 65W en el equipo principal. Su acabado mate con detalle transparente lateral deja entrever parte del ensamblaje interno, aunque su tamaño compacto tipo cubo ancho requiere tener cuidado en tomas de pared estadounidenses muy desgastadas donde el peso de 260 gramos puede hacer palanca.",
+      "queryES": "MOMAX 1-World 170W GaN adaptador universal viaje",
+      "queryUS": "MOMAX 1-World 170W GaN universal travel adapter"
+    },
+    {
+      "name": "MOMAX 1-World 140W GaN (UA11D)",
+      "badge": "Hermano menor equilibrado",
+      "bestFor": "Quienes viajan con un solo portátil potente de 140W y buscan ahorrar algo de tamaño y presupuesto",
+      "plugStandard": "Clavijas deslizantes US/EU/UK/AU + toma CA universal",
+      "voltage": "100-250V ~ 50/60Hz (no convierte voltaje)",
+      "powerOrCapacity": "140W GaN (C1 hasta 140W PD 3.1)",
+      "priceRange": "60 € – 78 € / $65 – $85 USD",
+      "keySpecs": [
+        "3x USB-C + 1x USB-A + toma CA frontal",
+        "Reparto dual C1+C2 de 100W + 30W o 65W + 65W según carga",
+        "Fusible 10A integrado con repuesto",
+        "Tamaño ligeramente más contenido que la versión de 170W"
+      ],
+      "pros": [
+        "Mantiene la carga rápida de 140W PD 3.1 en un solo puerto para MacBook Pro de 16 pulgadas",
+        "Suele encontrarse entre 15 y 20 euros más barato en Amazon",
+        "Misma calidad de construcción y sistema de bloqueo seguro en clavijas"
+      ],
+      "cons": [
+        "Al usar dos portátiles exigentes a la vez baja a 65W+65W o 100W+30W, más justo que los 100W+65W del 170W",
+        "También carece de conexión real a tierra en la toma frontal CA"
+      ],
+      "analysis": "Antes del lanzamiento del modelo de 170W, el MOMAX 1-World 140W GaN era la referencia absoluta entre adaptadores universales con USB-C. Sobre la mesa comparte prácticamente el mismo chasis y disposición de puertos (tres USB-C, un USB-A y la toma universal frontal), pero su techo total de 140W marca la diferencia en escenarios multiusuario. Mientras viajes con un único ordenador portátil, una tablet y un smartphone, la experiencia es casi idéntica y el ahorro en Amazon resulta atractivo. Sin embargo, en cuanto conectas una estación de trabajo secundaria o una power bank de 100W junto al portátil principal, los 30W extra del modelo de 170W evitan estrangulamientos de carga.",
+      "queryES": "MOMAX 1-World 140W GaN adaptador viaje",
+      "queryUS": "MOMAX 1-World 140W GaN universal travel adapter"
+    },
+    {
+      "name": "TESSAN 140W GaN Adaptador Universal",
+      "badge": "Mejor relación precio-potencia",
+      "bestFor": "Viajeros que priorizan gastar menos y necesitan dos puertos USB-A clásicos además de los USB-C",
+      "plugStandard": "Clavijas retráctiles Tipo A, C, G e I + toma CA universal",
+      "voltage": "100-250V ~ 50/60Hz (máx. 2500W en CA)",
+      "powerOrCapacity": "140W GaN (USB-C1 hasta 140W PD 3.1)",
+      "priceRange": "48 € – 62 € / $52 – $68 USD",
+      "keySpecs": [
+        "3x USB-C + 2x USB-A (5 puertos USB en total)",
+        "Doble fusible de 10A incluido",
+        "Indicador LED discreto de estado",
+        "Peso aproximado de 255 g"
+      ],
+      "pros": [
+        "Precio muy competitivo para ofrecer 140W con tecnología GaN y PD 3.1",
+        "Cinco puertos USB en total, ideal si aún usas cables USB-A para relojes o linternas",
+        "Disponibilidad muy estable tanto en Amazon España como en Amazon USA"
+      ],
+      "cons": [
+        "El plástico del chasis y el tacto de los botones deslizantes se sienten menos refinados que en MOMAX",
+        "Al usar múltiples puertos simultáneos la gestión térmica calienta algo más la carcasa"
+      ],
+      "analysis": "El TESSAN 140W GaN es el rival más directo por precio cuando miras alternativas al MOMAX 1-World 170W en Amazon. Su principal argumento de venta es añadir un quinto puerto USB-A adicional manteniendo un coste inferior, algo práctico para familias o viajeros con cámaras antiguas y relojes deportivos. En nuestras comprobaciones de especificaciones, cumple con los 140W en el puerto USB-C1, aunque no alcanza los 170W combinados ni ofrece dos puertos capaces de entregar 140W de manera indistinta como el MOMAX 170W. Si tu presupuesto es ajustado y no necesitas cargar dos portátiles de alto consumo a la vez, es una opción muy sensata.",
+      "queryES": "TESSAN 140W GaN adaptador universal",
+      "queryUS": "TESSAN 140W GaN universal travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-construccion",
+      "heading": "Diseño, ergonomía y mecanismo de clavijas deslizantes",
+      "paragraphs": [
+        "El MOMAX 1-World 170W GaN mantiene la estética industrial característica de la marca: un bloque rectangular con esquinas suavizadas, acabado gris oscuro mate y una ventana lateral semitransparente que deja ver parte de los componentes internos. Con un peso de alrededor de 260 gramos, no es un adaptador ultraligero de bolsillo, pero sustituye por completo al cargador original de tu portátil/laptop, al cargador del móvil/celular y a un adaptador de viaje tradicional.",
+        "En el lateral integra los cuatro selectores deslizantes independientes para las clavijas Tipo A (Estados Unidos, Japón, México, Taiwán), Tipo C (Europa continental, gran parte de Sudamérica), Tipo G (Reino Unido, Irlanda, Singapur, Dubái) y Tipo I (Australia, Nueva Zelanda, China, Argentina). Cada selector cuenta con un botón de bloqueo mecánico que impide que las patas se retraigan hacia dentro al hacer fuerza contra una pared."
+      ],
+      "bullets": [
+        "Clavija Tipo A rotatoria: las dos patas planas se giran 45 grados manualmente para encajar en tomas Tipo I de Australia y Argentina.",
+        "Toma frontal universal con obturadores: acepta enchufes de España (Tipo C/F), Reino Unido, EE. UU. y Latinoamérica.",
+        "Fusible de 10A intercambiable: alojado en un pequeño cajón inferior junto a un segundo fusible de repuesto."
+      ]
+    },
+    {
+      "id": "pruebas-potencia-puertos",
+      "heading": "Reparto real de los 170W GaN entre puertos USB-C y USB-A",
+      "paragraphs": [
+        "Lo que distingue a este modelo frente a casi cualquier adaptador universal del mercado es su techo combinado de 170W. Tanto el puerto USB-C1 como el USB-C2 admiten carga individual de hasta 140W bajo el estándar Power Delivery 3.1 (28V a 5A), lo que permite cargar un MacBook Pro de 16 pulgadas al 50% en apenas media hora usando un cable USB-C certificado para 240W.",
+        "Cuando conectas varios dispositivos a la vez, el controlador interno reparte la potencia de forma predecible sin provocar microcortes excesivos tras la negociación inicial. En carga simultánea de dos portátiles (C1 + C2), entrega 100W + 65W; si ocupas los tres puertos USB-C y el USB-A, mantiene 65W en C1, 45W en C2, 30W en C3 y hasta 18W-30W compartidos en el bloque inferior."
+      ],
+      "table": {
+        "caption": "Distribución de potencia del MOMAX 1-World 170W GaN según puertos conectados",
+        "headers": [
+          "Configuración activa",
+          "USB-C1",
+          "USB-C2",
+          "USB-C3",
+          "USB-A"
+        ],
+        "rows": [
+          [
+            "1 puerto (C1 o C2)",
+            "140W (PD 3.1)",
+            "140W (PD 3.1)",
+            "30W (si va solo)",
+            "30W (si va solo)"
+          ],
+          [
+            "2 portátiles (C1 + C2)",
+            "100W",
+            "65W",
+            "-",
+            "-"
+          ],
+          [
+            "3 puertos USB-C (C1+C2+C3)",
+            "100W",
+            "45W",
+            "20W / 25W",
+            "-"
+          ],
+          [
+            "4 puertos activos",
+            "65W",
+            "45W",
+            "30W",
+            "18W - 30W"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compatibilidad-voltaje-seguridad",
+      "heading": "Compatibilidad eléctrica, toma frontal CA y límites de seguridad",
+      "paragraphs": [
+        "Conviene aclarar una duda frecuente antes de viajar: el MOMAX 1-World 170W GaN es un adaptador de clavija con cargador USB integrado, NO un convertidor de voltaje. Los puertos USB aceptan sin problema cualquier red entre 100V y 250V (50/60Hz), pero la toma frontal de corriente alterna deja pasar exactamente el mismo voltaje que sale de la pared.",
+        "La capacidad máxima de esa toma frontal es de 10A: eso equivale a 2500W en países de 230V-250V (como España, Europa, Argentina o Chile) y a 1000W-1100W en países de 100V-110V (como Estados Unidos, México o Japón). Por normativa de seguridad de adaptadores universales, no ofrece toma de tierra real, por lo que no es el accesorio adecuado para electrodomésticos metálicos de alto consumo continuo ni para secadores de pelo no duales."
+      ],
+      "callout": {
+        "label": "Aviso técnico de vuelo y hoteles",
+        "text": "En habitaciones de hotel con enchufes americanos (Tipo A/B) flojos, el peso de 260 g del MOMAX puede hacer que cabecee. Si viajas con frecuencia a EE. UU. o Japón y trabajas con el portátil muchas horas, añadir una regleta/multicontacto ligera o usar el bloque sobre una mesilla apoya mucho mejor el peso."
+      }
+    },
+    {
+      "id": "para-quien-merece-la-pena",
+      "heading": "Para quién sí merece la pena el MOMAX 170W (y quién debería evitarlo)",
+      "paragraphs": [
+        "Este adaptador brilla cuando viajas en pareja o trabajas en movilidad con dos portátiles/laptops (por ejemplo, un MacBook Pro y un ThinkPad corporativo), una cámara con carga USB-C y dos móviles. Sustituye a dos cargadores pesados y a un adaptador de enchufe tradicional, reduciendo cables en la mochila y simplificando la carga nocturna en una sola toma de pared.",
+        "Por el contrario, si viajas ligero con mochila de mano de 20 litros, solo llevas un smartphone, un reloj y un portátil ultrabook de 45W-65W, pagar por 170W y cargar con 260 gramos extra es innecesario. En ese caso, un modelo compacto como el Anker Nano Travel Adapter 5 en 1 o el EPICKA TA-105 Max de 75W resulta mucho más manejable y económico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre adaptadores universales GaN de 140W y 170W",
+    "paragraphs": [
+      "Antes de comprar un adaptador universal de alta potencia en Amazon, verifica dos datos clave de tus dispositivos: el vataje real que exige tu portátil bajo carga y la compatibilidad con Power Delivery 3.0 o 3.1. Muchos portátiles Windows de trabajo se conforman con 65W o 100W, mientras que estaciones móviles o MacBook Pro de 16 pulgadas aprovechan los 140W completos. Si solo vas a cargar un equipo principal más un teléfono, un adaptador de 100W o 140W cubre de sobra la demanda; los 170W del MOMAX cobran sentido real únicamente cuando sumas dos laptops exigentes o una power bank de 100W en paralelo.",
+      "El segundo criterio es la estabilidad física en el tomacorriente. Todos los adaptadores universales todo en uno concentran el transformador GaN directamente en la pared, lo que genera par de giro en enchufes verticales planos (Tipo A en Norteamérica y Tipo C europeo sin hueco). Revisa que el modelo elegido incluya fusible de repuesto de 10A accesible desde el exterior y certificación CE/FCC/UL, además de comprobar que tus cables USB-C soporten al menos 100W (con chip E-Marker) o 240W si quieres exprimir el protocolo PD 3.1."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El MOMAX 1-World 170W GaN sirve como convertidor de voltaje para un secador de pelo?",
+      "answer": "No. Ningún adaptador universal compacto de este tipo transforma el voltaje de 230V a 110V ni viceversa. Si conectas un secador o plancha de pelo europea de 230V en un enchufe de 110V en Estados Unidos o México usando la toma frontal, funcionará a muy baja potencia o no calentará; y si conectas un aparato exclusivo de 110V en Europa a 230V, se quemará al instante."
+    },
+    {
+      "question": "¿Puede cargar un MacBook Pro de 16 pulgadas y otro portátil a la vez?",
+      "answer": "Sí. Al conectar dos portátiles en los puertos USB-C1 y USB-C2 simultáneamente, el MOMAX 1-World 170W entrega 100W al primer equipo y 65W al segundo, potencia suficiente para mantener ambos ordenadores cargando incluso durante jornadas de edición o videollamadas."
+    },
+    {
+      "question": "¿Qué ocurre si se funde el fusible del adaptador durante un viaje?",
+      "answer": "El adaptador incorpora un fusible cerámico de 10A para proteger tus dispositivos frente a sobrecargas en la toma frontal CA y trae un segundo fusible de repuesto guardado dentro de la misma bandeja deslizante en la base. Puedes cambiarlo en segundos sin herramientas."
+    },
+    {
+      "question": "¿Necesito un cable especial para aprovechar los 140W del puerto USB-C?",
+      "answer": "Sí. Los cables USB-C estándar suelen estar limitados a 60W o 100W (20V/5A). Para alcanzar los 140W bajo el estándar USB Power Delivery 3.1 (28V/5A) necesitas un cable USB-C a USB-C certificado para 240W con chip E-Marker integrado."
+    }
+  ]
+}

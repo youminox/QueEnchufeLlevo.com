@@ -1,0 +1,207 @@
+{
+  "id": 172,
+  "slug": "que-enchufe-se-usa-en-israel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Israel: Tipo H Exclusivo y Compatibilidad con Tipo C",
+  "metaDescription": "Descubre que enchufe se usa en israel: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en israel",
+  "secondaryKeywords": [
+    "adaptador enchufe israel",
+    "voltaje en israel",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en israel con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Ceptics Israel Type H Grounded",
+    "TESSAN Type H Israel Adapter"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo H (exclusivo de Israel) y Tipo C (Europlug de 2 pines)",
+    "voltage": "230V",
+    "frequency": "50Hz",
+    "adapterNeededFromSpain": "No para cargadores planos Tipo C; SÍ para enchufes Schuko Tipo F con tierra",
+    "adapterNeededFromLatamUS": "SÍ, obligatorio (salvo Chile/Uruguay con clavija Tipo C)",
+    "keyAlert": "Los enchufes Tipo F (Schuko) de portátiles españoles NO entran bien o pierden la tierra; desde EE. UU., México o Colombia (110–127V) revisa que tu equipo sea 100–240V."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "8 min de lectura",
+  "wordCount": 1500,
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ],
+  "directAnswer": "En Israel se utilizan enchufes Tipo H (exclusivo del país, con tres pines redondos en triángulo invertido) y Tipo C (Europlug de dos pines finos). La red eléctrica funciona a 230 V y 50 Hz. Si viajas desde España con cargadores planos Tipo C no necesitas adaptador, pero sí para enchufes Schuko gruesos (Tipo F) y desde México, Colombia, Argentina o EE. UU.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica hacia Israel (230V / 50Hz / Tipo H y C) según país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe y voltaje de origen",
+      "¿Necesitas adaptador en Israel?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (230 V / 50 Hz)",
+        "No para Tipo C fino; SÍ para Tipo F (Schuko)",
+        "No (mismo voltaje 230 V)"
+      ],
+      [
+        "México",
+        "Tipo A / B (127 V / 60 Hz)",
+        "Sí, obligatorio (Tipo H o C)",
+        "No en móviles/laptops 100–240V; SÍ en secadores de 127V"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B (110 V / 60 Hz)",
+        "Sí, obligatorio (Tipo H o C)",
+        "No en móviles/laptops 100–240V; SÍ en secadores de 110V"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C (220 V / 50 Hz)",
+        "Sí para Tipo I; No para Tipo C fino",
+        "No (voltaje compatible 220–230 V)"
+      ],
+      [
+        "Chile",
+        "Tipo C / L (220 V / 50 Hz)",
+        "No para Tipo C; SÍ para Tipo L de 3 pines en línea",
+        "No (voltaje compatible 220–230 V)"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C (220 V / 60 Hz)",
+        "Sí para Tipo A/B; No para Tipo C fino",
+        "No (voltaje compatible 220–230 V)"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B (120 V / 60 Hz)",
+        "Sí, obligatorio (Tipo H o C)",
+        "No en móviles/laptops 100–240V; SÍ en aparatos de 120V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ceptics Israel Type H Grounded",
+      "badge": "Recomendado con toma de tierra",
+      "bestFor": "Viajeros con portátil, regleta o cargadores que requieren conexión Tipo H firme y segura",
+      "plugStandard": "Tipo H (Israel) con 3 pines redondos + toma frontal universal",
+      "voltage": "100–250 V (hasta 10 A / 2300 W)",
+      "powerOrCapacity": "Toma AC con tierra + 2x USB-A o USB-C (según variante)",
+      "priceRange": "15 € – 24 € / $14 – $22 USD",
+      "keySpecs": [
+        "Clavija específica Tipo H de tres pines redondos homologada para Israel",
+        "Acepta enchufes americanos (Tipo A/B) y europeos (Tipo C/E/F)",
+        "Incluye conexión real a tierra para evitar estática en portátiles",
+        "Formato compacto que no bloquea el interruptor del enchufe israelí"
+      ],
+      "pros": [
+        "Encaja perfecto en las tomas Tipo H modernas y antiguas de Israel",
+        "Mantiene la toma de tierra para enchufes Schuko europeos y Tipo B americanos",
+        "Muy ligero y económico para llevar un par en la maleta"
+      ],
+      "cons": [
+        "No sirve en ningún otro país fuera de Israel, Cisjordania y Gaza",
+        "Las versiones más básicas no incluyen carga rápida USB-C PD"
+      ],
+      "analysis": "El Ceptics Israel Type H es la referencia más fiable en Amazon si buscas un adaptador específico con toma de tierra para Israel. A diferencia de los adaptadores universales genéricos —que carecen de la tercera clavija inferior del Tipo H y dejan un espacio hueco en el centro—, este modelo replica exactamente el triángulo invertido israelí de tres pines redondos. Esto garantiza que tu portátil o secador con clavija Schuko o americana Tipo B quede conectado a tierra y sujeto con firmeza en la pared sin riesgo de chisporroteos.",
+      "queryES": "Ceptics adaptador enchufe Israel Tipo H",
+      "queryUS": "Ceptics Israel Type H Travel Adapter"
+    },
+    {
+      "name": "TESSAN Type H Israel Adapter",
+      "badge": "Mejor con puertos USB integrados",
+      "bestFor": "Cargar móvil, reloj, cámara y laptop en una sola toma de hotel en Tel Aviv o Jerusalén",
+      "plugStandard": "Tipo H (Israel) a toma universal AC + puertos USB",
+      "voltage": "100–250 V (hasta 2500 W / 10 A)",
+      "powerOrCapacity": "1x AC + 2x USB-C + 2x USB-A (según versión)",
+      "priceRange": "18 € – 25 € / $17 – $24 USD",
+      "keySpecs": [
+        "Clavija Tipo H de tres patillas redondas específica para Israel",
+        "Múltiples puertos USB frontales para cargar varios dispositivos a la vez",
+        "Toma frontal compatible con clavijas de España, EE. UU. y Latinoamérica",
+        "Carcasa ignífuga con indicador LED discreto"
+      ],
+      "pros": [
+        "Convierte un único tomacorriente de habitación en una estación de carga múltiple",
+        "Sujeción estable en pared gracias al tercer pin inferior del Tipo H",
+        "Fácil de encontrar con envío rápido en Amazon España y USA"
+      ],
+      "cons": [
+        "La potencia de los puertos USB suele ser de 15–20 W compartidos, lenta para portátiles",
+        "Solo utilizable dentro de Israel"
+      ],
+      "analysis": "El adaptador TESSAN Tipo H para Israel destaca por su practicidad cuando viajas con varios gadgets y la habitación del hotel tiene pocos enchufes cerca de la cama. Su toma principal admite tanto clavijas planas europeas como americanas, mientras que los puertos USB frontales permiten dejar cargando el teléfono, los auriculares y la power bank sin ocupar cargadores extra. Si viajas con un portátil potente, basta con enchufar tu propio cargador GaN en la toma AC frontal para disfrutar de máxima velocidad.",
+      "queryES": "TESSAN adaptador Israel Tipo H USB",
+      "queryUS": "TESSAN Israel Travel Plug Adapter Type H"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El enchufe Tipo H de Israel y su compatibilidad real con el Tipo C",
+      "paragraphs": [
+        "Israel utiliza un estándar de enchufe único en el mundo: el Tipo H (norma SI 32). Si miras una toma de pared israelí moderna, verás tres orificios dispuestos en forma de triángulo invertido (dos arriba y uno abajo en el centro). Desde la reforma eléctrica de 1989, los orificios son redondos y están diseñados para aceptar tanto clavijas israelíes Tipo H como clavijas europeas Tipo C (Europlug de dos pines finos de 4 mm).",
+        "Sin embargo, en edificios antiguos o alojamientos rurales aún sobreviven tomas Tipo H de primera generación con ranuras planas en forma de 'Y' invertida, donde un enchufe Tipo C europeo no entra. Además, los enchufes españoles y alemanes Tipo F (Schuko) tienen pines más gruesos (4,8 mm) y un cuerpo circular ancho que no encaja bien —o queda sin toma de tierra— en las tomas Tipo H."
+      ],
+      "callout": {
+        "label": "Regla práctica si viajas desde España",
+        "text": "Tu cargador pequeño del móvil (clavija plana Tipo C) entrará directo en casi cualquier hotel moderno de Tel Aviv o Jerusalén, pero el enchufe redondo y grueso de tu portátil o secador (Tipo F Schuko) necesita un adaptador Tipo H."
+      }
+    },
+    {
+      "heading": "Voltaje y frecuencia en Israel: 230 V y 50 Hz",
+      "paragraphs": [
+        "La red eléctrica israelí opera a 230 voltios y 50 hercios, exactamente igual que España, el resto de Europa continental y muy similar a Argentina o Chile (220 V / 50 Hz). Por tanto, ningún viajero europeo o del Cono Sur necesita transformador de voltaje para sus aparatos.",
+        "La situación cambia por completo si vuelas desde Estados Unidos (120 V), México (127 V) o Colombia (110 V). En esos casos, el voltaje israelí duplica el de tu país. Todos tus cargadores de iPhone, Android, portátil o cámara que indiquen '100–240 V' funcionarán sin problemas con un simple adaptador físico, pero cualquier aparato de calor o motor comprado para 110–120 V se quemará en segundos si lo enchufas sin transformador."
+      ]
+    },
+    {
+      "heading": "Viajeros desde España vs Latinoamérica: qué llevar exactamente",
+      "paragraphs": [
+        "Si sales desde España, revisa tus cargadores antes de hacer la maleta: si todos tienen la clavija fina hexagonal Tipo C (como los cargadores USB-C de 20 W a 65 W), podrás enchufarlos directamente en hoteles modernos, aunque llevar un adaptador Tipo H económico te salvará si te toca un enchufe antiguo o si tu portátil lleva cable Schuko grueso.",
+        "Si sales desde México, Colombia, Perú o Estados Unidos, necesitas obligatoriamente al menos un adaptador físico Tipo H (o un adaptador universal con clavija Tipo C). Si viajas desde Argentina (Tipo I) o Chile (Tipo L de tres pines en línea), también necesitarás adaptador para esos enchufes con tierra, mientras que tus cargadores planos Tipo C funcionarán directos."
+      ]
+    },
+    {
+      "heading": "Secadores, planchas de pelo Dyson/GHD y portátiles en Israel",
+      "paragraphs": [
+        "Los secadores de pelo, rizadores y planchas de marcas como Dyson Airwrap o GHD son el principal motivo de averías eléctricas en viajes transatlánticos. Una Dyson o plancha comprada en España, Argentina o Chile (220–240 V) funcionará perfectamente en Israel usando un adaptador Tipo H que soporte al menos 10 A (2300 W) si lleva clavija Schuko o Tipo I.",
+        "En cambio, una Dyson Airwrap o un secador comprado en Estados Unidos o México (120 V) es incompatible con la red de 230 V de Israel; los modelos de alta potencia disparan los fusibles de los convertidores de viaje baratos, por lo que la opción más segura es usar el secador del hotel o comprar un modelo dual voltage."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve un adaptador europeo Tipo C normal para viajar a Israel?",
+      "answer": "En la gran mayoría de hoteles modernos, restaurantes y el aeropuerto Ben Gurión, sí, porque las tomas Tipo H actuales aceptan pines Tipo C de 4 mm. No obstante, un adaptador específico Tipo H es más seguro porque incluye toma de tierra y funciona también en edificios antiguos."
+    },
+    {
+      "question": "¿Necesito adaptador si viajo desde España con un cargador de MacBook o portátil?",
+      "answer": "Depende de la clavija. Si tu cargador lleva el cabezal plano Tipo C de dos pines finos, entrará en las tomas modernas. Si lleva un cable grueso redondo Tipo F (Schuko) con toma de tierra, necesitarás un adaptador Tipo H para no forzar el enchufe ni perder la tierra."
+    },
+    {
+      "question": "¿Puedo usar un adaptador universal de viaje en Israel?",
+      "answer": "Sí. Cualquier adaptador universal que incluya la clavija europea Tipo C (dos pines redondos) funcionará en las tomas Tipo H modernas de Israel. Solo ten en cuenta que no tendrás conexión a tierra física salvo que uses un adaptador Tipo H dedicado."
+    },
+    {
+      "question": "¿Qué ocurre si conecto una plancha de pelo de México o EE. UU. (110V-120V) en Israel?",
+      "answer": "Si no es explícitamente dual voltage (100–240 V), se sobrecalentará y se quemará al recibir 230 V, pudiendo además hacer saltar el diferencial de la habitación. Revisa siempre la etiqueta de voltaje antes de enchufarla."
+    }
+  ]
+}

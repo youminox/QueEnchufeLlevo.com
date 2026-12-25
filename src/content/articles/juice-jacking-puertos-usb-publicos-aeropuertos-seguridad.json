@@ -1,0 +1,198 @@
+{
+  "id": 186,
+  "slug": "juice-jacking-puertos-usb-publicos-aeropuertos-seguridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Juice Jacking en Puertos USB de Aeropuertos y Hoteles: Qué Es y Cómo Protegerte",
+  "metaDescription": "Guía técnica clara y verificada sobre juice jacking puertos usb publicos aeropuertos seguridad: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "juice jacking puertos usb publicos aeropuertos seguridad",
+  "secondaryKeywords": [
+    "juice jacking puertos usb",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre juice jacking puertos usb publicos aeropuertos seguridad con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "PortaPow 3rd Gen USB-C Data Blocker",
+    "Anker Nano 45W USB-C"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "USB-A / USB-C públicos (5V–20V CC)",
+    "voltage": "5V DC estándar / hasta 20V USB-PD",
+    "frequency": "Corriente Continua (CC)",
+    "adapterNeededFromSpain": "Cargador propio Tipo C/F + bloqueador de datos USB",
+    "adapterNeededFromLatamUS": "Cargador propio Tipo A/B + bloqueador de datos USB",
+    "keyAlert": "Nunca conectes tu móvil o portátil directo a un puerto USB público sin filtro de datos o cargador propio en toma de pared."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El juice jacking es un ataque que aprovecha los puertos USB públicos de aeropuertos, trenes o hoteles para transferir malware o copiar datos mientras cargas tu móvil o portátil. Como el cable USB transporta energía y datos a la vez, la forma más segura de evitarlo es usar tu propio cargador enchufado a la toma de corriente o intercalar un bloqueador de datos USB.",
+  "comparisonTable": {
+    "caption": "Matriz de riesgos en puertos USB públicos y soluciones recomendadas",
+    "headers": [
+      "Método de carga",
+      "Riesgo de datos",
+      "Riesgo eléctrico",
+      "Velocidad",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "Puerto USB público directo",
+        "Alto (D+/D- activos)",
+        "Medio (sin regulación)",
+        "Lenta (5W–10W)",
+        "Evitar siempre"
+      ],
+      [
+        "Puerto USB público + Data Blocker",
+        "Nulo (pines cortados)",
+        "Medio",
+        "Media (12W–100W PD)",
+        "Válido en emergencias"
+      ],
+      [
+        "Cargador propio en pared AC",
+        "Nulo (solo alterna)",
+        "Muy bajo (GaN)",
+        "Máxima (20W–65W)",
+        "Opción principal"
+      ],
+      [
+        "Power bank propia",
+        "Nulo (circuito propio)",
+        "Muy bajo",
+        "Alta (18W–100W)",
+        "Ideal en vuelos y trenes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "PortaPow 3rd Gen USB-C Data Blocker",
+      "badge": "Filtro de datos pasivo",
+      "bestFor": "Bloquear físicamente cualquier transferencia de datos en puertos USB-C públicos",
+      "plugStandard": "USB-C macho a USB-C hembra",
+      "voltage": "5V – 20V DC (compatible con Power Delivery)",
+      "powerOrCapacity": "Hasta 100W (5A / 20V)",
+      "priceRange": "10€ – 15€ / $11 – $16 USD",
+      "keySpecs": [
+        "Desconexión física de líneas de datos USB",
+        "Compatible con carga rápida USB-PD hasta 100W",
+        "Carcasa compacta sin software",
+        "Compatible con iOS, Android y portátiles"
+      ],
+      "pros": [
+        "Impide físicamente el acceso al almacenamiento o depuración USB",
+        "Mantiene la negociación de carga rápida PD sin limitar a 5V",
+        "No requiere pilas ni configuración"
+      ],
+      "cons": [
+        "Pieza pequeña fácil de extraviar si no va fija al cable",
+        "No protege frente a una sobretensión grave del puerto anfitrión"
+      ],
+      "analysis": "El PortaPow USB-C de tercera generación permite negociar perfiles de carga rápida sin exponer las líneas de datos reales al sistema operativo del puerto público. En viajes donde solo hay puertos USB en el asiento del avión o en la sala de embarque, actúa como barrera física irreversible frente a intentos de lectura de archivos.",
+      "queryES": "PortaPow USB C Data Blocker bloqueador datos",
+      "queryUS": "PortaPow 3rd Gen USB C Data Blocker"
+    },
+    {
+      "name": "Anker Nano 45W USB-C",
+      "badge": "Alternativa más segura en pared",
+      "bestFor": "Evitar puertos USB públicos usando cualquier enchufe de pared con carga rápida GaN",
+      "plugStandard": "Tipo C (EU) o Tipo A plegable (USA/Latam)",
+      "voltage": "100–240V AC, 50/60Hz",
+      "powerOrCapacity": "45W USB-C Power Delivery + PPS",
+      "priceRange": "25€ – 35€ / $25 – $35 USD",
+      "keySpecs": [
+        "Tecnología GaN ultracompacta",
+        "Compatible con Super Fast Charging 2.0",
+        "Protección térmica ActiveShield",
+        "Voltaje universal 100–240V"
+      ],
+      "pros": [
+        "Elimina el riesgo de juice jacking al conectar a la red eléctrica",
+        "Carga un móvil al 50 % en menos de 25 minutos",
+        "Cabe en cualquier bolsillo del equipaje de mano"
+      ],
+      "cons": [
+        "Solo incluye un puerto USB-C",
+        "No incluye cable en todas las variantes"
+      ],
+      "analysis": "La forma más efectiva de neutralizar el juice jacking es prescindir de los puertos USB instalados en mobiliario público. Un cargador GaN como el Anker Nano 45W se conecta a la toma de corriente alterna estándar de la pared, donde no existe ningún bus de datos capaz de comunicarse con tu dispositivo, ofreciendo además hasta seis veces más potencia.",
+      "queryES": "Anker Nano 45W USB C cargador",
+      "queryUS": "Anker Nano 45W USB C charger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-juice-jacking",
+      "heading": "Cómo funciona técnicamente el juice jacking en un puerto USB",
+      "paragraphs": [
+        "Un conector USB estándar alberga pines dedicados a la alimentación eléctrica (VBUS y GND) y pines destinados a la comunicación de datos (D+ y D- en USB-A, o pares TX/RX y línea CC en USB-C). Cuando enchufas tu teléfono o laptop a un puerto USB empotrado en una terminal aérea o en la mesita de un hotel, tu dispositivo asume que puede haber un ordenador al otro lado.",
+        "En un ataque de juice jacking, detrás del panel del puerto USB público se oculta un microcontrolador modificado. Al establecer conexión eléctrica, ese hardware solicita permisos de emparejamiento, activa modos de transferencia multimedia o explota vulnerabilidades para extraer fotografías, credenciales o instalar perfiles maliciosos."
+      ],
+      "bullets": [
+        "En USB-A, los dos pines centrales transportan datos y los exteriores la energía de 5V.",
+        "En USB-C, la línea CC negocia el voltaje Power Delivery, pero las líneas de datos siguen activas si el cable es completo.",
+        "Los quioscos gratuitos de carga en aeropuertos son el entorno más expuesto si carecen de mantenimiento."
+      ]
+    },
+    {
+      "id": "mitos-realidad-aeropuertos-hoteles",
+      "heading": "Qué riesgo real existe hoy en aeropuertos, trenes y hoteles",
+      "paragraphs": [
+        "Tanto el FBI como la FCC han recomendado evitar los puertos USB públicos, aunque los incidentes masivos documentados siguen siendo bajos frente al phishing. Hoy iOS y Android bloquean la transferencia de datos con la pantalla bloqueada y preguntan si confías en el equipo conectado.",
+        "Aun así, confiar solo en el software tiene fisuras en viaje: tras un vuelo largo es fácil pulsar «Permitir» por error. Además, existen cables modificados con chips ocultos y ataques eléctricos USB Killer capaces de inyectar pulsos de alto voltaje por las líneas de datos."
+      ],
+      "callout": {
+        "label": "Regla de oro en ruta",
+        "text": "Un puerto USB de hotel o aeropuerto suele entregar apenas 5W o 10W. Usar tu propio cargador en el enchufe AC te da el triple de seguridad y hasta seis veces más velocidad."
+      }
+    },
+    {
+      "id": "bloqueador-de-datos-vs-cable-solo-carga",
+      "heading": "Bloqueador de datos USB vs. cable de solo carga: diferencias clave",
+      "paragraphs": [
+        "Si debes usar el puerto USB del asiento de un avión o autobús donde no hay enchufe AC, tienes dos barreras físicas: un bloqueador de datos USB o un cable exclusivo de carga sin hilos de datos internos.",
+        "El bloqueador de datos es un pequeño puente macho-hembra que corta las pistas de datos. Su ventaja frente a un cable de solo carga es que llevas un único cable USB-C de calidad para todo tu equipaje y acoplas el bloqueador solo ante puertos desconocidos."
+      ]
+    },
+    {
+      "id": "protocolo-carga-segura-viaje",
+      "heading": "Protocolo práctico para cargar sin riesgos en cualquier país",
+      "paragraphs": [
+        "Llevar un cargador GaN compacto y un adaptador de clavija universal sin transformador (los cargadores modernos son 100–240V) te permite enchufarte a la pared en cualquier continente sin depender de puertos USB ajenos. Si no hay toma AC disponible en la puerta de embarque, recurre primero a tu power bank personal de hasta 100Wh aprobada para cabina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo sufrir juice jacking en el puerto USB de un avión o tren?",
+      "answer": "En aviones y trenes modernos la mayoría de puertos USB del asiento solo entregan 5V, salvo sistemas multimedia antiguos. Como no puedes verificar el cableado interno, usar un bloqueador de datos o el enchufe AC bajo el asiento es la práctica más segura."
+    },
+    {
+      "question": "¿El modo 'Solo carga' de Android o el bloqueo de iPhone son suficientes?",
+      "answer": "Ayudan mucho al impedir montar el almacenamiento sin desbloquear el teléfono, pero no detienen ataques previos al bloqueo ni picos eléctricos. Una barrera física o tu cargador propio en pared es muy superior."
+    },
+    {
+      "question": "¿Un bloqueador de datos USB reduce la velocidad de carga?",
+      "answer": "Los modelos USB-A básicos suelen limitar la carga a 10W–12W. En cambio, los bloqueadores USB-C modernos con soporte Power Delivery mantienen la línea de negociación aislada, permitiendo cargar hasta 60W o 100W."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

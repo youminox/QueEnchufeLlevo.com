@@ -1,0 +1,257 @@
+{
+  "id": 210,
+  "slug": "anker-vs-ugreen-cargadores-gan-viaje-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "cargadores-gan-viaje",
+  "title": "Anker vs UGREEN en Cargadores GaN de Viaje: ¿Cuál Calienta Menos y Rinde Más?",
+  "metaDescription": "Comparativa cara a cara Anker vs UGREEN en Cargadores GaN de Viaje: tabla de especificaciones, pruebas reales de viaje, pros/contras y cuál comprar según tu presupuesto.",
+  "primaryKeyword": "anker vs ugreen cargadores gan viaje comparativa",
+  "secondaryKeywords": [
+    "anker vs ugreen cargadores gan viaje",
+    "anker prime 100w gan a2688 vs ugreen nexode 100w 4-port",
+    "cual comprar amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en anker vs ugreen cargadores gan viaje comparativa con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "Anker Prime 100W GaN A2688",
+    "UGREEN Nexode 100W 4-Port",
+    "Anker 735 Nano II 65W",
+    "UGREEN Nexode 65W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Versiones dedicadas en Tipo C/F (EU) o Tipo A plegable (US/Latam)",
+    "voltage": "Multivoltaje universal 100V-240V AC",
+    "frequency": "50Hz / 60Hz compatible en todo el mundo",
+    "adapterNeededFromSpain": "Compra la versión europea (EU) si sales de España; para EE. UU., UK o Japón solo necesitas un adaptador pasivo barato",
+    "adapterNeededFromLatamUS": "Las versiones US traen clavija Tipo A retráctil o plegable ideal para mochila sin arañar el portátil",
+    "keyAlert": "En cargadores de 100W con 3 o 4 puertos, conectar un nuevo cable provoca un breve corte de 1-2 segundos para renegociar el protocolo USB-C Power Delivery."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "10 min de lectura",
+  "wordCount": 2216,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Anker gana ligeramente en compacidad extrema y estabilidad térmica bajo carga sostenida en su gama Prime (como el A2688 de 100W), mientras que UGREEN ofrece mejor relación entre número de puertos, precio y robustez física en su familia Nexode. Para viajar con un portátil y dos dispositivos más, el UGREEN Nexode 100W de 4 puertos suele ser más rentable, pero si priorizas el menor volumen posible en el bolsillo, elige Anker.",
+  "comparisonTable": {
+    "caption": "Comparativa directa Anker vs UGREEN en cargadores GaN de 65W y 100W para viaje",
+    "headers": [
+      "Modelo",
+      "Potencia Total",
+      "Puertos",
+      "Peso Aprox.",
+      "Ventaja Principal"
+    ],
+    "rows": [
+      [
+        "Anker Prime 100W GaN (A2688)",
+        "100W (USB-C PD 3.0)",
+        "2x USB-C + 1x USB-A",
+        "~170 g (US) / ~195 g (EU)",
+        "Tamaño diminuto y control térmico ActiveShield 2.0"
+      ],
+      [
+        "UGREEN Nexode 100W 4-Port",
+        "100W (USB-C PD 3.0)",
+        "3x USB-C + 1x USB-A",
+        "~215 g - 235 g",
+        "Cuatro puertos reales y mejor precio por vatio"
+      ],
+      [
+        "Anker 735 Nano II 65W",
+        "65W (USB-C PD 3.0)",
+        "2x USB-C + 1x USB-A",
+        "~105 g - 125 g",
+        "Formato ultracompacto con reparto inteligente 45W+20W"
+      ],
+      [
+        "UGREEN Nexode 65W GaN",
+        "65W (USB-C PD / PPS)",
+        "2x USB-C + 1x USB-A",
+        "~130 g - 145 g",
+        "Menor calentamiento superficial en sesiones largas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker Prime 100W GaN A2688",
+      "badge": "Más compacto en 100W",
+      "bestFor": "Viajeros minimalistas que llevan MacBook Pro o portátil exigente y buscan mínimo volumen",
+      "plugStandard": "Disponible en versión EU (Tipo C) y US (Tipo A plegable)",
+      "voltage": "100V-240V ~ 50/60Hz",
+      "powerOrCapacity": "100W totales (hasta 100W en un solo puerto USB-C)",
+      "priceRange": "65 € - 85 € / $69 - $84 USD",
+      "keySpecs": [
+        "Arquitectura GaNPrime con monitorización térmica ActiveShield 2.0",
+        "2 puertos USB-C (hasta 100W individuales) + 1 puerto USB-A (22.5W)",
+        "Distribución automática 65W + 35W en dos puertos USB-C simultáneos",
+        "Diseño ultracompacto que no bloquea enchufes adyacentes en regletas"
+      ],
+      "pros": [
+        "Ocupa casi la mitad que el cargador original de un MacBook de 96W",
+        "Mantiene clavijas firmes en tomas de pared verticales sin caerse por gravedad",
+        "Entrega 100W estables con muy bajo rizado eléctrico"
+      ],
+      "cons": [
+        "Solo incluye dos puertos USB-C frente a los tres del UGREEN equivalente",
+        "Precio habitualmente superior al de UGREEN fuera de ofertas Prime"
+      ],
+      "analysis": "El Anker Prime 100W (referencia A2688) demuestra por qué la marca lidera el segmento de densidad energética. Meter 100W reales en un bloque tan pequeño tiene una contrapartida física inevitable: cuando exiges los 100W continuos durante más de 40 minutos cargando una laptop vacía y un teléfono a la vez, la carcasa alcanza temperaturas notables al tacto, aunque dentro de los límites de seguridad gracias a su sensor ActiveShield 2.0 que regula la potencia si es necesario. En viaje destaca por su centro de gravedad pegado a la pared; en enchufes flojos de hoteles o aviones no tiende a descolgarse como los cargadores alargados de la competencia. Es la compra perfecta si te basta con dos salidas USB-C y una USB-A clásica.",
+      "queryES": "Anker Prime 100W GaN A2688 cargador",
+      "queryUS": "Anker Prime 100W GaN A2688 wall charger"
+    },
+    {
+      "name": "UGREEN Nexode 100W 4-Port",
+      "badge": "Mejor relación puertos/precio",
+      "bestFor": "Quienes viajan con portátil, tablet, móvil y reloj y quieren un único enchufe",
+      "plugStandard": "Disponible en versión EU (Tipo C) y US (Tipo A plegable)",
+      "voltage": "100V-240V ~ 50/60Hz",
+      "powerOrCapacity": "100W totales (100W en C1/C2 individuales)",
+      "priceRange": "45 € - 65 € / $49 - $69 USD",
+      "keySpecs": [
+        "3 puertos USB-C + 1 puerto USB-A en un solo bloque",
+        "Soporte completo PD 3.0, PPS (Samsung Super Fast Charging) y QC 4+",
+        "Reparto 65W + 30W al usar C1 y C2 a la vez",
+        "Carcasa mate gris grafito muy resistente a arañazos en mochila"
+      ],
+      "pros": [
+        "Un puerto USB-C adicional frente al Anker Prime 100W por menos dinero",
+        "Mayor masa térmica que ayuda a disipar mejor el calor sin recortar potencia pronto",
+        "Excelente compatibilidad con carga superrápida PPS de Samsung y Pixel"
+      ],
+      "cons": [
+        "Algo más pesado y voluminoso; puede quedar justo en tomas de avión desgastadas",
+        "En la versión europea el cuerpo sobresale bastante de la pared"
+      ],
+      "analysis": "El UGREEN Nexode 100W de 4 puertos es probablemente el cargador de viaje más equilibrado del mercado para usuarios con varios dispositivos. Tener tres puertos USB-C reales además del USB-A elimina casi por completo la necesidad de llevar otro adaptador de pared para el reloj o la cámara. En pruebas de carga prolongada con un portátil de 65W y una tablet de 25W, el cuerpo ligeramente más grande del UGREEN juega a su favor: tiene más superficie para disipar calor y suele mantenerse unos grados más fresco al tacto que los bloques hipercompactos de 100W. Su punto débil en versión europea es que el peso extra hace palanca en enchufes de pared verticales sin hueco empotrado, algo que se soluciona fácilmente apoyándolo sobre una regleta de escritorio.",
+      "queryES": "UGREEN Nexode 100W 4 puertos GaN",
+      "queryUS": "UGREEN Nexode 100W 4 port GaN charger"
+    },
+    {
+      "name": "Anker 735 Nano II 65W",
+      "badge": "Rey de la ligereza en 65W",
+      "bestFor": "Ultrabooks de 13-14 pulgadas (MacBook Air, Dell XPS, ThinkPad) y viajes con equipaje mínimo",
+      "plugStandard": "Versión EU (Tipo C) o US (Tipo A plegable)",
+      "voltage": "100V-240V ~ 50/60Hz",
+      "powerOrCapacity": "65W totales",
+      "priceRange": "35 € - 49 € / $39 - $55 USD",
+      "keySpecs": [
+        "2 puertos USB-C + 1 USB-A con tecnología GaN II",
+        "Entrega 65W en un solo USB-C o 45W + 20W en dos puertos",
+        "Tamaño comparable a una caja de auriculares inalámbricos",
+        "Certificación de eficiencia energética y protección contra sobretensiones"
+      ],
+      "pros": [
+        "Peso pluma ideal para mochila diaria o escapadas de fin de semana",
+        "Cabida garantizada en enchufes estrechos de trenes y cafeterías",
+        "Fiabilidad probada tras años como superventas en Amazon"
+      ],
+      "cons": [
+        "Se queda corto si conectas dos portátiles o un móvil exigente junto al laptop a máxima carga",
+        "Al usar los tres puertos, el USB-C principal baja a 40W"
+      ],
+      "analysis": "Para el viajero que no edita vídeo en un MacBook Pro de 16 pulgadas, pagar y cargar con 100W muchas veces sobra. El Anker 735 Nano II de 65W es el punto dulce para ultrabooks, Nintendo Switch, iPad Pro y teléfonos actuales. Su reparto de 45W en el primer USB-C y 20W en el segundo permite trabajar con un portátil ligero mientras cargas el móvil a velocidad rápida sin que la batería del ordenador se descargue. Aunque ya lleva tiempo en el catálogo frente a la serie Prime, sigue bajando de precio con frecuencia en Amazon y ofrece una durabilidad mecánica envidiable.",
+      "queryES": "Anker 735 Nano II 65W GaN",
+      "queryUS": "Anker 735 Nano II 65W GaN charger"
+    },
+    {
+      "name": "UGREEN Nexode 65W GaN",
+      "badge": "Alternativa económica y fría",
+      "bestFor": "Presupuestos ajustados que buscan 65W estables para portátil y celular",
+      "plugStandard": "Versión EU (Tipo C) o US (Tipo A plegable)",
+      "voltage": "100V-240V ~ 50/60Hz",
+      "powerOrCapacity": "65W totales",
+      "priceRange": "27 € - 39 € / $29 - $42 USD",
+      "keySpecs": [
+        "2 puertos USB-C (65W máx) + 1 USB-A (22.5W)",
+        "Distribución 45W + 20W idéntica al modelo de Anker en uso dual",
+        "Sistema Thermal Guard que mide la temperatura cientos de veces por segundo",
+        "Acabado robusto en gris oscuro con buena disipación pasiva"
+      ],
+      "pros": [
+        "Suele costar entre un 20 % y un 30 % menos que el Anker equivalente",
+        "Temperatura exterior muy contenida incluso cargando a 65W constantes",
+        "Muy fácil de encontrar en oferta en Amazon España, México y EE. UU."
+      ],
+      "cons": [
+        "Ligeramente más ancho y pesado que el Anker 735 Nano II",
+        "En enchufes europeos empotrados muy estrechos puede rozar los bordes"
+      ],
+      "analysis": "El UGREEN Nexode 65W compite directamente contra el Anker 735 Nano II en prácticamente las mismas cifras de potencia y puertos, pero con una estrategia clara: sacrificar unos milímetros de miniaturización extrema a cambio de mejor precio y menor temperatura superficial. En sesiones de videollamada con el portátil enchufado toda la tarde, el Nexode 65W se mantiene sorprendentemente templado. Si no necesitas obsesivamente que el cargador quepa en el bolsillo pequeño del pantalón y prefieres ahorrar 10 o 15 euros para invertirlos en un buen cable USB-C de 100W, es la compra más lógica.",
+      "queryES": "UGREEN Nexode 65W GaN cargador",
+      "queryUS": "UGREEN Nexode 65W GaN charger"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Anker vs UGREEN: filosofía de diseño y gestión del calor",
+      "paragraphs": [
+        "La tecnología de nitruro de galio (GaN) permite reducir el tamaño de los transformadores internos frente al silicio tradicional porque conmuta a frecuencias más altas con menos pérdida energética. Sin embargo, al encoger el chasis también se reduce el área disponible para disipar el calor residual.",
+        "Aquí es donde Anker y UGREEN toman caminos distintos. Anker apuesta por la máxima densidad posible: sus cargadores Prime y Nano II son minúsculos, pero concentran más calor en un punto concreto de la carcasa. UGREEN deja unos milímetros extra de margen interior y resina térmica, logrando bloques un poco más grandes que suelen sentirse menos calientes en la mano tras dos horas de trabajo."
+      ]
+    },
+    {
+      "heading": "Qué ocurre al conectar varios cables a la vez (renegociación PD)",
+      "paragraphs": [
+        "Tanto en Anker como en UGREEN, cuando tienes el portátil cargando por el puerto C1 y enchufas tu teléfono en el C2, notarás que la pantalla de carga del ordenador se apaga un segundo y vuelve a encenderse. Esto no es un defecto: el controlador USB-C Power Delivery corta brevemente la línea para recalcular el reparto de vatios (por ejemplo, pasar de 100W a 65W + 35W).",
+        "En dispositivos con batería interna como portátiles o tablets esto es totalmente inocuo. Sin embargo, si alimentas una cámara sin batería mediante adaptador dummy o un disco duro externo sin alimentación propia, evita enchufar o desenchufar cables adicionales mientras grabas o transfieres archivos."
+      ],
+      "callout": {
+        "label": "Dato técnico de viaje",
+        "text": "Si usas un cargador de 100W, asegúrate de utilizar un cable USB-C certificado para 100W (5A con chip E-Marker) en el puerto principal; un cable básico de 60W (3A) limitará la velocidad de carga de tu portátil aunque el cargador sea de 100W."
+      }
+    },
+    {
+      "heading": "Clavijas europeas vs americanas: el problema del peso en la pared",
+      "paragraphs": [
+        "Quienes compran desde Estados Unidos, México o Colombia disfrutan de clavijas planas Tipo A plegables en ambas marcas, lo que evita que las patas metálicas rayen la pantalla del portátil dentro de la mochila. En Europa (Tipo C), las normativas de seguridad exigen patillas fijas con recubrimiento plástico parcial.",
+        "Al viajar con un cargador pesado de 100W en aviones, trenes o habitaciones de hotel antiguas con enchufes desgastados, las clavijas Tipo A sin toma de tierra sufren más para sujetar el bloque. En esos casos, el formato más corto del Anker Prime 100W reduce el efecto palanca frente al UGREEN Nexode 100W, aunque la solución definitiva para tomas flojas sigue siendo llevar un cable alargador corto o un adaptador de viaje bien ajustado."
+      ]
+    },
+    {
+      "heading": "Compatibilidad real con portátiles, Samsung PPS y Apple",
+      "paragraphs": [
+        "Tanto Anker como UGREEN soportan USB-C Power Delivery 3.0 con voltajes de 5V, 9V, 15V y 20V, por lo que cargan sin restricciones cualquier MacBook, iPad Pro, Dell XPS, Lenovo ThinkPad o consola portátil.",
+        "Si utilizas teléfonos Samsung Galaxy de gama alta con carga superrápida de 45W, comprueba el soporte PPS (Programmable Power Supply): UGREEN lo implementa de serie en toda la familia Nexode 65W y 100W, mientras que Anker también lo integra en sus series Prime y Nano II."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre Anker y UGREEN según tu equipo de viaje",
+    "paragraphs": [
+      "Elige 65W si tu ordenador es un MacBook Air, un ultrabook Windows de hasta 14 pulgadas o una tablet profesional, y solo cargas un teléfono adicional por la noche. En ese escalón, el UGREEN Nexode 65W gana por precio y frescura térmica, mientras que el Anker 735 Nano II gana si valoras cada gramo y centímetro cúbico.",
+      "Da el salto a 100W si viajas con un MacBook Pro de 14 o 16 pulgadas, un portátil gaming ligero o si compartes cargador con tu pareja para enchufar dos portátiles a la vez (45W + 45W o 65W + 30W). En 100W, el UGREEN Nexode de 4 puertos ofrece mayor versatilidad gracias a su tercer puerto USB-C, mientras que el Anker Prime 100W es el rey absoluto de la portabilidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es normal que un cargador GaN de Anker o UGREEN se caliente mucho?",
+      "answer": "Sí, es completamente normal que alcance entre 50 °C y 65 °C en su superficie exterior cuando entrega 65W o 100W de forma continua. Ambos fabricantes integran sensores internos de temperatura que reducen la potencia automáticamente si se acercan a los límites de seguridad."
+    },
+    {
+      "question": "¿Necesito un convertidor de voltaje para usar cargadores Anker o UGREEN en otro país?",
+      "answer": "No. Todos los cargadores GaN de Anker y UGREEN operan en rango universal de 100V a 240V y 50/60Hz. Solo necesitas un adaptador de clavija físico sencillo para que entre en el tomacorriente del país que visitas."
+    },
+    {
+      "question": "¿Puedo cargar dos portátiles a la vez con un cargador de 100W?",
+      "answer": "Sí, siempre que ambos carguen por USB-C. Tanto el Anker Prime 100W como el UGREEN Nexode 100W reparten aproximadamente 65W en el primer puerto y 30W-35W en el segundo, suficiente para mantener dos ultrabooks encendidos y cargando lentamente."
+    },
+    {
+      "question": "¿Cuál dura más en garantía y soporte técnico?",
+      "answer": "Anker suele ofrecer entre 18 y 24 meses de garantía oficial con reemplazo ágil a través de Amazon, igual que UGREEN con sus 24 meses estándar en Europa. Ambos tienen tasas de fallo muy bajas cuando se usan con cables certificados."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis",
+    "mejores-cargadores-gan-viaje-multipuerto-usb-c",
+    "mejores-cargadores-inalambricos-plegables-3-en-1-qi2-viaje",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

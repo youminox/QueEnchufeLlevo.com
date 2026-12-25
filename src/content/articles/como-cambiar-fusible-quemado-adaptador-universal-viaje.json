@@ -1,0 +1,191 @@
+{
+  "id": 194,
+  "slug": "como-cambiar-fusible-quemado-adaptador-universal-viaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Cómo Cambiar el Fusible Quemado (6A, 8A, 10A) de un Adaptador Universal de Viaje",
+  "metaDescription": "Guía técnica clara y verificada sobre como cambiar fusible quemado adaptador universal viaje: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "como cambiar fusible quemado adaptador universal viaje",
+  "secondaryKeywords": [
+    "como cambiar fusible quemado",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre como cambiar fusible quemado adaptador universal viaje con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "EPICKA TA-105 Max 75W GaN",
+    "TESSAN TS-WTA04 100W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Fusibles de cartucho 5x20 mm o 6.3x25 mm (BS 1362) de 6A, 8A o 10A",
+    "voltage": "250V AC nominal del fusible",
+    "frequency": "50/60 Hz",
+    "adapterNeededFromSpain": "Válido para todos los adaptadores universales con porta-fusible",
+    "adapterNeededFromLatamUS": "Atención: a 110V-120V el límite de vatios cae a la mitad que a 230V",
+    "keyAlert": "Nunca sustituyas un fusible quemado por papel de aluminio ni por un fusible de mayor amperaje (por ejemplo, poner 13A en un adaptador de 8A): riesgo real de incendio."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1307,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar el fusible quemado de un adaptador universal de viaje, desconéctalo de la pared, localiza la pequeña tapa o cajón marcado como «FUSE» en la base o lateral, extrae el cartucho fundido y coloca el fusible de repuesto incluido (generalmente de 6A, 8A o 10A a 250V). Antes de volver a enchufarlo, retira el aparato de alto consumo que provocó la sobrecarga.",
+  "comparisonTable": {
+    "caption": "Tabla de referencia rápida: amperaje del fusible y potencia máxima segura según voltaje del país",
+    "headers": [
+      "Amperaje del fusible",
+      "Potencia máx. en país de 110V–120V (EE. UU., México, Japón)",
+      "Potencia máx. en país de 220V–240V (España, Europa, Asia, Australia)",
+      "Qué puedes conectar sin riesgo"
+    ],
+    "rows": [
+      [
+        "6A (250V)",
+        "660 W – 720 W",
+        "1,320 W – 1,440 W",
+        "Móviles, laptops, cámaras, cepillos, planchas de pelo pequeñas"
+      ],
+      [
+        "8A (250V)",
+        "880 W – 960 W",
+        "1,760 W – 1,920 W",
+        "Cargadores múltiples, laptops gaming, planchas GHD en 230V"
+      ],
+      [
+        "10A (250V)",
+        "1,100 W – 1,200 W",
+        "2,200 W – 2,400 W",
+        "Secadores de viaje o Dyson Airwrap (solo si el voltaje coincide)"
+      ],
+      [
+        "13A (BS 1362 fijo Tipo G)",
+        "1,430 W – 1,560 W",
+        "2,860 W – 3,120 W",
+        "Adaptadores dedicados fijos para Reino Unido/Irlanda/Mauricio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "EPICKA TA-105 Max 75W GaN",
+      "badge": "Fácil acceso y doble fusible",
+      "bestFor": "Viajeros que buscan un adaptador universal GaN con doble fusible de 10A de fácil reemplazo",
+      "plugStandard": "Universal (Tipos A, C, G, I)",
+      "voltage": "100-250V (hasta 2500W a 250V)",
+      "powerOrCapacity": "75W GaN (USB-C PD 65W/70W + USB-A)",
+      "priceRange": "36 € – 44 € / $34 – $40 USD",
+      "keySpecs": [
+        "Fusible de 10A instalado + fusible de repuesto integrado en la carcasa",
+        "Cajón porta-fusible extraíble sin necesidad de destornillador",
+        "Carga rápida GaN de hasta 75W combinados para portátil y móvil",
+        "Obturadores de seguridad infantil y bloqueo de pines"
+      ],
+      "pros": [
+        "El cambio de fusible se realiza en 15 segundos con una uña o moneda",
+        "Soporta hasta 10A reales (2500W a 250V), por encima de los clásicos modelos de 6A u 8A",
+        "Excelente disipación térmica gracias a la arquitectura GaN"
+      ],
+      "cons": [
+        "No convierte voltaje (110V a 230V ni viceversa)",
+        "Algo más pesado que un adaptador básico sin carga rápida"
+      ],
+      "analysis": "Uno de los puntos fuertes del EPICKA TA-105 Max frente a adaptadores genéricos de aeropuerto es la accesibilidad de su sistema de protección. Integra un fusible cerámico de 10A activo y un segundo fusible de repuesto alojado en un compartimento deslizante en la parte inferior. Si conectas por descuido un aparato que supera los 1,100W en Estados Unidos o los 2,500W en Europa, el fusible salta al instante protegiendo el circuito GaN de 75W, y puedes dejarlo operativo en segundos sin herramientas.",
+      "queryES": "EPICKA TA-105 Max 75W adaptador universal",
+      "queryUS": "EPICKA Universal Travel Adapter 75W GaN"
+    },
+    {
+      "name": "TESSAN TS-WTA04 100W GaN",
+      "badge": "Alta potencia 100W",
+      "bestFor": "Nómadas digitales con laptops de 100W que necesitan fusible de 10A robusto",
+      "plugStandard": "Universal (Tipos A, C, G, I)",
+      "voltage": "100-250V (máx. 2500W)",
+      "powerOrCapacity": "100W GaN (USB-C PD 100W + puertos extra)",
+      "priceRange": "42 € – 52 € / $44 – $54 USD",
+      "keySpecs": [
+        "Doble fusible de 10A (activo + recambio en cajón lateral)",
+        "Salida USB-C de hasta 100W para MacBook Pro de 14 y 16 pulgadas",
+        "Indicador LED de funcionamiento para confirmar continuidad del fusible",
+        "Carcasa ignífuga de policarbonato"
+      ],
+      "pros": [
+        "El LED frontal permite diagnosticar en un segundo si el fusible se ha fundido",
+        "Incluye repuesto de 10A bien sujeto para que no se pierda",
+        "Sustituye al cargador original del portátil ahorrando peso"
+      ],
+      "cons": [
+        "Tamaño cúbico algo voluminoso en enchufes de pared flojos",
+        "Precio superior al de los modelos de 35W o 65W"
+      ],
+      "analysis": "El TESSAN TS-WTA04 100W GaN destaca por su claridad de diagnóstico: cuando el fusible interno de 10A se quema por una sobrecarga en la toma AC frontal, el LED indicador deja de encenderse incluso si la toma de pared tiene corriente. Su bandeja lateral aloja el fusible de repuesto de 10A listo para intercambiar. Además, al integrar 100W GaN por USB-C, reduces drásticamente el riesgo de sobrecargar la toma AC con múltiples cargadores externos.",
+      "queryES": "TESSAN 100W GaN adaptador universal viaje",
+      "queryUS": "TESSAN 100W GaN Universal Travel Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué se quema el fusible de un adaptador universal de viaje",
+      "paragraphs": [
+        "El fusible es un componente de sacrificio diseñado para fundirse antes de que los contactos internos del adaptador se derritan o provoquen un cortocircuito. En la práctica, el 90% de los fusibles quemados en viaje ocurren por conectar un secador de pelo, una plancha de ropa, un hervidor portátil o una cafetera de viaje que supera el límite de amperaje del adaptador.",
+        "El error más común se produce al pasar de Europa (230V) a América o Japón (110V-120V). Como la potencia en vatios es igual al voltaje multiplicado por los amperios (W = V × A), un adaptador con fusible de 8A soporta hasta 1,840W en España, pero en Estados Unidos o México ese mismo fusible se fundirá al superar los 880W–960W."
+      ]
+    },
+    {
+      "heading": "Paso a paso: cómo cambiar el fusible quemado de forma segura",
+      "paragraphs": [
+        "La mayoría de adaptadores universales modernos (como EPICKA, TESSAN o SKROSS) incorporan un fusible activo y otro de repuesto («SPARE») dentro de la propia carcasa. Sigue este procedimiento exacto para sustituirlo sin riesgos:"
+      ],
+      "bullets": [
+        "1. Desenchufa el adaptador de la pared y desconecta todos los cables USB y aparatos enchufados.",
+        "2. Localiza el compartimento del fusible en la base o lateral, marcado habitualmente como «FUSE» o con un icono de cilindro.",
+        "3. Abre la tapa usando la uña, una moneda o la punta de un bolígrafo si es de rosca.",
+        "4. Extrae el fusible quemado: si es de cristal verás el filamento roto o ennegrecido; si es cerámico blanco, no habrá señal visual pero estará abierto por dentro.",
+        "5. Toma el fusible de repuesto alojado en la ranura «SPARE» (o uno nuevo del mismo amperaje y voltaje exactos) e insértalo firmemente en las pinzas metálicas del portafusible activo.",
+        "6. Cierra la tapa por completo antes de volver a enchufar el adaptador y NO vuelvas a conectar el electrodoméstico que causó el fallo."
+      ]
+    },
+    {
+      "heading": "Qué tipo de fusible comprar si ya gastaste el de repuesto",
+      "paragraphs": [
+        "Si ya utilizaste el fusible de recambio y necesitas comprar más en una ferretería o tienda de electrónica durante el viaje, debes respetar tres datos impresos en los casquillos metálicos del fusible original: el tamaño físico (casi siempre 5×20 mm en adaptadores universales, o 6.3×25 mm BS 1362 en adaptadores británicos), el amperaje máximo (6A, 8A o 10A) y la tensión nominal (250V).",
+        "Es indiferente que el cuerpo sea de vidrio o de cerámica si cumple el formato y amperaje, aunque los cerámicos de fusión rápida o media soportan mejor picos breves de encendido. Si tu adaptador es de 8A y en la tienda solo tienen de 6A, puedes usarlo temporalmente asumiendo menor potencia máxima; por el contrario, nunca pongas uno de 13A o 15A en un chasis pensado para 8A."
+      ],
+      "callout": {
+        "label": "Regla de seguridad crítica",
+        "text": "Jamás envuelvas un fusible quemado en papel de aluminio ni introduzcas un alambre para puentear el contacto. Anular el fusible deja el adaptador sin protección frente a sobrecalentamientos y puede provocar un incendio en la toma de pared del hotel."
+      }
+    },
+    {
+      "heading": "Diferencia entre fusible quemado y adaptador con disyuntor rearmable",
+      "paragraphs": [
+        "Algunos modelos más avanzados de gama alta sustituyen el fusible desechable por un micro-disyuntor térmico automático («Auto-Resetting Fuse» o botón de reinicio). Cuando ocurre una sobrecarga, el circuito se abre solo y basta con desconectar el aparato, esperar entre 30 segundos y un minuto para que enfríe y volver a usarlo, sin necesidad de llevar repuestos en la maleta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo sé si se ha quemado el fusible de mi adaptador universal?",
+      "answer": "El síntoma más claro es que el adaptador deja de encender su luz LED y no entrega corriente ni por la toma de enchufe frontal ni por los puertos USB, mientras que el enchufe de la pared sí funciona con otros aparatos."
+    },
+    {
+      "question": "¿Puedo cargar el móvil por USB si el fusible del adaptador está quemado?",
+      "answer": "En la inmensa mayoría de adaptadores universales, no. El fusible protege la entrada principal de corriente alterna antes de la fuente USB interna, por lo que al fundirse se apaga todo el dispositivo hasta que lo reemplazas."
+    },
+    {
+      "question": "¿Por qué no funciona un secador en mi adaptador aunque le cambie el fusible?",
+      "answer": "Porque un secador convencional consume entre 1,800W y 2,200W. Si estás en un país de 110V-120V (donde el límite de 10A es 1,200W) o tu adaptador es de 6A/8A, volverá a fundir el fusible nuevo de inmediato al encenderlo."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

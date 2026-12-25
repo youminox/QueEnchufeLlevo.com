@@ -1,0 +1,224 @@
+{
+  "id": 167,
+  "slug": "anker-nano-power-bank-10000mah-30w-cable-integrado-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "baterias-externas-avion",
+  "title": "Anker Nano Power Bank 10,000 mAh 30W con Cable USB-C Integrado: Análisis",
+  "metaDescription": "Análisis detallado de Anker Nano 10000mAh 30W: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "anker nano power bank 10000mah 30w analisis",
+  "secondaryKeywords": [
+    "anker nano 10000mah 30w",
+    "anker nano 10000mah 30w opiniones amazon",
+    "anker nano 10000mah 30w especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en anker nano power bank 10000mah 30w analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "Anker Nano 10000mAh 30W",
+    "INIU 10000mAh 22.5W",
+    "Belkin BoostCharge Plus 10K"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "9 min de lectura",
+  "wordCount": 1872,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Anker Nano Power Bank de 10,000 mAh y 30W (modelo A1259) es una batería externa de bolsillo de 37 Wh —100% apta para equipaje de mano en avión según normativa IATA— que integra un cable USB-C bidireccional que sirve también de asa de transporte. Carga un iPhone 15/16 o Samsung Galaxy al 50% en menos de 30 minutos y destaca por su pantalla LCD de porcentaje exacto.",
+  "comparisonTable": {
+    "caption": "Comparativa del Anker Nano 10,000 mAh 30W frente a sus rivales de 10K en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad / Energía IATA",
+      "Potencia máx.",
+      "Cable integrado",
+      "Peso aprox."
+    ],
+    "rows": [
+      [
+        "Anker Nano 10000mAh 30W (A1259)",
+        "10,000 mAh / 37 Wh (Apto avión)",
+        "30W PD bidireccional",
+        "Sí (USB-C fijo + asa)",
+        "215 g"
+      ],
+      [
+        "INIU 10000mAh 22.5W",
+        "10,000 mAh / 37 Wh (Apto avión)",
+        "22.5W PD/QC",
+        "No (requiere cable externo)",
+        "198 g"
+      ],
+      [
+        "Belkin BoostCharge Plus 10K",
+        "10,000 mAh / 37 Wh (Apto avión)",
+        "18W compartido",
+        "Sí (USB-C + Lightning)",
+        "240 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker Nano 10000mAh 30W",
+      "badge": "Analizado #1",
+      "bestFor": "Turistas y viajeros diarios que odian olvidar cables en la mochila",
+      "plugStandard": "Cable USB-C integrado + 1× USB-C + 1× USB-A",
+      "voltage": "5V / 9V / 12V / 15V / 20V (USB-C PD 3.0 + PPS)",
+      "powerOrCapacity": "10,000 mAh (37 Wh) / 30W salida y 30W recarga",
+      "priceRange": "35€ – 49€ / $39 – $49 USD",
+      "keySpecs": [
+        "Cable USB-C integrado reforzado (probado a 10,000 dobleces) bidireccional",
+        "Potencia de 30W reales tanto para cargar dispositivos como para recargar la batería",
+        "Pantalla a color integrada con porcentaje restante y tiempo de carga",
+        "Energía nominal de 37 Wh, muy por debajo del límite IATA de 100 Wh"
+      ],
+      "pros": [
+        "El cable integrado carga el móvil y también sirve para recargar la propia batería",
+        "Recarga completa de 0% a 100% en menos de 1 hora y 40 minutos a 30W",
+        "Formato compacto que cabe en el bolsillo delantero del pantalón"
+      ],
+      "cons": [
+        "El cable integrado no es reemplazable si sufriera un corte accidental",
+        "Al usar dos o tres puertos a la vez la potencia total baja a 24W compartidos"
+      ],
+      "analysis": "El Anker Nano 10,000 mAh 30W (referencia A1259) acierta de lleno en el mayor problema de las baterías externas de viaje: salir del hotel con el power bank cargado pero haber dejado el cable en la mesita de noche. Su cable USB-C integrado encaja en una ranura superior formando un lazo cómodo para colgarlo de un dedo o de un mosquetón. A nivel eléctrico, sus 30W reales con soporte Power Delivery y PPS cargan un iPhone 15/16, un Google Pixel o un Samsung Galaxy a máxima velocidad, e incluso pueden mantener con vida un MacBook Air o una Steam Deck en una emergencia. Su pantalla LCD lateral muestra el porcentaje exacto y los minutos estimados hasta vaciarse o llenarse. Con 215 gramos y 37 Wh impresos claramente en la carcasa, pasa cualquier control aeroportuario sin preguntas.",
+      "queryES": "Anker Nano Power Bank 10000mAh 30W cable integrado",
+      "queryUS": "Anker Nano Power Bank 10000mAh 30W built-in USB-C cable"
+    },
+    {
+      "name": "INIU 10000mAh 22.5W",
+      "badge": "Más económico",
+      "bestFor": "Viajeros con presupuesto ajustado que ya llevan sus propios cables",
+      "plugStandard": "1× USB-C (E/S) + 2× USB-A",
+      "voltage": "5V / 9V / 12V (PD 3.0 + QC 4+)",
+      "powerOrCapacity": "10,000 mAh (37 Wh) / 22.5W máx.",
+      "priceRange": "18€ – 25€ / $19 – $26 USD",
+      "keySpecs": [
+        "Cuerpo muy delgado de apenas 15 mm de grosor",
+        "Tres puertos disponibles (1 USB-C + 2 USB-A)",
+        "Soporte plegable oculto para apoyar el móvil en el avión",
+        "Garantía de 3 años por parte del fabricante"
+      ],
+      "pros": [
+        "Cuesta prácticamente la mitad que el modelo de Anker",
+        "Perfil más fino para guardar junto al pasaporte",
+        "Permite usar cables largos de 1 metro si guardas la batería en la mochila"
+      ],
+      "cons": [
+        "No tiene cable integrado; si olvidas el cable no puedes cargar nada",
+        "Limitado a 22.5W, insuficiente para tablets grandes o portátiles"
+      ],
+      "analysis": "El INIU de 10,000 mAh y 22.5W es el campeón indiscutible en relación calidad-precio dentro de Amazon, costando cerca de la mitad que el Anker Nano. Su diseño ultrafino se desliza con facilidad en un bolso bandolera o en el bolsillo del asiento del avión, e incluye un pequeño soporte deslizable muy práctico para ver series durante el vuelo. No obstante, renuncia al cable integrado y se queda en 22.5W de potencia máxima, lo que significa cargas algo más lentas en móviles de gama alta y nula utilidad para recargar un portátil ligero. Si no te importa llevar un cable suelto en tu estuche y buscas gastar lo mínimo sin sacrificar seguridad de celdas, el INIU es una alternativa muy fiable.",
+      "queryES": "INIU Power Bank 10000mAh 22.5W",
+      "queryUS": "INIU portable charger 10000mAh 22.5W"
+    },
+    {
+      "name": "Belkin BoostCharge Plus 10K",
+      "badge": "Doble cable",
+      "bestFor": "Usuarios que aún combinan iPhone con puerto Lightning y accesorios USB-C",
+      "plugStandard": "Cable USB-C integrado + Cable Lightning integrado",
+      "voltage": "5V / 9V (18W máx.)",
+      "powerOrCapacity": "10,000 mAh (37 Wh) / 18W-23W combinados",
+      "priceRange": "36€ – 48€ / $39 – $49 USD",
+      "keySpecs": [
+        "Incluye dos cables integrados: USB-C y Apple Lightning certificado MFi",
+        "Carga simultánea de dos dispositivos sin cables adicionales",
+        "LED indicadores de cuatro niveles de batería",
+        "Garantía de equipos conectados Belkin hasta 2.000€"
+      ],
+      "pros": [
+        "Ideal si tienes un iPhone 14 o anterior junto a unos auriculares USB-C",
+        "Certificación MFi oficial de Apple para el cable Lightning",
+        "Acabado muy resistente pensado para llevar en el bolso"
+      ],
+      "cons": [
+        "Potencia limitada a 18W por cable, mucho más lento que los 30W de Anker",
+        "Sin pantalla digital de porcentaje exacto"
+      ],
+      "analysis": "El Belkin BoostCharge Plus 10K compite directamente en precio con el Anker Nano, pero resuelve una necesidad distinta: incluye tanto un cable USB-C como un cable Lightning certificado MFi integrados en la propia carcasa. Esto lo vuelve muy práctico si viajas con un iPhone 14 o modelos anteriores y no quieres cargar con adaptadores. Sin embargo, en el apartado técnico queda claramente por detrás del Anker Nano: su potencia máxima de salida se queda en 18W (frente a los 30W de Anker) y carece de pantalla LCD con lectura exacta de batería. Si todos tus dispositivos ya utilizan USB-C, el Anker Nano ofrece un hardware mucho más moderno y veloz por el mismo precio.",
+      "queryES": "Belkin BoostCharge Plus 10000mAh cable integrado",
+      "queryUS": "Belkin BoostCharge Plus 10K integrated cables"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-cable-integrado-y-pantalla",
+      "heading": "Diseño de bolsillo, cable USB-C trenzado y pantalla LCD inteligente",
+      "paragraphs": [
+        "Con unas dimensiones de 10,4 × 5,2 × 2,6 centímetros y 215 gramos de peso, el Anker Nano 10K es ligeramente más grueso que una baraja de cartas pero mucho más corto que un smartphone actual. Su gran acierto ergonómico es el cable USB-C integrado en el lateral: al recogerlo en su muesca superior, forma una pequeña asa rígida que facilita sacarlo de los bolsillos profundos de la mochila.",
+        "Anker certifica este cable plano para resistir más de 10,000 flexiones, evitando el típico desgaste en la unión del conector. Justo en el frontal incorpora una pantalla a color nítida que abandona los clásicos cuatro puntos LED imprecisos para mostrar el porcentaje exacto de carga (de 0% a 100%) y el tiempo estimado restante tanto al cargar tu teléfono como al recargar el propio power bank."
+      ],
+      "callout": {
+        "label": "Detalle clave en el cable",
+        "text": "El cable integrado del Anker Nano es bidireccional: puedes usarlo tanto para cargar tu teléfono como para enchufarlo directamente a un cargador de pared USB-C y recargar la batería sin buscar otro cable."
+      }
+    },
+    {
+      "id": "pruebas-potencia-y-carga-real",
+      "heading": "Pruebas prácticas de carga: iPhone, Android, tablets y portátiles ligeros",
+      "paragraphs": [
+        "Aunque su capacidad nominal es de 10,000 mAh, debido a las pérdidas habituales de conversión de voltaje (de 3.7V internos a 5V o 9V de salida), la energía útil real ronda entre 6,200 y 6,600 mAh. En la práctica, esto equivale a casi dos cargas completas de un iPhone 15/16 o alrededor de 1,4 cargas completas de un Samsung Galaxy S24 Ultra.",
+        "Al entregar 30W sostenidos mediante USB-C Power Delivery y soporte PPS, alcanza el 50% de batería en un smartphone moderno en apenas 25 a 28 minutos. También es capaz de cargar un iPad Air o ralentizar la descarga de un MacBook Air M1/M2/M3 mientras trabajas en un vuelo. Si conectas un segundo o tercer dispositivo usando el puerto USB-C libre o el USB-A inferior, la potencia máxima combinada pasa a repartirse hasta un máximo de 24W."
+      ],
+      "bullets": [
+        "1 dispositivo en cable integrado o puerto USB-C: hasta 30W reales (5V/3A, 9V/3A, 12V/2.5A, 15V/2A, 20V/1.5A).",
+        "Recarga rápida de la batería externa: admite hasta 30W de entrada, completando el 0-100% en ~95 minutos.",
+        "Modo de carga lenta (Trickle Charging): manteniendo pulsado el botón lateral 2 segundos para auriculares Bluetooth o relojes."
+      ]
+    },
+    {
+      "id": "normativa-avion-iata-y-voltaje",
+      "heading": "Normativa de avión (IATA 37 Wh) y compatibilidad internacional",
+      "paragraphs": [
+        "La normativa internacional de aviación (IATA) y de aerolíneas como Iberia, Ryanair, Avianca, Aeroméxico o Delta prohíbe llevar baterías de litio en el equipaje facturado, pero permite llevarlas en la cabina siempre que no superen los 100 Wh.",
+        "El Anker Nano 10,000 mAh marca exactamente 37 Wh grabados de forma visible en la base de su carcasa, por lo que cumple con sobrada holgura las normas de seguridad aérea en todo el mundo. Además, al recargarse mediante cualquier cargador USB-C estándar (como el de tu móvil o un cargador GaN de 100-240V), no tendrás problemas de voltaje en ningún país."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-comparativa",
+      "heading": "¿Para quién sí es ideal y cuándo elegir una batería de 20,000 mAh?",
+      "paragraphs": [
+        "Este Anker Nano es la compra perfecta para escapadas urbanas, jornadas completas de turismo haciendo fotos y grabando vídeo, o vuelos de media distancia donde quieres mantener el móvil y los auriculares al 100% sin añadir medio kilo de peso a tu bolso.",
+        "Sin embargo, si haces rutas de trekking de varios días sin acceso a enchufes o quieres recargar un portátil MacBook Pro de 14 pulgadas al completo desde cero mientras trabajas fuera de la oficina, los 10,000 mAh y 30W se quedarán cortos. En ese caso, te conviene dar el salto a un modelo de 20,000 mAh y 65W-145W como el UGREEN Nexode 145W o el Anker Prime 200W."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: aspectos clave antes de elegir el Anker Nano 10,000 mAh 30W",
+    "paragraphs": [
+      "Fíjate bien en el código de modelo en Amazon: Anker vende versiones de la familia Nano con distintas configuraciones. El modelo analizado con cable USB-C flexible integrado, pantalla lateral y 30W de potencia es el A1259. Existe otro modelo Nano de 5,000 mAh con conector USB-C rígido abatible (sin cable) que es más pequeño pero solo da para una carga justa.",
+      "Valora también los colores disponibles: aunque el negro y el blanco son los más habituales, Anker ofrece versiones en azul hielo, verde menta y morado que suelen bajar de precio en campañas de ofertas y además ayudan a localizar rápido la batería dentro de una mochila oscura.",
+      "Por último, recuerda que aunque el cable integrado es muy resistente, su longitud es corta (unos 15 centímetros). Es ideal para llevar el teléfono en la mano junto a la batería o apoyados en la mesa del avión, pero si acostumbras a dejar el power bank dentro de la mochila mientras usas el móvil, puedes aprovechar el segundo puerto USB-C libre con un cable largo convencional."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo subir el Anker Nano 10,000 mAh al avión en equipaje de mano?",
+      "answer": "Sí, sin ningún problema. Su capacidad energética es de 37 Wh, muy por debajo del límite legal internacional de 100 Wh establecido por la IATA. Recuerda llevarlo siempre contigo en la mochila o bolso de cabina, nunca en la maleta facturada en bodega."
+    },
+    {
+      "question": "¿El cable integrado sirve para cargar un iPhone 15 o iPhone 16?",
+      "answer": "Sí. Desde el iPhone 15 en adelante, Apple utiliza puerto USB-C estándar. El cable integrado del Anker Nano entrega hasta 30W Power Delivery, cargando cualquier iPhone 15 o 16 a su máxima velocidad admitida (alrededor de 20W-27W)."
+    },
+    {
+      "question": "¿Puedo cargar la batería externa y el teléfono a la vez (Pass-Through)?",
+      "answer": "Sí, el Anker Nano 10,000 mAh soporta carga simultánea (pass-through): puedes conectar el cable integrado a un cargador de pared para recargar la batería mientras usas el otro puerto USB-C o USB-A para cargar tu reloj o teléfono durante la noche."
+    },
+    {
+      "question": "¿Cuántas veces carga un portátil como el MacBook Air?",
+      "answer": "Al tener 37 Wh totales y considerando las pérdidas de conversión, aporta aproximadamente entre un 50% y un 60% de carga extra a un MacBook Air de 13 pulgadas, suficiente para salvar una jornada de trabajo sin enchufes cerca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-externas-power-bank-avion-100wh",
+    "ugreen-nexode-power-bank-20000mah-145w-avion-analisis",
+    "anker-prime-power-bank-20000mah-200w-a1336-analisis",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

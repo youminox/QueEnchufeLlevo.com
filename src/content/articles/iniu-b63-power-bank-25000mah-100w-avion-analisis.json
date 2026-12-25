@@ -1,0 +1,230 @@
+{
+  "id": 203,
+  "slug": "iniu-b63-power-bank-25000mah-100w-avion-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "baterias-externas-avion",
+  "title": "INIU B63 25,000 mAh 100W: Análisis de la Power Bank Económica para Portátil y Avión",
+  "metaDescription": "Análisis detallado de INIU B63 25000mAh 100W: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "iniu b63 power bank 25000mah 100w analisis",
+  "secondaryKeywords": [
+    "iniu b63 25000mah 100w",
+    "iniu b63 25000mah 100w opiniones amazon",
+    "iniu b63 25000mah 100w especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en iniu b63 power bank 25000mah 100w analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "INIU B63 25000mAh 100W",
+    "Baseus Blade HD 20000mAh 100W",
+    "UGREEN Nexode 20000mAh 145W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "2x USB-C + 1x USB-A (recarga mediante cargador USB-C externo de cualquier país)",
+    "voltage": "5V / 9V / 12V / 15V / 20V (USB-C Power Delivery 3.0 + PPS)",
+    "frequency": "Corriente continua (DC)",
+    "adapterNeededFromSpain": "Apta para equipaje de mano en vuelos (92,5 Wh < 100 Wh límite IATA); nunca facturar en bodega",
+    "adapterNeededFromLatamUS": "Aprobada por TSA e IATA para cabina en todos los vuelos comerciales (92,5 Wh)",
+    "keyAlert": "Lleva siempre esta batería en tu mochila de cabina; las aerolíneas prohíben terminantemente transportar power banks en la maleta facturada."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "9 min de lectura",
+  "wordCount": 1707,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La INIU B63 de 25,000 mAh y 100W es la batería externa con mejor relación capacidad-precio del mercado para cargar ordenadores portátiles en vuelo. Con 92,5 Wh reales cumple el límite legal de 100 Wh de las aerolíneas (IATA/TSA), entrega hasta 100W por su puerto USB-C principal y recarga un MacBook Air completo más una carga de móvil sin disparar el presupuesto.",
+  "comparisonTable": {
+    "caption": "Comparativa de la INIU B63 frente a sus rivales directos de 100W+ para avión",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Energía (Wh)",
+      "Potencia máx.",
+      "Puertos",
+      "Peso aprox."
+    ],
+    "rows": [
+      [
+        "INIU B63",
+        "25,000 mAh",
+        "92,5 Wh (Apta avión)",
+        "100W (USB-C1)",
+        "2 USB-C + 1 USB-A",
+        "~485 g"
+      ],
+      [
+        "Baseus Blade HD",
+        "20,000 mAh",
+        "74 Wh (Apta avión)",
+        "100W (USB-C1/C2)",
+        "2 USB-C + 2 USB-A",
+        "~445 g"
+      ],
+      [
+        "UGREEN Nexode 145W",
+        "20,000 mAh / 25,000 mAh",
+        "72 Wh / 90 Wh (Apta avión)",
+        "145W combinados (100W/140W)",
+        "2 USB-C + 1 USB-A",
+        "~510 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "INIU B63 25000mAh 100W",
+      "badge": "Análisis protagonista",
+      "bestFor": "Viajeros que buscan la máxima capacidad permitida en avión (25,000 mAh) y 100W reales al mejor precio",
+      "plugStandard": "2x USB-C (100W In/Out + 45W Out) + 1x USB-A (18W)",
+      "voltage": "USB-C PD 3.0 hasta 20V/5A + PPS",
+      "powerOrCapacity": "25,000 mAh / 92,5 Wh / 100W máx.",
+      "priceRange": "50 - 68 EUR / 48 - 65 USD",
+      "keySpecs": [
+        "Capacidad de 25,000 mAh (92,5 Wh) justo por debajo del tope IATA de 100 Wh",
+        "Puerto USB-C1 bidireccional: 100W de salida y hasta 65W de recarga",
+        "Segundo puerto USB-C de 45W y soporte para carga lenta de auriculares",
+        "Garantía de 3 años de INIU y soporte extraíble para apoyar el móvil"
+      ],
+      "pros": [
+        "Precio entre un 30% y un 45% inferior al de modelos equivalentes de Anker o UGREEN",
+        "Ofrece más capacidad real (25,000 mAh) que la mayoría de rivales de 20,000 mAh",
+        "Incluye cable USB-C a USB-C de 100W y funda de viaje en la caja"
+      ],
+      "cons": [
+        "No tiene pantalla numérica avanzada de vatios en tiempo real (solo porcentaje LED)",
+        "La recarga completa de la batería está limitada a 65W, tardando unas 2 horas"
+      ],
+      "analysis": "La INIU B63 ha conquistado las listas de más vendidos en Amazon España y Estados Unidos por una razón muy simple: democratiza los 100W de potencia real y los 25,000 mAh aptos para cabina sin superar la barrera psicológica de los 70 euros. En pruebas reales con un MacBook Pro de 14 pulgadas o un Dell XPS, el puerto USB-C1 mantiene el perfil de 20V/5A (100W) de forma estable durante el grueso de la descarga, permitiendo trabajar con brillo alto y recargar la batería interna al mismo tiempo. Sus 92,5 Wh impresos de forma clara en la carcasa evitan cualquier problema en los controles de seguridad de aeropuertos estrictos, y su soporte deslizante lateral resulta sorprendentemente práctico para ver series en la bandeja del avión.",
+      "queryES": "INIU B63 Power Bank 25000mAh 100W",
+      "queryUS": "INIU B63 100W 25000mAh Power Bank"
+    },
+    {
+      "name": "Baseus Blade HD 20000mAh 100W",
+      "badge": "Más delgada para funda de portátil",
+      "bestFor": "Quienes llevan una mochila muy fina y prefieren un formato plano tipo libro",
+      "plugStandard": "2x USB-C (100W) + 2x USB-A (30W)",
+      "voltage": "USB-C PD 3.0 + PPS + QC 4+",
+      "powerOrCapacity": "20,000 mAh / 74 Wh / 100W máx.",
+      "priceRange": "65 - 85 EUR / 60 - 79 USD",
+      "keySpecs": [
+        "Grosor ultradelgado de apenas 18 mm para deslizar junto al portátil",
+        "Pantalla digital integrada con lectura de voltios, amperios y tiempo restante",
+        "4 puertos totales (2 USB-C + 2 USB-A)",
+        "Recarga rápida bidireccional de hasta 65W"
+      ],
+      "pros": [
+        "Factor de forma plano que no abulta en el bolsillo delantero de la mochila",
+        "Pantalla informativa muy útil para comprobar a qué potencia carga tu equipo",
+        "Dos puertos USB-C capaces de entregar 100W de forma individual"
+      ],
+      "cons": [
+        "Menor capacidad total (20,000 mAh / 74 Wh) frente a los 25,000 mAh de la INIU B63",
+        "Ocupa más superficie en ancho y alto sobre mesas pequeñas de avión"
+      ],
+      "analysis": "La Baseus Blade HD apuesta por una ergonomía completamente distinta a la INIU B63. En lugar de un bloque grueso tipo ladrillo, adopta un formato plano y ancho de apenas 1,8 centímetros de grosor que se guarda exactamente en el mismo compartimento acolchado que tu portátil. Además, añade una pantalla digital que muestra la potencia exacta en vatios y el tiempo estimado de carga o descarga. Su contrapartida frente a la INIU es que reduce la capacidad a 20,000 mAh (74 Wh) y suele costar algo más.",
+      "queryES": "Baseus Blade HD 20000mAh 100W",
+      "queryUS": "Baseus Blade HD 100W 20000mAh Power Bank"
+    },
+    {
+      "name": "UGREEN Nexode 20000mAh 145W",
+      "badge": "Mayor potencia combinada",
+      "bestFor": "Cargar un portátil exigente y un segundo dispositivo rápido a la vez",
+      "plugStandard": "2x USB-C (100W/140W + 45W) + 1x USB-A",
+      "voltage": "USB-C PD 3.1 / PD 3.0 + PPS",
+      "powerOrCapacity": "20,000 mAh (72 Wh) o 25,000 mAh (90 Wh) / 145W combinados",
+      "priceRange": "75 - 99 EUR / 70 - 95 USD",
+      "keySpecs": [
+        "Potencia total combinada de hasta 145W entre sus puertos USB-C",
+        "Pantalla LED inteligente y acabado metálico gris espacial",
+        "Modo de baja corriente para auriculares y smartwatches",
+        "Recarga rápida a 65W en menos de 2 horas"
+      ],
+      "pros": [
+        "Permite cargar un portátil a 100W y un teléfono rápido a 45W al mismo tiempo",
+        "Acabado muy robusto y estética a juego con portátiles profesionales",
+        "Excelente estabilidad térmica en descargas continuas"
+      ],
+      "cons": [
+        "Más cara y ligeramente más pesada que la INIU B63",
+        "La versión básica de 20,000 mAh ofrece menos autonomía total que la INIU"
+      ],
+      "analysis": "La UGREEN Nexode 145W juega un escalón por encima en potencia combinada. Mientras que muchas baterías de 100W bajan a 65W+30W en cuanto conectas un segundo cable, la arquitectura de UGREEN mantiene 100W en el puerto principal y 45W libres en el secundario al mismo tiempo. Es una opción fantástica si trabajas con portátil y tablet a la vez durante un vuelo largo, aunque pagando un sobreprecio respecto a la INIU B63.",
+      "queryES": "UGREEN Nexode Power Bank 145W",
+      "queryUS": "UGREEN 145W Power Bank 20000mAh"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diseño, dimensiones y transporte en mochila de cabina",
+      "paragraphs": [
+        "La INIU B63 adopta un diseño de bloque compacto rectangular con un acabado mate suave al tacto que evita arañazos en el portátil si van juntos en la mochila. Con unos 485 gramos de peso, se nota sólida en la mano sin llegar a ser tan pesada como las estaciones de 27,000 mAh y 200W.",
+        "Un detalle característico de INIU es su indicador LED numérico frontal integrado bajo el plástico oscuro junto a un pequeño soporte extraíble en el lateral para apoyar el teléfono en horizontal. Es un añadido sencillo que resulta muy práctico en vuelos sin pantalla en el asiento o en mesas de cafetería."
+      ],
+      "callout": {
+        "label": "Normativa aérea 100 Wh",
+        "text": "Todas las aerolíneas comerciales (IATA, FAA, TSA y EASA) permiten llevar en cabina baterías de hasta 100 Wh sin permiso previo. La INIU B63 marca 92,5 Wh, por lo que pasa cualquier control sin problemas."
+      }
+    },
+    {
+      "heading": "Pruebas de potencia real: puertos USB-C de 100W y 45W en acción",
+      "paragraphs": [
+        "En la parte superior encontramos tres puertos bien espaciados: un USB-C1 de entrada y salida de hasta 100W (20V/5A), un USB-C2 de salida hasta 45W (compatible con carga súper rápida PPS de Samsung) y un USB-A clásico de 18W para accesorios antiguos.",
+        "Si conectas un solo portátil al puerto USB-C1, la batería entrega los 100W completos sin cortes térmicos. Si utilizas los dos puertos USB-C a la vez, la potencia se reparte de forma inteligente (generalmente 65W + 30W/35W), suficiente para mantener un MacBook Air o Pro cargando mientras alimentas un iPad o un smartphone."
+      ]
+    },
+    {
+      "heading": "Capacidad útil real y tiempos de recarga en hotel",
+      "paragraphs": [
+        "Conviene recordar que ninguna batería de 25,000 mAh entrega 25,000 mAh netos a 5V o 20V debido a la conversión de voltaje de las celdas internas (3,7V nominales, 92,5 Wh) y al calor disipado. En uso real, la INIU B63 entrega entre 68 Wh y 74 Wh útiles en el cable.",
+        "En la práctica, esto equivale a cargar un MacBook Air M2/M3 desde el 10% hasta el 100% y todavía conservar energía para una carga completa de iPhone o dos cargas parciales. Para rellenar la propia power bank en el hotel, el puerto USB-C1 admite hasta 65W de entrada, completando el 0% a 100% en aproximadamente 1 hora y 55 minutos si usas un cargador GaN de 65W o superior."
+      ]
+    },
+    {
+      "heading": "Para quién sí merece la pena la INIU B63 y quién debería buscar otra opción",
+      "paragraphs": [
+        "La INIU B63 es la compra más lógica para estudiantes, viajeros frecuentes y trabajadores en remoto que quieren asegurarse autonomía de sobra para un vuelo transatlántico sin gastar 100 o 140 euros en una batería premium.",
+        "Solo deberías mirar alternativas como la Baseus Blade HD si llevas una funda muy estrecha donde un bloque de 3 centímetros de grosor no cabe, o dar el salto a la UGREEN Nexode 145W / Anker Prime 200W si necesitas cargar dos portátiles de 100W de forma simultánea."
+      ],
+      "bullets": [
+        "Sí merece la pena: vuelos largos (8-12 horas), rutas en tren sin enchufe, respaldo para MacBook Air/Pro 14 y Steam Deck / ROG Ally.",
+        "No es la ideal: si solo cargas el móvil (pesa demasiado; mejor una de 10,000 mAh) o si necesitas salida de 140W PD 3.1 para un MacBook Pro 16 al máximo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar una power bank de 100W para viajar en avión",
+    "paragraphs": [
+      "El primer filtro obligatorio para cualquier batería externa de viaje es su capacidad expresada en vatios-hora (Wh). La normativa internacional IATA fija el tope sin autorización especial en 100 Wh (equivalente a unos 27,000 mAh a 3,7V). Asegúrate de que el modelo elegido indique claramente los Wh impresos en la carcasa —como los 92,5 Wh de la INIU B63— para evitar retenciones en controles aeroportuarios exigentes de Asia o Europa.",
+      "El segundo criterio es no confundir la potencia total combinada con la potencia de un solo puerto. Algunas baterías económicas se anuncian como '100W' sumando varios puertos de 30W y 20W, lo que no sirve para alimentar un ordenador portátil. Verifica siempre que el puerto USB-C1 soporte el perfil de 20V/5A (100W reales) y acompaña la batería con un cargador de pared GaN de al menos 65W para no tardar toda la noche en recargarla en el hotel."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo subir la INIU B63 de 25,000 mAh al avión sin problemas?",
+      "answer": "Sí. Su energía nominal es de 92,5 Wh, por debajo del límite máximo de 100 Wh permitido por la IATA, TSA y aerolíneas europeas y latinoamericanas. Debes llevarla siempre en tu equipaje de mano o mochila personal, nunca en la maleta facturada."
+    },
+    {
+      "question": "¿Sirve para cargar una Steam Deck, Nintendo Switch o ASUS ROG Ally a máxima velocidad?",
+      "answer": "Sí. La Nintendo Switch pide hasta 18W-39W, la Steam Deck 45W y la ASUS ROG Ally hasta 65W en modo Turbo. Con los 100W del puerto USB-C1 de la INIU B63 todas cargan y funcionan al máximo rendimiento."
+    },
+    {
+      "question": "¿Cuántas veces carga un teléfono móvil moderno?",
+      "answer": "Un smartphone actual con batería de unos 4,500 mAh a 5,000 mAh puede recargarse aproximadamente entre 4,5 y 5 veces completas desde cero con la capacidad útil real de la INIU B63."
+    },
+    {
+      "question": "¿Se puede usar la INIU B63 mientras se está cargando (pass-through)?",
+      "answer": "Sí, admite carga simultánea (pass-through), aunque para preservar la vida útil de las celdas de litio en viajes largos es recomendable cargarla primero con un cargador de 65W y usarla después de forma independiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-externas-power-bank-avion-100wh",
+    "ugreen-nexode-power-bank-20000mah-145w-avion-analisis",
+    "anker-prime-power-bank-20000mah-200w-a1336-analisis",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

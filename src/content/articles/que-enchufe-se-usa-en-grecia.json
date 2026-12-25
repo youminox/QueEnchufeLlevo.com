@@ -1,0 +1,218 @@
+{
+  "id": 60,
+  "slug": "que-enchufe-se-usa-en-grecia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Grecia y sus Islas: Tipo C y F (230V)",
+  "metaDescription": "Descubre que enchufe se usa en grecia: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en grecia",
+  "secondaryKeywords": [
+    "adaptador enchufe grecia",
+    "voltaje en grecia",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en grecia con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa Tipo E/F",
+    "Anker Nano Travel Adapter"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C (Europlug) y Tipo F (Schuko)",
+    "voltage": "230 V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "No necesitas adaptador (compatibilidad directa C y F)",
+    "adapterNeededFromLatamUS": "Sí desde México, Colombia, Perú, EE. UU. y Argentina; no en clavija C fina desde Chile",
+    "keyAlert": "En islas pequeñas (Cícladas o Dodecaneso) hay picos de tensión ocasionales y pocos tomacorrientes por habitación: lleva regleta o cargador GaN multipuerto."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "8 min de lectura",
+  "wordCount": 1543,
+  "directAnswer": "En Grecia se utilizan los enchufes Tipo C (dos clavijas redondas finas sin toma de tierra) y Tipo F o Schuko (dos clavijas redondas gruesas con clips laterales de tierra), operando a 230 V y 50 Hz. Si viajas desde España no necesitas adaptador; si llegas desde México, Colombia, Perú, EE. UU. o Argentina, sí necesitarás un adaptador físico hacia Tipo C/F.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Grecia según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Clavija / Voltaje origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor de voltaje?",
+      "Recomendación práctica"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (230V 50Hz)",
+        "No",
+        "No",
+        "Conexión directa. Un cargador GaN multipuerto ayuda en hoteles antiguos con un solo enchufe libre."
+      ],
+      [
+        "México",
+        "Tipo A / B (127V 60Hz)",
+        "Sí (hacia Tipo F / C)",
+        "Solo en aparatos de 110-127V fijos",
+        "Adaptador Tipo F con toma de tierra; revisa secadores o planchas de pelo antes de enchufarlos."
+      ],
+      [
+        "Colombia",
+        "Tipo A / B (110V 60Hz)",
+        "Sí (hacia Tipo F / C)",
+        "Solo en aparatos de 110-120V fijos",
+        "Portátiles y celulares cargan directo con adaptador físico; evita resistencias térmicas de 110V."
+      ],
+      [
+        "Argentina",
+        "Tipo I / C (220V 50Hz)",
+        "Sí para Tipo I; no para Tipo C",
+        "No (mismo rango 220-230V)",
+        "Lleva adaptador de Tipo I a Schuko (Tipo F) para notebooks y electrodomésticos con tercer pin."
+      ],
+      [
+        "Chile",
+        "Tipo C / L (220V 50Hz)",
+        "No en Tipo C; sí en Tipo L grueso",
+        "No (mismo rango 220-230V)",
+        "La clavija Tipo C entra sin problema, pero el tercer pin central de la Tipo L no encaja en Schuko."
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C (220V 60Hz)",
+        "Sí para A/B; no para C",
+        "No (220V compatible con 230V)",
+        "Si tus cargadores son de patas planas (Tipo A/B), necesitarás adaptador hacia Tipo F europeo."
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B (120V 60Hz)",
+        "Sí (hacia Tipo F / C)",
+        "Sí en equipos de 120V exclusivamente",
+        "Usa adaptador Schuko con fusible y verifica la etiqueta INPUT 100-240V en cada equipo."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador de Enchufe Europeo Tipo E/F con 2 USB-A y 1 USB-C",
+      "badge": "Más práctico para islas",
+      "bestFor": "Viajeros desde México, Colombia, Perú o EE. UU. que buscan conectar varios dispositivos en habitaciones con un solo tomacorriente",
+      "plugStandard": "Entrada universal / Salida Tipo E/F (Schuko)",
+      "voltage": "100-250V AC (solo adaptador, no convierte voltaje)",
+      "powerOrCapacity": "2500W máx. AC + 15W USB compartidos",
+      "priceRange": "15 € - 22 € / $16 - $24 USD",
+      "keySpecs": [
+        "Clavija Schuko Tipo E/F con toma de tierra real",
+        "1 toma AC frontal + 2 puertos USB-A + 1 USB-C (3A)",
+        "Soporta hasta 2500W a 250V (10A)"
+      ],
+      "pros": [
+        "Permite cargar portátil, móvil y cámara en un solo enchufe de pared",
+        "Encaje firme en tomas empotradas de hoteles en Atenas y Santorini",
+        "Compacto y ligero para llevar en mochila de cabina"
+      ],
+      "cons": [
+        "El puerto USB-C entrega 15W, insuficiente para cargar un laptop por USB-C",
+        "No transforma voltaje de 230V a 110V"
+      ],
+      "analysis": "Para recorrer Grecia continental y hacer saltos en ferry entre Mykonos, Paros o Creta, este adaptador de TESSAN resuelve dos problemas frecuentes: convierte clavijas planas americanas o Tipo I al estándar Schuko griego y multiplica un único tomacorriente de pared en una toma AC más tres puertos USB. Su cuerpo robusto evita que se descuelgue en enchufes antiguos algo flojos, algo habitual en apartamentos tradicionales de las Cícladas. Aunque su USB-C está pensado para smartphones y auriculares (15W), la toma frontal de 2500W acepta sin problemas el cargador original de tu portátil dual voltage.",
+      "queryES": "TESSAN Adaptador Enchufe Europeo Tipo E F USB C",
+      "queryUS": "TESSAN European Travel Plug Adapter Type E F USB C"
+    },
+    {
+      "name": "Anker Nano Travel Adapter (5-en-1)",
+      "badge": "Calidad premium y compacta",
+      "bestFor": "Viajeros frecuentes que visitan Grecia y otros destinos internacionales con el mismo accesorio",
+      "plugStandard": "Universal retráctil (Tipo A, C, G, I)",
+      "voltage": "100-240V AC (adaptador físico sin conversión)",
+      "powerOrCapacity": "20W USB-C + USB-A + toma AC",
+      "priceRange": "24 € - 32 € / $25 - $33 USD",
+      "keySpecs": [
+        "Pines retráctiles Tipo C europeo sin piezas sueltas",
+        "Puerto USB-C Power Delivery de 20W para carga rápida de móvil",
+        "Obturadores de seguridad infantil y fusible de protección"
+      ],
+      "pros": [
+        "Construcción muy cuidada y tamaño reducido para equipaje de mano",
+        "Carga rápida real de 20W para iPhone o Android vía USB-C",
+        "Sirve también si haces escala en Reino Unido, Turquía o Asia"
+      ],
+      "cons": [
+        "La salida Tipo C sin toma de tierra puede bailar en Schuko muy desgastados",
+        "No es apto para portátiles exigentes por USB-C sin usar el ladrillo en la toma AC"
+      ],
+      "analysis": "Si prefieres no acumular adaptadores específicos para un solo país, el Anker Nano Travel Adapter ofrece una solución limpia con pines Tipo C integrados que encajan en cualquier enchufe de Grecia, tanto en hoteles modernos de Atenas como en ferris de Blue Star. Al incluir un puerto USB-C PD de 20W, puedes dejar el cargador del móvil en casa y aprovechar la toma AC frontal para el adaptador de corriente de tu laptop o cámara. Su diseño compacto reduce el peso en la mochila y evita que el peso del cable tire del enchufe.",
+      "queryES": "Anker Nano Travel Adapter 5 en 1",
+      "queryUS": "Anker Nano Travel Adapter 5 in 1"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tipos de clavija exactos en Grecia: Tipo C y Tipo F (Schuko)",
+      "paragraphs": [
+        "La red eléctrica residencial y hotelera de Grecia sigue el estándar europeo continental: encontrarás tomas Tipo C (Europlug de dos pines redondos de 4 mm) y, de forma mayoritaria en construcciones posteriores a los años ochenta, tomas empotradas Tipo F o Schuko (dos pines de 4,8 mm con clips metálicos laterales para la toma de tierra).",
+        "Esta configuración es idéntica a la de España, Alemania o Países Bajos. En alojamientos rurales de las islas o en ferris interinsulares todavía aparecen bases Tipo C planas o algo desgastadas por el uso intensivo, donde un adaptador muy pesado puede quedar ligeramente suelto si no apoya bien."
+      ],
+      "bullets": [
+        "Tipo C: clavija plana de dos patas redondas (4 mm), sin tierra, limitada normalmente a 2,5 A.",
+        "Tipo F (Schuko): base circular hundida con dos orificios de 4,8 mm y pestañas laterales de tierra, apta hasta 16 A.",
+        "Compatibilidad cruzada: cualquier clavija Tipo C entra sin problemas en una toma Tipo F griega."
+      ]
+    },
+    {
+      "heading": "Voltaje, frecuencia y riesgos reales en islas y ferris",
+      "paragraphs": [
+        "Grecia opera oficialmente a 230 V con una frecuencia de 50 Hz. Para viajeros procedentes de España, Argentina, Chile o Perú, el voltaje es prácticamente idéntico (220-230 V) y no exige ningún transformador. En cambio, quienes viajan desde México, Colombia o Estados Unidos (110-127 V) deben revisar la etiqueta de cada aparato antes de conectarlo.",
+        "Aunque la red en Atenas y Tesalónica es estable, en islas pequeñas del mar Egeo durante los meses de julio y agosto el consumo masivo de aires acondicionados provoca microcortes y ligeras fluctuaciones de tensión. Por eso conviene usar cargadores con protección contra sobretensiones y evitar regletas sin certificación."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Revisa siempre la serigrafía del cargador: si indica INPUT 100-240V ~ 50/60Hz, es multivoltaje (dual voltage) y solo necesita adaptador de clavija en Grecia, nunca convertidor."
+      }
+    },
+    {
+      "heading": "Compatibilidad práctica: viajeros desde España vs. América",
+      "paragraphs": [
+        "Si sales de España, tus cargadores de móvil, ordenador portátil, cámara y cepillo eléctrico encajan directamente en Grecia sin adaptadores adicionales. El único inconveniente real suele ser la escasez de enchufes junto a la cama en habitaciones tradicionales, por lo que una regleta compacta o un cargador GaN multipuerto resulta muy útil.",
+        "Para viajeros de Latinoamérica y EE. UU., la situación varía según la clavija de origen. En México, Colombia y EE. UU. las patas planas Tipo A y B son totalmente incompatibles con las bases redondas griegas. En Chile, los enchufes Tipo L de tres pines en línea no entran en el Schuko griego si tienen pin central de tierra; y en Argentina la clavija Tipo I en V oblicua también exige adaptador físico hacia Tipo F."
+      ]
+    },
+    {
+      "heading": "Qué pasa con secadores, planchas Dyson/GHD y portátiles en Grecia",
+      "paragraphs": [
+        "Los ordenadores portátiles, tabletas, smartphones y cámaras fotográficas modernos integran fuentes conmutadas de 100-240 V. Esto significa que un MacBook, un ThinkPad o un cargador USB-C comprado en México o Colombia funcionará perfectamente en Grecia usando solo un adaptador de clavija Tipo C/F.",
+        "El peligro real aparece con los aparatos térmicos de peluquería. Un secador de pelo o una plancha Dyson Airwrap o GHD comprados en España o Argentina (220-240 V) funcionan sin problemas en Grecia. Sin embargo, si tu Dyson o plancha fue comprada en Estados Unidos, México o Colombia (versión exclusiva de 120 V), enchufarla con un simple adaptador a los 230 V griegos quemará la resistencia o bloqueará la placa electrónica al instante; en ese caso es preferible usar el secador del hotel o comprar un modelo multivoltaje."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador de enchufe para viajar a Grecia desde España?",
+      "answer": "No. Grecia utiliza exactamente los mismos enchufes Tipo C y Tipo F (Schuko) a 230 V y 50 Hz que España. Todos tus cargadores, secadores y portátiles españoles se conectan directamente sin adaptador ni convertidor."
+    },
+    {
+      "question": "¿Sirve un adaptador europeo de 2 patas planas redondas (Tipo C) en Grecia?",
+      "answer": "Sí, los adaptadores Tipo C encajan en todas las bases de Grecia, tanto en tomas Tipo C antiguas como en bases Schuko Tipo F. No obstante, si vas a conectar un portátil o regleta con toma de tierra, es más seguro usar un adaptador Tipo F."
+    },
+    {
+      "question": "¿Puedo usar mi secador o plancha de pelo de México o Colombia en Grecia?",
+      "answer": "Solo si en la etiqueta del aparato indica 100-240V o tiene selector físico de voltaje (110V/220V). La mayoría de secadores y planchas Dyson o GHD vendidos en Norteamérica y Colombia son de 120V fijos y se dañarán en los 230V de Grecia."
+    },
+    {
+      "question": "¿Hay enchufes en los ferris que van a las islas griegas?",
+      "answer": "Sí, la mayoría de ferris modernos hacia Santorini, Mykonos o Creta cuentan con tomas Schuko Tipo F en salones y cafeterías, aunque suelen estar muy demandados. Llevar una batería externa (power bank) cargada evita depender de un asiento junto al enchufe."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

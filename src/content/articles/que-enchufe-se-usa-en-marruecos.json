@@ -1,0 +1,211 @@
+{
+  "id": 180,
+  "slug": "que-enchufe-se-usa-en-marruecos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Marruecos: Tipo C y E (220V 50Hz) en Riads y Hoteles",
+  "metaDescription": "Descubre que enchufe se usa en marruecos: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en marruecos",
+  "secondaryKeywords": [
+    "adaptador enchufe marruecos",
+    "voltaje en marruecos",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en marruecos con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa Tipo E/F",
+    "Anker Nano Travel Adapter"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C (Europlug) y Tipo E (francés con pin macho de tierra)",
+    "voltage": "220V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "No necesitas adaptador (las clavijas híbridas C y E/F de España encajan directo)",
+    "adapterNeededFromLatamUS": "Sí desde México, Colombia, Perú (Tipo A/B) y EE. UU.; sí para enchufes Tipo I de Argentina",
+    "keyAlert": "En riads tradicionales de Marrakech o Fez las tomas Tipo E pueden estar desgastadas o en zonas bajas; evita adaptadores pesados que se caigan por gravedad."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1415,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Marruecos se usan enchufes Tipo C (dos clavijas redondas finas) y Tipo E (estándar francés con un pivote metálico sobresaliente de toma de tierra), con voltaje de 220V y frecuencia de 50 Hz. Si viajas desde España no necesitas adaptador porque los enchufes españoles actuales son híbridos E/F. Si viajas desde México, Colombia, Perú o EE. UU. necesitarás un adaptador físico a Tipo C/E.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Marruecos según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Tu enchufe habitual",
+      "¿Necesitas adaptador en Marruecos?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F híbrido E/F (230V · 50 Hz)",
+        "No (compatibilidad directa)",
+        "No"
+      ],
+      [
+        "México",
+        "Tipo A / B (127V · 60 Hz)",
+        "Sí (adaptador a Tipo C o E/F)",
+        "Solo en secadores/planchas de 120V fijos"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B (110V · 60 Hz)",
+        "Sí (adaptador a Tipo C o E/F)",
+        "Solo en aparatos térmicos de 110V fijos"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C (220V · 50 Hz)",
+        "Sí para tus enchufes Tipo I (3 patas planas)",
+        "No (mismo voltaje 220V)"
+      ],
+      [
+        "Chile",
+        "Tipo C / L (220V · 50 Hz)",
+        "No en Tipo C; adaptador simple si llevas Tipo L grueso",
+        "No (mismo voltaje 220V)"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C (220V · 60 Hz)",
+        "Sí si tu clavija es Tipo A/B plana",
+        "No (mismo voltaje 220V)"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B (120V · 60 Hz)",
+        "Sí (adaptador a Tipo C o E/F)",
+        "Solo en aparatos térmicos de 120V fijos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador de Viaje Europa Tipo E/F con 3 USB",
+      "badge": "Ajuste firme en riads",
+      "bestFor": "Viajeros desde América que necesitan firmeza en enchufes Tipo E marroquíes",
+      "plugStandard": "Salida híbrida Tipo E/F (con orificio para pin de tierra francés)",
+      "voltage": "100–250V (adaptador pasivo)",
+      "powerOrCapacity": "2500W máx + 2 USB-A + 1 USB-C",
+      "priceRange": "15€ – 22€ / $14 – $20 USD",
+      "keySpecs": [
+        "Orificio superior compatible con el pin macho de tierra Tipo E de Marruecos",
+        "Acepta clavijas Tipo A, B, C e I en el frontal",
+        "Incluye 3 puertos USB para cargar móvil, reloj y power bank",
+        "Cuerpo compacto que no se descuelga de tomas desgastadas"
+      ],
+      "pros": [
+        "Encaja perfectamente en el pivote metálico de los enchufes marroquíes Tipo E",
+        "Evita tener que llevar varios adaptadores para la familia",
+        "Diseño robusto sin piezas deslizantes que puedan romperse"
+      ],
+      "cons": [
+        "No transforma el voltaje de 220V a 110V",
+        "Los puertos USB son de carga estándar (15W), no para laptop"
+      ],
+      "analysis": "Un error frecuente al viajar a Marruecos desde América es comprar un adaptador europeo antiguo sin el orificio superior para el pivote de toma de tierra del enchufe Tipo E. El adaptador TESSAN Tipo E/F incorpora ese orificio de seguridad y un cuerpo redondo que penetra por completo en la base empotrada de la pared. De este modo, no queda flojo ni pierde contacto en las tomas clásicas de los riads de Marrakech o Fez, permitiéndote conectar tu portátil y tres dispositivos USB al mismo tiempo.",
+      "queryES": "TESSAN adaptador viaje Europa tipo E F",
+      "queryUS": "TESSAN European Travel Plug Adapter Type E F"
+    },
+    {
+      "name": "Anker Nano Travel Adapter (5 en 1)",
+      "badge": "Ultrafino y versátil",
+      "bestFor": "Mochileros y viajeros con varios destinos internacionales",
+      "plugStandard": "Multi-región (incluye Tipo C/E/F, A/B, G, I)",
+      "voltage": "100–240V",
+      "powerOrCapacity": "20W USB-C + 2 USB-A + toma AC",
+      "priceRange": "25€ – 35€ / $24 – $32 USD",
+      "keySpecs": [
+        "Formato ultracompacto con clavijas retráctiles",
+        "Puerto USB-C PD de 20W para carga rápida de iPhone y Android",
+        "Toma frontal universal para portátiles o cámaras",
+        "Protección interna contra sobrecorriente y cortocircuitos"
+      ],
+      "pros": [
+        "Muy ligero para rutas en mochila por el desierto del Sahara o el Atlas",
+        "Carga rápida real de 20W por USB-C sin llevar cargador aparte",
+        "Sirve también si enlazas vuelo vía Reino Unido o Estados Unidos"
+      ],
+      "cons": [
+        "En tomas Tipo E muy hundidas requiere empujar con firmeza",
+        "20W no alcanzan para cargar un ordenador portátil por USB-C"
+      ],
+      "analysis": "Si tu viaje a Marruecos forma parte de un itinerario más amplio o simplemente buscas reducir el peso de tu mochila de mano antes de una excursión al desierto de Merzouga, el Anker Nano Travel Adapter concentra una toma universal y carga rápida de 20W por USB-C en un tamaño mínimo. Su clavija europea Tipo C encaja sin problema en cualquier enchufe marroquí sin tropezar con el pivote de tierra central.",
+      "queryES": "Anker Nano Travel Adapter 5 en 1",
+      "queryUS": "Anker Nano Travel Adapter 5 in 1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-enchufe-marroqui",
+      "heading": "Tipos de enchufe en Marruecos: el sistema Tipo C y Tipo E francés",
+      "paragraphs": [
+        "Por su historia compartida con Francia, Marruecos adoptó el estándar eléctrico francés: tomas Tipo C (dos clavijas redondas finas sin tierra) y tomas Tipo E (base redonda hundida con dos orificios laterales y un pivote metálico macho que sobresale en la parte superior para la toma de tierra). Son clavijas muy similares a las españolas, pero con esa pequeña diferencia en el pin de tierra.",
+        "Si viajas desde España, tus cargadores planos de móvil (Tipo C) entran sin obstáculos, y casi todos los enchufes gruesos de portátiles o regletas comprados en España en los últimos veinte años son híbridos E/F: tienen tanto las muescas laterales Schuko como el orificio frontal para recibir el pivote del Tipo E marroquí. Solo un enchufe Schuko alemán muy antiguo sin orificio frontal chocaría con ese pivote."
+      ]
+    },
+    {
+      "id": "voltaje-frecuencia-riads",
+      "heading": "Voltaje de 220V a 50 Hz y qué esperar en riads y campamentos del desierto",
+      "paragraphs": [
+        "Toda la red eléctrica marroquí funciona a 220V y 50 Hz. Para españoles, argentinos, chilenos y peruanos el voltaje es equivalente al doméstico. Si vienes de México (127V), Colombia (110V) o Estados Unidos (120V), debes comprobar que tus equipos indiquen '100-240V' en la etiqueta; de lo contrario necesitarás un transformador de voltaje.",
+        "Un aspecto práctico importante en Marruecos es el estado de las instalaciones en los riads tradicionales de las medinas (Marrakech, Fez, Chefchaouen) y en las jaimas del desierto del Sahara. En muchos riads antiguos solo hay uno o dos enchufes disponibles en toda la habitación, a menudo situados cerca de la puerta o detrás de un mueble. En los campamentos del desierto que funcionan con paneles solares o generadores, los enchufes pueden quedar sin corriente durante la madrugada, por lo que llevar una batería externa de 10.000 mAh o 20.000 mAh es casi obligatorio."
+      ],
+      "callout": {
+        "label": "Tip para riads y campamentos",
+        "text": "Lleva un cable USB-C de 2 metros y una batería externa cargada antes de salir hacia el desierto de Merzouga o Zagora: te evitará depender de la única toma disponible junto a la entrada de la habitación."
+      }
+    },
+    {
+      "id": "secadores-planchas-portatiles",
+      "heading": "Secadores de pelo, planchas Dyson/GHD y ordenadores portátiles",
+      "paragraphs": [
+        "Si viajas desde España o Sudamérica (220V), tu secador o plancha de pelo funcionará exactamente igual que en casa sin riesgo eléctrico. En cambio, si viajas desde México, Colombia o Estados Unidos con una plancha o secador de 110V–120V fijos (como muchas versiones norteamericanas de Dyson Airwrap), no debes conectarlo a los 220V de Marruecos con un simple adaptador de plástico, porque quemarás el motor o la resistencia en segundos.",
+        "Para viajeros de 110V la mejor solución es usar el secador del hotel o viajar con una plancha Dual Voltage (100–240V) como los modelos recientes de GHD. En cuanto a portátiles, cámaras réflex, drones y cargadores GaN de móvil, todos operan nativamente entre 100V y 240V y solo necesitan un adaptador de clavija física."
+      ]
+    },
+    {
+      "id": "consejos-adaptadores-marruecos",
+      "heading": "Qué adaptador elegir para no tener falsos contactos",
+      "paragraphs": [
+        "Si necesitas adaptador porque viajas desde América o llevas un enchufe Tipo I de Argentina, evita los adaptadores planos genéricos con patillas demasiado finas o sueltas. En tomas marroquíes antiguas con algo de holgura, el peso de un cargador de portátil hace que el adaptador se incline hacia abajo y deje de hacer contacto.",
+        "Elige siempre un adaptador europeo con cuerpo redondo que encaje dentro del hueco Tipo E (como los modelos TESSAN Tipo E/F) o un adaptador universal de buena calidad con pestañas de bloqueo firmes. Si además incorpora dos o tres puertos USB, podrás cargar el móvil y tu power bank durante la noche sin ocupar el enchufe principal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador para viajar a Marruecos desde España?",
+      "answer": "En la inmensa mayoría de casos no. Tus cargadores de móvil Tipo C entran directamente y los enchufes gruesos modernos de portátiles españoles suelen ser híbridos Tipo E/F con el orificio necesario para la toma de tierra marroquí."
+    },
+    {
+      "question": "¿Qué enchufe llevo a Marruecos si viajo desde México, Colombia o Estados Unidos?",
+      "answer": "Necesitarás un adaptador pasivo de clavija plana americana (Tipo A/B) a clavija europea redonda (Tipo C o Tipo E/F). Tus cargadores de móvil y laptop soportan 220V automáticamente sin convertidor."
+    },
+    {
+      "question": "¿Hay electricidad en los campamentos del desierto del Sahara en Marruecos?",
+      "answer": "Sí, la mayoría de campamentos en Merzouga y Zagora cuentan con enchufes Tipo C alimentados por energía solar o generador, aunque en algunos establecimientos básicos se desconectan por la noche. Conviene llevar una batería externa cargada."
+    },
+    {
+      "question": "¿Puedo usar un secador de pelo de 110V en Marrakech con un adaptador?",
+      "answer": "No. Un secador diseñado solo para 110V–120V se quemará de inmediato al conectarlo a la red marroquí de 220V. Solo puedes usar aparatos térmicos que indiquen '100-240V' o utilizar el secador del propio hotel o riad."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

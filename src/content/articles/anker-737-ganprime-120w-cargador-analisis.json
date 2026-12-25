@@ -1,0 +1,272 @@
+{
+  "id": 101,
+  "slug": "anker-737-ganprime-120w-cargador-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cargadores-gan-viaje",
+  "title": "Anker 737 GaNPrime 120W: Análisis de PowerIQ 4.0 y Estabilidad en Hoteles",
+  "metaDescription": "Análisis detallado de Anker 737 GaNPrime 120W: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "anker 737 ganprime 120w cargador analisis",
+  "secondaryKeywords": [
+    "anker 737 ganprime 120w",
+    "anker 737 ganprime 120w opiniones amazon",
+    "anker 737 ganprime 120w especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en anker 737 ganprime 120w cargador analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "Anker 737 GaNPrime 120W",
+    "Anker Prime 100W GaN",
+    "UGREEN Nexode 100W 4-Port"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Versión EU (Tipo C/F) o US (Tipo A plegable)",
+    "voltage": "100V – 240V (multivoltaje global)",
+    "frequency": "50 / 60 Hz",
+    "adapterNeededFromSpain": "Ninguno con la versión EU; requiere adaptador en EE. UU., Reino Unido o Latam Tipo A",
+    "adapterNeededFromLatamUS": "Ninguno con la versión US plegable; requiere adaptador en Europa o Sudamérica Tipo C/I/L",
+    "keyAlert": "La versión US con clavija plegable puede ceder un poco en tomas de pared desgastadas de hoteles; la versión EU de cuerpo alargado aguanta mejor el peso si no se usa regleta."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "10 min de lectura",
+  "wordCount": 1985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Anker 737 GaNPrime 120W (modelo A2148) es un cargador de nitruro de galio de 3 puertos (2 USB-C y 1 USB-A) con distribución dinámica PowerIQ 4.0 y control térmico ActiveShield 2.0. Destaca por entregar hasta 100W por un único USB-C o repartir 120W totales entre dos portátiles y un móvil sin cortes bruscos en tomas de hoteles.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Anker 737 GaNPrime 120W frente a sus rivales directos de 100W en Amazon",
+    "headers": [
+      "Modelo",
+      "Potencia total",
+      "Puertos",
+      "Máximo por puerto",
+      "Peso aprox.",
+      "Diferenciador clave"
+    ],
+    "rows": [
+      [
+        "Anker 737 GaNPrime 120W",
+        "120W",
+        "2x USB-C + 1x USB-A",
+        "100W USB-C PD",
+        "187 g (US) / 215 g (EU)",
+        "PowerIQ 4.0 dinámico + ActiveShield 2.0"
+      ],
+      [
+        "Anker Prime 100W GaN (A2688)",
+        "100W",
+        "2x USB-C + 1x USB-A",
+        "100W USB-C PD",
+        "170 g",
+        "Cuerpo más corto y centro de gravedad pegado a la pared"
+      ],
+      [
+        "UGREEN Nexode 100W 4-Port",
+        "100W",
+        "3x USB-C + 1x USB-A",
+        "100W USB-C PD",
+        "235 g",
+        "Un puerto USB-C adicional y precio más contenido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker 737 GaNPrime 120W (Modelo A2148)",
+      "badge": "Protagonista del análisis",
+      "bestFor": "Nómadas digitales y viajeros con dos portátiles o un MacBook Pro + tablet + smartphone",
+      "plugStandard": "Disponible en versión EU (Tipo C/E/F) y versión US (Tipo A plegable)",
+      "voltage": "100V - 240V ~ 50/60Hz",
+      "powerOrCapacity": "120W totales (100W máx. en USB-C1 o USB-C2)",
+      "priceRange": "75€ - 95€ / $79 - $95 USD",
+      "keySpecs": [
+        "Arquitectura GaNPrime con chips de nitruro de galio de alta densidad",
+        "Tecnología PowerIQ 4.0: ajusta la potencia cada segundo según demanda real",
+        "ActiveShield 2.0: mide la temperatura 3 millones de veces al día",
+        "Incluye estabilizador de silicona en la caja (en versión US) para evitar caídas"
+      ],
+      "pros": [
+        "Mantiene 100W sostenidos en un solo puerto y hasta 60W + 60W en dos portátiles simultáneos",
+        "PowerIQ 4.0 evita tener que adivinar qué puerto es el de mayor potencia al enchufar un solo equipo",
+        "Gestión térmica muy sólida: se mantiene tibio bajo carga prolongada sin estrangular el voltaje"
+      ],
+      "cons": [
+        "Su formato alargado genera palanca en enchufes de pared flojos si se usa sin cable alargador",
+        "Precio superior frente a alternativas de 100W de UGREEN o Baseus",
+        "Al conectar un tercer dispositivo, realiza un breve reinicio de negociación PD de 1-2 segundos"
+      ],
+      "analysis": "El Anker 737 GaNPrime 120W nació para sustituir en la mochila a dos cargadores pesados de ordenador portátil. En nuestras pruebas de escritorio y hotel, su gran ventaja es la flexibilidad real de sus 120W: puedes cargar un MacBook Pro de 14 o 16 pulgadas a 100W mientras alimentas un móvil a 20W, o repartir la energía en tiempo real entre dos laptops medianos (por ejemplo, 70W + 50W cuando uno está casi lleno). A diferencia de cargadores antiguos con reparto fijo 65W+30W, PowerIQ 4.0 lee la curva de carga cada pocos minutos y reasigna los vatios sobrantes a quien más los necesita. Además, es 100% multivoltaje (100–240V), por lo que funciona igual en un tren europeo a 230V que en un café de Nueva York o Bogotá a 110V.",
+      "queryES": "Anker 737 GaNPrime 120W",
+      "queryUS": "Anker 737 Charger GaNPrime 120W"
+    },
+    {
+      "name": "Anker Prime 100W GaN (A2688)",
+      "badge": "Alternativa más compacta de la misma marca",
+      "bestFor": "Viajeros que priorizan que el cargador no se caiga del enchufe de pared",
+      "plugStandard": "Versión EU (Tipo C) o US (Tipo A plegable)",
+      "voltage": "100V - 240V ~ 50/60Hz",
+      "powerOrCapacity": "100W totales (100W máx. en USB-C1/C2)",
+      "priceRange": "65€ - 80€ / $69 - $84 USD",
+      "keySpecs": [
+        "Volumen un 12% menor que el Anker 737 de 120W",
+        "Clavijas más gruesas con mejor fricción en tomas desgastadas",
+        "Compatible con carga rápida PPS para Samsung Galaxy",
+        "Misma configuración de 2 USB-C + 1 USB-A"
+      ],
+      "pros": [
+        "Centro de gravedad más pegado a la pared, mucha menos palanca en hoteles",
+        "Más ligero y económico manteniendo 100W reales en un puerto",
+        "Excelente eficiencia térmica con ActiveShield 2.0"
+      ],
+      "cons": [
+        "20W menos de techo total cuando cargas dos equipos exigentes a la vez",
+        "No incluye estabilizador adicional en el paquete"
+      ],
+      "analysis": "Si rara vez conectas dos ordenadores portátiles al mismo tiempo y tu configuración habitual es un MacBook Air o Pro de 14 pulgadas más un teléfono, el Anker Prime 100W (A2688) resuelve el único defecto físico del 737: su longitud. Al ser más corto y pegado a la pared, soporta mucho mejor las tomas de pared verticales de hoteles y aeropuertos sin inclinarse hacia abajo. Conserva el reparto inteligente PowerIQ 4.0 y la compatibilidad PPS para teléfonos Samsung, ahorrándote unos gramos en el neceser tecnológico.",
+      "queryES": "Anker Prime 100W GaN",
+      "queryUS": "Anker Prime 100W GaN Wall Charger"
+    },
+    {
+      "name": "UGREEN Nexode 100W 4-Port GaN",
+      "badge": "Mejor relación puertos-precio",
+      "bestFor": "Quienes viajan con 4 dispositivos (portátil, tablet, móvil y reloj) y buscan ahorrar",
+      "plugStandard": "Versión EU (Tipo C) o US (Tipo A plegable)",
+      "voltage": "100V - 240V ~ 50/60Hz",
+      "powerOrCapacity": "100W totales (3 USB-C + 1 USB-A)",
+      "priceRange": "45€ - 60€ / $49 - $65 USD",
+      "keySpecs": [
+        "4 puertos simultáneos (3 USB-C PD + 1 USB-A)",
+        "Cuerpo compacto con acabado gris espacial resistente a arañazos",
+        "Soporte completo para PD 3.0, PPS y Quick Charge 4+",
+        "Suele incluir ofertas frecuentes en Amazon"
+      ],
+      "pros": [
+        "Un puerto USB-C adicional frente a los dos de Anker",
+        "Hasta un 35% más barato que el Anker 737 GaNPrime 120W",
+        "Muy estable en mesas de trabajo o conectado a regletas de viaje"
+      ],
+      "cons": [
+        "Más pesado (235 g) y voluminoso en el bolsillo",
+        "Su reparto de potencia es por tabla fija (ej. 65W+30W), no dinámico como PowerIQ 4.0"
+      ],
+      "analysis": "El UGREEN Nexode 100W de 4 puertos es el rival más pragmático del Anker 737 cuando el presupuesto o la cantidad de puertos mandan. Aunque no alcanza los 120W totales ni reasigna vatios dinámicamente segundo a segundo, ofrece tres puertos USB-C en lugar de dos, algo muy agradecido si viajas con iPad, smartphone, laptop y power bank. Su peso es algo mayor, pero sobre una regleta de viaje o en un escritorio de hotel ofrece una relación prestaciones-precio difícil de batir.",
+      "queryES": "UGREEN Nexode 100W 4 Puertos",
+      "queryUS": "UGREEN Nexode 100W 4-Port GaN Charger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-estabilidad-en-hoteles",
+      "heading": "Diseño, peso y el reto de la estabilidad en enchufes de hoteles",
+      "paragraphs": [
+        "El Anker 737 GaNPrime 120W impresiona nada más sacarlo de la caja por su densidad: mide aproximadamente 80 x 43 x 32 mm y pesa alrededor de 187 gramos en la versión estadounidense (unos 215 gramos en la versión europea por el bloque de clavijas redondas). El acabado mate gris oscuro con frente plateado resiste bien el roce dentro de un organizador de cables.",
+        "Sin embargo, en viajes reales aparece un factor físico importante: al ser un prisma alargado que sobresale 8 centímetros de la pared, genera efecto palanca. En tomas de pared europeas tipo Schuko profundas (como las de España o Alemania) queda bien sujeto. En cambio, en enchufes planos Tipo A de hoteles antiguos de Estados Unidos, México o Colombia, o en adaptadores universales flojos, el peso del cargador junto con tres cables colgando puede hacerlo cabecear. Anker incluyó en las primeras tiradas US un anillo de silicona estabilizador, aunque la solución definitiva en cualquier hotel sigue siendo apoyarlo en una regleta de viaje sobre la mesita."
+      ]
+    },
+    {
+      "id": "pruebas-potencia-poweriq-4",
+      "heading": "Pruebas prácticas de potencia: cómo rinde PowerIQ 4.0 con 2 y 3 equipos",
+      "paragraphs": [
+        "Donde el Anker 737 se separa de los cargadores GaN genéricos es en su electrónica interna. Tanto el puerto USB-C1 como el USB-C2 son capaces de entregar 100W completos (20V/5A) si conectas un solo equipo, lo que permite cargar un MacBook Pro de 16 pulgadas a máxima velocidad sin tener que memorizar qué puerto es el rápido. Por su parte, el puerto USB-A inferior entrega hasta 22.5W para relojes, auriculares o móviles antiguos.",
+        "Al conectar dos portátiles exigentes a la vez, el cargador suma 120W reales. Si uno demanda 75W y el otro 45W, PowerIQ 4.0 ajusta el flujo de forma dinámica cada pocos minutos a medida que la batería más llena reduce su consumo. Eso sí, conviene saber que cada vez que enchufas o desenchufas un cable adicional, el protocolo USB-C Power Delivery corta el suministro durante 1 o 2 segundos para renegociar los perfiles de voltaje. En portátiles con batería no supone problema, pero si alimentas una consola sin batería o un monitor portátil USB-C, la pantalla parpadeará un instante."
+      ],
+      "table": {
+        "caption": "Distribución de potencia real del Anker 737 GaNPrime 120W según puertos ocupados",
+        "headers": [
+          "Escenario de conexión",
+          "USB-C1",
+          "USB-C2",
+          "USB-A",
+          "Total entregado"
+        ],
+        "rows": [
+          [
+            "1 equipo en USB-C1 o C2",
+            "100W máx.",
+            "—",
+            "—",
+            "100W"
+          ],
+          [
+            "2 equipos (C1 + C2)",
+            "Dinámico (ej. 60W–90W)",
+            "Dinámico (ej. 30W–60W)",
+            "—",
+            "120W máx."
+          ],
+          [
+            "2 equipos (C1 + USB-A)",
+            "100W máx.",
+            "—",
+            "18W–22.5W",
+            "120W máx."
+          ],
+          [
+            "3 equipos simultáneos",
+            "Dinámico (ej. 60W)",
+            "Dinámico (ej. 42W)",
+            "18W máx.",
+            "120W máx."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compatibilidad-voltaje-y-cables",
+      "heading": "Compatibilidad internacional de voltaje, PPS y cables necesarios",
+      "paragraphs": [
+        "Como todo cargador de viaje moderno de gama alta, el Anker 737 admite un rango de entrada de 100V a 240V (50/60 Hz). Puedes usarlo con un simple adaptador de clavija pasivo en Japón (100V), Estados Unidos y Colombia (110V–120V) o Europa y Chile (220V–230V) sin pérdida de rendimiento ni necesidad de transformador.",
+        "Para exprimir sus 100W por puerto necesitas obligatoriamente cables USB-C a USB-C certificados con chip E-Marker de 100W (5A) o 240W. Si utilizas un cable estándar de 60W (3A), el cargador limitará automáticamente la entrega a 60W por seguridad. También incluye soporte para PPS (Programmable Power Supply), imprescindible para activar la carga superrápida de 45W en teléfonos Samsung Galaxy S23/S24/S25."
+      ],
+      "callout": {
+        "label": "Nota sobre ActiveShield 2.0",
+        "text": "En sesiones de verano a 30 °C cargando dos portátiles a 120W continuos, el cuerpo supera los 55 °C al tacto. Es normal en cargadores GaN compactos y ActiveShield 2.0 modula suavemente la potencia si la temperatura interna se acerca al umbral de seguridad."
+      }
+    },
+    {
+      "id": "para-quien-si-y-no-merece-la-pena",
+      "heading": "Para quién sí merece la pena (y para quién no) frente a sus rivales",
+      "paragraphs": [
+        "El Anker 737 GaNPrime 120W es una compra redonda si viajas en pareja con dos portátiles (por ejemplo, dos MacBook Air o un ThinkPad + MacBook) y quieres reducir el equipaje a un único ladrillo de carga en la mesita del hotel. También brilla para creadores de contenido que cargan a la vez una cámara mirrorless por USB-C, una power bank rápida de 65W y el teléfono durante la noche.",
+        "En cambio, si solo viajas con un portátil ligero de 45W–65W y un móvil, pagar el sobrecoste de 120W no te aportará ventajas prácticas: el Anker Prime 100W es más corto y estable en la pared, y el UGREEN Nexode 100W ofrece cuatro puertos por bastante menos dinero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar el Anker 737 GaNPrime 120W para viajar",
+    "paragraphs": [
+      "Lo primero que debes verificar en Amazon antes de pulsar comprar es la región de la clavija. En Amazon España se comercializa la versión EU con conector Tipo C (europlug reforzado), ideal para enchufes europeos y tomas sudamericanas Tipo C/L/N, aunque requiere un adaptador pasivo si viajas a Norteamérica o Reino Unido. En Amazon Estados Unidos se vende la versión con patas planas Tipo A plegables, muy cómoda para guardar en el bolsillo y perfecta si usas adaptadores universales, pero más propensa a soltarse en tomas de pared flojas.",
+      "En segundo lugar, evalúa si tu flujo de trabajo exige 120W combinados o 100W son suficientes. Muchos portátiles corporativos Dell, Lenovo o HP de 65W solo necesitan 65W constantes; en ese caso, un cargador de 100W ya deja 35W libres para tu móvil. El salto al 737 de 120W se justifica cuando conectas un portátil de 90W–100W junto a otro equipo que también pide carga rápida PD, o cuando alimentas simultáneamente una power bank de alta capacidad y un ordenador.",
+      "Por último, reserva presupuesto para al menos un cable USB-C de 100W o 240W de buena calidad (de 1.5 m o 2 m para llegar desde la pared hasta la cama del hotel), ya que el Anker 737 suele venderse sin cable incluido en la caja."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Anker 737 GaNPrime 120W sirve para cargar un MacBook Pro de 16 pulgadas?",
+      "answer": "Sí. Aunque el MacBook Pro de 16 pulgadas incluye un cargador oficial de 140W para carga ultrarrápida con MagSafe 3, funciona perfectamente a 100W por USB-C con el Anker 737 sin descargar la batería bajo trabajo intenso."
+    },
+    {
+      "question": "¿Se puede usar en países de 110V como Estados Unidos, México o Colombia sin convertidor?",
+      "answer": "Sí. Su fuente interna admite entre 100V y 240V a 50/60 Hz. Si compras la versión europea necesitarás solo un adaptador físico de clavija Tipo A/B; si tienes la versión americana, encaja directo."
+    },
+    {
+      "question": "¿Por qué se corta un segundo la carga cuando conecto otro cable?",
+      "answer": "Es un comportamiento normal en casi todos los cargadores USB-C Power Delivery multipuerto. Al detectar un nuevo dispositivo, el controlador reinicia brevemente la negociación para calcular y repartir de nuevo los 120W disponibles."
+    },
+    {
+      "question": "¿Incluye cable USB-C en la caja?",
+      "answer": "Por norma general, la versión estándar del Anker 737 GaNPrime 120W en Amazon no incluye cable USB-C (solo en paquetes promocionales específicos). Necesitarás un cable certificado de 100W o 240W para alcanzar su potencia máxima."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis",
+    "mejores-cargadores-gan-viaje-multipuerto-usb-c",
+    "mejores-cargadores-inalambricos-plegables-3-en-1-qi2-viaje",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

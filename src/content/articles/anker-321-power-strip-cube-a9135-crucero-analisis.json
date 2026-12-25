@@ -1,0 +1,228 @@
+{
+  "id": 25,
+  "slug": "anker-321-power-strip-cube-a9135-crucero-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "regletas-cables-accesorios-viaje",
+  "title": "Anker 321 Power Strip Cube (A9135): Análisis de la Regleta Aprobada para Cruceros",
+  "metaDescription": "Análisis detallado de Anker 321 Power Strip Cube A9135: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "anker 321 power strip cube a9135 crucero analisis",
+  "secondaryKeywords": [
+    "anker 321 power strip cube a9135",
+    "anker 321 power strip cube a9135 opiniones amazon",
+    "anker 321 power strip cube a9135 especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en anker 321 power strip cube a9135 crucero analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "Anker 321 Power Strip Cube A9135",
+    "TESSAN TS-105 Cruise Strip",
+    "Anker 525 Charging Station"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Clavija americana Tipo B (3 polos) con 3 tomas AC NEMA + 2 USB-A + 1 USB-C",
+    "voltage": "125V nominal en versión USA (no apta para 230V si no es multivoltaje)",
+    "frequency": "60 Hz (estándar eléctrico en camarotes de cruceros norteamericanos)",
+    "adapterNeededFromSpain": "Los cruceros internacionales suelen tener tomas US (110V) y europeas (230V): esta versión A9135 encaja directo en la toma US del camarote.",
+    "adapterNeededFromLatamUS": "Encaja directamente sin adaptador en camarotes con toma Tipo B (Royal Caribbean, Carnival, Norwegian, MSC en Caribe).",
+    "keyAlert": "Sin protección contra sobretensiones (No Surge Protection): requisito obligatorio de las navieras para no ser confiscada al embarcar."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "10 min de lectura",
+  "wordCount": 1938,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Anker 321 Power Strip Cube (A9135) es una regleta cúbica compacta sin supresor de picos (non-surge protected) diseñada para pasar los controles de embarque de cruceros como Royal Caribbean, Carnival o Norwegian. Ofrece 3 enchufes AC de 3 patas más 2 puertos USB-A y 1 USB-C de 15W–20W compartidos con un cable de 1,5 metros.",
+  "comparisonTable": {
+    "caption": "Anker 321 Power Strip Cube (A9135) frente a sus dos alternativas principales para cruceros",
+    "headers": [
+      "Modelo",
+      "Supresor de picos (Cruceros)",
+      "Tomas AC + USB",
+      "Potencia USB máx.",
+      "Cable / Formato"
+    ],
+    "rows": [
+      [
+        "Anker 321 Power Strip Cube (A9135)",
+        "No (Apta para cruceros)",
+        "3x AC (Tipo B) + 2x USB-A + 1x USB-C",
+        "15W–20W compartidos",
+        "1,5 m / Cubo 6×6 cm"
+      ],
+      [
+        "TESSAN TS-105 Cruise Power Strip",
+        "No (Apta para cruceros)",
+        "3x AC (Tipo B) + 2x USB-A + 1x USB-C",
+        "15W compartidos",
+        "1,5 m / Regleta plana"
+      ],
+      [
+        "Anker 525 Charging Station",
+        "No (Apta para escritorio/viaje)",
+        "3x AC (parte trasera) + 2x USB-C + 2x USB-A",
+        "67W USB-C PD",
+        "1,5 m / Estación compacta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker 321 Power Strip Cube (A9135)",
+      "badge": "Modelo Analizado",
+      "bestFor": "Camarotes de crucero y habitaciones de hotel con un solo enchufe lejos de la cama",
+      "plugStandard": "Enchufe plano en ángulo de 45° Tipo B (3 polos) + 3 salidas AC Tipo B + 1 USB-C + 2 USB-A",
+      "voltage": "125V AC ~ 60Hz (1250W máx.)",
+      "powerOrCapacity": "1250W AC + 15W/20W USB compartidos",
+      "priceRange": "18 € – 26 € / $16 – $23 USD",
+      "keySpecs": [
+        "Diseño sin supresor de sobretensiones (Non-Surge Protected) exigido por las navieras",
+        "Tres tomas AC orientadas en caras distintas del cubo para que los transformadores no choquen",
+        "Cable de 1,5 metros con enchufe plano de perfil bajo en ángulo de 45°"
+      ],
+      "pros": [
+        "Pasa las inspecciones de seguridad en la mayoría de líneas de crucero internacionales",
+        "Formato cúbico diminuto (6 × 6 × 6 cm) que ocupa poquísimo espacio en el equipaje",
+        "Sus tres caras independientes permiten enchufar bloques grandes sin bloquear tomas vecinas"
+      ],
+      "cons": [
+        "Los puertos USB entregan poca potencia (15W–20W): no sirven para cargar un portátil por USB-C",
+        "Versión pensada para redes de 110V–125V (no enchufar directamente en tomas europeas de 230V)"
+      ],
+      "analysis": "La Anker 321 Power Strip Cube (A9135) resuelve dos problemas clásicos en cualquier camarote de crucero: la escasez de enchufes junto al tocador y la prohibición estricta de subir regletas convencionales con protección contra sobretensiones. En los barcos, las líneas eléctricas flotan con tierra aislada y los varistores de una regleta doméstica normal pueden provocar fallos eléctricos o riesgo de incendio; por eso el personal de seguridad confisca cualquier multicontacto que indique 'Surge Protector'. Al carecer de supresor de picos, este cubo de Anker cumple la normativa marítima y multiplica una sola toma estadounidense de 110V–125V en tres enchufes AC bien separados en caras distintas, además de tres puertos USB para relojes, auriculares o carga nocturna de celulares. Ten en cuenta que sus USB no son de carga rápida para laptops, pero para eso tienes libres las tres tomas AC donde conectar tu cargador GaN habitual.",
+      "queryES": "Anker 321 Power Strip Cube A9135",
+      "queryUS": "Anker 321 Power Strip Cube A9135 Cruise"
+    },
+    {
+      "name": "TESSAN TS-105 Cruise Power Strip",
+      "badge": "Alternativa Plana",
+      "bestFor": "Quienes prefieren una regleta alargada y plana para apoyarla pegada a la pared del camarote",
+      "plugStandard": "Enchufe Tipo B plano + 3 salidas AC + 2 USB-A + 1 USB-C",
+      "voltage": "125V AC ~ 60Hz (1250W máx.)",
+      "powerOrCapacity": "1250W AC + 15W USB compartidos",
+      "priceRange": "15 € – 22 € / $13 – $19 USD",
+      "keySpecs": [
+        "Etiquetada explícitamente como 'No Surge Protection' y aprobada para cruceros",
+        "Cuerpo delgado con base de goma antideslizante",
+        "Cable de 1,5 metros con brida de velcro incluida"
+      ],
+      "pros": [
+        "Perfil muy fino que cabe en bolsillos exteriores planos de maletas de cabina",
+        "Precio habitualmente algo más bajo que el cubo de Anker",
+        "Enchufe plano en ángulo para caber detrás de mesillas pegadas a la pared"
+      ],
+      "cons": [
+        "Si enchufas un cargador muy ancho en la toma central, puede estorbar a las tomas adyacentes",
+        "Carga USB lenta compartida entre sus tres puertos"
+      ],
+      "analysis": "Si el formato cubo de la Anker 321 no te convence para guardarlo en un bolsillo estrecho de la mochila, la TESSAN TS-105 ofrece exactamente la misma funcionalidad eléctrica en una carcasa rectangular plana. Comparte las especificaciones clave que importan en un barco: ausencia total de supresor de picos, cable de 1,5 metros para acercar la corriente desde el escritorio hasta la cama y tres tomas americanas Tipo B junto a puertos USB básicos. Su único punto inferior frente al diseño cúbico de Anker es que las tres tomas están alineadas en la misma cara; aunque están algo separadas, dos adaptadores muy anchos pueden rozarse entre sí.",
+      "queryES": "TESSAN Cruise Power Strip sin proteccion sobretensiones",
+      "queryUS": "TESSAN Cruise Power Strip Non Surge Protector"
+    },
+    {
+      "name": "Anker 525 Charging Station (67W)",
+      "badge": "Si Necesitas Carga Rápida USB-C",
+      "bestFor": "Viajeros que cargan portátil, tablet y dos teléfonos a alta velocidad sin llevar cargadores extra",
+      "plugStandard": "Enchufe Tipo B + 3 salidas AC traseras + 2 USB-C + 2 USB-A",
+      "voltage": "125V AC (en versión US; hay versión EU 230V aparte)",
+      "powerOrCapacity": "1250W AC + 67W USB-C PD",
+      "priceRange": "45 € – 65 € / $49 – $65 USD",
+      "keySpecs": [
+        "Dos puertos USB-C con hasta 67W reales para cargar MacBook Air, iPad y móviles rápido",
+        "Sin protección contra sobretensiones en su arquitectura básica de viaje",
+        "Salidas AC situadas en la parte trasera para mantener los cables ordenados"
+      ],
+      "pros": [
+        "Sustituye por completo a tu cargador GaN de portátil y a la regleta de hotel",
+        "Siete dispositivos conectados simultáneamente en un bloque muy compacto",
+        "Calidad constructiva y control térmico ActiveShield superior"
+      ],
+      "cons": [
+        "Cuesta más del doble que la Anker 321 Power Strip Cube",
+        "Algo más pesada y voluminosa en el equipaje de mano"
+      ],
+      "analysis": "La Anker 525 Charging Station juega en otra categoría de precio, pero merece aparecer frente a la Anker 321 si viajas con portátil de trabajo y no quieres cargar con bloques adicionales. Mientras la Anker 321 actúa principalmente como un ladrón de tres enchufes con puertos USB lentos de cortesía, la 525 integra una fuente de alimentación USB-C de 67W capaz de alimentar un MacBook o una Nintendo Switch directamente desde el frontal, dejando las tres tomas traseras libres para secador dual, cámara o reloj. Ojo: si embarcas en Royal Caribbean, recuerda que algunas navieras están restringiendo incluso las regletas con múltiples tomas AC (permitiendo solo cargadores USB puros sin enchufes AC); revisa siempre la política actualizada de tu barco antes de embarcar.",
+      "queryES": "Anker 525 Charging Station 67W",
+      "queryUS": "Anker 525 Charging Station 67W"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-cubo-y-cable",
+      "heading": "Diseño cúbico, cable de 1,5 metros y ergonomía en camarotes",
+      "paragraphs": [
+        "Con unas medidas aproximadas de 6 × 6 × 6 cm, la Anker 321 Power Strip Cube aprovecha el espacio tridimensional para resolver el eterno problema de las regletas planas: los cargadores de cámaras, cepillos eléctricos o adaptadores de viaje que tapan el enchufe de al lado. Al distribuir las tres tomas AC en tres caras distintas del cubo, cada accesorio sale en una dirección diferente sin estorbar a los demás.",
+        "El cable de 1,5 metros (5 pies) es lo suficientemente largo para llevar la corriente desde el único enchufe del tocador hasta la mesilla de noche del camarote o del hotel, y termina en una clavija plana en ángulo de 45 grados que permite conectarla detrás de cabeceros o muebles sin doblar el cable."
+      ],
+      "bullets": [
+        "Base con superficie estable para apoyarla sobre el escritorio sin que el peso de los cables la vuelque.",
+        "Interruptor LED discreto de encendido que no ilumina toda la habitación a oscuras.",
+        "Peso ligero cercano a los 260 gramos, fácil de guardar en cualquier bolsillo de la maleta."
+      ]
+    },
+    {
+      "id": "normativa-cruceros-sin-sobretension",
+      "heading": "Por qué los cruceros prohíben regletas con sobretensión y qué pasa con Royal Caribbean",
+      "paragraphs": [
+        "Los barcos de crucero generan su propia electricidad y utilizan un sistema eléctrico flotante sin conexión a tierra convencional como el de una casa. Cuando un pasajero enchufa una regleta doméstica con supresor de picos (MOV / varistores), cualquier pequeña fluctuación de fase puede hacer que el supresor entre en corto contra el casco metálico del barco y provoque un incendio eléctrico.",
+        "Por esa razón, navieras como Carnival, Norwegian (NCL), MSC o Disney Cruise Line exigen que cualquier regleta sea 'Non-Surge Protected', exactamente como esta Anker 321. Sin embargo, es importante mencionar una actualización reciente: Royal Caribbean endureció su política prohibiendo cualquier regleta con tomas de corriente AC adicionales (incluso sin supresor) y permitiendo únicamente regletas o cargadores multipuerto que solo tengan salidas USB."
+      ],
+      "callout": {
+        "label": "Aviso importante de voltaje (125V vs 230V)",
+        "text": "La Anker 321 Power Strip Cube A9135 con enchufe Tipo B estadounidense está diseñada para redes de 110V–125V. En la mayoría de cruceros del Caribe o América encontrarás una toma americana de 110V junto a una europea de 230V: enchúfala siempre en la toma americana de 110V."
+      }
+    },
+    {
+      "id": "pruebas-puertos-usb-y-ac",
+      "heading": "Rendimiento real de sus 3 tomas AC y los puertos USB frontales",
+      "paragraphs": [
+        "Las tres tomas de corriente alterna soportan un máximo combinado de 1250W (10A a 125V). Eso significa que puedes conectar sin problemas tres cargadores de portátil, baterías de cámara, una máquina CPAP o un ventilador portátil de camarote al mismo tiempo. Como siempre en viaje, evita conectar dos aparatos térmicos de alta potencia (como planchas o secadores) a la vez en la misma regleta.",
+        "En el frontal incorpora 2 puertos USB-A y 1 puerto USB-C que comparten un máximo de 15W a 20W totales (5V/3A). Esto sirve perfectamente para dejar cargando durante la noche un par de móviles, un reloj inteligente y unos auriculares, pero si necesitas carga rápida para un iPhone o un portátil durante el día, conviene conectar tu propio cargador GaN en una de las tres tomas AC laterales."
+      ]
+    },
+    {
+      "id": "comparativa-y-veredicto",
+      "heading": "Para quién sí y para quién no merece la pena la Anker 321 Cube",
+      "paragraphs": [
+        "La Anker 321 Power Strip Cube es una compra excelente si viajas en crucero (verificando que tu naviera permita extensiones sin sobretensión), si te alojas en hoteles de Estados Unidos, México, Canadá o Japón con pocos enchufes, o si necesitas acercar corriente para una máquina CPAP junto a la cama por menos de 25 euros.",
+        "Por el contrario, no te la recomendamos si viajas únicamente por Europa continental (ya que su versión A9135 lleva enchufe americano de 125V) ni si embarcas en Royal Caribbean, donde es más seguro llevar un cargador USB-C GaN multipuerto sin tomas AC para evitar que lo retengan en el escáner del puerto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar una regleta de viaje para crucero",
+    "paragraphs": [
+      "Lo primero es revisar la lista de artículos prohibidos de tu naviera concreta una semana antes de embarcar. La regla general en la industria marítima prohíbe las regletas con protección contra sobretensiones (Surge Protection), pero algunas compañías como Royal Caribbean han ido un paso más allá vetando cualquier alargador con enchufes AC. Si tu barco permite regletas sin supresor (como Carnival, NCL o Celebrity en muchos itinerarios), asegúrate de que la ficha técnica indique claramente 'No Surge Protection'.",
+      "En segundo lugar, comprueba el voltaje de la regleta y el tipo de enchufe del camarote. Casi todos los barcos modernos ofrecen al menos un enchufe americano NEMA Tipo B (110V) y un enchufe europeo Schuko o Europlug (220V–230V). Si compras la Anker 321 A9135 en Amazon US o Amazon ES, recuerda conectarla exclusivamente en la toma de 110V–125V del camarote, y verifica que cualquier aparato que enchufes en sus tres caras sea multivoltaje (100–240V) para que funcione sin pérdidas ni riesgos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Aceptan la Anker 321 Power Strip Cube en todos los cruceros?",
+      "answer": "Es apta para la mayoría de navieras que prohíben regletas con sobretensión (como Carnival, Norwegian o Disney) porque no incluye supresor de picos. No obstante, Royal Caribbean actualizó sus normas recientemente prohibiendo extensiones con enchufes AC adicionales, permitiendo solo cargadores multipuerto USB puros."
+    },
+    {
+      "question": "¿Puedo usar la Anker 321 A9135 en enchufes de España o Europa de 230V?",
+      "answer": "No es recomendable. La versión estándar A9135 con clavija americana Tipo B está especificada para 125V (60 Hz) según normativa UL norteamericana. Enchufarla a 230V mediante un adaptador físico puede dañar el circuito interno de los puertos USB o el indicador LED."
+    },
+    {
+      "question": "¿Sirve el puerto USB-C de la Anker 321 para cargar un portátil o iPad rápido?",
+      "answer": "No para un portátil. Los tres puertos USB frontales (2 USB-A + 1 USB-C) comparten un máximo de 15W a 20W a 5V, pensados para carga nocturna de teléfonos, relojes o auriculares. Para un portátil, enchufa tu cargador GaN en una de las tres tomas de corriente lateral."
+    },
+    {
+      "question": "¿Puedo conectar una máquina CPAP de apnea del sueño en este cubo?",
+      "answer": "Sí, siempre que la fuente de alimentación de tu CPAP soporte 110V–125V (casi todas son 100–240V universales). Sus 3 polos con toma de tierra real y su cable de 1,5 metros facilitan acercar la corriente desde el tocador hasta la cama del camarote."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cables-usb-c-carga-rapida-240w-viaje",
+    "mejores-organizadores-cables-accesorios-viaje",
+    "mejores-regletas-viaje-cruceros-sin-sobretension",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

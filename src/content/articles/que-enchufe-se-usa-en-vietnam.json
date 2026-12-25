@@ -1,0 +1,214 @@
+{
+  "id": 126,
+  "slug": "que-enchufe-se-usa-en-vietnam",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Vietnam: Mezcla de Tomas A, C y G a 220V",
+  "metaDescription": "Descubre que enchufe se usa en vietnam: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en vietnam",
+  "secondaryKeywords": [
+    "adaptador enchufe vietnam",
+    "voltaje en vietnam",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en vietnam con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN TS-WTA04 100W GaN",
+    "EPICKA TA-105 Max 75W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Mezcla de Tipo A (planas), Tipo C (dos redondas) y ocasionalmente Tipo G (tres rectangulares en hoteles modernos)",
+    "voltage": "220V",
+    "frequency": "50Hz",
+    "adapterNeededFromSpain": "Recomendable llevar adaptador universal (muchas tomas aceptan C/A híbrido, pero algunos hoteles solo tienen Tipo A o G)",
+    "adapterNeededFromLatamUS": "Sí, recomendable llevar adaptador universal para cubrir Tipo C/G; cuidado con el voltaje de 220V en equipos de 110V",
+    "keyAlert": "Vietnam opera a 220V: si viajas desde EE. UU., México o Colombia, revisa que secadores o planchas soporten 220V para evitar quemarlos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "7 min de lectura",
+  "wordCount": 1461,
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ],
+  "directAnswer": "En Vietnam conviven enchufes de Tipo A (dos patas planas), Tipo C (dos patas redondas) y, en hoteles de cadenas internacionales o cruceros por la bahía de Ha Long, también tomas de Tipo G (tres clavijas rectangulares). La red funciona a 220V y 50Hz. Aunque muchas paredes tienen tomas híbridas A/C, llevar un adaptador universal evita quedarte sin carga.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de enchufes y voltaje para viajar a Vietnam (220V / 50Hz) según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Clavija habitual",
+      "¿Necesitas adaptador en Vietnam?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (230V 50Hz)",
+        "Recomendado (en tomas Tipo A puras o Tipo G; Tipo C entra en híbridas)",
+        "No"
+      ],
+      [
+        "México",
+        "Tipo A / B (127V 60Hz)",
+        "Recomendado (Tipo A entra en híbridas, Tipo B con tierra puede fallar)",
+        "No en electrónica 100-240V; sí en aparatos solo 110-127V"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B (110V 60Hz)",
+        "Recomendado (sobre todo para clavija Tipo B de 3 patas)",
+        "No en electrónica 100-240V; sí en aparatos solo 110V"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B (120V 60Hz)",
+        "Recomendado (Tipo B no entra en tomas sin tierra)",
+        "No en electrónica 100-240V; sí en aparatos solo 120V"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C (220V 50Hz)",
+        "Sí (si llevas clavija Tipo I inclinada)",
+        "No"
+      ],
+      [
+        "Chile",
+        "Tipo C / L (220V 50Hz)",
+        "Recomendado (clavijas de 3 patas Tipo L o tomas Tipo A/G)",
+        "No"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C (220V 60Hz)",
+        "Recomendado (si te encuentras tomas Tipo G o sin tierra)",
+        "No"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "EPICKA TA-105 Max 75W GaN Adaptador Universal",
+      "badge": "Equilibrio ideal para Sudeste Asiático",
+      "bestFor": "Viajeros que recorren Vietnam de norte a sur combinando hoteles, homestays y trenes nocturnos",
+      "plugStandard": "Clavijas retráctiles Tipo A, C, G e I + toma frontal universal",
+      "voltage": "100-250V ~ 50/60Hz (no convierte voltaje)",
+      "powerOrCapacity": "75W GaN (4x USB-C + 1x USB-A + toma CA)",
+      "priceRange": "38 € – 48 € / $40 – $52 USD",
+      "keySpecs": [
+        "Cubre los tres estándares presentes en Vietnam (A, C y G)",
+        "Puerto USB-C principal de hasta 70W-75W para cargar portátil/laptop",
+        "Doble fusible de 10A para proteger picos eléctricos"
+      ],
+      "pros": [
+        "Con un solo dispositivo cubres tomas Tipo A, C y G sin adivinar qué tendrá tu siguiente alojamiento",
+        "Potencia suficiente para cargar un portátil ultrabook, dos móviles y una cámara a la vez",
+        "Incluye fusible de repuesto, muy útil ante fluctuaciones en alojamientos rurales"
+      ],
+      "cons": [
+        "Algo más voluminoso que un adaptador pasivo simple sin puertos USB",
+        "En tomas de pared muy gastadas de hostales antiguos conviene apoyarlo sobre una mesilla"
+      ],
+      "analysis": "En Vietnam es frecuente pasar de un hotel moderno en Hanói con enchufes universales o Tipo G a un homestay en Ninh Binh o Sapa con tomas viejas únicamente de Tipo A o Tipo C flojas. El EPICKA TA-105 Max de 75W resuelve esa incertidumbre de raíz: te permite sacar la clavija exacta que encaje mejor y más firme en cada pared, y al mismo tiempo te ofrece varios puertos USB-C GaN para cargar móviles, power banks y portátiles sin depender de múltiples cargadores.",
+      "queryES": "EPICKA TA-105 Max 75W adaptador viaje universal",
+      "queryUS": "EPICKA TA-105 Max 75W universal travel adapter"
+    },
+    {
+      "name": "TESSAN Adaptador Universal 100W GaN (TS-WTA04)",
+      "badge": "Alternativa de 100W para trabajo remoto",
+      "bestFor": "Nómadas digitales y fotógrafos que trabajan desde Da Nang, Ho Chi Minh o Hanói",
+      "plugStandard": "Clavijas deslizantes US/EU/UK/AU + toma universal",
+      "voltage": "100-250V ~ 50/60Hz",
+      "powerOrCapacity": "100W GaN (3x USB-C + 1x USB-A + toma CA)",
+      "priceRange": "45 € – 59 € / $48 – $65 USD",
+      "keySpecs": [
+        "Entrega hasta 100W en USB-C1 para MacBook Pro o portátiles exigentes",
+        "Carcasa compacta con fusible de seguridad 10A",
+        "Compatible con todas las clavijas de Vietnam y países vecinos (Tailandia, Camboya)"
+      ],
+      "pros": [
+        "Los 100W permiten trabajar con portátil exigente y cargar batería externa a alta velocidad",
+        "Muy útil si combinas Vietnam con Camboya, Tailandia o Singapur",
+        "Buena relación potencia-precio en Amazon"
+      ],
+      "cons": [
+        "Peso superior (~220 g) frente a adaptadores básicos de 20W",
+        "La toma CA frontal no transforma el voltaje de 220V"
+      ],
+      "analysis": "Para quienes viajan a Vietnam con equipo de fotografía, dron y portátil de alto rendimiento, el TESSAN de 100W GaN ofrece un salto de potencia respecto a los adaptadores convencionales de 30W o 65W. Al tener clavijas retráctiles A, C y G, funciona tanto en las tomas británicas de hoteles de cinco estrellas en Ho Chi Minh como en las tomas híbridas de cafeterías de Da Nang.",
+      "queryES": "TESSAN adaptador universal 100W GaN viaje",
+      "queryUS": "TESSAN 100W GaN universal travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mezcla-enchufes-vietnam",
+      "heading": "Por qué Vietnam mezcla enchufes Tipo A, C y G en el mismo país",
+      "paragraphs": [
+        "A diferencia de países con un único estándar estricto, Vietnam refleja su historia y el desarrollo rápido de su infraestructura turística. En la mayoría de viviendas, tiendas y hoteles de gama media de Hanói, Hué o Ciudad Ho Chi Minh verás enchufes híbridos combinados: dos orificios diseñados para aceptar tanto clavijas planas (Tipo A) como clavijas redondas finas (Tipo C).",
+        "Sin embargo, los enchufes gruesos españoles Tipo F (Schuko) a veces no entran del todo en tomas híbridas profundas o quedan apretados, y en hoteles de cadenas asiáticas o barcos turísticos de la bahía de Ha Long aparecen con frecuencia tomas británicas Tipo G de tres patas rectangulares. Por eso, viajar con un adaptador universal que integre A, C y G evita sorpresas."
+      ],
+      "bullets": [
+        "Tipo A: dos patas planas paralelas (muy común en lámparas, ventiladores y tomas antiguas).",
+        "Tipo C: dos patas redondas de 4 mm (el estándar europeo fino, habitual en cargadores de móvil).",
+        "Tipo G: tres patas rectangulares (presente en hoteles internacionales de 4 y 5 estrellas)."
+      ]
+    },
+    {
+      "id": "voltaje-220v-frecuencia",
+      "heading": "Voltaje a 220V y 50Hz: riesgo real para viajeros de América",
+      "paragraphs": [
+        "Toda la red eléctrica de Vietnam trabaja a 220 voltios y 50 hercios, exactamente igual que en España, Europa continental, Argentina, Chile o gran parte de Asia. Esto significa que la potencia en la pared es el doble que en Estados Unidos, Canadá, México o Colombia.",
+        "Si viajas desde Norteamérica o el norte de Sudamérica, tus cargadores de móvil/celular, tablets, cámaras y portátiles/laptops no corren peligro porque son multivoltaje (100-240V). El peligro real está en los aparatos de calor o motor simple: secadores de pelo, rizadores, afeitadoras antiguas o planchas de ropa compradas para 110V-120V se quemarán en segundos si los enchufas a 220V en Vietnam sin transformador."
+      ],
+      "callout": {
+        "label": "Advertencia sobre tomas flojas",
+        "text": "En muchos alojamientos económicos de Vietnam las tomas híbridas A/C tienen las láminas metálicas internas cedidas por el uso. Llevar una pequeña regleta/multicontacto apoyada en el suelo o una power bank cargada te salvará si el adaptador se desconecta por su propio peso."
+      }
+    },
+    {
+      "id": "espana-vs-latam-vietnam",
+      "heading": "Comparativa práctica: viajeros desde España vs Latinoamérica y EE. UU.",
+      "paragraphs": [
+        "Para quienes vuelan desde España, el voltaje de 220V/50Hz es totalmente compatible con tus aparatos. Los cargadores finos de móvil Tipo C suelen entrar directo en las tomas híbridas vietnamitas, pero los enchufes gruesos Tipo F (como los de muchos portátiles o regletas españolas) pueden no encajar en tomas antiguas de Tipo A o en hoteles Tipo G, así que llevar un adaptador universal es la apuesta segura.",
+        "Si viajas desde México, Colombia, EE. UU. o Perú, tus clavijas planas Tipo A entran en las tomas híbridas, pero las clavijas Tipo B (con la tercera pata redonda de tierra) no caben en la mayoría de enchufes vietnamitas de dos orificios. Desde Argentina y Chile, el problema es físico en las clavijas Tipo I o Tipo L de tres patas, que requieren adaptador obligatorio."
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles-vietnam",
+      "heading": "Uso de secadores, planchas Dyson/GHD y ordenadores portátiles",
+      "paragraphs": [
+        "Si compras tu secador Dyson o plancha GHD en España, Argentina o Chile (220-240V), funcionará en Vietnam sin riesgo eléctrico usando un adaptador físico si la toma es A o G. En cambio, si tu Dyson Supersonic o Airwrap fue comprado en Estados Unidos o México (exclusivo 120V), NO debes conectarlo en Vietnam: el exceso de voltaje dañará la placa electrónica de inmediato y ningún adaptador de viaje barato lo evita.",
+        "Los ordenadores portátiles/laptops modernos no presentan problemas eléctricos en Vietnam gracias a sus fuentes universales 100-240V. Eso sí, en zonas rurales o durante tormentas monzónicas puede haber microcortes o picos de tensión, por lo que usar un adaptador con fusible integrado aporta una capa extra de tranquilidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador para viajar de España a Vietnam?",
+      "answer": "Es muy recomendable llevar uno. Aunque muchos cargadores europeos finos de dos patas (Tipo C) entran directamente en las tomas híbridas de Vietnam, te encontrarás hoteles con enchufes exclusivamente Tipo A (planos) o Tipo G (británicos), además de tomas donde el enchufe grueso español Tipo F no entra."
+    },
+    {
+      "question": "¿El enchufe en Vietnam es de 110V o 220V?",
+      "answer": "En todo Vietnam la electricidad es de 220V a 50Hz. Esto coincide con España y el Cono Sur, pero duplica el voltaje de México, Colombia y Estados Unidos (110V-127V), por lo que los aparatos de un solo voltaje de 110V no deben enchufarse allí sin convertidor."
+    },
+    {
+      "question": "¿Sirve el mismo adaptador para Vietnam, Tailandia y Camboya?",
+      "answer": "Sí. Un adaptador universal que cubra los tipos A, C y G te servirá sin problemas en toda la ruta clásica por el Sudeste Asiático (Vietnam, Tailandia, Camboya, Laos, Singapur y Malasia)."
+    },
+    {
+      "question": "¿Hay enchufes en los trenes nocturnos y autobuses cama de Vietnam?",
+      "answer": "La mayoría de autobuses cama modernos (sleeper buses) y vagones turísticos de tren disponen de puertos USB básicos o tomas híbridas Tipo A/C junto a las literas, aunque a veces tienen poca potencia o están flojas; llevar una power bank de 10.000 o 20.000 mAh en la mochila de cabina es casi imprescindible."
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": 134,
+  "slug": "diferencia-enchufe-tipo-a-y-tipo-b-polarizado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Enchufe Tipo A vs Tipo B: Por Qué una Clavija Es Más Ancha (Polarización y Tierra)",
+  "metaDescription": "Guía técnica clara y verificada sobre diferencia enchufe tipo a y tipo b polarizado: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "diferencia enchufe tipo a y tipo b polarizado",
+  "secondaryKeywords": [
+    "diferencia enchufe tipo a",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre diferencia enchufe tipo a y tipo b polarizado con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa a USA Tipo B",
+    "Ceptics Type B Grounded"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo A (NEMA 1-15, 2 pines) y Tipo B (NEMA 5-15, 3 pines)",
+    "voltage": "100V - 127V habitual (220V en países como Perú o Filipinas)",
+    "frequency": "60 Hz (50/60 Hz en Japón)",
+    "adapterNeededFromSpain": "Sí (España usa Tipo C/F; necesitas adaptador a Tipo A o B)",
+    "adapterNeededFromLatamUS": "Cuidado en Japón o casas antiguas: una clavija Tipo A polarizada o Tipo B no entra en tomas Tipo A no polarizadas",
+    "keyAlert": "La pata más ancha en un enchufe Tipo A/B corresponde al neutro (polarización). Nunca limes la clavija ni cortes el tercer pin de tierra."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "7 min de lectura",
+  "wordCount": 1406,
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ],
+  "directAnswer": "El enchufe Tipo A tiene dos clavijas planas paralelas sin toma de tierra, mientras el Tipo B añade un tercer pin cilíndrico inferior para tierra. En muchos modelos modernos de EE. UU. y Latinoamérica, una de las patas planas es más ancha (7.9 mm frente a 6.3 mm) para forzar la polarización entre neutro y fase, evitando que entre al revés.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre enchufe Tipo A (estándar y polarizado) y Tipo B",
+    "headers": [
+      "Característica",
+      "Tipo A No Polarizado (NEMA 1-15)",
+      "Tipo A Polarizado",
+      "Tipo B con Tierra (NEMA 5-15)"
+    ],
+    "rows": [
+      [
+        "Número de pines",
+        "2 pines planos iguales (6.3 mm)",
+        "2 pines planos (1 estrecho 6.3 mm, 1 ancho 7.9 mm)",
+        "2 pines planos + 1 pin redondo/U de tierra"
+      ],
+      [
+        "Toma de tierra",
+        "No",
+        "No",
+        "Sí (pin inferior más largo que conecta primero)"
+      ],
+      [
+        "Reversible",
+        "Sí (entra en ambos sentidos)",
+        "No (solo entra en una posición)",
+        "No (el pin de tierra fija la orientación)"
+      ],
+      [
+        "Corriente máxima",
+        "15 A",
+        "15 A",
+        "15 A"
+      ],
+      [
+        "Compatibilidad en Japón",
+        "100% compatible",
+        "Frecuente incompatibilidad en hoteles antiguos",
+        "Requiere adaptador de 3 a 2 pines en la mayoría de tomas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa a USA Tipo B",
+      "badge": "Con Tierra Real (Tipo B)",
+      "bestFor": "Viajeros de España, Argentina o Chile hacia EE. UU., Canadá o México",
+      "plugStandard": "Entrada híbrida Europa -> Salida Tipo B (3 pines)",
+      "voltage": "100V - 250V (sin conversión)",
+      "powerOrCapacity": "Hasta 1875W (15A / 125V) + puertos USB",
+      "priceRange": "16 - 23 EUR / USD",
+      "keySpecs": [
+        "Clavija Tipo B con pin de tierra metálico real para máxima sujeción",
+        "Toma frontal compatible con enchufes Schuko de España (con tierra)",
+        "Múltiples salidas USB-A y USB-C para cargar móvil y tablet sin ocupar la toma",
+        "Diseño compacto que no se cae de enchufes verticales"
+      ],
+      "pros": [
+        "El tercer pin de tierra evita que el adaptador se desconecte por el peso",
+        "Mantiene la conexión a tierra en portátiles con fuente de alimentación metálica",
+        "Permite cargar hasta 4 dispositivos a la vez en la mesita del hotel"
+      ],
+      "cons": [
+        "No entra en tomas Tipo A antiguas de 2 agujeros (frecuentes en Japón)",
+        "No convierte el voltaje de 120V a 230V"
+      ],
+      "analysis": "Cuando viajas desde España o Sudamérica hacia Estados Unidos, Canadá o México con un portátil que tiene clavija gruesa Schuko o Tipo I, usar un adaptador Tipo A barato de dos patas finas suele ser desesperante: en cuanto enchufas el transformador, el peso vence las láminas de la pared y el cargador se cae. El TESSAN Adaptador Europa a USA Tipo B soluciona ese problema de raíz gracias al tercer pin inferior de toma de tierra, que ancla el adaptador firmemente al receptáculo y además preserva la puesta a tierra del ordenador. Solo recuerda que en Japón predominan las tomas de dos ranuras (Tipo A), donde este Tipo B de tres pines necesitaría un adaptador adicional.",
+      "queryES": "TESSAN Adaptador Enchufe Europa a USA Tipo B",
+      "queryUS": "TESSAN Europe to US Plug Adapter Type B Grounded"
+    },
+    {
+      "name": "Ceptics Type B Grounded",
+      "badge": "Compacto 3 Pines",
+      "bestFor": "Viajeros que buscan un adaptador Tipo B mínimo y robusto",
+      "plugStandard": "Entrada universal / Salida Tipo B (NEMA 5-15)",
+      "voltage": "100V - 250V",
+      "powerOrCapacity": "Hasta 1875W (15A)",
+      "priceRange": "12 - 18 EUR / USD",
+      "keySpecs": [
+        "Cuerpo ultracompacto sin electrónica USB que pueda fallar",
+        "Acepta clavijas Tipo C, E, F, I, G en su entrada universal",
+        "Pin de tierra macizo con certificación de seguridad CE/RoHS",
+        "Ideal para llevar dos o tres unidades en el equipaje"
+      ],
+      "pros": [
+        "Muy ligero y prácticamente indestructible",
+        "Sujeción mecánica excelente incluso con cargadores pesados",
+        "Precio muy económico por unidad o en pack de 2"
+      ],
+      "cons": [
+        "No incluye puertos USB integrados",
+        "Tampoco es válido para enchufes Tipo A de solo 2 ranuras"
+      ],
+      "analysis": "Si ya viajas con tu propio cargador GaN multipuerto (como un Baseus o Anker de 65W-100W) y solo necesitas adaptar su clavija europea o argentina a las tomas norteamericanas, el Ceptics Type B Grounded es la opción más limpia y fiable. Al carecer de circuitos USB internos, soporta sin despeinarse hasta 15 amperios reales y ocupa una fracción del espacio de un cubo universal. Su tercer pin de tierra aporta un agarre muy superior al de los adaptadores planos simples.",
+      "queryES": "Ceptics Adaptador Enchufe Tipo B USA",
+      "queryUS": "Ceptics Type B Grounded Travel Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-una-pata-es-mas-ancha",
+      "heading": "Por qué una clavija del Tipo A es más ancha: la lógica de la polarización",
+      "paragraphs": [
+        "Si alguna vez has mirado de cerca un enchufe de Estados Unidos, México o Colombia, habrás notado que una de sus dos patas planas tiene la punta más ancha (7.9 mm) que la otra (6.3 mm). No es un defecto de fabricación: se llama clavija polarizada.",
+        "En una instalación eléctrica de 120V, uno de los cables transporta la tensión activa (fase o 'vivo') y el otro sirve de retorno a potencial cercano a cero (neutro). La pata ancha corresponde al neutro y la estrecha a la fase. Al obligar a que el enchufe entre en una única orientación, el fabricante garantiza que el interruptor interno de una lámpara o aparato corte siempre el cable con tensión y no deje el casquillo energizado cuando está apagado."
+      ]
+    },
+    {
+      "id": "tipo-b-toma-de-tierra",
+      "heading": "El salto al Tipo B: para qué sirve el tercer pin redondo inferior",
+      "paragraphs": [
+        "El enchufe Tipo B (norma NEMA 5-15) mantiene las dos patas planas (habitualmente también polarizadas) y añade debajo un tercer pin cilíndrico o en forma de U ligeramente más largo. Ese tercer contacto es la toma de tierra.",
+        "Al ser unos milímetros más largo que las patas de corriente, es el primero en hacer contacto al enchufar y el último en desconectarse al tirar del cable. Si un fallo interno hace que un cable toque la carcasa metálica de un portátil, microondas o regleta, la tierra desvía esa corriente de inmediato para hacer saltar el diferencial y evitar una descarga al usuario. Además, mecánicamente aporta un tercer punto de apoyo que impide que los cargadores pesados se caigan de la pared."
+      ],
+      "callout": {
+        "label": "Peligro real: nunca cortes el pin de tierra",
+        "text": "Un error muy peligroso en viajes es usar un alicate para arrancar el pin redondo del Tipo B o limar la pata ancha del Tipo A para que entre en un enchufe antiguo. Anular la polarización o la toma de tierra elimina la protección contra electrocución y puede provocar incendios en tomas sobrecargadas."
+      }
+    },
+    {
+      "id": "problema-japon-y-hoteles-antiguos",
+      "heading": "El clásico problema al viajar a Japón o alojarse en edificios antiguos",
+      "paragraphs": [
+        "Aunque Japón utiliza enchufes Tipo A de aspecto casi idéntico al estadounidense, la mayoría de las tomas japonesas en hoteles, trenes y casas tradicionales NO están polarizadas (las dos ranuras tienen exactamente el mismo ancho estrecho) y tampoco tienen el tercer agujero para el pin de tierra del Tipo B.",
+        "Como resultado, muchos viajeros de EE. UU., México o Colombia descubren al llegar a Tokio que su regleta o el cargador de su portátil con clavija Tipo B de tres pines —o incluso un cargador Tipo A con pata ancha polarizada— no entra en la pared. La solución segura antes de volar a Japón es llevar un adaptador específico de 3 a 2 pines sin polarizar o un cargador GaN de viaje con clavija Tipo A simétrica (ambas patas de 6.3 mm)."
+      ],
+      "bullets": [
+        "Cargadores de móvil USB modernos: casi todos tienen dos patas estrechas iguales (no polarizadas) y entran en cualquier toma Tipo A o B.",
+        "Regletas y portátiles de EE. UU./Latam: suelen usar Tipo B de 3 pines o Tipo A polarizado; requieren adaptador en Japón.",
+        "Viajeros desde España/Europa: un adaptador universal suele llevar patas Tipo A simétricas, válidas tanto en EE. UU. como en Japón."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un enchufe Tipo A (2 pines) en una toma de pared Tipo B (3 agujeros)?",
+      "answer": "Sí, siempre que la toma Tipo B sea moderna. Las tomas Tipo B están diseñadas para aceptar tanto clavijas Tipo B de tres pines como clavijas Tipo A de dos pines (polarizadas o simétricas). El único caso incompatible es al revés: una clavija Tipo B de tres pines no entra en una toma Tipo A de dos ranuras."
+    },
+    {
+      "question": "¿Por qué los cargadores de iPhone o MacBook americanos tienen las dos patas iguales y no una más ancha?",
+      "answer": "Porque son dispositivos de Clase II con doble aislamiento interno y transformador aislado de corriente continua. Al no tener carcasa metálica conectada directamente a la red AC ni interruptor unipolar, no requieren polarización y pueden conectarse en cualquier orientación, funcionando también en Japón."
+    },
+    {
+      "question": "¿Es seguro usar un adaptador gris de '3 a 2 pines' (cheater plug) en un hotel antiguo?",
+      "answer": "Solo como solución temporal para equipos de bajo consumo o doble aislamiento, sabiendo que pierdes la conexión a tierra si no atornillas la lengüeta metálica del adaptador a la caja de pared puesta a tierra. Nunca lo uses para aparatos de alto consumo o con carcasa metálica defectuosa."
+    },
+    {
+      "question": "¿Todos los países con enchufe Tipo A y Tipo B usan 110V-120V?",
+      "answer": "No. Aunque es la norma en EE. UU., Canadá, México y Colombia, países como Perú o Filipinas utilizan también enchufes Tipo A y B pero con un voltaje de 220V. Revisa siempre la etiqueta '100-240V' de tus aparatos antes de enchufarlos."
+    }
+  ]
+}

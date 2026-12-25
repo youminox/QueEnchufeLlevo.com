@@ -1,0 +1,211 @@
+{
+  "id": 176,
+  "slug": "que-enchufe-se-usa-en-egipto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Egipto y Cruceros del Nilo: Tipo C y F (220V)",
+  "metaDescription": "Descubre que enchufe se usa en egipto: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en egipto",
+  "secondaryKeywords": [
+    "adaptador enchufe egipto",
+    "voltaje en egipto",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en egipto con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa Tipo E/F",
+    "Anker 321 Power Strip Cube"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C (Europlug) y Tipo F (Schuko)",
+    "voltage": "220V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "No necesitas adaptador (compatibilidad directa)",
+    "adapterNeededFromLatamUS": "Sí desde México, Colombia, Perú y EE. UU.; no desde Chile ni en tomas C de Argentina",
+    "keyAlert": "Los enchufes en barcos de crucero del Nilo suelen ser escasos (1 o 2 por camarote) y a veces están alejados de la cama; lleva una regleta compacta o cargador GaN multipuerto."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1503,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Egipto se utilizan enchufes Tipo C (dos clavijas redondas finas) y Tipo F (Schuko con toma de tierra lateral), operando a un voltaje estándar de 220V y una frecuencia de 50 Hz. Si viajas desde España no necesitas adaptador. Si viajas desde México, Colombia, Perú o EE. UU. necesitarás un adaptador a Tipo C/F y comprobar que secadores o planchas soporten 220V.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Egipto según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Tu enchufe habitual",
+      "¿Necesitas adaptador en Egipto?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (230V · 50 Hz)",
+        "No (100% compatible)",
+        "No"
+      ],
+      [
+        "México",
+        "Tipo A / B (127V · 60 Hz)",
+        "Sí (adaptador a Tipo C o F)",
+        "Solo en aparatos de 110–127V fijos (secadores, planchas)"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B (110V · 60 Hz)",
+        "Sí (adaptador a Tipo C o F)",
+        "Solo en aparatos de 110V fijos (móviles y laptops no)"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C (220V · 50 Hz)",
+        "Sí para tus enchufes Tipo I (3 patas planas)",
+        "No (mismo voltaje 220V)"
+      ],
+      [
+        "Chile",
+        "Tipo C / L (220V · 50 Hz)",
+        "No para Tipo C; adaptador simple para Tipo L grueso",
+        "No (mismo voltaje 220V)"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C (220V · 60 Hz)",
+        "Sí si tu cargador es Tipo A/B plano",
+        "No (mismo voltaje 220V)"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B (120V · 60 Hz)",
+        "Sí (adaptador a Tipo C o F)",
+        "Solo en aparatos térmicos de 120V fijos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador de Viaje Europa Tipo E/F con USB",
+      "badge": "Recomendado para Egipto",
+      "bestFor": "Viajeros desde México, Colombia, Argentina o EE. UU. que quieren varios puertos en una sola toma",
+      "plugStandard": "Salida Tipo E/F (Schuko compatible con Egipto)",
+      "voltage": "100–250V (adaptador pasivo)",
+      "powerOrCapacity": "2500W máx + 2 USB-A + 1 USB-C",
+      "priceRange": "15€ – 22€ / $14 – $20 USD",
+      "keySpecs": [
+        "Clavija europea redonda con toma de tierra E/F",
+        "Entrada frontal universal compatible con Tipo A, B, I y C",
+        "3 puertos USB integrados para móvil y reloj",
+        "Tamaño compacto ideal para tomas hundidas de hoteles"
+      ],
+      "pros": [
+        "Permite conectar un portátil con clavija americana y cargar el móvil a la vez",
+        "Ajusta con firmeza en tomas Tipo F hundidas sin quedarse flojo",
+        "Ligero y sin partes móviles frágiles"
+      ],
+      "cons": [
+        "No convierte el voltaje de 220V a 110V",
+        "Carga USB básica de 15W (no sirve para carga rápida de laptop por USB-C)"
+      ],
+      "analysis": "Para quienes viajan a El Cairo, Luxor o Asuán desde América, el adaptador TESSAN Tipo E/F resuelve dos problemas habituales en los hoteles egipcios y motonaves del Nilo: el cambio de clavija plana a redonda europea y la falta de enchufes libres junto a la cama. Su toma frontal acepta clavijas Tipo A y B de México, Colombia o Estados Unidos, y también funciona con adaptadores planos Tipo I de Argentina. Al incorporar tres puertos USB adicionales, evita tener que llevar múltiples cabezales independientes, dejando la toma principal libre para el cargador de la cámara o del ordenador portátil.",
+      "queryES": "TESSAN adaptador viaje Europa tipo E F USB",
+      "queryUS": "TESSAN European Travel Plug Adapter Type E F"
+    },
+    {
+      "name": "Anker 321 Power Strip Cube (Cubo Multipuerto)",
+      "badge": "Ideal cruceros del Nilo",
+      "bestFor": "Viajeros desde España o con pocos enchufes en el camarote",
+      "plugStandard": "Schuko Tipo F (ES) o Tipo B (US con adaptador)",
+      "voltage": "100–240V",
+      "powerOrCapacity": "3 tomas AC + 2 USB-A + 1 USB-C 20W",
+      "priceRange": "24€ – 32€ / $22 – $30 USD",
+      "keySpecs": [
+        "Cable de 1,5 metros ideal para alcanzar la mesita desde enchufes lejanos",
+        "3 tomas de corriente alterna en caras distintas para no bloquearse",
+        "Puerto USB-C con Power Delivery de 20W para teléfono",
+        "Sin protección contra sobretensiones (apto para barcos)"
+      ],
+      "pros": [
+        "Soluciona la escasez de tomas en camarotes de cruceros por el Nilo",
+        "Carga hasta 6 dispositivos simultáneamente desde un solo enchufe de pared",
+        "Formato cúbico muy estable sobre la mesa"
+      ],
+      "cons": [
+        "La versión española es Tipo F directa, pero la versión US necesita adaptador previo",
+        "No alcanza potencia para cargar un portátil por USB-C directamente"
+      ],
+      "analysis": "En los barcos que recorren el Nilo entre Luxor y Asuán es frecuente encontrar un único enchufe libre cerca del tocador o detrás del televisor. El cubo Anker 321 aporta tres tomas de corriente alterna y tres puertos USB con un cable de metro y medio que permite acercar los cargadores a la cama. Si sales desde España, la versión con enchufe Schuko se conecta directamente a la pared del camarote o del hotel sin adaptadores intermedios, permitiéndote cargar cámaras, baterías externas y teléfonos durante la noche con total orden.",
+      "queryES": "Anker 321 Power Strip Cube regleta cubo",
+      "queryUS": "Anker 321 Power Strip Cube"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-de-enchufe-egipto",
+      "heading": "Tipos de enchufe en Egipto: Tipo C y Tipo F al detalle",
+      "paragraphs": [
+        "Egipto utiliza oficialmente dos estándares eléctricos compatibles entre sí: el enchufe Tipo C (Europlug de dos clavijas redondas finas de 4 mm sin toma de tierra) y el enchufe Tipo F (conocido como Schuko, con dos clavijas redondas de 4,8 mm más gruesas y clips laterales de toma de tierra). Son exactamente los mismos enchufes que se emplean en España, Alemania, Francia o Italia.",
+        "En hoteles modernos de El Cairo, Sharm el-Sheikh o Hurghada predominan las bases empotradas Tipo F, mientras que en alojamientos más antiguos o en trenes nocturnos puedes encontrar tomas planas Tipo C. Una clavija Tipo C entra sin problemas en una base Tipo F, pero ten en cuenta que si viajas desde América con un adaptador universal muy ancho, algunas tomas Tipo F profundas pueden dificultar el encaje si el adaptador no tiene el cuello alargado."
+      ]
+    },
+    {
+      "id": "voltaje-frecuencia-riesgos",
+      "heading": "Voltaje de 220V, frecuencia de 50 Hz y estabilidad de la red",
+      "paragraphs": [
+        "La red eléctrica egipcia suministra 220 voltios a 50 Hz. Para viajeros procedentes de España, Argentina, Chile o Perú, el voltaje coincide con el de casa y no existe riesgo eléctrico por diferencia de tensión. En cambio, si viajas desde México (127V), Colombia (110V) o Estados Unidos (120V), debes revisar la etiqueta de tus aparatos antes de enchufarlos.",
+        "Todos los cargadores modernos de teléfonos móviles, tabletas, cámaras fotográficas y ordenadores portátiles indican en letra pequeña 'INPUT: 100-240V ~ 50/60Hz', lo que significa que son multivoltaje y solo requieren un adaptador físico de clavija. Por el contrario, en hoteles antiguos o barcos de crucero del Nilo pueden producirse ligeras fluctuaciones cuando arrancan los generadores de a bordo; evitar dejar equipos sensibles enchufados durante cortes breves de luz es una buena práctica."
+      ],
+      "callout": {
+        "label": "Consejo en cruceros por el Nilo",
+        "text": "En muchas motonaves del Nilo la electricidad del camarote funciona con la tarjeta-llave de la habitación. Si sales de excursión temprano a los templos, deja tus power banks cargando solo si el barco mantiene corriente continua en alguna toma o lleva una batería externa de 20.000 mAh para recargar por la noche."
+      }
+    },
+    {
+      "id": "secadores-planchas-portatiles",
+      "heading": "Qué pasa con secadores de pelo, planchas Dyson/GHD y portátiles",
+      "paragraphs": [
+        "El mayor riesgo eléctrico al viajar a Egipto desde México, Colombia o Estados Unidos ocurre con los aparatos de calor: secadores de pelo, rizadores y planchas alisadoras. Marcas como Dyson Airwrap o secadores comprados en Norteamérica suelen fabricarse para un único voltaje de 120V. Si los conectas a los 220V de un hotel en El Cairo con un simple adaptador de plástico, se quemarán al instante o harán saltar los plomos de la habitación.",
+        "En cambio, planchas profesionales como las GHD modernas o los modelos específicos Dual Voltage (100–240V) funcionan sin problema con un adaptador pasivo. Si tu secador es de 110V fijos, la opción más sensata es usar el secador incluido en el baño del hotel o comprar un modelo bivoltaje antes de viajar. En cuanto a ordenadores portátiles, drones y cargadores GaN por USB-C, todos soportan 220V a 50 Hz de fábrica y cargarán con total normalidad."
+      ]
+    },
+    {
+      "id": "consejos-practicos-viaje",
+      "heading": "Recomendaciones prácticas para hoteles y traslados en Egipto",
+      "paragraphs": [
+        "Aunque los enchufes en Egipto siguen el estándar europeo, la distribución en las habitaciones no siempre es cómoda. En muchos hoteles clásicos solo hay un enchufe libre en el escritorio y ninguno junto a las mesillas de noche. Llevar un cargador GaN multipuerto (de 65W o 100W) con un cable USB-C de 2 metros te permitirá cargar el móvil, el reloj y la batería externa al mismo tiempo desde una sola toma.",
+        "Si vas a comprar un adaptador físico en origen, elige uno con clavija europea redonda Tipo E/F larga (como los adaptadores dedicados para Europa) mejor que los cubos universales planos de plástico barato, que a menudo quedan sueltos por su propio peso cuando se conectan en vertical a las paredes egipcias."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador para viajar a Egipto desde España?",
+      "answer": "No. En Egipto se utilizan los enchufes Tipo C y Tipo F (Schuko), idénticos a los de España, y el voltaje es de 220V a 50 Hz. Todos tus cargadores españoles encajarán directamente en la pared."
+    },
+    {
+      "question": "¿Puedo usar mi cargador de iPhone o portátil de México o Colombia en Egipto?",
+      "answer": "Sí, porque los cargadores de móvil y laptop aceptan entre 100V y 240V automáticamente. Solo necesitarás un adaptador físico de clavija plana americana (Tipo A/B) a clavija redonda europea (Tipo C o F)."
+    },
+    {
+      "question": "¿Cuántos enchufes suele haber en los camarotes de los cruceros por el Nilo?",
+      "answer": "La mayoría de barcos turísticos cuentan con entre uno y dos enchufes Tipo C/F libres en el camarote, normalmente ubicados junto al espejo o el escritorio. Se recomienda llevar una regleta compacta o un cargador con varios puertos USB."
+    },
+    {
+      "question": "¿Sirve un adaptador universal barato en los hoteles de Egipto?",
+      "answer": "Funciona en tomas Tipo C planas, pero en enchufes Tipo F hundidos muchos adaptadores universales cuadrados chocan con el borde del marco y no llegan al fondo. Es preferible llevar un adaptador europeo con cuerpo estrecho."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

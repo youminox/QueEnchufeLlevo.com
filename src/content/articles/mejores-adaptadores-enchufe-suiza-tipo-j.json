@@ -1,0 +1,247 @@
+{
+  "id": 149,
+  "slug": "mejores-adaptadores-enchufe-suiza-tipo-j",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "adaptadores-por-tipo-enchufe",
+  "title": "Mejores Adaptadores de Enchufe para Suiza (Tipo J de 3 Clavijas)",
+  "metaDescription": "Comparativa técnica de mejores adaptadores de enchufe para suiza (tipo j de 3 clavijas) con modelos reales verificados en Amazon España y Amazon USA/Latam, pros, contras y guía de compra.",
+  "primaryKeyword": "mejores adaptadores de enchufe para suiza tipo j",
+  "secondaryKeywords": [
+    "adaptadores de enchufe para suiza tipo j",
+    "skross country adapter europe to switzerland amazon",
+    "comparativa viaje calidad precio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en mejores adaptadores de enchufe para suiza tipo j con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "SKROSS Country Adapter Europe to Switzerland",
+    "TESSAN Adaptador Suiza Tipo J con USB",
+    "Brennenstuhl Adaptador Suiza",
+    "Ceptics Switzerland Type J"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo J (SEV 1011, 3 clavijas) · Compatible con Europlug Tipo C fino",
+    "voltage": "230V",
+    "frequency": "50Hz",
+    "adapterNeededFromSpain": "Sí para enchufes Schuko (Tipo F) con tierra; no para cargadores finos Tipo C",
+    "adapterNeededFromLatamUS": "Sí, adaptador dedicado Tipo J de perfil hexagonal",
+    "keyAlert": "Los enchufes Schuko europeos (Tipo F) NO caben en las tomas empotradas suizas. Necesitas un adaptador Tipo J de cuerpo hexagonal estrecho."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1564,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor adaptador de enchufe para Suiza (Tipo J) depende de tu origen: si viajas desde España o Europa con enchufes Schuko, el SKROSS Country Adapter Europe to Switzerland y el Brennenstuhl son los más fiables y certificados; si viajas desde Latinoamérica o EE. UU. y buscas puertos USB extra, destacan el TESSAN Tipo J con USB y el Ceptics Switzerland.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores adaptadores Tipo J para Suiza y Liechtenstein en Amazon",
+    "headers": [
+      "Modelo",
+      "Entrada compatible",
+      "Puertos USB",
+      "Capacidad máxima",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "SKROSS Europe to Switzerland",
+        "Schuko (Tipo F) y Europlug (Tipo C)",
+        "No",
+        "10A / 2.300W (230V)",
+        "Viajeros desde España/Europa con portátil o regleta"
+      ],
+      [
+        "TESSAN Adaptador Suiza Tipo J",
+        "Universal (Tipo A, B, C, F según versión)",
+        "2 USB-A + 1 USB-C (o 3 USB)",
+        "10A / 2.500W (250V)",
+        "Hoteles con pocos enchufes y carga múltiple"
+      ],
+      [
+        "Brennenstuhl Adaptador Suiza",
+        "Schuko (Tipo F) y Tipo C",
+        "No",
+        "10A / 2.300W (230V)",
+        "Uso robusto y seguro con certificación alemana"
+      ],
+      [
+        "Ceptics Switzerland Type J",
+        "Tipo A / B (EE. UU./Latam) + universal",
+        "No (versión compacta)",
+        "10A / 2.500W",
+        "Viajeros desde México, Colombia, EE. UU. o Chile"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SKROSS Country Adapter Europe to Switzerland",
+      "badge": "Mejor desde España y Europa",
+      "bestFor": "Viajeros españoles y europeos que llevan portátil con enchufe Schuko (Tipo F) o regleta de viaje",
+      "plugStandard": "Salida Tipo J (Suiza SEV 1011) · Entrada Schuko Tipo F / C",
+      "voltage": "100V–250V (solo adaptador físico)",
+      "powerOrCapacity": "Hasta 10A / 2.300W a 230V",
+      "priceRange": "11 € – 16 € / $14 – $19 USD",
+      "keySpecs": [
+        "Diseño oficial suizo desarrollado por la marca helvética SKROSS",
+        "Mantiene la conexión a tierra real entre Schuko (Tipo F) y Tipo J",
+        "Cuerpo compacto que encaja en tomas suizas simples y triples empotradas",
+        "Certificación de seguridad IEC y obturadores de protección"
+      ],
+      "pros": [
+        "Encaje milimétrico en las tomas empotradas de Zúrich, Ginebra y trenes SBB",
+        "Soporta hasta 2.300W continuos sin holguras ni sobrecalentamiento",
+        "Muy ligero y fácil de guardar en cualquier bolsillo de la mochila"
+      ],
+      "cons": [
+        "Solo acepta enchufes europeos (Schuko/Europlug), no clavijas americanas",
+        "No incorpora puertos USB integrados"
+      ],
+      "analysis": "SKROSS es una marca suiza y se nota en la precisión de su Country Adapter Europe to Switzerland. Reproduce el bisel hexagonal exacto de la norma SEV 1011 para entrar hasta el fondo en tomas triples empotradas. Permite conectar enchufes Schuko europeos manteniendo la toma de tierra activa, siendo la compra más directa desde España.",
+      "queryES": "SKROSS adaptador Europa a Suiza",
+      "queryUS": "SKROSS Country Adapter Europe to Switzerland"
+    },
+    {
+      "name": "TESSAN Adaptador Suiza Tipo J con USB",
+      "badge": "Más versátil con puertos USB",
+      "bestFor": "Viajeros desde España o América que quieren cargar móvil, reloj y cámara sin ocupar la toma AC",
+      "plugStandard": "Salida Tipo J (3 clavijas) · Entrada frontal universal/multinorma",
+      "voltage": "100V–250V (no convierte voltaje)",
+      "powerOrCapacity": "10A / 2.500W + puertos USB-A y USB-C (hasta 15W–20W combinados)",
+      "priceRange": "15 € – 22 € / $16 – $23 USD",
+      "keySpecs": [
+        "Tres clavijas Tipo J con base hexagonal estrecha",
+        "Toma frontal compatible con enchufes de EE. UU., Latinoamérica y Europa",
+        "Múltiples puertos USB integrados para carga nocturna simultánea",
+        "Carcasa ignífuga de policarbonato con indicador LED suave"
+      ],
+      "pros": [
+        "Convierte una única toma de hotel en una pequeña estación de carga",
+        "Acepta tanto clavijas americanas (Tipo A/B) como europeas",
+        "Excelente relación calidad-precio en Amazon"
+      ],
+      "cons": [
+        "Sus puertos USB no ofrecen carga rápida de 65W para portátiles",
+        "Algo más voluminoso que un adaptador pasivo simple como el SKROSS"
+      ],
+      "analysis": "El TESSAN Tipo J con USB resuelve la incompatibilidad física y la falta de enchufes en la habitación. Su cuello hexagonal entra con limpieza en las tomas suizas, dejando una toma AC de 10A y varios puertos USB para teléfonos o power banks. Resulta ideal si viajas desde Latinoamérica o EE. UU. y quieres menos cargadores.",
+      "queryES": "TESSAN adaptador Suiza Tipo J USB",
+      "queryUS": "TESSAN Switzerland Type J travel adapter USB"
+    },
+    {
+      "name": "Brennenstuhl Adaptador Suiza",
+      "badge": "Construcción industrial alemana",
+      "bestFor": "Quienes buscan máxima durabilidad mecánica para viajes frecuentes de trabajo o equipos de 2.300W",
+      "plugStandard": "Salida Tipo J · Entrada Schuko (Tipo F) y Europlug (Tipo C)",
+      "voltage": "230V / 250V (solo adaptador)",
+      "powerOrCapacity": "10A / 2.300W",
+      "priceRange": "10 € – 15 € / $13 – $18 USD",
+      "keySpecs": [
+        "Fabricado por Brennenstuhl con altos estándares de contacto eléctrico",
+        "Contactos de latón de alta presión que evitan chispazos en Schuko",
+        "Protección integrada contra contactos accidentales",
+        "Formato compacto de una sola pieza sin partes móviles"
+      ],
+      "pros": [
+        "Sujeción muy firme incluso con cargadores de portátil pesados",
+        "Precio muy económico en Amazon España",
+        "Fiabilidad probada en entornos profesionales y ferris/trenes"
+      ],
+      "cons": [
+        "No admite clavijas planas de EE. UU. o Latinoamérica (Tipo A/B)",
+        "Sin puertos USB integrados"
+      ],
+      "analysis": "Brennenstuhl ofrece material eléctrico robusto para Europa central. Sus láminas internas sujetan los enchufes Schuko con firmeza tras decenas de viajes y garantizan continuidad de tierra hacia el pin desplazado del Tipo J. Es ideal para portátiles de trabajo o como adaptador pasivo duradero y económico.",
+      "queryES": "Brennenstuhl adaptador enchufe Suiza",
+      "queryUS": "Brennenstuhl travel adapter Switzerland"
+    },
+    {
+      "name": "Ceptics Switzerland Type J",
+      "badge": "Compacto para viajeros de América",
+      "bestFor": "Viajeros desde México, Colombia, Perú, Chile o EE. UU. que llevan cargadores multivoltaje",
+      "plugStandard": "Salida Tipo J · Entrada Tipo A / B (Norteamérica)",
+      "voltage": "100V–250V (no transforma voltaje)",
+      "powerOrCapacity": "10A / 2.500W",
+      "priceRange": "12 € – 17 € / $11 – $16 USD",
+      "keySpecs": [
+        "Cuerpo ultracompacto con perfil hexagonal biselado SEV 1011",
+        "Acepta enchufes americanos de 2 y 3 clavijas (Tipo A y B)",
+        "Contactos internos reforzados con toma de tierra",
+        "Disponible en packs de 2 o 3 unidades muy ligeros"
+      ],
+      "pros": [
+        "Ocupa un espacio mínimo en el bolsillo o estuche de cables",
+        "No se cae de la pared por su centro de gravedad pegado al enchufe",
+        "Permite llevar varios en la maleta por poco dinero"
+      ],
+      "cons": [
+        "No convierte los 230V suizos a 110V (revisa que tu equipo sea 100–240V)",
+        "Sin puertos USB en el modelo básico"
+      ],
+      "analysis": "El Ceptics Switzerland Type J está pensado para viajeros de Estados Unidos o Latinoamérica con cargadores Tipo A/B. Sin circuitos USB voluminosos, logra un perfil mínimo que entra al ras del pozo hexagonal suizo sin hacer palanca, evitando que cargadores cuadrados cabeceen. Verifica siempre que tus equipos acepten 230V/50Hz.",
+      "queryES": "Ceptics adaptador Suiza Tipo J",
+      "queryUS": "Ceptics Switzerland Type J travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué Suiza usa un enchufe distinto al resto de Europa",
+      "paragraphs": [
+        "Aunque Suiza limita con Alemania, Francia, Italia y Austria, nunca adoptó el enchufe Schuko (Tipo F) de sus vecinos. En su lugar utiliza el estándar nacional Tipo J (norma SEV 1011), caracterizado por tres clavijas redondas de 4,0 milímetros en una disposición triangular muy estrecha, dentro de un receptáculo empotrado con forma de hexágono.",
+        "Esta arquitectura impide físicamente que un enchufe Schuko europeo de 4,8 milímetros entre en la pared suiza. Solo las clavijas planas finas Europlug (Tipo C, de dos pines de 4,0 mm sin tierra, habituales en cargadores de móvil) caben directamente sin adaptador. En cuanto llevas un portátil con toma de tierra, un secador o una regleta, necesitas un adaptador Tipo J."
+      ]
+    },
+    {
+      "heading": "El reto oculto de las tomas triples suizas en hoteles y trenes",
+      "paragraphs": [
+        "En Suiza es muy común encontrar bloques de pared con tres enchufes Tipo J agrupados en vertical u horizontal dentro de un mismo marco hexagonal (tomas T13). Si compras un adaptador universal ancho o un modelo genérico mal diseñado, su carcasa chocará contra el marco plástico antes de que los pines hagan contacto.",
+        "Por eso conviene elegir adaptadores con cuello hexagonal biselado como los de SKROSS, Brennenstuhl, TESSAN o Ceptics, que respetan las cotas exactas de la normativa suiza para encajar incluso en tomas triples o en los enchufes estrechos de los trenes panorámicos SBB."
+      ],
+      "callout": {
+        "label": "Voltaje en Suiza: 230V / 50Hz",
+        "text": "Si viajas desde España, Argentina o Chile, el voltaje suizo es compatible con tus aparatos. Si viajas desde México, Colombia o EE. UU. (110V–127V), comprueba que tus equipos indiquen 100–240V."
+      }
+    },
+    {
+      "heading": "Qué llevar si viajas con varios dispositivos desde España o Latinoamérica",
+      "paragraphs": [
+        "Un truco muy eficaz al viajar a Suiza desde España es llevar un único adaptador pasivo de alta calidad (como el SKROSS o el Brennenstuhl) y conectarle una pequeña regleta de viaje europea con varios enchufes Schuko y puertos USB. De este modo, con un solo adaptador de 12 euros puedes alimentar el portátil, la cámara y los móviles a la vez.",
+        "Si viajas desde América con cargadores Tipo A/B, la opción más cómoda es combinar un adaptador TESSAN con USB para la mesilla de noche y un Ceptics compacto para el portátil o la mochila de excursiones."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cómo elegir el mejor adaptador Tipo J para Suiza",
+    "paragraphs": [
+      "Al elegir un adaptador para Suiza, el primer criterio es tu país de origen y el tipo de clavija que tienen tus cargadores. Si sales desde España o cualquier país europeo con enchufes Schuko redondos de dos clavijas gruesas y toma de tierra lateral, busca un adaptador dedicado de Europa a Suiza como el SKROSS o el Brennenstuhl: son más estrechos, baratos y soportan 10A (2.300W) sin holguras.",
+      "El segundo criterio es la geometría del cabezal. Evita los cubos universales deslizantes si sabes que tu hotel tiene tomas empotradas profundas o regletas triples suizas, ya que su frente plano suele chocar con el borde hexagonal. Un adaptador dedicado Tipo J garantiza que las tres clavijas entren por completo y que el pin central de tierra quede conectado para proteger la electrónica del portátil.",
+      "Por último, decide si necesitas puertos USB integrados. Para estancias en hoteles antiguos con un único enchufe libre en la habitación, un modelo como el TESSAN Tipo J con USB-A y USB-C multiplica tus puntos de carga sin añadir regletas. Recuerda también que este mismo estándar Tipo J te servirá si cruzas la frontera hacia Liechtenstein."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador en Suiza para el cargador de mi móvil comprado en España?",
+      "answer": "Si el cargador de tu móvil tiene el enchufe plano y fino de dos patas (Tipo C Europlug), encajará directamente en las tomas suizas Tipo J sin adaptador. Solo necesitarás adaptador para enchufes redondos gruesos (Schuko) con toma de tierra, como los de muchos portátiles."
+    },
+    {
+      "question": "¿Un adaptador para Italia (Tipo L) funciona en Suiza (Tipo J)?",
+      "answer": "No. Aunque ambos tienen tres clavijas en línea o casi en línea, en Italia (Tipo L) los tres pines están perfectamente alineados en línea recta, mientras que en Suiza (Tipo J) el pin central de toma de tierra está desplazado hacia un lado y la toma está empotrada."
+    },
+    {
+      "question": "¿Puedo usar el adaptador Tipo J en los trenes de Suiza (SBB)?",
+      "answer": "Sí. Los trenes suizos SBB cuentan con tomas de corriente Tipo J estándar de 230V bajo los asientos o junto a las mesas. Un adaptador de perfil compacto como el SKROSS o el Ceptics encaja sin problemas en el espacio reducido bajo el asiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adaptadores-enchufe-australia-china-argentina-tipo-i",
+    "mejores-adaptadores-enchufe-estados-unidos-japon-tipo-a-b",
+    "mejores-adaptadores-enchufe-reino-unido-tipo-g",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

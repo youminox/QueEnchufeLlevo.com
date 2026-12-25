@@ -1,0 +1,188 @@
+{
+  "id": 150,
+  "slug": "planchas-pelo-ghd-estados-unidos-japon-voltaje-universal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "¿Funcionan las Planchas ghd en EE. UU., México y Japón? Voltaje Universal vs Secadores",
+  "metaDescription": "Guía técnica clara y verificada sobre planchas pelo ghd en estados unidos japon voltaje: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "planchas pelo ghd en estados unidos japon voltaje",
+  "secondaryKeywords": [
+    "planchas pelo ghd en",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre planchas pelo ghd en estados unidos japon voltaje con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa a USA Tipo B",
+    "BaBylissPRO Dual Voltage Mini"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo A / B (EE. UU. y México) · Tipo A (Japón)",
+    "voltage": "120V (EE. UU.) · 127V (México) · 100V (Japón)",
+    "frequency": "60Hz (EE. UU./MX) · 50/60Hz (JP)",
+    "adapterNeededFromSpain": "Sí, adaptador a Tipo A/B (las planchas ghd son 110–240V, no necesitan convertidor)",
+    "adapterNeededFromLatamUS": "Solo adaptador si tu clavija es Tipo C/I/L; el voltaje de planchas ghd ya es compatible",
+    "keyAlert": "Todas las planchas ghd modernas tienen voltaje universal (110–240V), pero los secadores ghd Helios y ghd Air son de voltaje único y NO funcionan fuera de su región."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1142,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, todas las planchas de pelo ghd modernas (Original, Gold, Platinum+, Chronos, Max y Mini) cuentan con voltaje universal automático (110V–240V), por lo que funcionan en Estados Unidos, México y Japón usando únicamente un adaptador de enchufe Tipo A/B, sin convertidor. En cambio, los secadores ghd Helios y Air son de voltaje único y no sirven.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de herramientas ghd y rivales en EE. UU. (120V), México (127V) y Japón (100V)",
+    "headers": [
+      "Dispositivo",
+      "Rango de voltaje",
+      "¿Funciona en EE. UU. / México?",
+      "¿Funciona en Japón (100V)?"
+    ],
+    "rows": [
+      [
+        "Planchas ghd (Gold, Platinum+, Chronos, Original)",
+        "110V–240V automático",
+        "Sí, solo con adaptador Tipo A/B",
+        "Sí (calienta algo más lento a 100V)"
+      ],
+      [
+        "Rizadores ghd Curve (Wand / Tong)",
+        "110V–240V automático",
+        "Sí, solo con adaptador Tipo A/B",
+        "Sí, sin convertidor"
+      ],
+      [
+        "Secador ghd Flight / Flight+ (viaje)",
+        "120V / 240V selector manual",
+        "Sí, girando el selector a 120V",
+        "Sí, en posición 120V (menor caudal)"
+      ],
+      [
+        "Secadores ghd Helios y ghd Air",
+        "220–240V (o 120V si es versión US)",
+        "No si es modelo europeo (sin fuerza)",
+        "No (riesgo de fallo o aire tibio)"
+      ],
+      [
+        "Dyson Airwrap / Supersonic (comparativa)",
+        "Voltaje único por país",
+        "No si fue comprado en Europa/Latam 220V",
+        "No (protección electrónica bloquea arranque)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa a USA Tipo B",
+      "badge": "Adaptador ideal para planchas ghd",
+      "bestFor": "Conectar planchas de pelo ghd europeas o latinoamericanas (Schuko / Tipo C) en EE. UU., México y Canadá",
+      "plugStandard": "Tipo B (NEMA 5-15 con toma de tierra)",
+      "voltage": "100V–250V (no convierte voltaje)",
+      "powerOrCapacity": "Hasta 1.875W a 125V (15A)",
+      "priceRange": "12 € – 17 € / $13 – $18 USD",
+      "keySpecs": [
+        "Soporta hasta 15A reales, sobrado para el pico térmico de una plancha ghd",
+        "Entrada Schuko/universal firme que evita que el enchufe pesado se caiga",
+        "Puertos USB-A / USB-C adicionales para cargar el móvil en el baño",
+        "Carcasa ignífuga certificada para uso continuo"
+      ],
+      "pros": [
+        "Aguanta sin calentarse el consumo de calentamiento rápido de la plancha",
+        "No se suelta de las tomas estadounidenses flojas",
+        "Compacto y económico para llevar en el neceser"
+      ],
+      "cons": [
+        "En Japón muchas habitaciones antiguas solo tienen tomas de 2 clavijas (Tipo A sin tierra)",
+        "No sirve para secadores de pelo europeos de 220V"
+      ],
+      "analysis": "Para viajar con una plancha ghd europea a EE. UU. o México, el adaptador debe soportar intensidad sin holguras. El TESSAN Tipo B ofrece hasta 15A (1.875W a 125V), sobrado para una ghd a 185 °C, con agarre firme en tomas de baño.",
+      "queryES": "TESSAN adaptador Europa a USA Tipo B",
+      "queryUS": "TESSAN Europe to US Type B plug adapter"
+    },
+    {
+      "name": "BaBylissPRO Dual Voltage Mini",
+      "badge": "Alternativa compacta de viaje",
+      "bestFor": "Quienes prefieren no arriesgar su plancha principal o buscan tamaño de equipaje de mano",
+      "plugStandard": "Tipo A (o versión europea según tienda) 100V–240V",
+      "voltage": "100V–240V universal automático",
+      "powerOrCapacity": "25W–35W de bajo consumo",
+      "priceRange": "28 € – 42 € / $30 – $45 USD",
+      "keySpecs": [
+        "Placas cerámicas de titanio con voltaje dual 100–240V",
+        "Longitud ultracompacta de 15 cm para bolso o cabina",
+        "Alcanza hasta 220 °C estable en redes de 100V a 240V",
+        "Bajo consumo eléctrico compatible con cualquier adaptador sencillo"
+      ],
+      "pros": [
+        "Ocupa una fracción del espacio de una plancha profesional",
+        "Acepta perfectamente los 100V de Japón sin perder ritmo de calentamiento",
+        "Ideal para retoques de flequillo y viajes cortos sin facturar"
+      ],
+      "cons": [
+        "No sustituye a una ghd Platinum+ para melenas muy largas o densas",
+        "Sin selector digital de temperatura"
+      ],
+      "analysis": "Si viajas a Japón o vuelas solo con equipaje de mano, la BaBylissPRO Nano Titanium Mini protege tu plancha principal de golpes. Al operar entre 100V y 240V con apenas 30W, funciona con cualquier adaptador básico Tipo A en Tokio o Tipo B en Nueva York.",
+      "queryES": "BaBylissPRO plancha viaje dual voltage",
+      "queryUS": "BaBylissPRO Nano Titanium Mini dual voltage"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué las planchas ghd sí funcionan en Estados Unidos, México y Japón",
+      "paragraphs": [
+        "Todas las planchas ghd actuales (Original, Gold, Platinum+, Chronos, Max y Mini) y los rizadores ghd Curve integran fuente conmutada de voltaje universal (110V–240V, 50/60Hz), por lo que funcionan en Estados Unidos (120V), México (127V) y Japón (100V).",
+        "Al conectarla, su electrónica interna detecta la tensión de entrada y ajusta la potencia para mantener los 185 °C constantes, sin necesidad de transformador ni convertidor de voltaje."
+      ],
+      "callout": {
+        "label": "Advertencia sobre convertidores baratos",
+        "text": "Nunca conectes una plancha ghd con control electrónico (como Platinum+ o Chronos) a un convertidor de viaje económico de onda modificada o tipo triac (de los que dicen «2000W para secadores»). Pueden dañar la placa base de la plancha."
+      }
+    },
+    {
+      "heading": "El matiz de Japón (100V) y el tipo de clavija en hoteles nipones",
+      "paragraphs": [
+        "Aunque Estados Unidos usa 120V y México 127V, Japón opera a 100V (50Hz en el este como Tokio y 60Hz en el oeste como Osaka o Kioto). En la práctica, las planchas ghd etiquetadas como 110–240V también arrancan y alcanzan los 185 °C en Japón, aunque pueden tardar entre 10 y 20 segundos extra en completar el calentamiento inicial respecto a Europa.",
+        "El detalle físico más importante en Japón es el enchufe: allí predomina el Tipo A (dos clavijas planas paralelas, sin pin redondo de tierra). Si tu ghd europea lleva un enchufe Schuko redondo con toma de tierra y llevas un adaptador Tipo B de tres patas, te encontrarás con que muchos baños japoneses solo tienen tomas de dos ranuras. Lleva siempre un adaptador Tipo A (dos patas planas) que admita el enchufe europeo."
+      ]
+    },
+    {
+      "heading": "La gran excepción: secadores ghd Helios y ghd Air vs ghd Flight+",
+      "paragraphs": [
+        "Muchos viajeros asumen que, si la plancha ghd es universal, el secador de la misma marca también lo es. Es un error costoso: los secadores profesionales ghd Helios y ghd Air tienen motor y resistencia de voltaje único (220–240V en Europa/Sudamérica o 120V en EE. UU.). Si conectas un ghd Helios europeo de 230V en Estados Unidos o Japón, apenas expulsará aire tibio sin fuerza; y si conectas un secador estadounidense de 120V en Europa, se quemará en segundos.",
+        "La única excepción de la marca es el secador compacto de viaje ghd Flight / Flight+, que sí es dual voltage. Para usarlo en Estados Unidos, México o Japón debes girar manualmente el dial selector situado en el mango hasta la posición «120V» con ayuda de una moneda antes de enchufarlo, y volver a ponerlo en «240V» al regresar a casa."
+      ],
+      "bullets": [
+        "Comprueba siempre la etiqueta grabada cerca del cable o en la cara interior del brazo de la plancha antes de viajar.",
+        "Si usas herramientas Dyson (Airwrap o Supersonic), recuerda que NO son multivoltaje: un Dyson europeo no encenderá en EE. UU. ni en Japón."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito un convertidor de voltaje para mi plancha ghd en Estados Unidos?",
+      "answer": "No. Las planchas ghd modernas ajustan el voltaje automáticamente entre 110V y 240V. Solo necesitas un adaptador físico de enchufe europeo/latinoamericano a clavija estadounidense (Tipo A o Tipo B) que soporte al menos 10A–15A."
+    },
+    {
+      "question": "¿Qué pasa si en Japón mi adaptador tiene tres clavijas (Tipo B) y la pared solo dos (Tipo A)?",
+      "answer": "No podrás enchufarlo en esa toma de dos ranuras. En Japón abundan los tomacorrientes Tipo A sin orificio de tierra, especialmente en baños de hoteles estándar. Lleva un adaptador de dos clavijas planas (Tipo A) compatible con tu enchufe."
+    },
+    {
+      "question": "¿Puedo llevar la plancha ghd sin cable (ghd Unplugged) en la cabina del avión?",
+      "answer": "Sí, pero únicamente en el equipaje de mano, nunca en la maleta facturada. La ghd Unplugged contiene una batería de iones de litio que está sujeta a la normativa aeronáutica IATA; asegúrate además de activar su modo avión o bloqueo de seguridad."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

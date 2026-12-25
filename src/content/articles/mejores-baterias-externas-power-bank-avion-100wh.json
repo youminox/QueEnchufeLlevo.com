@@ -1,0 +1,299 @@
+{
+  "id": 5,
+  "slug": "mejores-baterias-externas-power-bank-avion-100wh",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "baterias-externas-avion",
+  "title": "Mejores Baterías Externas (Power Banks < 100 Wh) Aptas para Avión",
+  "metaDescription": "Selección verificada de las mejores power banks aprobadas para cabina de avión (bajo 100 Wh IATA) de Anker, UGREEN, Baseus e INIU para móvil y portátil.",
+  "primaryKeyword": "mejores baterias externas power bank para avion",
+  "secondaryKeywords": [
+    "power bank apta para avion 100wh",
+    "mejor bateria externa viaje 20000mah",
+    "power bank portatil cabina avion",
+    "bateria externa anker ugreen avion"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking) centrada en mejores baterias externas power bank para avion con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "Anker Prime 20000mAh 200W A1336",
+    "UGREEN Nexode 20000mAh 145W",
+    "Anker Prime 27650mAh 250W",
+    "Baseus Blade HD 20000mAh 100W",
+    "INIU B63 25000mAh 100W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Carga por puerto USB-C (compatible en cualquier país mediante cargador GaN o USB del asiento)",
+    "voltage": "3.6V – 3.7V nominal en celdas / Salida USB-C PD 5V a 28V (100W–250W)",
+    "frequency": "Corriente continua (DC); límite legal IATA/TSA/EASA de 100 Wh en equipaje de mano",
+    "adapterNeededFromSpain": "Solo necesitas tu cargador de pared habitual para recargar la power bank en destino",
+    "adapterNeededFromLatamUS": "Recarga universal por USB-C en cualquier país (5V–20V); nunca factures la batería en la bodega del avión",
+    "keyAlert": "Prohibido llevar baterías externas en el equipaje facturado (bodega). Deben viajar siempre en cabina y mostrar claramente los Wh (< 100 Wh) en su carcasa."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "12 min de lectura",
+  "wordCount": 2328,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-baterias-externas-power-bank-avion-100wh.webp",
+  "imageAlt": "Batería externa de aluminio anodizado apta para cabina de avión junto a auriculares inalámbricos y funda de pasaporte en una sala de aeropuerto",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Las mejores baterías externas aptas para avión (bajo el límite legal IATA de 100 Wh sin permiso especial) son la Anker Prime 20000mAh 200W (A1336, 72 Wh) por su potencia y pantalla informativa, y la Anker Prime 27650mAh 250W (99.54 Wh) si buscas la máxima capacidad permitida en cabina. Para presupuestos más ajustados o formato plano en mochila, destacan la UGREEN Nexode 145W, la Baseus Blade HD y la INIU B63.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores power banks aprobadas para avión (< 100 Wh)",
+    "headers": [
+      "Modelo",
+      "Capacidad real (Wh)",
+      "Potencia Máx.",
+      "Puertos",
+      "Mejor uso en vuelo"
+    ],
+    "rows": [
+      [
+        "Anker Prime 20000mAh 200W A1336",
+        "20,000 mAh (72 Wh)",
+        "200W (100W + 100W)",
+        "2 USB-C + 1 USB-A",
+        "Cargar dos portátiles a máxima velocidad"
+      ],
+      [
+        "Anker Prime 27650mAh 250W",
+        "27,650 mAh (99.54 Wh)",
+        "250W (140W PD 3.1)",
+        "2 USB-C + 1 USB-A",
+        "Tope legal IATA y vuelos intercontinentales"
+      ],
+      [
+        "UGREEN Nexode 20000mAh 145W",
+        "20,000 mAh (72 Wh)",
+        "145W (100W + 45W)",
+        "2 USB-C + 1 USB-A",
+        "Mejor equilibrio calidad-precio para laptop"
+      ],
+      [
+        "Baseus Blade HD 20000mAh 100W",
+        "20,000 mAh (74 Wh)",
+        "100W (65W + 30W)",
+        "2 USB-C + 2 USB-A",
+        "Formato ultraplano para funda de portátil"
+      ],
+      [
+        "INIU B63 25000mAh 100W",
+        "25,000 mAh (92.5 Wh)",
+        "100W (65W + 35W)",
+        "2 USB-C + 1 USB-A",
+        "Máxima autonomía económica bajo 100 Wh"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker Prime 20000mAh 200W A1336",
+      "badge": "Mejor equilibrio cabina-potencia",
+      "bestFor": "Viajeros profesionales que necesitan cargar portátil y móvil rápido en escalas",
+      "plugStandard": "Recarga por USB-C (hasta 100W) o base magnética opcional",
+      "voltage": "72 Wh (20,000 mAh) — Aprobada IATA/TSA/EASA",
+      "powerOrCapacity": "200W totales (100W máx. por puerto USB-C)",
+      "priceRange": "99€ – 129€ / $109 – $129 USD",
+      "keySpecs": [
+        "72 Wh certificados e impresos claramente en la base para controles aeroportuarios",
+        "Dos puertos USB-C de 100W cada uno funcionando simultáneamente (200W reales)",
+        "Pantalla OLED a color con vatios en tiempo real, temperatura y tiempo restante",
+        "Recarga completa de 0 a 100% en unos 75 minutos con cargador de 100W"
+      ],
+      "pros": [
+        "Tamaño vertical tipo lata muy compacto para entregar 200W reales",
+        "Pantalla telemetría útil para verificar que el cable y el portátil negocian bien los vatios",
+        "Recarga ultrarrápida a 100W durante escalas cortas en aeropuertos",
+        "Etiqueta de 72 Wh muy por debajo del umbral de 100 Wh: cero problemas en aduanas"
+      ],
+      "cons": [
+        "Precio elevado frente a opciones de 100W–145W",
+        "Su peso (~540 g) es denso si viajas con mochila ultraligera"
+      ],
+      "analysis": "La Anker Prime 20000mAh 200W (A1336) es el estándar de oro actual para trabajar en aeropuertos y vuelos largos. Con 72 Wh reales, pasa cualquier filtro de seguridad aeroportuario en Europa, Estados Unidos, Latinoamérica o Asia sin requerir autorización previa de la aerolínea. Su gran ventaja frente a baterías convencionales es que sus dos puertos USB-C pueden entregar 100W cada uno al mismo tiempo, permitiendo recargar dos portátiles a la vez o mantener un MacBook Pro al 100% mientras cargas una cámara. Además, poder recargar la propia batería a 100W en apenas una hora y cuarto durante una escala cambia por completo la logística de viaje.",
+      "queryES": "Anker Prime 20000mAh 200W A1336 power bank",
+      "queryUS": "Anker Prime 20000mAh 200W power bank A1336"
+    },
+    {
+      "name": "Anker Prime 27650mAh 250W",
+      "badge": "Máxima capacidad legal IATA",
+      "bestFor": "Vuelos transoceánicos de +10 horas con MacBook Pro 16\" o equipo audiovisual",
+      "plugStandard": "Recarga por USB-C hasta 140W (incluso 170W usando dos puertos)",
+      "voltage": "99.54 Wh (27,650 mAh) — Justo bajo el límite de 100 Wh",
+      "powerOrCapacity": "250W totales (hasta 140W PD 3.1 en un puerto)",
+      "priceRange": "139€ – 179€ / $149 – $179 USD",
+      "keySpecs": [
+        "99.54 Wh exactos: la máxima energía legal permitida sin permiso especial en cabina",
+        "Salida USB-C PD 3.1 de 140W para MacBook Pro 16\"",
+        "Conectividad Bluetooth con app Anker para localizar la batería por sonido y ver salud",
+        "Soporta recarga dual simultánea de hasta 170W (0-100% en ~37 minutos)"
+      ],
+      "pros": [
+        "Exprime al milímetro el límite legal de 100 Wh de la aviación civil",
+        "140W reales en USB-C1: carga rápida incluso en portátiles exigentes",
+        "Función de búsqueda por pitido desde el móvil si la olvidas bajo el asiento",
+        "Recarga dual ultrarrápida para emergencias antes de embarcar"
+      ],
+      "cons": [
+        "Pesa unos 665 gramos y es voluminosa",
+        "En algunos controles estrictos de Asia (China) conviene señalar la cifra '99.54Wh' impresa en la base"
+      ],
+      "analysis": "La normativa internacional IATA fija en 100 Wh el límite de baterías de litio que puedes subir a cabina sin tramitar permisos con la aerolínea. Anker diseñó la Prime 27650mAh 250W exactamente para rozar esa frontera con 99.54 Wh. Es la batería más capaz del mercado para vuelos largos sin enchufe operativo en el asiento: proporciona casi una carga completa adicional a un MacBook Pro de 16 pulgadas o más de cinco cargas completas a un smartphone moderno, y su compatibilidad con PD 3.1 de 140W garantiza que el portátil no pierda batería mientras editas vídeo o trabajas a bordo.",
+      "queryES": "Anker Prime 27650mAh 250W power bank",
+      "queryUS": "Anker Prime 27650mAh 250W power bank"
+    },
+    {
+      "name": "UGREEN Nexode 20000mAh 145W",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Viajeros con portátil de 13-15 pulgadas que buscan potencia y ahorro",
+      "plugStandard": "Recarga rápida USB-C de 65W",
+      "voltage": "72 Wh (20,000 mAh) — Aprobada para cabina",
+      "powerOrCapacity": "145W totales (100W en C1 + 45W en C2)",
+      "priceRange": "69€ – 89€ / $75 – $99 USD",
+      "keySpecs": [
+        "USB-C1 de hasta 100W + USB-C2 de hasta 45W + USB-A de 18W",
+        "Pantalla digital LED numérica con porcentaje exacto de batería restante",
+        "Modo de carga de baja corriente para auriculares y relojes inteligentes",
+        "Celdas de alta densidad con certificaciones UL y CE"
+      ],
+      "pros": [
+        "Mucho más económica que la gama Anker Prime manteniendo 100W en C1",
+        "Permite cargar un portátil a 100W y un smartphone a 45W simultáneamente",
+        "Formato rectangular plano fácil de acomodar en el bolsillo del asiento del avión",
+        "Incluye cable trenzado USB-C de 100W en la caja en la mayoría de packs"
+      ],
+      "cons": [
+        "La recarga de la propia batería está limitada a 65W (tarda casi 2 horas)",
+        "La pantalla muestra porcentaje simple, sin datos de vatios ni temperatura"
+      ],
+      "analysis": "Si quieres el rendimiento de una power bank de gama alta para cargar un ordenador portátil en vuelo pero sin pagar más de 100 euros, la UGREEN Nexode 20000mAh 145W es la compra más racional. Entrega 100W limpios por su puerto C1 y reserva 45W en el segundo puerto USB-C para un teléfono o tablet, sumando 145W reales sin sobrecalentamientos. Aunque su pantalla LED es más sencilla y su autorrecarga de 65W es algo más lenta que la de Anker, su precio habitual en oferta la convierte en la favorita de la mayoría de viajeros.",
+      "queryES": "UGREEN Nexode 20000mAh 145W power bank",
+      "queryUS": "UGREEN 145W 20000mAh power bank"
+    },
+    {
+      "name": "Baseus Blade HD 20000mAh 100W",
+      "badge": "Más delgada para mochilas",
+      "bestFor": "Quienes llevan mochila fina de portátil y odian los ladrillos gruesos",
+      "plugStandard": "Recarga por USB-C hasta 65W",
+      "voltage": "74 Wh (20,000 mAh) — Aprobada para cabina",
+      "powerOrCapacity": "100W totales (100W solo en C1, o 65W + 30W)",
+      "priceRange": "59€ – 79€ / $65 – $85 USD",
+      "keySpecs": [
+        "Grosor ultradelgado de apenas 18 mm (cabe en el compartimento plano del laptop)",
+        "2 puertos USB-C (100W máx.) + 2 puertos USB-A",
+        "Pantalla digital con voltaje, amperaje y tiempo estimado restante",
+        "Versión HD más ligera (~445 g) y compacta que la Blade original"
+      ],
+      "pros": [
+        "Diseño tipo libro ultraplano que reparte el peso y no abulta en la mochila",
+        "Cuatro puertos totales para cargar portátil, móvil, reloj y cámara a la vez",
+        "Pantalla informativa muy clara con datos en tiempo real",
+        "Excelente estabilidad térmica gracias a su gran superficie de disipación"
+      ],
+      "cons": [
+        "Su huella ancha y larga ocupa más espacio sobre la bandeja pequeña del avión",
+        "Con dos puertos USB-C activos baja a 65W + 30W (suficiente para ultrabooks, justo para Pro 16\")"
+      ],
+      "analysis": "Las baterías cilíndricas o tipo ladrillo suelen crear bultos incómodos en mochilas urbanas estrechas. La Baseus Blade HD 20000mAh 100W soluciona ese problema con un chasis de solo 1,8 centímetros de grosor que se desliza junto al portátil sin deformar la funda. Además, esa geometría plana mejora la disipación pasiva del calor cuando entrega 100W sostenidos. Sus 74 Wh cumplen sobradamente la normativa aeronáutica y sus cuatro puertos la hacen sumamente práctica al llegar al hotel.",
+      "queryES": "Baseus Blade HD 20000mAh 100W power bank",
+      "queryUS": "Baseus Blade HD 20000mAh 100W power bank"
+    },
+    {
+      "name": "INIU B63 25000mAh 100W",
+      "badge": "Máxima autonomía económica",
+      "bestFor": "Viajeros que buscan 92.5 Wh y 100W al mejor precio posible",
+      "plugStandard": "Recarga por USB-C hasta 65W",
+      "voltage": "92.5 Wh (25,000 mAh) — Aprobada IATA",
+      "powerOrCapacity": "100W en USB-C1 + 45W en USB-C2",
+      "priceRange": "49€ – 65€ / $55 – $69 USD",
+      "keySpecs": [
+        "25,000 mAh (92.5 Wh), un 25% más de energía que los modelos de 20,000 mAh",
+        "Puerto USB-C1 de 100W y puerto USB-C2 de 45W",
+        "Garantía extendida de 3 años por parte del fabricante",
+        "Soporte integrado deslizable para apoyar el móvil en el avión"
+      ],
+      "pros": [
+        "Imbatible relación Wh por euro/dólar dentro de marcas fiables",
+        "92.5 Wh reales permiten recargar casi un portátil entero y un teléfono varias veces",
+        "El soporte plegable integrado para smartphone resulta muy cómodo en vuelos sin pantalla",
+        "Garantía de 3 años superior a la media del sector"
+      ],
+      "cons": [
+        "Carcasa plástica menos premium que el aluminio de Anker o UGREEN",
+        "Solo indica la carga mediante pantalla numérica simple"
+      ],
+      "analysis": "INIU se ha consolidado como una alternativa muy fiable frente a las marcas más caras. El modelo B63 ofrece 25,000 mAh (92.5 Wh reales), acercándose al tope aéreo de 100 Wh por aproximadamente la mitad de precio que la Anker Prime 27650mAh. Entrega 100W en su puerto principal para cargar portátiles sin problemas y añade detalles prácticos para viajar, como una pequeña pestaña abatible que hace de soporte para ver películas en el móvil durante el vuelo.",
+      "queryES": "INIU 25000mAh 100W power bank",
+      "queryUS": "INIU B63 25000mAh 100W power bank"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Normativa aérea IATA, TSA y EASA: la regla de los 100 Wh explicada sin confusiones",
+      "paragraphs": [
+        "Muchas aerolíneas y viajeros confunden los miliamperios-hora (mAh) con los vatios-hora (Wh). Las normas internacionales de aviación civil (IATA, TSA en Estados Unidos y EASA en Europa) no miden el límite en mAh, sino exclusivamente en Wh.",
+        "Hasta 100 Wh puedes llevar baterías externas libremente en tu equipaje de mano (cabina) sin pedir permiso. Entre 100 Wh y 160 Wh necesitas autorización previa de la aerolínea y estás limitado a un máximo de 2 unidades. Por encima de 160 Wh está terminantemente prohibido subirlas a un avión comercial. Para calcular los Wh de cualquier batería, multiplica sus mAh por 3.7V y divide entre 1000: por ejemplo, 27,000 mAh × 3.7 / 1000 = 99.9 Wh (el límite exacto)."
+      ],
+      "callout": {
+        "label": "Advertencia en controles de seguridad",
+        "text": "Nunca metas una power bank en la maleta facturada de bodega: los escáneres la detectarán y abrirán tu maleta para retirarla. Además, evita modelos sin la cifra de Wh impresa en la carcasa, especialmente si viajas por China o aeropuertos asiáticos."
+      }
+    },
+    {
+      "heading": "Capacidad real vs. capacidad anunciada: por qué 20,000 mAh no cargan 4 veces un móvil de 5,000 mAh",
+      "paragraphs": [
+        "Un error habitual es pensar que una batería externa de 20,000 mAh cargará exactamente cuatro veces un teléfono de 5,000 mAh. En la práctica, las celdas internas funcionan a 3.7V, mientras que la salida USB-C eleva el voltaje a 5V, 9V, 15V o 20V. Entre la conversión de voltaje y el calor generado en el proceso, la eficiencia real útil ronda entre el 65% y el 75%.",
+        "Por eso, una power bank de 20,000 mAh (72–74 Wh) entrega en realidad unos 48–54 Wh efectivos al dispositivo final: suficiente para cargar unas 2.5 a 3 veces un smartphone moderno o aportar alrededor del 70%–85% de carga a un MacBook Air o portátil de 60 Wh."
+      ]
+    },
+    {
+      "heading": "Cómo cargar una power bank de alta capacidad durante escalas cortas",
+      "paragraphs": [
+        "Llevar una batería de 25,000 mAh vacía sirve de poco si tarda seis horas en recargarse en el hotel. Al elegir una power bank de viaje, fija la vista tanto en la potencia de salida (OUT) como en la de entrada (IN).",
+        "Modelos como la Anker Prime 20000mAh (100W de entrada) o la Anker Prime 27650mAh (hasta 140W–170W de entrada) se recuperan por completo en menos de 75 minutos mientras desayunas o esperas en la puerta de embarque, siempre que las conectes a un cargador GaN de 100W con un cable USB-C certificado de 5A."
+      ]
+    },
+    {
+      "heading": "Carga pasante (Pass-Through) y cuidado de las celdas en viajes largos",
+      "paragraphs": [
+        "Si llegas tarde al hotel con un solo enchufe libre cerca de la cama, la función de carga pasante (Pass-Through Charging) permite enchufar el cargador GaN a la power bank y, al mismo tiempo, conectar el móvil o el reloj a la batería externa para que todo amanezca al 100%.",
+        "Aunque modelos como Anker Prime y UGREEN Nexode soportan esta función con gestión térmica activa, conviene reservarla para emergencias nocturnas y evitar usarla bajo mantas o dentro de mochilas cerradas. Mantener las baterías entre el 20% y el 80% cuando no estás viajando también prolonga la vida útil de las celdas de litio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar una power bank para viajar en avión",
+    "paragraphs": [
+      "En primer lugar, define si vas a cargar un ordenador portátil o solo teléfonos y cámaras. Si únicamente cargas móviles y auriculares, una batería compacta de 10,000 mAh (37 Wh) y 20W–30W te basta y pesa la mitad. En cambio, para cargar un portátil necesitas obligatoriamente salida USB-C Power Delivery de al menos 45W–65W (o 100W–140W para MacBook Pro), como las cinco analizadas en este ranking.",
+      "En segundo lugar, verifica que el fabricante imprima de forma legible la capacidad en vatios-hora (Wh) en el cuerpo de la batería. En controles estrictos de Asia, Estados Unidos o vuelos regionales, los agentes de seguridad pueden rechazar baterías cuya etiqueta esté borrada o no indique explícitamente que está por debajo de 100 Wh.",
+      "Por último, ten en cuenta el formato físico según tu equipaje. Un diseño plano como la Baseus Blade HD desaparece en el compartimento del portátil, mientras que un bloque vertical como la Anker Prime A1336 ocupa menos superficie sobre la estrecha mesa abatible del asiento de clase turista."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas baterías externas de menos de 100 Wh puedo llevar en el avión?",
+      "answer": "La normativa general de la IATA y TSA permite llevar varias baterías externas para uso personal siempre que viajen en el equipaje de mano y cada una sea inferior a 100 Wh (la mayoría de aerolíneas fijan un tope práctico de entre 2 y 4 unidades por pasajero; algunas aerolíneas asiáticas limitan a 2 unidades). Nunca pueden ir en la maleta facturada."
+    },
+    {
+      "question": "¿Puedo usar mi power bank durante el despegue o dentro del vuelo?",
+      "answer": "Sí está permitido usarla durante el vuelo de crucero para cargar móviles, tablets o portátiles, aunque muchas aerolíneas piden desconectarla durante el despegue y el aterrizaje o prohíben cargarla usando los enchufes del asiento. Algunas compañías asiáticas prohíben el uso activo durante todo el vuelo por precaución térmica: consulta siempre las indicaciones de la tripulación."
+    },
+    {
+      "question": "¿Una power bank de 30,000 mAh está permitida en cabina sin permiso?",
+      "answer": "Depende de sus Wh exactos, pero casi todas las de 30,000 mAh rondan los 111 Wh (30,000 × 3.7 / 1000 = 111 Wh), por lo que superan el límite de 100 Wh y requieren autorización previa de la aerolínea. Para viajar sin trámites ni riesgos en el arco de seguridad, quédate en modelos de 20,000 mAh a 27,650 mAh (< 100 Wh)."
+    },
+    {
+      "question": "¿Qué pasa si el enchufe del avión no funciona o entrega poca potencia?",
+      "answer": "Es muy habitual que las tomas AC de los asientos estén flojas o limitadas a 75W (saltando la protección si enchufas un cargador de 100W). Llevar una power bank de 72 Wh a 99.5 Wh cargada al 100% antes de embarcar es el mejor seguro para no quedarte sin batería en vuelos largos."
+    }
+  ],
+  "relatedSlugs": [
+    "ugreen-nexode-power-bank-20000mah-145w-avion-analisis",
+    "anker-prime-power-bank-20000mah-200w-a1336-analisis",
+    "mejores-baterias-externas-magsafe-qi2-viaje",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

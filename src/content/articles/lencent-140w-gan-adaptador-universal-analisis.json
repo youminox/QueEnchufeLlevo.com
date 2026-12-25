@@ -1,0 +1,231 @@
+{
+  "id": 99,
+  "slug": "lencent-140w-gan-adaptador-universal-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "adaptadores-universales",
+  "title": "LENCENT 140W GaN Universal: Análisis de Carga PD 3.1 en Viajes",
+  "metaDescription": "Análisis detallado de LENCENT 140W GaN: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "lencent 140w gan adaptador universal analisis",
+  "secondaryKeywords": [
+    "lencent 140w gan",
+    "lencent 140w gan opiniones amazon",
+    "lencent 140w gan especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en lencent 140w gan adaptador universal analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "LENCENT 140W GaN",
+    "MOMAX 1-World 140W GaN",
+    "TESSAN 140W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Deslizadores integrados para Tipo A/B (USA/Latam), Tipo C (Europa), Tipo G (UK) y Tipo I (Australia/Argentina/China)",
+    "voltage": "100V - 250V (adaptador pasivo en toma AC + cargador GaN universal)",
+    "frequency": "50 Hz / 60 Hz",
+    "adapterNeededFromSpain": "Ninguno; sus patas Tipo C entran en España y sus otros 3 formatos cubren >150 países",
+    "adapterNeededFromLatamUS": "Ninguno; despliega patas Tipo A y Tipo I directamente",
+    "keyAlert": "No convierte voltaje en la toma frontal AC. Además, por su peso (~310 g), puede inclinarse en enchufes de pared desgastados."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "9 min de lectura",
+  "wordCount": 1760,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El LENCENT 140W GaN Universal combina un adaptador de viaje para más de 150 países con un cargador PD 3.1 capaz de entregar 140W reales en un solo puerto USB-C (ideal para MacBook Pro 16\"). Incluye toma AC frontal universal, tres puertos USB-C, dos USB-A y fusible reemplazable de 10A, aunque su peso de unos 310 gramos exige tomas de pared firmes.",
+  "comparisonTable": {
+    "caption": "Comparativa del LENCENT 140W GaN frente a los otros adaptadores universales de 140W en Amazon",
+    "headers": [
+      "Modelo",
+      "Potencia máx. USB-C",
+      "Puertos USB",
+      "Fusible AC",
+      "Peso aprox.",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "LENCENT 140W GaN Universal",
+        "140 W (PD 3.1)",
+        "3x USB-C + 2x USB-A",
+        "10 A (con repuesto)",
+        "310 g",
+        "59 € - 79 €"
+      ],
+      [
+        "MOMAX 1-World 140W GaN",
+        "140 W (PD 3.1)",
+        "3x USB-C + 2x USB-A",
+        "10 A (auto-rearmable/repuesto)",
+        "325 g",
+        "75 € - 95 €"
+      ],
+      [
+        "TESSAN 140W GaN Universal",
+        "140 W (PD 3.1)",
+        "3x USB-C + 1x USB-A",
+        "10 A (doble fusible)",
+        "298 g",
+        "65 € - 85 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "LENCENT 140W GaN",
+      "badge": "Modelo Analizado",
+      "bestFor": "Creadores de contenido y viajeros con MacBook Pro 16\" o dos portátiles en ruta internacional",
+      "plugStandard": "Universal retráctil (Tipo A/C/G/I) + Toma AC frontal multiformato",
+      "voltage": "100V - 250V ~ 50/60Hz (máx. 2500W a 250V / 1000W a 100V en AC)",
+      "powerOrCapacity": "140 W totales (USB-C1 hasta 140W PD 3.1)",
+      "priceRange": "59 € - 79 €",
+      "keySpecs": [
+        "Protocolo USB Power Delivery 3.1 (28V / 5A) en puerto USB-C1",
+        "5 puertos USB totales (3x USB-C + 2x USB-A) + 1 toma AC frontal",
+        "Doble fusible de 10A integrado (uno activo + uno de repuesto)",
+        "Estuche rígido de viaje incluido en el paquete"
+      ],
+      "pros": [
+        "Elimina la necesidad de llevar el enorme cargador original de 140W de Apple o Dell",
+        "Reparto inteligente para cargar dos portátiles a la vez (65W + 65W)",
+        "Precio habitualmente inferior al de MOMAX manteniendo electrónica GaN de 140W",
+        "Botones deslizadores con bloqueo firme para que las patas no se hundan al enchufar"
+      ],
+      "cons": [
+        "Peso y volumen considerables (~310 g) que pueden hacer palanca en enchufes flojos",
+        "Sin conexión a tierra real en la toma frontal AC (adaptador de 2 polos)",
+        "Para aprovechar los 140W requiere cable USB-C de 240W (EPR), no uno estándar de 100W"
+      ],
+      "analysis": "El LENCENT 140W GaN Universal lleva el concepto de adaptador todo en uno al terreno profesional. Hasta hace poco, los adaptadores universales estaban limitados a 15W o 35W en sus puertos USB, obligándote a cargar igualmente con el ladrillo original de tu portátil. LENCENT integra un módulo GaN con estándar PD 3.1 capaz de negociar 28V a 5A (140W) por su puerto USB-C1, recargando un MacBook Pro de 16 pulgadas al 50% en menos de media hora. Si viajas con un compañero o llevas dos equipos, los puertos USB-C1 y USB-C2 ofrecen 65W + 65W simultáneos mientras dejan energía para el móvil. El peaje lógico de tanta densidad electrónica es su tamaño de cubo grueso y sus 310 gramos, por lo que en enchufes verticales antiguos de Estados Unidos o Japón conviene apoyarlo sobre una regleta o mesilla si notas holgura.",
+      "queryES": "LENCENT 140W GaN Adaptador Universal",
+      "queryUS": "LENCENT 140W GaN Universal Travel Adapter"
+    },
+    {
+      "name": "MOMAX 1-World 140W GaN",
+      "badge": "Alternativa de Marca Premium",
+      "bestFor": "Viajeros que buscan la máxima calidad de acabados y certificación en aeropuertos",
+      "plugStandard": "Universal deslizante (A/C/G/I) + toma AC frontal",
+      "voltage": "100V - 250V ~ 50/60Hz",
+      "powerOrCapacity": "140 W PD 3.1 (3x USB-C + 2x USB-A)",
+      "priceRange": "75 € - 95 €",
+      "keySpecs": [
+        "Puerto USB-C1 de 140W reales con soporte PD 3.1 y PPS",
+        "Carcasa con diseño transparente parcial o mate de alta resistencia",
+        "Protección contra sobrecarga con fusible de 10A",
+        "Certificaciones CE, FCC y RoHS completas"
+      ],
+      "pros": [
+        "Acabado mecánico de los deslizadores ligeramente más suave que en modelos económicos",
+        "Gestión térmica muy refinada bajo cargas sostenidas de 120W–140W",
+        "Compatible con prácticamente todos los estándares de enchufe del mundo"
+      ],
+      "cons": [
+        "Precio entre 15 y 20 euros más alto que el LENCENT equivalente",
+        "También pesa por encima de los 300 gramos"
+      ],
+      "analysis": "El MOMAX 1-World 140W GaN es prácticamente el hermano gemelo en especificaciones del LENCENT 140W, pero posicionado en un rango de precio superior por su prestigio de marca y diseño exterior más cuidado. Ofrece la misma matriz de puertos (tres USB-C, dos USB-A y una toma AC universal) y entrega exactamente 140W en PD 3.1 o 65W+65W en doble portátil. Su ventaja radica en unos deslizadores mecánicos algo más refinados y una disipación térmica muy estable si editas vídeo durante horas conectado a la corriente, aunque para la mayoría de viajeros el LENCENT ofrece el mismo rendimiento eléctrico por menos dinero.",
+      "queryES": "MOMAX 1-World 140W GaN",
+      "queryUS": "MOMAX 140W GaN Universal Travel Adapter"
+    },
+    {
+      "name": "TESSAN 140W GaN",
+      "badge": "Alternativa Compacta",
+      "bestFor": "Quienes prefieren la garantía habitual de TESSAN en adaptadores de viaje",
+      "plugStandard": "Universal deslizante (A/C/G/I) + toma AC",
+      "voltage": "100V - 250V ~ 50/60Hz",
+      "powerOrCapacity": "140 W PD 3.1 (3x USB-C + 1x USB-A)",
+      "priceRange": "65 € - 85 €",
+      "keySpecs": [
+        "USB-C1 hasta 140W y USB-C2 hasta 100W en uso individual",
+        "Diseño ligeramente más contenido al prescindir de un segundo USB-A",
+        "Doble fusible de 10A incluido",
+        "Indicador LED discreto"
+      ],
+      "pros": [
+        "Unos 12–15 gramos más ligero que LENCENT y MOMAX",
+        "Excelente reparto de potencia en los dos primeros puertos USB-C",
+        "Alta disponibilidad y buenas valoraciones en Amazon España"
+      ],
+      "cons": [
+        "Solo incluye 1 puerto USB-A frente a los 2 del LENCENT",
+        "No incluye cable USB-C de 240W en la caja"
+      ],
+      "analysis": "TESSAN compite en la categoría de los 140W con una propuesta muy equilibrada que sacrifica un puerto USB-A antiguo para ganar unos milímetros de compacidad. Si ya has migrado casi todos tus cables a USB-C, el TESSAN 140W GaN resulta igual de capaz que el LENCENT para alimentar estaciones de trabajo portátiles, drones y teléfonos rápidos, con una marca ampliamente probada entre viajeros hispanohablantes.",
+      "queryES": "TESSAN 140W GaN Adaptador Universal",
+      "queryUS": "TESSAN 140W GaN Universal Travel Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diseño, bloqueos de clavijas y ergonomía en enchufes internacionales",
+      "paragraphs": [
+        "El LENCENT 140W GaN adopta el formato clásico de prisma rectangular de los adaptadores universales, pero con una densidad interna notablemente superior. En sus laterales se encuentran los cuatro deslizadores independientes para Reino Unido (Tipo G), Europa (Tipo C), Estados Unidos/Japón (Tipo A) y Australia/Argentina/China (Tipo I).",
+        "Un punto positivo en la construcción de LENCENT es el sistema de bloqueo mecánico: al empujar un deslizador hasta el final, las clavijas quedan trabadas para que no se retraigan hacia adentro cuando haces fuerza contra un enchufe de hotel nuevo. Para recogerlas, debes pulsar el botón lateral de liberación. No obstante, su peso de 310 gramos supone una limitación física real en tomas de pared verticales de Estados Unidos o Japón que estén muy usadas: al no tener tercer pin de tierra, el bloque tiende a cabecear ligeramente hacia abajo si no lo apoyas."
+      ]
+    },
+    {
+      "heading": "Pruebas de potencia PD 3.1: cómo gestiona los 140W en escenarios reales",
+      "paragraphs": [
+        "La gran diferencia de este modelo frente a adaptadores universales de 35W o 65W es su compatibilidad con USB Power Delivery 3.1 (Extended Power Range). Conectando un único cable certificado de 240W al puerto USB-C1, el cargador negocia 28V a 5A para entregar 140W reales, igualando al cargador original del MacBook Pro de 16 pulgadas.",
+        "Al conectar varios equipos a la vez, la controladora GaN redistribuye la carga de forma inteligente para evitar sobrecargas:"
+      ],
+      "bullets": [
+        "1 dispositivo (USB-C1): hasta 140W (PD 3.1) para workstations o MacBook Pro 16\".",
+        "2 portátiles (USB-C1 + USB-C2): 65W + 65W simultáneos (130W combinados).",
+        "Portátil + Móvil + Tablet (3x USB-C): 65W + 45W + 20W sin caídas de ritmo.",
+        "Carga nocturna total (todos los USB ocupados): mantiene 65W en el puerto principal y reparte el resto entre los cuatro puertos secundarios."
+      ]
+    },
+    {
+      "heading": "Compatibilidad de voltaje y el límite real del fusible de 10A",
+      "paragraphs": [
+        "Como ocurre con todos los adaptadores universales de viaje, conviene separar claramente el funcionamiento de sus puertos USB del de su toma AC frontal. Los puertos USB-C y USB-A aceptan cualquier corriente entre 100V y 250V (50/60Hz) y transforman la energía a voltaje seguro de carga para tus dispositivos.",
+        "Por el contrario, la toma AC frontal multiformato es puramente pasiva: deja pasar exactamente el voltaje de la pared del país donde estés. Además, está protegida por un fusible de 10 amperios. Esto significa que en Europa o Asia (230V) soporta hasta 2.300W–2.500W, pero en Estados Unidos, México o Japón (110V–120V) el límite máximo cae a unos 1.100W. Si intentas enchufar un secador de pelo o una plancha de 1.800W en América a través de este adaptador, fundirás el fusible al instante."
+      ]
+    },
+    {
+      "heading": "Para quién sí y para quién no merece la pena el LENCENT 140W GaN",
+      "paragraphs": [
+        "Este adaptador es una herramienta sobresaliente para fotógrafos, desarrolladores, editores de vídeo y parejas que viajan con dos ordenadores portátiles y múltiples cámaras o drones. Sustituye de golpe dos cargadores de portátil pesados y un adaptador de viaje tradicional, ahorrando espacio neto en la mochila.",
+        "En cambio, si viajas ligero con un único MacBook Air, un móvil y un reloj, sus 310 gramos y su tamaño abultado resultan excesivos. Para ese perfil de equipaje de mano minimalista, un cargador de 65W o un adaptador compacto como el Anker Nano Travel Adapter o el EPICKA TA-105 Max de 75W resultan mucho más cómodos de llevar y se sujetan mejor en cualquier enchufe."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué necesitas saber antes de pedir el LENCENT 140W GaN",
+    "paragraphs": [
+      "Si decides comprar el LENCENT 140W GaN en Amazon, hay un detalle técnico imprescindible que muchos compradores pasan por alto: para desbloquear los 140W reales (28V/5A) del protocolo PD 3.1 necesitas obligatoriamente un cable USB-C certificado para 240W (EPR). Si utilizas un cable estándar de 100W, el cargador limitará automáticamente la entrega a 100W (20V/5A), independientemente de lo potente que sea tu portátil.",
+      "También conviene tener en cuenta que, en determinados países como Sudáfrica o India (clavijas Tipo M o Tipo D de pines gruesos) y en las tomas antiguas exclusivamente Tipo B con toma de tierra obligatoria para aparatos metálicos, ningún adaptador universal de este formato sustituye a una clavija dedicada con toma de tierra física.",
+      "Por último, revisa el precio frente a sus dos competidores directos: si el LENCENT se sitúa entre 59 € y 72 €, ofrece la mejor relación potencia-precio del mercado de 140W universales. Si por alguna oferta puntual el MOMAX 1-World 140W o el TESSAN 140W están al mismo precio, cualquiera de los tres cumplirá con idéntica solvencia eléctrica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El LENCENT 140W GaN convierte el voltaje de 110V a 220V?",
+      "answer": "No. Sus puertos USB-C y USB-A sí son multivoltaje universal (100–250V) para cargar portátiles y móviles en todo el mundo, pero la toma AC frontal no transforma voltaje; solo adapta la forma física de la clavija."
+    },
+    {
+      "question": "¿Carga realmente un MacBook Pro de 16 pulgadas a máxima velocidad?",
+      "answer": "Sí. Usando el puerto USB-C1 de forma individual junto con un cable USB-C de 240W (o el cable MagSafe 3 original de Apple), entrega los 140W completos del estándar PD 3.1."
+    },
+    {
+      "question": "¿Se puede usar dentro de un avión?",
+      "answer": "Por su peso de 310 gramos, suele caerse o desconectarse en los enchufes desgastados de los asientos de avión. Para volar, es más práctico llevar un cargador ligero de 65W o una power bank de hasta 100Wh."
+    },
+    {
+      "question": "¿Qué pasa si se funde el fusible de 10A?",
+      "answer": "El LENCENT 140W GaN incorpora una pequeña bandeja lateral donde se aloja el fusible de 10A activo y un segundo fusible de repuesto. Si alguna vez salta por exceso de consumo en la toma AC, puedes cambiarlo en segundos sin herramientas."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-nano-travel-adapter-5-en-1-analisis",
+    "epicka-ta-105-max-75w-gan-adaptador-viaje-analisis",
+    "mejores-adaptadores-enchufe-universales-viaje",
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis"
+  ]
+}

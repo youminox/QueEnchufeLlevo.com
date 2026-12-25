@@ -1,0 +1,257 @@
+{
+  "id": 197,
+  "slug": "mejores-adaptadores-enchufe-brasil-tipo-n",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "adaptadores-por-tipo-enchufe",
+  "title": "Mejores Adaptadores de Enchufe Tipo N para Brasil (10A y 20A)",
+  "metaDescription": "Comparativa técnica de mejores adaptadores de enchufe tipo n para brasil (10a y 20a) con modelos reales verificados en Amazon España y Amazon USA/Latam, pros, contras y guía de compra.",
+  "primaryKeyword": "mejores adaptadores de enchufe para brasil tipo n",
+  "secondaryKeywords": [
+    "adaptadores de enchufe para brasil tipo n",
+    "ceptics brazil type n adapter amazon",
+    "comparativa viaje calidad precio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en mejores adaptadores de enchufe para brasil tipo n con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "Ceptics Brazil Type N Adapter",
+    "SKROSS Country Adapter World to Brazil",
+    "TESSAN Adaptador Brasil Tipo N",
+    "Oreilet Type N 3-Pin"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo N (NBR 14136: 3 pines redondos en hexágono; 10A = 4.0 mm y 20A = 4.8 mm)",
+    "voltage": "127V o 220V según la ciudad y el estado",
+    "frequency": "60 Hz",
+    "adapterNeededFromSpain": "Recomendado (Tipo C fino encaja en 10A, pero Tipo F Schuko NO entra en el hueco hexagonal Tipo N)",
+    "adapterNeededFromLatamUS": "Obligatorio desde México, Colombia, Argentina, Chile, Perú y EE. UU.",
+    "keyAlert": "Brasil mezcla 127V (Río, São Paulo) y 220V (Brasilia, Recife, Florianópolis) en el mismo país: verifica siempre el voltaje local antes de enchufar aparatos no duales."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "9 min de lectura",
+  "wordCount": 1875,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores adaptadores Tipo N para Brasil en Amazon son el Ceptics Brazil Type N Adapter (compacto y compatible con entrada universal), el SKROSS World to Brazil (certificación de seguridad y toma de tierra real), el TESSAN Adaptador Brasil Tipo N (con puertos USB integrados) y el Oreilet Type N 3-Pin (económico para packs). Todos encajan tanto en tomas brasileñas de 10A como de 20A.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores adaptadores Tipo N para Brasil verificados en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo de entrada",
+      "Amperaje máx.",
+      "Puertos USB",
+      "Toma de tierra",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Ceptics Brazil Type N Adapter",
+        "Universal (A, B, C, E, F, G, I)",
+        "10A (hasta 2500W a 250V)",
+        "No (o según pack)",
+        "Sí (3 pines Tipo N)",
+        "12 € – 18 €"
+      ],
+      [
+        "SKROSS World to Brazil",
+        "Schuko, Euro, USA, UK, AUS",
+        "10A (hasta 2500W a 250V)",
+        "No (modelo directo)",
+        "Sí (certificada)",
+        "17 € – 24 €"
+      ],
+      [
+        "TESSAN Adaptador Brasil Tipo N",
+        "Universal + USB",
+        "10A (hasta 2500W a 250V)",
+        "2 USB-A + 1 USB-C (varía)",
+        "Sí (3 pines Tipo N)",
+        "15 € – 21 €"
+      ],
+      [
+        "Oreilet Type N 3-Pin",
+        "Universal (A, B, C, F)",
+        "10A / 16A según lote",
+        "No",
+        "Sí (3 pines Tipo N)",
+        "10 € – 14 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ceptics Brazil Type N Adapter",
+      "badge": "Mejor valorado en Amazon",
+      "bestFor": "Viajeros desde EE. UU., México, Colombia y España que buscan un adaptador Tipo N fiable y ligero",
+      "plugStandard": "Entrada universal a salida Tipo N (NBR 14136)",
+      "voltage": "100-250V (hasta 10A)",
+      "powerOrCapacity": "1 toma AC universal",
+      "priceRange": "12 € – 18 € / $10 – $15 USD",
+      "keySpecs": [
+        "Cuerpo hexagonal biselado que entra sin obstáculos en tomas empotradas brasileñas",
+        "Pines de 4.0 mm compatibles tanto con enchufes de 10A como de 20A",
+        "Toma de tierra física conectada al pin central desplazado",
+        "Diseño ultracompacto con LED indicador de tensión"
+      ],
+      "pros": [
+        "Encaje perfecto en el pozo hexagonal profundo de las tomas brasileñas modernas",
+        "Acepta clavijas gruesas europeas Schuko (Tipo F) y americanas (Tipo A/B)",
+        "Disponible en paquetes individuales o de 2 y 3 unidades a muy buen precio"
+      ],
+      "cons": [
+        "La versión estándar no incluye puertos USB integrados",
+        "No convierte voltaje (muy importante en Brasil donde hay zonas de 127V y 220V)"
+      ],
+      "analysis": "El adaptador Tipo N de Ceptics resuelve el problema número uno que encuentran los viajeros en Brasil: los adaptadores universales cuadrados chocan contra el borde del receptáculo hexagonal empotrado de la norma NBR 14136. Ceptics diseña la parte frontal del adaptador exactamente con la silueta hexagonal brasileña, permitiendo que los tres pines de 4.0 mm penetren hasta el fondo con firmeza. Al usar pines de 10A (4.0 mm), entra sin problemas tanto en tomacorrientes residenciales de 10A como en tomas industriales o de baño de 20A (4.8 mm). Es la opción más práctica si ya llevas tu propio cargador GaN.",
+      "queryES": "Ceptics adaptador Brasil Tipo N",
+      "queryUS": "Ceptics Brazil Type N Travel Adapter"
+    },
+    {
+      "name": "SKROSS Country Adapter World to Brazil",
+      "badge": "Máxima seguridad",
+      "bestFor": "Nómadas digitales y viajeros con portátiles metálicos o equipos que requieren tierra certificada",
+      "plugStandard": "Universal a salida Tipo N (NBR 14136)",
+      "voltage": "100-250V (10A / 1270W a 127V, 2200W a 220V)",
+      "powerOrCapacity": "1 toma AC directa con conexión a tierra",
+      "priceRange": "17 € – 24 € / $18 – $25 USD",
+      "keySpecs": [
+        "Diseño suizo certificado conforme a estándares IEC y NBR 14136",
+        "Pines parcialmente aislados para evitar contacto accidental al enchufar",
+        "Conexión de tierra real para enchufes Schuko (Tipo F) y americanos (Tipo B)",
+        "Carcasa compacta de policarbonato de alta resistencia"
+      ],
+      "pros": [
+        "Construcción muy superior a los adaptadores genéricos sin marca",
+        "Retención mecánica excelente: no se desconecta por el peso de cargadores grandes",
+        "Aislamiento parcial en la base de los pines para mayor seguridad"
+      ],
+      "cons": [
+        "Precio más elevado por unidad que Ceptics u Oreilet",
+        "Sin puertos USB integrados en el adaptador base"
+      ],
+      "analysis": "SKROSS destaca por no recortar en seguridad eléctrica interna. En Brasil es habitual encontrar hoteles con cableado antiguo o humedad costera en Río de Janeiro y Salvador de Bahía, por lo que contar con una toma de tierra real y contactos de latón bien calibrados evita chispazos o calentamientos al conectar un ordenador portátil. El SKROSS World to Brazil acepta clavijas europeas gruesas Tipo F sin forzarlas y ofrece una sujeción tan firme que permite conectar regletas de viaje ligeras sin que el conjunto cabecee en la pared.",
+      "queryES": "SKROSS adaptador Brasil Tipo N",
+      "queryUS": "SKROSS Country Adapter World to Brazil"
+    },
+    {
+      "name": "TESSAN Adaptador Brasil Tipo N",
+      "badge": "Mejor con puertos USB",
+      "bestFor": "Viajeros que quieren enchufar un portátil y cargar móviles/tabletas en un solo bloque",
+      "plugStandard": "Universal a salida Tipo N (NBR 14136)",
+      "voltage": "100-250V (hasta 10A)",
+      "powerOrCapacity": "1 toma AC + puertos USB-A y USB-C integrados",
+      "priceRange": "15 € – 21 € / $16 – $22 USD",
+      "keySpecs": [
+        "Cabezal hexagonal Tipo N compatible con tomas de 10A y 20A",
+        "Puertos USB integrados para cargar teléfono, reloj y power bank a la vez",
+        "Toma AC superior/frontal libre para cargadores de portátil o cámara",
+        "Indicador LED discreto que confirma presencia de corriente en la pared"
+      ],
+      "pros": [
+        "Ahorra llevar una regleta si solo necesitas cargar varios dispositivos USB",
+        "Compatible con tomas brasileñas modernas y antiguas de dos orificios redondos",
+        "Muy buena relación prestaciones-precio en Amazon"
+      ],
+      "cons": [
+        "Al ser más voluminoso, puede tapar la segunda toma en enchufes dobles brasileños",
+        "Los puertos USB son de carga estándar/básica (no GaN de 65W)"
+      ],
+      "analysis": "Si quieres reducir el número de cargadores en tu equipaje hacia Brasil, el adaptador Tipo N de TESSAN añade puertos USB-A y USB-C directamente sobre la clavija brasileña de tres pines. Esto resulta especialmente cómodo en habitaciones de hoteles económicos o apartamentos de Airbnb donde solo hay un enchufe libre junto a la cama. Mantiene la silueta hexagonal necesaria para entrar en las tomas profundas NBR 14136 y deja libre la toma AC para tu cargador principal.",
+      "queryES": "TESSAN adaptador enchufe Brasil Tipo N",
+      "queryUS": "TESSAN Brazil Travel Plug Adapter Type N"
+    },
+    {
+      "name": "Oreilet Type N 3-Pin Adapter",
+      "badge": "Mejor pack económico",
+      "bestFor": "Grupos o familias que necesitan varios adaptadores sencillos al menor coste",
+      "plugStandard": "Universal a salida Tipo N",
+      "voltage": "100-250V (10A máx.)",
+      "powerOrCapacity": "1 toma AC universal",
+      "priceRange": "10 € – 14 € / $9 – $13 USD",
+      "keySpecs": [
+        "Formato miniatura fácil de guardar en cualquier bolsillo",
+        "Compatible con clavijas Tipo A, B, C y F hacia toma Tipo N",
+        "Pines de 4.0 mm válidos para tomas brasileñas de 10A y 20A",
+        "Habitualmente vendido en packs de 2 o 3 unidades en Amazon"
+      ],
+      "pros": [
+        "Coste por unidad muy bajo en packs múltiples",
+        "Ligero y sin partes móviles que puedan romperse",
+        "Encaja bien en tomas dobles sin estorbar al adaptador contiguo"
+      ],
+      "cons": [
+        "Calidad de plásticos más sencilla que SKROSS o Ceptics",
+        "No recomendable para aparatos de alto consumo térmico continuo"
+      ],
+      "analysis": "El adaptador Tipo N de Oreilet es una solución básica y directa para quienes viajan en familia o necesitan equipar varios enchufes de una habitación a la vez. Al carecer de electrónica USB interna, es prácticamente indestructible frente a caídas y ocupa muy poco espacio. Cumple perfectamente su función como puente físico para cargadores de teléfonos, cámaras y portátiles ligeros, aunque para cargas elevadas o uso profesional continuo recomendamos subir a Ceptics o SKROSS.",
+      "queryES": "Oreilet adaptador Brasil Tipo N",
+      "queryUS": "Oreilet Brazil Type N Plug Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué un adaptador universal normal suele fallar en Brasil (norma NBR 14136)",
+      "paragraphs": [
+        "Brasil utiliza de forma oficial el enchufe Tipo N (norma NBR 14136), un estándar exclusivo del país (junto con Sudáfrica en parte) que consiste en tres pines redondos dispuestos en triángulo obtuso dentro de un pozo hexagonal empotrado de 11 mm de profundidad. Muchos viajeros cometen el error de confiar en la clavija Tipo C de su adaptador universal genérico, pero al llegar al hotel descubren que el cuerpo cuadrado del adaptador choca con las paredes del hueco hexagonal y no llega al fondo.",
+        "Además, quienes viajan desde España deben saber que la clavija fina de un cargador de móvil (Tipo C de 4.0 mm) sí entra en las tomas brasileñas de 10A, pero la clavija gruesa redonda de un portátil o regleta europea (Tipo F Schuko de 4.8 mm) NO entra ni por diámetro ni por forma en el enchufe brasileño."
+      ]
+    },
+    {
+      "heading": "Diferencia real entre tomas de 10A y 20A en Brasil",
+      "paragraphs": [
+        "Dentro del estándar Tipo N existen dos tamaños de orificio: el de 10 amperios (pines de 4.0 mm de diámetro, el más común en dormitorios y salas) y el de 20 amperios (pines de 4.8 mm, habitual en cocinas, baños, aires acondicionados y algunos hoteles). La regla de compatibilidad es unidireccional y muy sencilla:",
+        "Un adaptador con pines de 10A (4.0 mm), como los cuatro modelos analizados en esta guía, encaja físicamente tanto en tomas de 10A como en tomas de 20A (en estas últimas puede quedar con una mínima holgura, pero hace contacto eléctrico). En cambio, un enchufe o adaptador con pines gruesos de 20A (4.8 mm) NO entrará en una toma residencial de 10A."
+      ],
+      "callout": {
+        "label": "Cuidado con el voltaje mixto en Brasil",
+        "text": "Brasil no tiene un único voltaje nacional: Río de Janeiro, São Paulo y Belo Horizonte usan principalmente 127V (60Hz), mientras que Brasilia, Recife, Fortaleza y Florianópolis usan 220V (60Hz), e incluso algunos hoteles tienen tomas de ambos voltajes etiquetadas. Comprueba siempre que tu aparato sea 100-240V."
+      }
+    },
+    {
+      "heading": "Qué pasa si viajas con regletas o cargadores GaN pesados",
+      "paragraphs": [
+        "Dado que los adaptadores dedicados Tipo N ocupan muy poco espacio, una estrategia muy eficaz para viajar por Brasil es llevar un único cargador GaN multipuerto (65W–100W) o una regleta pequeña de viaje y conectarla a un adaptador robusto con toma de tierra como el SKROSS o el Ceptics. Evita colgar bloques de más de 300 gramos directamente de un adaptador de 2 pines sin tierra en tomas de 20A, ya que el peso hará que se desconecte con facilidad."
+      ]
+    },
+    {
+      "heading": "Secadores, planchas de pelo y electrodomésticos en hoteles brasileños",
+      "paragraphs": [
+        "Si viajas con secador de pelo o plancha térmica, recuerda que en Brasil el amperaje máximo de un adaptador Tipo N estándar es de 10A. En ciudades de 127V como Río de Janeiro o São Paulo, 10A equivalen a un máximo de 1,270W: cualquier secador convencional de 1,800W o 2,000W excederá ese límite si lo conectas a un adaptador de 10A, además de que un aparato europeo de 230V perderá casi toda su potencia calorífica.",
+        "En destinos de 220V como Brasilia o Florianópolis, un secador europeo de 230V funcionará a plena potencia dentro de los 2,200W que soporta un adaptador Tipo N de 10A con toma de tierra, mientras que un secador de 120V de México o EE. UU. se dañará de inmediato."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué revisar antes de elegir tu adaptador para Brasil",
+    "paragraphs": [
+      "El primer requisito imprescindible al comprar un adaptador para Brasil en Amazon es verificar en las fotos que tenga el cuerpo hexagonal estrecho y tres pines redondos (con el pin central ligeramente desplazado hacia un lado, nunca alineado como el antiguo estándar italiano Tipo L). Si el adaptador tiene un bloque frontal plano y ancho justo detrás de los pines, no entrará en las tomas empotradas modernas de hoteles brasileños.",
+      "El segundo criterio es el diámetro de los pines: elige siempre adaptadores declarados de 10A (4.0 mm) para garantizar compatibilidad en el 100% de las habitaciones, tanto en enchufes de 10A como en tomas de 20A. Por último, decide si prefieres un puente pasivo compacto (Ceptics o SKROSS) para usar con tu propio cargador rápido USB-C, o un modelo con puertos USB integrados (TESSAN) para multiplicar las salidas cuando viajas en pareja."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los cargadores españoles de dos patas finas sirven en Brasil?",
+      "answer": "Sí, los cargadores finos Tipo C (4.0 mm) como los de teléfonos móviles suelen encajar en las tomas Tipo N brasileñas de 10A. Sin embargo, los enchufes gruesos Tipo F (Schuko) de portátiles y regletas europeas no encajan y requieren un adaptador Tipo N."
+    },
+    {
+      "question": "¿Un adaptador Tipo N de 10A funciona en un enchufe brasileño de 20A?",
+      "answer": "Sí. Los pines de 4.0 mm de un adaptador de 10A entran en los orificios de 4.8 mm de una toma de 20A. Lo que nunca debes superar es el límite de 10 amperios de consumo (unos 1,270W en ciudades de 127V)."
+    },
+    {
+      "question": "¿Necesito convertidor de voltaje para viajar a Brasil desde España o México?",
+      "answer": "Para móviles, cámaras y ordenadores portátiles (100-240V) no necesitas convertidor. Solo debes tener precaución con secadores o planchas de pelo: un secador español de 230V perderá potencia en Río de Janeiro (127V), y un secador mexicano o estadounidense de 120V se quemará en Brasilia o Recife (220V)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adaptadores-enchufe-australia-china-argentina-tipo-i",
+    "mejores-adaptadores-enchufe-estados-unidos-japon-tipo-a-b",
+    "mejores-adaptadores-enchufe-reino-unido-tipo-g",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

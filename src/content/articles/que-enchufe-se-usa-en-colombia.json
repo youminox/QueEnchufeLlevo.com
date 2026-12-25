@@ -1,0 +1,224 @@
+{
+  "id": 100,
+  "slug": "que-enchufe-se-usa-en-colombia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Colombia: Tipo A y B (110V 60Hz) para Viajeros",
+  "metaDescription": "Descubre que enchufe se usa en colombia: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en colombia",
+  "secondaryKeywords": [
+    "adaptador enchufe colombia",
+    "voltaje en colombia",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en colombia con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa a USA Tipo B",
+    "TESSAN TS-WTA02 35W Universal"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo A y Tipo B (estándar norteamericano)",
+    "voltage": "110V – 120V",
+    "frequency": "60 Hz",
+    "adapterNeededFromSpain": "Sí (clavija Tipo C/F europea no encaja)",
+    "adapterNeededFromLatamUS": "No desde EE. UU. y México; Sí desde Argentina, Chile y parte de Perú",
+    "keyAlert": "Los secadores, planchas de pelo o hervidores europeos de 220–240V fijos funcionarán a la mitad de potencia o no calentarán en Colombia (110V)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1526,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Colombia se utilizan enchufes Tipo A (dos clavijas planas paralelas) y Tipo B (dos clavijas planas más un pin redondo de toma a tierra), con un voltaje estándar de 110V y frecuencia de 60 Hz. Si viajas desde España, Argentina o Chile necesitarás un adaptador físico; si vienes desde México o Estados Unidos podrás conectar tus cargadores directamente.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Colombia según país de origen",
+    "headers": [
+      "País de origen",
+      "Clavija de tu equipo",
+      "Voltaje de origen",
+      "¿Necesitas adaptador físico?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (Schuko redondo)",
+        "230V / 50Hz",
+        "Sí, obligatorio a Tipo A/B",
+        "No en cargadores (100-240V); Sí en secadores/planchas de 230V fijos"
+      ],
+      [
+        "México",
+        "Tipo A / B",
+        "127V / 60Hz",
+        "No, encaja directo",
+        "No, compatibilidad total"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B",
+        "110V / 60Hz",
+        "No (red local)",
+        "No (red local)"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C",
+        "220V / 50Hz",
+        "Sí, de Tipo I/C a Tipo A/B",
+        "No en electrónica multivoltaje; Sí en calor 220V"
+      ],
+      [
+        "Chile",
+        "Tipo C / L",
+        "220V / 50Hz",
+        "Sí, de Tipo C/L a Tipo A/B",
+        "No en electrónica multivoltaje; Sí en calor 220V"
+      ],
+      [
+        "Perú",
+        "Tipo A / C (mixto)",
+        "220V / 60Hz",
+        "Solo si tu clavija es Tipo C redonda",
+        "No en electrónica; Sí en aparatos 220V exclusivos"
+      ],
+      [
+        "EE. UU.",
+        "Tipo A / B",
+        "120V / 60Hz",
+        "No, encaja directo",
+        "No, compatible sin transformador"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa a USA Tipo B (3 tomas + 3 USB)",
+      "badge": "Mejor para viajeros desde España, Chile y Argentina",
+      "bestFor": "Viajeros con enchufes europeos Schuko (Tipo F) o Tipo C que necesitan varias tomas en el hotel",
+      "plugStandard": "Entrada Tipo C/E/F (y clavijas finas) a salida Tipo B americana (NEMA 5-15)",
+      "voltage": "100V - 250V (hasta 1875W a 125V, sin conversión de voltaje)",
+      "powerOrCapacity": "3 tomas AC + 2 USB-A + 1 USB-C (5V/3A máx.)",
+      "priceRange": "15€ - 22€ / $16 - $24 USD",
+      "keySpecs": [
+        "Clavija Tipo B con pin de tierra para evitar que el adaptador se suelte de la pared",
+        "Incluye puerto USB-C y dos USB-A integrados",
+        "Peso ligero de unos 135 gramos y tamaño compacto",
+        "Luz LED tenue no molesta para dormir"
+      ],
+      "pros": [
+        "Sujeta con firmeza cargadores pesados gracias al tercer pin de tierra Tipo B",
+        "Permite cargar portátil, móvil y cámara en un solo tomacorriente del hotel",
+        "Compatible con clavijas europeas Tipo C, E y F sin holguras"
+      ],
+      "cons": [
+        "No convierte el voltaje de 110V a 230V",
+        "El puerto USB-C es de carga estándar (15W), insuficiente para laptops"
+      ],
+      "analysis": "Para quien viaja desde España, Argentina o Chile hacia Bogotá, Medellín o Cartagena, este bloque compacto de TESSAN resuelve de raíz el problema habitual de los adaptadores baratos sin toma de tierra que se caen de la pared. Al usar el estándar Tipo B de tres pines, queda anclado en los tomacorrientes colombianos modernos. Además, su diseño en cubo evita bloquear el segundo enchufe de la toma doble de la habitación y suma tres puertos USB útiles para el reloj o los auriculares mientras usas la toma principal para tu cargador GaN.",
+      "queryES": "TESSAN Adaptador Europa a USA Tipo B",
+      "queryUS": "TESSAN European to US Plug Adapter Type B"
+    },
+    {
+      "name": "TESSAN TS-WTA02 35W Universal con GaN",
+      "badge": "Más versátil para escalas internacionales",
+      "bestFor": "Viajeros frecuentes que combinan Colombia con Europa, Reino Unido o Sudamérica",
+      "plugStandard": "Deslizable Tipo A/B, C, G e I + toma universal frontal",
+      "voltage": "100V - 250V (fusible doble de 10A)",
+      "powerOrCapacity": "35W USB-C PD + 2 USB-C + 2 USB-A + 1 toma AC",
+      "priceRange": "28€ - 36€ / $29 - $38 USD",
+      "keySpecs": [
+        "Carga rápida USB-C PD de 35W para MacBook Air, iPad y móviles",
+        "Doble fusible de 10A integrado (uno activo y uno de repuesto)",
+        "Tapa deslizante de seguridad para niños y bloqueo mecánico de clavijas",
+        "Compatible en más de 150 países"
+      ],
+      "pros": [
+        "Reemplaza el cargador del móvil y de la tablet gracias a sus 35W PD",
+        "Fácil transición entre enchufes Tipo A de hoteles antiguos y Tipo B modernos",
+        "Protección interna con fusible reemplazable ante picos de tensión"
+      ],
+      "cons": [
+        "Algo más voluminoso que un adaptador simple sin USB",
+        "No admite aparatos de alto consumo superior a 1100W en redes de 110V"
+      ],
+      "analysis": "Si tu itinerario incluye escalas en Europa o vuelos hacia el Cono Sur después de visitar Colombia, el TESSAN TS-WTA02 evita cargar con adaptadores sueltos. Su conector deslizante US/Colombia queda firme en tomas Tipo A y su puerto USB-C de 35W alcanza para alimentar teléfonos de gama alta y portátiles ligeros durante la noche. Es especialmente práctico en hostales del Eje Cafetero o alojamientos antiguos donde solo hay un tomacorriente disponible junto a la cama.",
+      "queryES": "TESSAN TS-WTA02 35W Adaptador Universal",
+      "queryUS": "TESSAN TS-WTA02 35W Universal Travel Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-de-clavijas-colombia",
+      "heading": "Tipos de enchufe oficiales en Colombia: Tipo A y Tipo B",
+      "paragraphs": [
+        "En todo el territorio colombiano —desde Bogotá, Medellín y Cali hasta Cartagena, Santa Marta y San Andrés— el estándar eléctrico residencial y hotelero es exactamente el mismo que en Estados Unidos y México. Los tomacorrientes aceptan dos formatos oficiales definidos por la Comisión Electrotécnica Internacional (IEC): el Tipo A y el Tipo B.",
+        "El enchufe Tipo A cuenta con dos clavijas planas paralelas sin toma de tierra y es habitual en lámparas, cargadores ligeros y edificios antiguos. El enchufe Tipo B añade una tercera clavija cilíndrica debajo de las dos planas para la conexión a tierra (estándar NEMA 5-15). Un detalle clave para el viajero: cualquier clavija Tipo A encaja sin problemas en una toma de pared Tipo B, pero una clavija Tipo B de tres patas no entrará en un tomacorriente antiguo de dos ranuras Tipo A sin un adaptador de tierra."
+      ],
+      "bullets": [
+        "Tipo A (NEMA 1-15): dos patas planas paralelas, a veces una ligeramente más ancha (clavija polarizada).",
+        "Tipo B (NEMA 5-15): dos patas planas paralelas más un pin redondo inferior de puesta a tierra.",
+        "Hoteles y aeropuertos modernos: casi todos disponen de tomas Tipo B y, en muchos casos, puertos USB-A o USB-C integrados en la mesita de noche."
+      ]
+    },
+    {
+      "id": "voltaje-y-frecuencia-riesgos",
+      "heading": "Voltaje de 110V y frecuencia de 60 Hz: qué pasa con tus equipos",
+      "paragraphs": [
+        "La red eléctrica de Colombia opera a 110V (con oscilaciones nominales entre 110V y 120V) y una frecuencia de 60 Hz. Si vienes de Estados Unidos, Canadá o México, no notarás diferencia alguna. En cambio, si viajas desde España, Argentina o Chile, donde la red funciona a 220V–230V y 50 Hz, debes revisar la etiqueta de entrada (INPUT) de cada dispositivo antes de enchufarlo.",
+        "La buena noticia es que la práctica totalidad de los cargadores modernos de móvil, laptop/portátil, cámara fotográfica, drone, consola portátil y cepillo de dientes eléctrico son multivoltaje: en letra pequeña indican 'INPUT: 100-240V ~ 50/60Hz'. Estos aparatos se adaptan automáticamente a los 110V de Colombia y solo requieren un adaptador físico de clavija."
+      ],
+      "callout": {
+        "label": "Alerta de potencia en 110V",
+        "text": "Aunque conectar un aparato europeo de 230V a una red de 110V rara vez lo quema al instante, los dispositivos de resistencia térmica (secadores de pelo, planchas de cabello GHD o Dyson compradas en Europa, hervidores) recibirán la mitad del voltaje, calentarán muy poco o darán error de placa electrónica."
+      }
+    },
+    {
+      "id": "compatibilidad-espana-vs-america",
+      "heading": "Comparativa rápida: qué necesitas si viajas desde España vs. América",
+      "paragraphs": [
+        "Los viajeros españoles suelen confundirse al ver que en algunos hoteles de Sudamérica existen tomas mixtas donde entra la clavija europea redonda (Tipo C). En Colombia eso no ocurre: las ranuras de pared son estrictamente planas. Ningún cargador español Tipo C o Schuko Tipo F entrará en un enchufe colombiano sin adaptador.",
+        "Por el lado latinoamericano, la situación se divide en dos bloques. Quienes viajan desde México, Centroamérica, Ecuador o Venezuela (donde también predominan Tipo A/B a 110V–127V) conectan sus equipos directo a la pared. Quienes llegan desde Argentina (Tipo I con patas en V), Chile (Tipo L de tres pines en línea) o Brasil (Tipo N) sí necesitan un adaptador hacia Tipo A/B, y deben tener precaución con los secadores o planchas de pelo pensados solo para 220V."
+      ]
+    },
+    {
+      "id": "secadores-planchas-y-portatiles",
+      "heading": "Qué hacer con secadores, planchas Dyson/GHD y portátiles en Colombia",
+      "paragraphs": [
+        "Si llevas un ordenador portátil o MacBook, puedes trabajar con total tranquilidad en cafés de El Poblado o en tu hotel de Bogotá usando un simple adaptador pasivo Tipo A/B, ya que su fuente de alimentación acepta 100–240V. Lo mismo aplica para cargadores GaN multipuerto, power banks y baterías de cámara.",
+        "El problema real aparece con los productos de cuidado personal comprados en Europa, Argentina o Chile. Una plancha Dyson Airwrap o un secador profesional europeo de 230V no funcionará bien en Colombia; incluso usando un transformador elevador de 110V a 220V, estos equipos consumen entre 1,300W y 2,200W, lo que exige convertidores pesados de varios kilos. La opción más inteligente y segura es usar el secador del alojamiento o adquirir un modelo de viaje bivoltage con selector manual 110V/220V."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los enchufes de Colombia son iguales que los de Estados Unidos?",
+      "answer": "Sí, exactamente iguales. Colombia utiliza clavijas Tipo A (dos patas planas) y Tipo B (dos patas planas más toma de tierra redonda) con una tensión de 110V–120V a 60 Hz, idéntica al estándar estadounidense y mexicano."
+    },
+    {
+      "question": "¿Puedo usar un cargador de España en Colombia solo con un adaptador barato?",
+      "answer": "Sí, siempre que sea un cargador de móvil, tablet, portátil o cámara que indique '100-240V' en su etiqueta. Al ser multivoltaje, solo necesitas un adaptador mecánico de clavija europea (Tipo C/F) a Tipo A o B para poder conectarlo."
+    },
+    {
+      "question": "¿Qué pasa si enchufo mi plancha de pelo de 220V en un hotel de Colombia?",
+      "answer": "Al recibir 110V en lugar de 220V–230V, una plancha o secador de voltaje único perderá hasta el 75% de su potencia calorífica, tardará muchísimo en calentar o se apagará por protección electrónica si es un modelo digital como Dyson o GHD."
+    },
+    {
+      "question": "¿Hay tomas de tres patas (Tipo B) en todos los alojamientos colombianos?",
+      "answer": "En hoteles modernos, Airbnb renovados y aeropuertos casi todas las tomas son Tipo B. Sin embargo, en fincas rurales, hostales antiguos o casas tradicionales aún abundan los tomacorrientes Tipo A de solo dos ranuras planas."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": 88,
+  "slug": "que-enchufe-se-usa-en-canada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Canadá: Tipo A y B (120V 60Hz) y Qué Adaptador Llevar",
+  "metaDescription": "Descubre que enchufe se usa en canada: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en canada",
+  "secondaryKeywords": [
+    "adaptador enchufe canada",
+    "voltaje en canada",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en canada con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa a USA/Canadá Tipo B",
+    "Anker Nano Travel Adapter"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo A (2 patas planas) y Tipo B (2 patas planas + 1 redonda de tierra)",
+    "voltage": "120V",
+    "frequency": "60 Hz",
+    "adapterNeededFromSpain": "Sí, adaptador obligatorio de clavija europea (Tipo C/F) a clavija americana Tipo A o B.",
+    "adapterNeededFromLatamUS": "No necesitas adaptador desde México, Colombia, EE. UU. o Perú (tomas Tipo A/B). Sí necesitas adaptador desde Argentina (Tipo I) y Chile (Tipo C/L).",
+    "keyAlert": "El voltaje es de 120V (la mitad que en Europa, Argentina o Chile). Secadores, planchas o cafeteras europeos de 230V funcionarán a media potencia o no arrancarán."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1246,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Canadá (Toronto, Vancouver, Montreal, Quebec y Calgary) se utilizan exactamente los mismos enchufes que en Estados Unidos: Tipo A (dos patas planas paralelas) y Tipo B (dos patas planas más una redonda de toma de tierra), con 120V y 60 Hz. Necesitas adaptador si viajas desde España, Argentina o Chile; no lo necesitas desde México, Colombia, Perú o EE. UU.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Canadá",
+    "headers": [
+      "País de origen",
+      "Clavija de tu aparato",
+      "Voltaje origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (patas redondas)",
+        "230V 50Hz",
+        "Sí, adaptador a Tipo A/B",
+        "No en móviles/laptops; sí en aparatos solo 230V"
+      ],
+      [
+        "México / Colombia / EE. UU.",
+        "Tipo A / B (patas planas)",
+        "110-127V 60Hz",
+        "No, encaja directamente",
+        "No"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C",
+        "220V 60Hz",
+        "No para Tipo A/B; sí para Tipo C",
+        "Solo en aparatos exclusivos de 220V"
+      ],
+      [
+        "Argentina",
+        "Tipo I (patas en V) / Tipo C",
+        "220V 50Hz",
+        "Sí, adaptador a Tipo A/B",
+        "No en cargadores 100-240V; sí en aparatos solo 220V"
+      ],
+      [
+        "Chile",
+        "Tipo C / L (patas redondas)",
+        "220V 50Hz",
+        "Sí, adaptador a Tipo A/B",
+        "No en cargadores 100-240V; sí en aparatos solo 220V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa a Canadá/EE. UU. Tipo B con USB",
+      "badge": "Top Ventas España / Cono Sur",
+      "bestFor": "Viajeros desde España, Argentina o Chile que quieren convertir un enchufe canadiense en varias tomas útiles",
+      "plugStandard": "Entrada Tipo C/F/I / Salida Tipo B (3 patas canadiense/americana)",
+      "voltage": "100-250V (adaptador pasivo, no convierte voltaje)",
+      "powerOrCapacity": "Hasta 1875W a 125V (15A) + tomas AC y puertos USB integrados",
+      "priceRange": "15-23 € / $16-24 USD",
+      "keySpecs": [
+        "Clavija Tipo B con tercera pata redonda de tierra que evita que el adaptador se caiga de la pared",
+        "Múltiples tomas AC europeas + puertos USB-A y USB-C",
+        "Compacto y sin cable, ideal para enchufes dobles de hoteles"
+      ],
+      "pros": [
+        "La tercera pata de tierra sujeta el adaptador con firmeza en enchufes desgastados de aeropuertos",
+        "Permite conectar un portátil español y cargar dos móviles al mismo tiempo",
+        "Mucho más barato que comprar un adaptador en el aeropuerto de Toronto o Montreal"
+      ],
+      "cons": [
+        "No transforma los 120V canadienses a 230V",
+        "Solo sirve para Canadá, Estados Unidos, México y países con Tipo A/B"
+      ],
+      "analysis": "Quienes viajan de España, Argentina o Chile hacia Canadá suelen sufrir el mismo inconveniente con los adaptadores pequeños de dos patas planas: en cuanto conectas el cargador del ordenador portátil, el adaptador cede por el peso y se desconecta del enchufe vertical. El TESSAN Tipo B soluciona esto incorporando la tercera clavija cilíndrica de toma de tierra, que ancla el bloque a la pared con total solidez y añade salidas USB frontales para no depender de un solo puerto.",
+      "queryES": "TESSAN adaptador enchufe Estados Unidos Canada Tipo B",
+      "queryUS": "TESSAN Europe to US Canada plug adapter Type B"
+    },
+    {
+      "name": "Anker Nano Travel Adapter (5-en-1)",
+      "badge": "Más Compacto Multipaís",
+      "bestFor": "Viajeros que buscan la máxima ligereza en vuelos internacionales y puertos USB-C rápidos",
+      "plugStandard": "Clavijas retráctiles Tipo A (Canadá/USA), Tipo C (Europa), Tipo G (UK), Tipo I",
+      "voltage": "100-240V (sin conversión de voltaje)",
+      "powerOrCapacity": "Toma AC pasante + 2x USB-C (hasta 20W) + 2x USB-A",
+      "priceRange": "25-32 € / $25-30 USD",
+      "keySpecs": [
+        "Perfil ultradelgado pensado para entrar en el bolsillo frontal de la mochila",
+        "Carga rápida USB-C de 20W para iPhone o Android sin llevar cargador aparte",
+        "Toma AC universal frontal para tu laptop"
+      ],
+      "pros": [
+        "Ocupa la mitad que los cubos universales tradicionales",
+        "Acabados de alta calidad y protección térmica Anker",
+        "Útil en futuros viajes a Europa, Reino Unido o Asia"
+      ],
+      "cons": [
+        "Su salida canadiense es Tipo A (2 patas, sin toma de tierra)",
+        "Los 20W del USB-C cargan rápido un móvil, pero son lentos para un portátil grande"
+      ],
+      "analysis": "Si priorizas reducir el volumen del equipaje de mano, el Anker Nano Travel Adapter es uno de los adaptadores mejor aprovechados del catálogo actual. Para Canadá despliegas las dos patas planas Tipo A y dispones de inmediato de cuatro puertos USB (incluyendo carga rápida de 20W para tu teléfono) más una toma de corriente alterna frontal para el cargador de tu portátil. Es una solución limpia y reutilizable si luego viajas a otros continentes.",
+      "queryES": "Anker Nano Travel Adapter 5 en 1",
+      "queryUS": "Anker Nano Travel Adapter 5 in 1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-clavija-canada",
+      "heading": "Enchufes Tipo A y Tipo B en Canadá: iguales a Estados Unidos",
+      "paragraphs": [
+        "Canadá comparte exactamente la misma infraestructura eléctrica residencial y hotelera que Estados Unidos. Todas las paredes modernas integran tomas dobles Tipo B: dos ranuras planas verticales paralelas acompañadas de un orificio semicircular inferior para la toma de tierra.",
+        "En edificios antiguos de Montreal o casas históricas de Quebec todavía puedes toparte con enchufes Tipo A (únicamente las dos ranuras planas, sin tierra). Por esta razón, los cargadores de teléfono con dos patas planas entran en cualquier toma del país, mientras que un adaptador de 3 patas Tipo B requerirá un adaptador simple 3-a-2 si te alojas en un edificio muy antiguo."
+      ]
+    },
+    {
+      "id": "voltaje-120v-60hz-canada",
+      "heading": "Voltaje de 120V y 60 Hz: qué pasa si traes equipos de 230V",
+      "paragraphs": [
+        "La red eléctrica canadiense opera a 120 voltios y 60 hercios. Si viajas desde España, Argentina o Chile (220-230V), estás pasando a un país con la mitad de voltaje. A diferencia de lo que ocurre al ir de América a Europa, conectar un aparato español de 230V en Canadá no lo quemará por sobrevoltaje, pero hará que reciba mucha menos energía.",
+        "En dispositivos electrónicos modernos con fuentes conmutadas (móviles, ordenadores portátiles, cámaras, consolas portátiles), la fuente se ajusta automáticamente a los 120V sin pérdida de rendimiento. En cambio, aparatos puramente resistivos o motores simples de 230V girarán lento o apenas calentarán."
+      ],
+      "callout": {
+        "label": "Ojo con los enchufes polarizados Tipo A",
+        "text": "En Canadá muchas tomas Tipo A tienen una ranura plana ligeramente más ancha que la otra (polo neutro). Los adaptadores universales modernos tienen ambas patas del mismo tamaño estrecho para encajar siempre sin forzar."
+      }
+    },
+    {
+      "id": "matriz-espana-latam-canada",
+      "heading": "Qué necesitas llevar según tu país de salida",
+      "paragraphs": [
+        "Si viajas desde México, Colombia o Estados Unidos, puedes olvidarte por completo de los adaptadores: tus cargadores encajan directo en Vancouver, Toronto o Montreal y trabajan al mismo voltaje. Desde Perú, los enchufes de patas planas (Tipo A/B) funcionan directo, pero si tu cargador es de patas redondas (Tipo C) sí necesitarás adaptador.",
+        "Por el contrario, los viajeros de España, Argentina y Chile necesitan adaptador físico obligatorio para absolutamente todos sus equipos, ya que ninguna clavija redonda ni en V entra en las ranuras planas canadienses."
+      ],
+      "bullets": [
+        "España, Argentina y Chile: adaptador a Tipo A o B obligatorio",
+        "México, Colombia y EE. UU.: compatibilidad directa del 100 % sin adaptadores",
+        "Perú: directo si tu clavija es plana; adaptador si tu clavija es redonda Tipo C"
+      ]
+    },
+    {
+      "id": "secadores-dyson-ghd-portatiles-canada",
+      "heading": "Secadores de pelo, planchas Dyson/GHD y portátiles en Canadá",
+      "paragraphs": [
+        "Tu ordenador portátil (MacBook, Dell, HP, Lenovo), tablet, cargador de cámara y batería externa funcionarán en Canadá exactamente igual de rápido que en casa usando un adaptador pasivo simple, siempre que su etiqueta indique '100-240V ~ 50/60Hz'.",
+        "Sin embargo, si llevas un secador de pelo o una plancha Dyson comprada en España, Argentina o Chile (exclusivos de 220-240V), NO funcionarán correctamente en Canadá: el secador echará aire tibio casi sin fuerza o directamente no encenderá por protección de bajo voltaje. Las planchas GHD más recientes sí son bivoltaje universal, pero conviene confirmarlo en la etiqueta del cable antes de meterlas en la maleta; de lo contrario, utiliza el secador del hotel o compra uno económico en Canadá por unos 25 dólares."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El adaptador de Estados Unidos sirve para Canadá?",
+      "answer": "Sí, es exactamente el mismo. Tanto Estados Unidos como Canadá usan enchufes Tipo A y B con 120V y 60 Hz, por lo que cualquier adaptador comprado para EE. UU. funciona en todo Canadá."
+    },
+    {
+      "question": "¿Necesito adaptador en Canadá si viajo desde México o Colombia?",
+      "answer": "No. México, Colombia y Canadá comparten el estándar de clavijas planas Tipo A y B y voltajes compatibles alrededor de 120V y 60 Hz."
+    },
+    {
+      "question": "¿Puedo usar mi secador de pelo de España en Canadá con un adaptador?",
+      "answer": "No funcionará bien. Los secadores españoles están hechos para 230V; al enchufarlos a los 120V de Canadá recibirán la mitad de tensión, calentarán muy poco y perderán potencia. Solo funcionan los secadores de viaje con selector dual 110V/230V."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

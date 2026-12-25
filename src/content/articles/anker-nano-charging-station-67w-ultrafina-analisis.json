@@ -1,0 +1,230 @@
+{
+  "id": 157,
+  "slug": "anker-nano-charging-station-67w-ultrafina-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "regletas-cables-accesorios-viaje",
+  "title": "Anker Nano Charging Station 67W (6 en 1): Análisis de la Regleta Ultrafina",
+  "metaDescription": "Análisis detallado de Anker Nano Charging Station 67W: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "anker nano charging station 67w analisis",
+  "secondaryKeywords": [
+    "anker nano charging station 67w",
+    "anker nano charging station 67w opiniones amazon",
+    "anker nano charging station 67w especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en anker nano charging station 67w analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "Anker Nano Charging Station 67W",
+    "TESSAN TS-105",
+    "Baseus PowerCombo 65W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Versión US (Tipo A plano 45°), disponible versión EU Schuko en tiendas europeas",
+    "voltage": "125V AC en versión US (67W USB es 100-240V en variante global, revisar etiqueta)",
+    "frequency": "50/60Hz",
+    "adapterNeededFromSpain": "Compra la versión EU o verifica el voltaje AC de la regleta antes de usarla en 230V",
+    "adapterNeededFromLatamUS": "No en México, Colombia y EE. UU. (versión Tipo A); sí adaptador físico fuera de América",
+    "keyAlert": "Importante: las tomas AC de la versión estadounidense están certificadas a 125V~; NO conectes la regleta US a 230V sin comprobar la etiqueta de entrada AC."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1640,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Anker Nano Charging Station 67W (6 en 1) combina 2 tomas de corriente alterna AC, 2 puertos USB-C de hasta 67W y 2 puertos USB-A en un cuerpo ultrafino de apenas 19 mm de grosor con cable de 1,5 metros. Es ideal para escritorios de hotel y viajes ligeros donde un solo enchufe debe alimentar hasta seis equipos.",
+  "comparisonTable": {
+    "caption": "Anker Nano Charging Station 67W frente a regletas de viaje rivales en Amazon",
+    "headers": [
+      "Modelo",
+      "Tomas AC",
+      "Puertos USB",
+      "Potencia USB máx.",
+      "Grosor / Formato",
+      "Cable integrado"
+    ],
+    "rows": [
+      [
+        "Anker Nano Charging Station 67W",
+        "2x AC",
+        "2x USB-C + 2x USB-A",
+        "67W (GaN)",
+        "19 mm (ultrafina)",
+        "1,5 m plano"
+      ],
+      [
+        "TESSAN TS-105 (Regleta viaje)",
+        "3x AC (o 4x según región)",
+        "2x USB-A + 1x USB-C",
+        "15W - 20W básicos",
+        "Bloque compacto 35 mm",
+        "1,5 m trenzado"
+      ],
+      [
+        "Baseus PowerCombo 65W",
+        "2x AC / 3x AC",
+        "2x USB-C + 2x USB-A",
+        "65W (GaN)",
+        "Cubo / barra 42 mm",
+        "1,5 m estándar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker Nano Charging Station 67W",
+      "badge": "Modelo Analizado",
+      "bestFor": "Escritorios de hotel, apartamentos turísticos y mesillas de noche con un único enchufe",
+      "plugStandard": "Enchufe plano ultrafino (US Tipo A / versión EU según mercado)",
+      "voltage": "Revisar versión regional: 125V AC (US) / 230V AC (EU)",
+      "powerOrCapacity": "67W USB-C PD + 2 tomas AC",
+      "priceRange": "45 € - 65 € / $45 - $65 USD",
+      "keySpecs": [
+        "Diseño ultrafino de 19 mm con cable plano de 1,5 metros",
+        "6 salidas simultáneas: 2 tomas AC + 2 USB-C + 2 USB-A",
+        "Hasta 67W en un solo USB-C (45W + 22W en doble carga)",
+        "Enchufe de pared plano en ángulo de 45° para caber detrás de cabeceros"
+      ],
+      "pros": [
+        "Grosor mínimo que cabe en cualquier bolsillo delantero de la mochila",
+        "Sustituye al cargador del portátil y a la regleta tradicional en un solo objeto",
+        "Cable de 1,5 metros muy útil cuando el enchufe del hotel está lejos de la cama",
+        "Acabado mate de alta calidad y gestión térmica ActiveShield"
+      ],
+      "cons": [
+        "La versión estadounidense está limitada a 125V en las tomas AC (no usar en 230V)",
+        "El cable de 1,5 m no es retráctil ni desmontable"
+      ],
+      "analysis": "La Anker Nano Charging Station 67W resuelve el gran problema de las habitaciones de hotel y Airbnb: un solo enchufe escondido detrás de la cama y cuatro dispositivos que cargar cada noche. Con apenas 1,9 cm de grosor, parece una cartera tecnológica antes que una regleta. Su bloque GaN integrado entrega hasta 67W por USB-C, potencia de sobra para cargar un MacBook Air o un ultrabook Windows mientras las dos tomas AC traseras alimentan una lámpara, el cargador de la cámara o una máquina CPAP. Su único punto crítico es elegir la versión regional correcta en Amazon, ya que la variante estadounidense no es multivoltaje en las salidas de corriente alterna.",
+      "queryES": "Anker Nano Charging Station 67W",
+      "queryUS": "Anker Nano Charging Station 67W 6-in-1"
+    },
+    {
+      "name": "TESSAN TS-105",
+      "badge": "Más económica y sin sobretensión",
+      "bestFor": "Cruceros y viajeros que solo necesitan multiplicar enchufes con carga USB básica",
+      "plugStandard": "Tipo A (US) / versiones EU disponibles",
+      "voltage": "100-250V según versión",
+      "powerOrCapacity": "3x AC + 3x USB (15W totales USB)",
+      "priceRange": "18 € - 26 € / $18 - $25 USD",
+      "keySpecs": [
+        "Sin protección contra sobretensiones (apta para barcos y cruceros)",
+        "3 tomas de corriente alterna en caras distintas para no estorbarse",
+        "Cable flexible de 1,5 metros con brida de velcro"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que la estación GaN de Anker",
+        "Apta para cruceros donde prohíben regletas con supresor de picos",
+        "Más tomas AC físicas (3 frente a 2)"
+      ],
+      "cons": [
+        "Sus puertos USB son lentos (15W) y no cargan un ordenador portátil",
+        "Formato más grueso y menos elegante sobre la mesa"
+      ],
+      "analysis": "La TESSAN TS-105 es la opción práctica si ya llevas tu propio cargador GaN potente y solo quieres multiplicar enchufes en la habitación o en un crucero. Al no incluir carga rápida de 67W por USB, es mucho más barata y cumple con las normas de navieras que vetan las regletas con supresor de sobretensiones. Sin embargo, para quien busca dejar el cargador del portátil en casa y llevar un todo-en-uno fino, la Anker Nano 67W ofrece una integración muy superior.",
+      "queryES": "TESSAN regleta viaje pequeña USB",
+      "queryUS": "TESSAN TS-105 Travel Power Strip"
+    },
+    {
+      "name": "Baseus PowerCombo 65W",
+      "badge": "Rival GaN de potencia similar",
+      "bestFor": "Quienes prefieren formato cubo/barra sobre escritorio con 65W USB-C",
+      "plugStandard": "US (125V) o EU Schuko (250V)",
+      "voltage": "Según versión regional",
+      "powerOrCapacity": "65W USB-C GaN + tomas AC",
+      "priceRange": "38 € - 55 € / $39 - $59 USD",
+      "keySpecs": [
+        "Tecnología GaN de 65W con soporte PPS",
+        "2 puertos USB-C + 2 puertos USB-A + tomas AC",
+        "Botón físico de encendido y apagado"
+      ],
+      "pros": [
+        "Suele encontrarse con buena disponibilidad en versión europea Schuko",
+        "Incluye interruptor general para cortar corriente por la noche",
+        "Buen reparto de potencia simultánea en los dos USB-C"
+      ],
+      "cons": [
+        "Bastante más gruesa y pesada en la mochila que la Anker Nano ultrafina",
+        "Enchufe de pared estándar más voluminoso detrás de muebles"
+      ],
+      "analysis": "El Baseus PowerCombo 65W compite directamente en prestaciones eléctricas con la estación de Anker: ofrece 65W GaN por USB-C, cuatro puertos USB y tomas AC adicionales. Su ventaja frente al modelo de Anker es un precio algo más bajo en promociones y una mayor presencia de la variante europea en Amazon España. No obstante, pierde claramente en portabilidad: su cuerpo es más del doble de grueso que los 19 mm de la Anker Nano Charging Station 67W.",
+      "queryES": "Baseus PowerCombo 65W regleta GaN",
+      "queryUS": "Baseus PowerCombo 65W Power Strip"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diseño ultrafino de 19 mm y enchufe plano para cabeceros",
+      "paragraphs": [
+        "Las regletas tradicionales abultan tanto en la mochila que muchos viajeros acaban dejándolas en casa. Anker ha atacado ese problema rediseñando la arquitectura interna con componentes GaN planos: la Nano Charging Station 67W mide apenas 19 milímetros de alto, menos que muchos estuches de gafas o baterías externas.",
+        "El otro detalle pensado para hoteles es el enchufe de pared plano en ángulo de 45 grados. Permite conectar la regleta detrás de la mesilla de noche o del cabecero de la cama sin tener que desplazar el mueble, dejando libre la otra toma del enchufe doble de la pared. Su cable plano de 1,5 metros se enrolla fácilmente con la correa de silicona incluida."
+      ],
+      "bullets": [
+        "Grosor de 19 mm que encaja en bolsillos planos de mochilas de cabina.",
+        "Las dos tomas AC están situadas en la parte superior o trasera según versión para no bloquear los USB frontales.",
+        "Base estable antideslizante para quedar fija sobre el escritorio del hotel."
+      ]
+    },
+    {
+      "heading": "Pruebas prácticas de potencia: 67W USB-C y reparto en 4 puertos",
+      "paragraphs": [
+        "En el frontal reúne dos puertos USB-C y dos puertos USB-A. Al usar un único puerto USB-C, entrega hasta 67W (20V/3.35A) con protocolo Power Delivery y PPS, suficiente para cargar un MacBook Air, un Dell XPS, un iPad Pro o una Steam Deck a velocidad máxima. Si conectas dos dispositivos por USB-C, la estación reparte 45W + 22W automáticamente.",
+        "Cuando ocupas los cuatro puertos USB a la vez (por ejemplo, portátil, teléfono, reloj y auriculares), el puerto principal mantiene 45W para que el portátil no se descargue mientras trabajas, y los otros tres comparten los 20W–22W restantes. Es un reparto inteligente pensado para pasar la noche cargando todo el ecosistema tecnológico sin llevar cuatro cargadores individuales."
+      ],
+      "callout": {
+        "label": "Advertencia crítica de voltaje en viajes",
+        "text": "Si compras la versión estadounidense de Amazon USA (enchufe Tipo A), sus tomas de corriente alterna AC están diseñadas exclusivamente para 125V. NO la conectes con un simple adaptador a una red de 230V en Europa o Asia porque podría disparar la protección o dañarse."
+      }
+    },
+    {
+      "heading": "Uso internacional: diferencia entre versión US (125V) y versión EU (230V)",
+      "paragraphs": [
+        "Este es el punto que más confusión genera al comprar regletas híbridas con USB. Aunque los cargadores USB GaN internos suelen ser multivoltaje, las regletas con tomas de corriente alterna (AC) están limitadas al voltaje de la región donde se venden debido a sus varistores de protección y cableado.",
+        "Por ello, si vives en México, Colombia o Estados Unidos y viajas por América (110V–127V), la versión US de la Anker Nano 67W es perfecta. En cambio, si vives en España o viajas frecuentemente a Europa o Asia (230V), debes adquirir una estación certificada para 230V–250V o optar por un cargador GaN puro sin tomas AC conectado a un adaptador universal."
+      ]
+    },
+    {
+      "heading": "Para quién sí merece la pena y cuándo elegir otra solución",
+      "paragraphs": [
+        "La Anker Nano Charging Station 67W merece mucho la pena para viajeros de negocios, teletrabajadores y familias que viajan dentro de su misma zona de voltaje y quieren convertir un único enchufe escondido detrás de la cama en una estación de carga ordenada para seis aparatos.",
+        "No es la mejor opción si vas a un crucero (donde muchas navieras prohíben regletas con protección contra sobretensiones), si necesitas cargar un portátil gaming de 140W o si buscas una única regleta para usar indistintamente entre 110V y 230V en viajes intercontinentales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir regleta de viaje GaN sin equivocarte de voltaje",
+    "paragraphs": [
+      "Antes de añadir una regleta de viaje al carrito, decide si realmente necesitas tomas de corriente alterna AC o solo puertos USB. Si todos tus dispositivos cargan por USB-C (móvil, laptop, tablet, cámara, power bank), un cargador GaN puro de 65W o 100W con un cable alargador simple es más ligero y funciona universalmente de 100V a 240V en cualquier continente.",
+      "Solo cuando necesitas enchufar además un equipo médico CPAP, una batería de cámara con cargador propietario o un aparato que exige clavija AC, una estación como la Anker Nano Charging Station 67W brilla por comodidad. En ese caso, verifica siempre en la ficha técnica de Amazon que el rango de voltaje AC de la regleta coincida con la red eléctrica de tu destino."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo llevar la Anker Nano Charging Station 67W a Europa si la compré en Amazon USA?",
+      "answer": "No es recomendable para las tomas AC. La versión estadounidense de la Anker Nano Charging Station 67W especifica entrada AC de 125V~ 60Hz; conectarla a 230V en España o Europa puede dañar los componentes de protección internos."
+    },
+    {
+      "question": "¿Sirve para cargar un portátil y un móvil a la vez?",
+      "answer": "Sí. Al conectar dos dispositivos en los puertos USB-C, entrega 45W al portátil y 22W de carga rápida al teléfono de forma simultánea, además de dejar libres los dos USB-A y las dos tomas AC."
+    },
+    {
+      "question": "¿Está permitida en cruceros como Royal Caribbean o MSC?",
+      "answer": "Por norma general, las navieras prohíben regletas que incluyan protección contra sobretensiones (surge protector). Como las estaciones de Anker suelen integrar supresor de picos, para cruceros es más seguro elegir una regleta sin protección como la TESSAN TS-105."
+    },
+    {
+      "question": "¿Cuánto mide el cable de alimentación?",
+      "answer": "Incluye un cable plano integrado de 1,5 metros (5 pies) con enchufe en ángulo de 45 grados, suficiente para llegar desde un enchufe detrás de la cama hasta la mesilla de noche."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cables-usb-c-carga-rapida-240w-viaje",
+    "mejores-organizadores-cables-accesorios-viaje",
+    "mejores-regletas-viaje-cruceros-sin-sobretension",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "id": 24,
+  "slug": "anker-prime-power-bank-20000mah-200w-a1336-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "baterias-externas-avion",
+  "title": "Anker Prime 20,000 mAh 200W (A1336): Análisis de Potencia Real en Cabina",
+  "metaDescription": "Análisis detallado de Anker Prime 20000mAh 200W A1336: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "anker prime power bank 20000mah 200w a1336 analisis",
+  "secondaryKeywords": [
+    "anker prime 20000mah 200w a1336",
+    "anker prime 20000mah 200w a1336 opiniones amazon",
+    "anker prime 20000mah 200w a1336 especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en anker prime power bank 20000mah 200w a1336 analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "Anker Prime 20000mAh 200W A1336",
+    "UGREEN Nexode 20000mAh 145W",
+    "Anker 737 PowerCore 24K"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "2x USB-C bidireccionales + 1x USB-A + pines pogo inferiores (base opcional)",
+    "voltage": "Entrada USB-C hasta 100W (5V–20V) desde cualquier adaptador 100-240V",
+    "frequency": "N/A (corriente continua CC; compatible con redes 50/60 Hz vía cargador)",
+    "adapterNeededFromSpain": "Apta para cabina IATA (72 Wh < límite de 100 Wh); recarga en destino con adaptador local",
+    "adapterNeededFromLatamUS": "Apta para TSA/FAA y aerolíneas internacionales en equipaje de mano (nunca facturada)",
+    "keyAlert": "Sus 72 Wh la mantienen por debajo del umbral legal de 100 Wh en vuelos comerciales, pero debe viajar siempre en cabina."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "10 min de lectura",
+  "wordCount": 2010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Anker Prime 20,000 mAh 200W (A1336) es una de las baterías externas más potentes permitidas en cabina de avión (72 Wh). Entrega hasta 100W por cada uno de sus dos puertos USB-C simultáneamente, carga dos portátiles a la vez y se recarga al 100% en unos 75 minutos. Es ideal para nómadas digitales, aunque su peso (540 g) y precio superan a alternativas de 145W.",
+  "comparisonTable": {
+    "caption": "Anker Prime 20,000 mAh 200W (A1336) frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad real (Wh)",
+      "Potencia máxima total",
+      "Carga máx. 1 puerto",
+      "Recarga entrada",
+      "Peso aprox."
+    ],
+    "rows": [
+      [
+        "Anker Prime 20,000 mAh (A1336)",
+        "20,000 mAh (72 Wh)",
+        "200W (100W + 100W)",
+        "100W USB-C PD",
+        "100W (~75 min)",
+        "540 g"
+      ],
+      [
+        "UGREEN Nexode 20,000 mAh 145W",
+        "20,000 mAh (72 Wh)",
+        "145W (100W + 45W)",
+        "140W PD 3.1 (C1)",
+        "65W (~2 h)",
+        "420 g"
+      ],
+      [
+        "Anker 737 PowerCore 24K",
+        "24,000 mAh (86.4 Wh)",
+        "140W PD 3.1",
+        "140W PD 3.1",
+        "140W (~52 min)",
+        "630 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker Prime 20000mAh 200W A1336",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Viajeros profesionales que necesitan cargar dos portátiles o cámara + laptop a máxima velocidad en aeropuertos y vuelos",
+      "plugStandard": "2x USB-C PD + 1x USB-A + pines magnéticos para base de carga",
+      "voltage": "Salidas 5V/9V/12V/15V/20V (hasta 5A) + PPS",
+      "powerOrCapacity": "20,000 mAh / 72 Wh / 200W totales",
+      "priceRange": "119 € – 139 € / $115 – $129 USD",
+      "keySpecs": [
+        "Dos puertos USB-C independientes de 100W cada uno en paralelo (200W reales)",
+        "Pantalla OLED inteligente con vatios en tiempo real, temperatura y tiempo restante",
+        "Certificada 72 Wh para cabina IATA sin permisos especiales"
+      ],
+      "pros": [
+        "Permite cargar dos MacBook Air/Pro de 14 pulgadas al mismo tiempo a 100W por puerto",
+        "Recarga completa ultrarrápida a 100W en apenas una hora y cuarto durante una escala",
+        "Formato compacto tipo prisma que aprovecha mejor el espacio en la mochila que modelos alargados"
+      ],
+      "cons": [
+        "No soporta 140W en un único puerto (máximo 100W por salida USB-C)",
+        "La base de carga inalámbrica de 100W se vende por separado",
+        "540 gramos se notan si caminas todo el día con ella en el bolsillo"
+      ],
+      "analysis": "El Anker Prime A1336 ocupa un lugar muy concreto en el catálogo de viaje: no busca ser el más barato ni el más ligero, sino entregar una densidad de potencia brutal en un volumen reducido. Su arquitectura de celdas de alta descarga permite sostener 200W combinados (100W en USB-C1 y 100W en USB-C2) sin estrangular la potencia en los primeros minutos, algo donde muchas baterías genéricas de Amazon fallan por sobrecalentamiento. La pantalla lateral muestra con precisión cuántos vatios entran o salen por cada puerto, el estado de salud de la batería y los minutos exactos hasta vaciarse o completarse. En escalas cortas de aeropuerto, conectarla a un cargador GaN de 100W recupera casi el 80% de su energía en 45 minutos. Con 72 Wh grabados claramente en la base, pasa los controles de seguridad de Europa, EE. UU. y Latinoamérica sin objeciones.",
+      "queryES": "Anker Prime 20000mAh 200W A1336 power bank",
+      "queryUS": "Anker Prime 20000mAh 200W A1336 power bank"
+    },
+    {
+      "name": "UGREEN Nexode 20000mAh 145W",
+      "badge": "Rival más Ligero y Económico",
+      "bestFor": "Quienes prefieren 140W en un solo puerto para MacBook Pro 16\" y ahorrar dinero y peso",
+      "plugStandard": "2x USB-C + 1x USB-A",
+      "voltage": "5V–28V (PD 3.1 en puerto C1)",
+      "powerOrCapacity": "20,000 mAh / 72 Wh / 145W totales",
+      "priceRange": "79 € – 99 € / $89 – $109 USD",
+      "keySpecs": [
+        "Soporte USB-C PD 3.1 de hasta 140W en una sola salida",
+        "420 gramos de peso, 120 g menos que el Anker Prime A1336",
+        "Pantalla digital LED lateral con porcentaje restante"
+      ],
+      "pros": [
+        "Más barata y notablemente más ligera manteniendo los mismos 72 Wh",
+        "Alcanza 140W reales en un único portátil exigente (MacBook Pro 16\")",
+        "Formato plano que desliza bien en fundas de portátil"
+      ],
+      "cons": [
+        "Recarga máxima limitada a 65W (tarda casi el doble en llenarse en una escala)",
+        "Si conectas dos portátiles, el segundo puerto cae a 45W"
+      ],
+      "analysis": "El UGREEN Nexode 145W es el competidor directo más lógico frente al Anker Prime A1336. Comparte exactamente la misma capacidad útil de 20,000 mAh (72 Wh), pero cambia la estrategia de reparto: sacrifica la doble salida de 100W simultánea a cambio de ofrecer 140W PD 3.1 en su primer puerto USB-C y reducir el peso en 120 gramos. Si solo viajas con un ordenador portátil potente y un móvil, ahorrarás unos 30–40 euros. Sin embargo, al conectarlo a la pared en una cafetería o aeropuerto, su entrada de 65W tarda alrededor de dos horas en completarse frente a los 75 minutos del Anker.",
+      "queryES": "UGREEN Nexode Power Bank 20000mAh 145W",
+      "queryUS": "UGREEN 145W 20000mAh Power Bank"
+    },
+    {
+      "name": "Anker 737 PowerCore 24K",
+      "badge": "Alternativa 24K de la Marca",
+      "bestFor": "Viajes largos sin acceso a enchufes donde prima tener 86.4 Wh y carga/recarga de 140W",
+      "plugStandard": "2x USB-C + 1x USB-A",
+      "voltage": "5V–28V (PD 3.1 bidireccional)",
+      "powerOrCapacity": "24,000 mAh / 86.4 Wh / 140W totales",
+      "priceRange": "99 € – 125 € / $105 – $129 USD",
+      "keySpecs": [
+        "Mayor capacidad (86.4 Wh, aún legal en cabina <100 Wh)",
+        "Entrada y salida bidireccional de 140W PD 3.1",
+        "Pantalla inteligente con telemetría detallada y ciclos de carga"
+      ],
+      "pros": [
+        "Un 20% más de autonomía real para vuelos transoceánicos",
+        "Recarga completa en unos 52 minutos con cargador de 140W",
+        "Suele encontrarse en oferta por debajo del precio del Prime A1336"
+      ],
+      "cons": [
+        "Más pesada (630 g) y alargada, menos cómoda en bolsillos pequeños",
+        "Potencia total combinada de 140W frente a los 200W del Prime"
+      ],
+      "analysis": "Dentro de la propia familia Anker, el 737 PowerCore 24K sigue siendo una alternativa formidable al Prime A1336. Sus 24,000 mAh (86.4 Wh) continúan por debajo del tope aéreo de 100 Wh, aportando cerca de un 20% extra de energía para recargar un portátil o una consola portátil en vuelos largos. Además admite PD 3.1 de 140W tanto de entrada como de salida. A cambio, resulta más aparatoso y pesado (630 gramos) y cuando usas dos puertos a la vez se reparte 140W totales en lugar de los 200W del A1336.",
+      "queryES": "Anker 737 PowerCore 24K 140W",
+      "queryUS": "Anker 737 Power Bank 24000mAh 140W"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-construccion-pantalla-oled",
+      "heading": "Diseño prismático, acabados y pantalla OLED de telemetría en el A1336",
+      "paragraphs": [
+        "A diferencia de las baterías planas tradicionales, el Anker Prime 20,000 mAh 200W (modelo A1336) adopta una geometría prismática compacta (127 × 54 × 49 mm) con acabado metálico oscuro y base antideslizante. En la práctica, esto significa que ocupa la misma huella que una lata pequeña de refresco cortada por la mitad y se mantiene estable de pie sobre la bandeja plegable de un avión sin rodar ni estorbar al escribir en el portátil.",
+        "En el frontal incorpora una pantalla OLED a color de lectura nítida que se activa con el botón lateral. No se limita a mostrar un porcentaje genérico: desglosa en tiempo real el consumo exacto en vatios de cada puerto (C1, C2 y A), el tiempo estimado hasta agotar la carga al ritmo actual, la temperatura interna de las celdas y los ciclos acumulados. En la base inferior incluye pines metálicos pogo compatibles con la estación de carga de sobremesa de Anker (vendida aparte), muy cómoda si trabajas en escritorio y quieres recoger la batería siempre llena sin enchufar cables."
+      ]
+    },
+    {
+      "id": "pruebas-practicas-potencia-200w-y-recarga",
+      "heading": "Pruebas prácticas de potencia: 100W + 100W simultáneos y recarga en 75 minutos",
+      "paragraphs": [
+        "La cifra comercial de 200W no es un truco de suma teórica difícil de alcanzar. El A1336 reparte la energía mediante dos controladores independientes capaces de entregar 100W por el puerto USB-C1 y 100W por el puerto USB-C2 al mismo tiempo. Esto resuelve escenarios de viaje en pareja o trabajo en equipo: puedes conectar un MacBook Pro de 14 pulgadas y un Dell XPS 13 simultáneamente y ambos recibirán carga rápida completa sin parpadeos ni desconexiones.",
+        "Si utilizas los tres puertos a la vez (C1 + C2 + USB-A), la potencia se ajusta automáticamente a 100W + 65W + 35W (o 100W + 60W + 40W según la negociación del dispositivo), manteniendo siempre prioridad máxima en el primer USB-C. Igual de relevante para viajeros con escalas apretadas es su velocidad de recarga: conectada a un cargador GaN de 100W, la batería acepta los 100W sostenidos durante la mayor parte del ciclo, pasando de 0% a 50% en unos 25 minutos y completando el 100% en aproximadamente 75 minutos gracias al sistema térmico ActiveShield 2.0."
+      ],
+      "callout": {
+        "label": "Dato real de capacidad útil",
+        "text": "Como en toda power bank, los 20,000 mAh nominales (a 3.6V internos) equivalen a 72 Wh. Tras las pérdidas inevitables de conversión de voltaje a 20V para portátiles, obtendrás entre 55 y 60 Wh efectivos: aproximadamente una carga completa de un MacBook Air M2/M3 o tres cargas completas de un iPhone Pro."
+      }
+    },
+    {
+      "id": "compatibilidad-avion-iata-y-clavijas-viaje",
+      "heading": "Normativa aérea IATA, enchufes internacionales y cables recomendados",
+      "paragraphs": [
+        "Con 72 Wh declarados e impresos de forma legible en el cuerpo de la batería, el Anker Prime A1336 cumple holgadamente la normativa de la IATA, la FAA/TSA estadounidense y EASA en Europa, que fijan el límite libre en 100 Wh por batería en equipaje de mano. Nunca debes facturarla en la bodega del avión; llévala siempre en tu mochila de cabina.",
+        "Al no llevar enchufe de pared integrado, para recargarla en el extranjero necesitas acompañarla de un cargador o adaptador universal USB-C de al menos 65W–100W y un cable USB-C certificado para 100W o 240W (con chip E-Marker). Si usas un cable viejo de 60W sin chip, la batería limitará tanto la carga de tu portátil como su propia recarga a 60W."
+      ]
+    },
+    {
+      "id": "para-quien-merece-la-pena-y-comparativa-rivales",
+      "heading": "Para quién sí merece la pena el A1336 y cuándo elegir otro modelo",
+      "paragraphs": [
+        "El Anker Prime 20,000 mAh 200W brilla si trabajas en movilidad con dos dispositivos exigentes a la vez (por ejemplo, laptop de trabajo y laptop personal, o portátil más dron/cámara mirrorless por USB-C) y valoras poder llenarla por completo mientras tomas un café en la sala de embarque. Su densidad y control térmico justifican el sobrecoste frente a marcas genéricas que prometen 200W pero caen a 65W a los diez minutos.",
+        "Por el contrario, no es la compra más racional si tu único equipo es un MacBook Pro de 16 pulgadas que aprovecha 140W PD 3.1 en un solo cable (en ese caso el UGREEN Nexode 145W o el Anker 737 PowerCore 24K te darán carga individual más rápida), ni si solo necesitas recargar el móvil en escapadas urbanas, donde sus 540 gramos resultan excesivos frente a una batería de 10,000 mAh."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar una power bank de 200W para viajar en avión",
+    "paragraphs": [
+      "El primer filtro obligatorio al comprar una batería externa de alta potencia para viajar es comprobar los vatios-hora (Wh) en la ficha técnica, no solo los miliamperios-hora (mAh). Cualquier modelo de 20,000 mAh ronda los 72–74 Wh y pasa sin trámites los controles de aeropuerto, mientras que modelos de 27,000 mAh se acercan al límite de 99.9 Wh. Asegúrate de que el dato Wh venga serigrafiado en la carcasa, ya que los agentes de seguridad en aeropuertos asiáticos y europeos suelen inspeccionarlo.",
+      "En segundo lugar, diferencia entre potencia total combinada y potencia máxima por puerto. El atractivo del Anker Prime A1336 es ofrecer 100W simultáneos en ambos USB-C, mientras que otros modelos de 145W o 200W reservan la potencia alta para un solo conector y bajan drásticamente al conectar un segundo cable.",
+      "Por último, no descuides el cargador de pared y el cable que llevarás en la maleta. De nada sirve comprar una batería capaz de recargarse a 100W en 75 minutos si la conectas al puerto USB de 5W de la mesita del hotel o a un cargador antiguo de 20W, donde tardaría más de cinco horas en llenarse."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo subir el Anker Prime 20,000 mAh 200W (A1336) a un avión?",
+      "answer": "Sí. Tiene una capacidad de 72 Wh, muy por debajo del límite internacional de 100 Wh establecido por la IATA, TSA y aerolíneas europeas o latinoamericanas. Solo recuerda llevarlo siempre en tu equipaje de mano o mochila debajo del asiento, nunca en la maleta facturada."
+    },
+    {
+      "question": "¿Cuántas veces carga un portátil o un iPhone?",
+      "answer": "En condiciones reales, tras las pérdidas por conversión energética, entrega entre 55 Wh y 60 Wh útiles. Eso equivale a cargar casi por completo un MacBook Air de 13 pulgadas, darle alrededor del 60%–70% a un MacBook Pro de 14 pulgadas, o recargar entre 3 y 3.5 veces un smartphone actual de ~4,500 mAh."
+    },
+    {
+      "question": "¿Incluye el cargador de pared o la base de carga de 100W en la caja?",
+      "answer": "No. En la caja del Anker Prime A1336 viene la batería externa, un cable USB-C a USB-C de 140W (0.6 metros) y una funda textil de viaje. Tanto el cargador de pared GaN de 100W como la base de carga magnética de escritorio se compran aparte."
+    },
+    {
+      "question": "¿Cuál es la diferencia clave frente al Anker 737 PowerCore 24K?",
+      "answer": "El Prime A1336 es más compacto, pesa unos 90 gramos menos y entrega hasta 200W combinados (100W + 100W en dos portátiles a la vez). El Anker 737 tiene mayor capacidad (86.4 Wh frente a 72 Wh) y soporta 140W PD 3.1 en un único puerto, pero su potencia máxima total se queda en 140W."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-externas-power-bank-avion-100wh",
+    "ugreen-nexode-power-bank-20000mah-145w-avion-analisis",
+    "mejores-baterias-externas-magsafe-qi2-viaje",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

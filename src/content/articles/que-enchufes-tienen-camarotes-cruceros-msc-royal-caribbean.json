@@ -1,0 +1,199 @@
+{
+  "id": 178,
+  "slug": "que-enchufes-tienen-camarotes-cruceros-msc-royal-caribbean",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Qué Enchufes Tienen los Camarotes de Cruceros (Royal Caribbean, MSC, Carnival y Costa)",
+  "metaDescription": "Guía técnica clara y verificada sobre que enchufes tienen camarotes cruceros msc royal caribbean: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "que enchufes tienen camarotes cruceros msc royal caribbean",
+  "secondaryKeywords": [
+    "que enchufes tienen camarotes",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre que enchufes tienen camarotes cruceros msc royal caribbean con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "Anker 321 Power Strip Cube A9135",
+    "TESSAN TS-105 Cruise Power Strip"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Combinación mixta: Tipo A/B (110V) + Tipo C/F (220V) en tocador",
+    "voltage": "110V (tomas americanas) y 220V (tomas europeas)",
+    "frequency": "60 Hz en la mayoría de buques",
+    "adapterNeededFromSpain": "Adaptador Tipo A/B para aprovechar también las tomas americanas del camarote",
+    "adapterNeededFromLatamUS": "Adaptador Tipo C/F para aprovechar las tomas europeas de 220V",
+    "keyAlert": "ESTÁ PROHIBIDO embarcar regletas con protección contra sobretensiones (surge protectors) por riesgo de incendio en sistemas eléctricos marinos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1456,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los camarotes de cruceros como Royal Caribbean, MSC, Carnival y Costa combinan habitualmente tomas americanas Tipo A/B (110V) y tomas europeas Tipo C/F (220V) en la zona del tocador, además de puertos USB en barcos recientes. Es obligatorio evitar regletas con supresor de picos (prohibidas a bordo) y usar únicamente cubos multipuerto sin protección contra sobretensiones o adaptadores pasivos.",
+  "comparisonTable": {
+    "caption": "Enchufes habituales y normativa de regletas por naviera de crucero",
+    "headers": [
+      "Naviera",
+      "Enchufes en el camarote",
+      "Puertos USB junto a cama",
+      "Política de regletas y aparatos"
+    ],
+    "rows": [
+      [
+        "Royal Caribbean",
+        "1–2 Tipo A/B (110V) + 1 Tipo C/F (220V) en barcos clásicos; más en clase Icon/Oasis",
+        "Sí en barcos modernos (USB-A y USB-C recientes)",
+        "Prohibidas regletas con supresor de picos; prohíben enchufes múltiples AC en algunos buques nuevos"
+      ],
+      [
+        "MSC Cruceros",
+        "2 Tipo C/F (220V) + 2 Tipo A/B (110V) en tocador",
+        "Sí en clase Meraviglia, Seaside y World",
+        "Prohibidas regletas con protector de sobretensión y hervidores o planchas"
+      ],
+      [
+        "Carnival Cruise Line",
+        "1–2 Tipo A/B (110V) + 1 Tipo C/F (220V)",
+        "En barcos renovados y clase Excel",
+        "Permite regletas sin supresor de picos (non-surge protected) y concentradores USB"
+      ],
+      [
+        "Costa Cruceros",
+        "2 Tipo C/F (220V) + 1 Tipo A/B (110V)",
+        "En flota reciente (Smeralda, Toscana)",
+        "Prohibidas regletas con supresor de picos, planchas y cafeteras"
+      ],
+      [
+        "Norwegian (NCL)",
+        "2 Tipo A/B (110V) + 1 Tipo C/F (220V)",
+        "Sí junto a cabeceros en barcos modernos",
+        "Prohíben estrictamente regletas con cables largos o supresores; recomiendan hubs USB"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker 321 Power Strip Cube (A9135 · Sin supresor de picos)",
+      "badge": "Apto para cruceros",
+      "bestFor": "Viajeros que necesitan varios puertos USB y tomas AC seguras en el camarote",
+      "plugStandard": "Disponible en Tipo B (US) o Tipo F (EU)",
+      "voltage": "100–240V",
+      "powerOrCapacity": "3 tomas AC + 2 USB-A + 1 USB-C 20W",
+      "priceRange": "24€ – 32€ / $22 – $30 USD",
+      "keySpecs": [
+        "Diseño sin protección contra sobretensiones (non-surge protected) apto para barcos",
+        "Cable de 1,5 metros para llegar desde el tocador a la mesilla",
+        "Tamaño cúbico compacto que no bloquea enchufes adyacentes",
+        "Compatible con dispositivos CPAP y cargadores de cámara"
+      ],
+      "pros": [
+        "Cumple con la normativa marítima al carecer de varistores MOV supresores",
+        "Aporta 6 salidas simultáneas desde un solo enchufe del camarote",
+        "Calidad de construcción Anker muy superior a regletas genéricas"
+      ],
+      "cons": [
+        "Algunas navieras como Royal Caribbean prefieren hubs solo USB sin tomas AC extra",
+        "El puerto USB-C está limitado a 20W"
+      ],
+      "analysis": "El cubo Anker 321 A9135 se ha convertido en el favorito de los cruceristas experimentados porque ofrece tres tomas de corriente alterna y tres puertos USB en un formato compacto sin protección contra sobretensiones. En los camarotes donde el único enchufe está en el escritorio frente al espejo, su cable de metro y medio resulta muy práctico si necesitas conectar un equipo médico CPAP junto a la cama o cargar baterías de cámara durante la noche sin ocupar todas las tomas de la pared.",
+      "queryES": "Anker 321 Power Strip Cube regleta",
+      "queryUS": "Anker 321 Power Strip Cube Cruise"
+    },
+    {
+      "name": "TESSAN TS-105 Cruise Power Strip (Hub USB sin supresor)",
+      "badge": "Diseño específico crucero",
+      "bestFor": "Embarcar sin objeciones en Royal Caribbean, MSC o Carnival",
+      "plugStandard": "Clavija Tipo A/B (US) o adaptador europeo según versión",
+      "voltage": "100–250V",
+      "powerOrCapacity": "3 tomas AC + 3 USB-A (o versión solo USB)",
+      "priceRange": "18€ – 25€ / $16 – $23 USD",
+      "keySpecs": [
+        "Certificado explícitamente sin protección contra sobretensiones",
+        "Formato compacto que se conecta directo o con cable corto",
+        "Indicador LED suave que no molesta al dormir en camarotes interiores",
+        "Ligero y fácil de revisar en el escáner de embarque"
+      ],
+      "pros": [
+        "Etiquetado claro de 'Non-Surge Protected' útil ante inspecciones en puerto",
+        "Aprovecha las tomas americanas que suelen quedar libres para viajeros europeos",
+        "Muy económico y fácil de empacar"
+      ],
+      "cons": [
+        "Carga USB lenta (5V/2.4A) comparada con cargadores GaN modernos",
+        "Si embarcas en Royal Caribbean, revisa si permiten tomas AC múltiples o solo USB"
+      ],
+      "analysis": "El TESSAN TS-105 está diseñado específicamente para sortear el filtro de seguridad de las terminales de cruceros. Al no incorporar circuitos supresores de picos ni cables excesivamente largos, reduce al mínimo las probabilidades de que el personal de seguridad lo retenga en la maleta facturada hasta el final del viaje. Combinado con un adaptador simple europeo o americano, te permite aprovechar tanto el enchufe de 110V como el de 220V del tocador.",
+      "queryES": "TESSAN regleta crucero sin proteccion sobretension",
+      "queryUS": "TESSAN Cruise Power Strip Non Surge"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-dos-tipos-enchufes",
+      "heading": "Por qué los camarotes mezclan enchufes americanos (110V) y europeos (220V)",
+      "paragraphs": [
+        "La mayoría de los grandes cruceros que navegan por el Caribe, el Mediterráneo o los Fiordos se construyen en astilleros europeos (como Fincantieri en Italia o Chantiers de l'Atlantique en Francia) pero operan para pasajeros internacionales de América y Europa. Por eso los camarotes suelen instalar en el escritorio o tocador una combinación mixta: al menos un enchufe americano Tipo A/B a 110V–120V y un enchufe europeo Tipo C/F a 220V–230V.",
+        "Este detalle es una ventaja enorme si llevas adaptadores pasivos sencillos. Un viajero español puede conectar su móvil en la toma europea sin adaptador y usar un adaptador de 3 euros a clavija americana para aprovechar también la toma de 110V (ya que los cargadores modernos de móviles y portátiles aceptan 100–240V). Del mismo modo, un viajero de México, Colombia o EE. UU. puede duplicar su capacidad de carga llevando un adaptador europeo Tipo C/F."
+      ]
+    },
+    {
+      "id": "regletas-prohibidas-seguridad",
+      "heading": "El peligro real de las regletas con supresor de picos en barcos",
+      "paragraphs": [
+        "Muchos viajeros desconocen por qué las navieras confiscan en el embarque regletas domésticas aparentemente normales. En tierra firme, los protectores contra sobretensiones utilizan componentes llamados varistores de óxido metálico (MOV) que derivan los picos de tensión hacia el cable de toma de tierra. Sin embargo, los barcos utilizan un sistema eléctrico flotante sin conexión a tierra convencional: el casco de acero flota sobre el agua.",
+        "Si se produce una pequeña fuga de corriente o un pico en la red del buque, el circuito supresor de picos de una regleta doméstica puede recalentarse hasta derretir el plástico y provocar un incendio dentro del camarote. Por este motivo, tanto Royal Caribbean, MSC, Carnival como Costa prohíben tajantemente cualquier regleta con protección contra sobretensiones ('surge protector')."
+      ],
+      "callout": {
+        "label": "Atención a la nueva norma de Royal Caribbean",
+        "text": "Royal Caribbean ha endurecido su lista de artículos prohibidos restringiendo también las regletas con múltiples tomas de corriente alterna (AC), permitiendo en cambio hubs multipuerto únicamente USB (cargadores GaN con 4 o 6 salidas USB-C/USB-A)."
+      }
+    },
+    {
+      "id": "enchufes-bano-camarote",
+      "heading": "El enchufe del baño y qué pasa con secadores, planchas y CPAP",
+      "paragraphs": [
+        "Si entras al baño del camarote verás un enchufe etiquetado como 'Shavers Only' (solo para maquinillas de afeitar). Esa toma entrega corriente limitada de muy baja potencia (alrededor de 20W) con transformador de aislamiento. No intentes conectar ahí un secador de viaje ni una plancha de pelo porque saltará la protección al instante.",
+        "Todos los camarotes incluyen un secador de pelo propio (habitualmente guardado en un cajón del tocador o fijado a la pared del baño). En cambio, las planchas de ropa y vaporetas de viaje están prohibidas en prácticamente todas las navieras por riesgo térmico. Si duermes con una máquina CPAP para la apnea del sueño, avisa con antelación a tu naviera para que te faciliten un alargador homologado y agua destilada gratuita en el camarote."
+      ]
+    },
+    {
+      "id": "mejor-estrategia-carga-camarote",
+      "heading": "La estrategia más segura: cargador GaN multipuerto + batería externa",
+      "paragraphs": [
+        "La forma más limpia y libre de problemas en los escáneres portuarios es sustituir las regletas tradicionales por un cargador GaN de pared de 65W o 100W con 4 puertos USB (como un UGREEN Nexode o Anker Prime) acompañado de un adaptador pasivo americano/europeo. Ocupa la mitad de espacio, no contiene varistores supresores y nunca es confiscado por seguridad.",
+        "Además, ten en cuenta que en los camarotes modernos de MSC o Costa debes insertar la tarjeta de embarque (llave del camarote) en la ranura junto a la puerta para activar las luces y parte de los enchufes. Si sales a desayunar y quieres dejar cargando cámaras o baterías externas, conviene comprobar qué toma permanece con corriente continua o llevar una power bank de 10.000 o 20.000 mAh para recargar dispositivos junto a la cama por la noche."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo llevar una regleta normal de casa en un crucero de MSC o Royal Caribbean?",
+      "answer": "No si tiene protección contra sobretensiones (supresor de picos) o interruptor luminoso con circuito protector, ya que serán retenidas en el escáner del puerto. En Royal Caribbean incluso están restringiendo regletas múltiples AC; la opción 100% segura es un cargador GaN multipuerto solo USB."
+    },
+    {
+      "question": "¿Qué enchufe llevo si viajo desde España en un crucero por el Caribe o el Mediterráneo?",
+      "answer": "Tus cargadores españoles Tipo C/F funcionarán en la toma europea de 220V del camarote, pero es muy recomendable llevar también un adaptador pasivo a clavija americana Tipo A/B para aprovechar la toma de 110V que queda libre."
+    },
+    {
+      "question": "¿Puedo llevar plancha de pelo o rizador en un crucero?",
+      "answer": "Sí, la mayoría de navieras permiten planchas y rizadores de pelo (revisa que soporten 110V o 220V según en qué enchufe los conectes), pero prohíben terminantemente planchas de ropa, vaporetas y hervidores de agua."
+    },
+    {
+      "question": "¿Hay enchufes junto a la cama en todos los camarotes?",
+      "answer": "Solo en los barcos construidos o reformados recientemente suelen incluir puertos USB junto a las mesillas. En barcos con más de 8 o 10 años todos los enchufes están agrupados en el escritorio del tocador, por lo que conviene llevar cables USB-C largos de 2 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "id": 48,
+  "slug": "que-enchufe-se-usa-en-francia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Francia y París: Tipo E con Espiga de Tierra y C",
+  "metaDescription": "Descubre que enchufe se usa en francia: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en francia",
+  "secondaryKeywords": [
+    "adaptador enchufe francia",
+    "voltaje en francia",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en francia con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa Tipo E/F",
+    "EPICKA European Travel Plug"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo E (dos clavijas redondas + espiga macho de tierra sobresaliendo de la pared) y Tipo C",
+    "voltage": "230V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "NO, los cargadores españoles Tipo C y Schuko híbridos E/F encajan directamente",
+    "adapterNeededFromLatamUS": "SÍ, obligatorio adaptador a Tipo C o E/F desde México, Colombia, EE. UU., Argentina, Chile y Perú",
+    "keyAlert": "Si viajas desde España con una regleta vieja Tipo F sin orificio superior para el pin macho francés, no entrará en la pared."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1529,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Francia y París se utiliza el enchufe Tipo E (dos orificios redondos de 4.8 mm y una espiga metálica de tierra que sale hacia fuera desde el propio tomacorriente) junto con el Tipo C europeo. El voltaje es de 230V a 50 Hz. Si viajas desde España no necesitas adaptador (salvo regletas antiguas sin orificio); desde América sí es obligatorio.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica en Francia y París según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Tu enchufe habitual",
+      "¿Necesitas adaptador en Francia?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (230V, 50 Hz)",
+        "No (el Schuko moderno híbrido E/F y el Tipo C encajan directo)",
+        "No, mismo voltaje (230V) y frecuencia (50 Hz)"
+      ],
+      [
+        "México",
+        "Tipo A / B (127V, 60 Hz)",
+        "Sí (de Tipo A/B a Tipo E/C)",
+        "No en móviles/portátiles (100-240V); SÍ o evitar en secadores/planchas de 120V"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B (110V, 60 Hz)",
+        "Sí (de Tipo A/B a Tipo E/C)",
+        "No en electrónica multivoltaje; aparatos de calor 110V se queman a 230V"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C (220V, 50 Hz)",
+        "Sí para Tipo I; No para clavija fina Tipo C",
+        "No, voltaje prácticamente idéntico (220V vs 230V)"
+      ],
+      [
+        "Chile",
+        "Tipo C / L (220V, 50 Hz)",
+        "No para Tipo C; Sí para Tipo L de 3 pines en línea",
+        "No, mismo rango de voltaje y 50 Hz"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C (220V, 60 Hz)",
+        "Sí para Tipo A/B; No para clavijas Tipo C",
+        "No en electrónica 100-240V; cuidado con motores sensibles de 60 Hz"
+      ],
+      [
+        "EE. UU.",
+        "Tipo A / B (120V, 60 Hz)",
+        "Sí (de Tipo A/B a Tipo E/C)",
+        "No en cargadores 100-240V; secadores/planchas 120V se funden a 230V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa Tipo E/F",
+      "badge": "Mejor para Viajeros de América",
+      "bestFor": "Viajeros desde México, Colombia, EE. UU. o Argentina que necesitan enchufar en Francia y multiplicar puertos USB",
+      "plugStandard": "Clavija europea Tipo E/F (con orificio para la espiga de tierra francesa)",
+      "voltage": "100V – 250V (hasta 2,500W)",
+      "powerOrCapacity": "1 toma AC universal/americana + 2 USB-C + 2 USB-A (o versión multipuerto)",
+      "priceRange": "15 € – 22 € / $16 – $23 USD",
+      "keySpecs": [
+        "Orificio superior integrado que aloja sin problemas la espiga macho de los enchufes franceses",
+        "Cuerpo compacto que entra en tomas francesas empotradas",
+        "Permite cargar hasta 5 dispositivos a la vez en habitaciones de París"
+      ],
+      "pros": [
+        "Muy económico y fiable si solo vas a viajar por Francia y Europa continental",
+        "Evita que el adaptador quede flojo gracias al encaje profundo de la corona Tipo E/F",
+        "Sirve tanto en Francia como en España, Italia o Alemania"
+      ],
+      "cons": [
+        "Los puertos USB integrados suelen entregar carga estándar (15W–20W), no sirven para portátil por USB",
+        "No convierte voltaje de 230V a 110V"
+      ],
+      "analysis": "Si viajas a París desde Latinoamérica o Estados Unidos, este adaptador específico para Europa Tipo E/F de TESSAN es más seguro y firme que un adaptador cúbico barato de dos patitas finas. Al incorporar la corona redonda completa con el orificio superior para el pin de tierra francés, queda anclado de forma sólida a la pared sin inclinarse aunque enchufes el cargador de tu portátil en el frontal. Sus salidas USB adicionales te permiten recargar dos teléfonos y una batería externa por la noche sin ocupar más enchufes de la habitación.",
+      "queryES": "TESSAN adaptador enchufe francia tipo E F",
+      "queryUS": "TESSAN European Travel Plug Adapter Type E F"
+    },
+    {
+      "name": "EPICKA European Travel Plug",
+      "badge": "Alternativa Compacta con Tierra",
+      "bestFor": "Viajeros que llevan cargadores americanos de 3 patas (Tipo B) y necesitan conexión firme en Francia",
+      "plugStandard": "Tipo E/F europeo a toma americana de 2 o 3 polos",
+      "voltage": "100V – 250V",
+      "powerOrCapacity": "Toma AC con tierra + puertos USB-C y USB-A",
+      "priceRange": "16 € – 24 € / $17 – $24 USD",
+      "keySpecs": [
+        "Compatible con clavijas Tipo A y Tipo B (con tierra) en su entrada",
+        "Diseño hexagonal ergonómico con luz LED suave",
+        "Fusible de seguridad integrado"
+      ],
+      "pros": [
+        "Mantiene la conexión de tierra desde el enchufe francés hasta cargadores de 3 patas",
+        "Ocupa muy poco espacio en el equipaje de mano",
+        "Excelente sujeción mecánica en hoteles antiguos de París"
+      ],
+      "cons": [
+        "No funciona en Reino Unido (Tipo G) si cruzas en Eurostar a Londres",
+        "Tampoco transforma el voltaje europeo de 230V"
+      ],
+      "analysis": "El adaptador europeo de EPICKA destaca por aceptar clavijas americanas de tres patas (Tipo B) trasladando la toma de tierra física hacia el pin macho del enchufe francés Tipo E. Esto resulta muy práctico si trabajas con una laptop de carcasa metálica comprada en Norteamérica o Latinoamérica y quieres evitar descargas estáticas. Si tu ruta incluye también Londres en Eurostar, te convendrá más un adaptador universal completo como el EPICKA TA-105 Max.",
+      "queryES": "EPICKA adaptador enchufe europa francia",
+      "queryUS": "EPICKA European Travel Plug Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-es-el-enchufe-tipo-e-francia",
+      "heading": "Cómo funciona el enchufe Tipo E en Francia y por qué tiene una espiga que sobresale",
+      "paragraphs": [
+        "A diferencia de los enchufes americanos o de los Schuko alemanes y españoles (Tipo F), el enchufe francés estándar —conocido como Tipo E— tiene una particularidad visual inmediata: en la parte superior del hueco de la pared sobresale una espiga metálica cilíndrica macho. Esa varilla no lleva corriente; es el contacto de toma de tierra física.",
+        "Junto al Tipo E, en Francia encontrarás también tomas planas Tipo C sin tierra en lámparas, baños antiguos o hoteles económicos. La gran ventaja es que prácticamente todas las clavijas europeas modernas (como las de España, Italia o Alemania) son híbridas 'E/F': tienen las dos patas redondas laterales y un orificio hembra en la parte superior para que encaje esa espiga francesa sin problemas."
+      ],
+      "callout": {
+        "label": "Ojo si viajas desde España",
+        "text": "Tus cargadores de móvil, portátil y secadores comprados en España funcionan en Francia sin adaptador. Solo tendrás problemas si llevas una regleta vieja o un cable de ordenador antiguo con enchufe Tipo F puro (sin el agujero superior para la varilla de tierra francesa)."
+      }
+    },
+    {
+      "id": "voltaje-230v-frecuencia-50hz-riesgos",
+      "heading": "Voltaje de 230V y 50 Hz en Francia: cuándo hay riesgo real de quemar un aparato",
+      "paragraphs": [
+        "Toda la red eléctrica francesa suministra 230 voltios a 50 hercios, exactamente el mismo estándar que España y el resto de la Unión Europea. Para quienes viajan desde Argentina, Chile o Perú (220V), el margen de tolerancia es totalmente compatible y no existe riesgo eléctrico por voltaje.",
+        "El peligro real afecta a quienes vuelan desde Estados Unidos, Canadá, México, Colombia, Centroamérica o el Caribe (redes de 110V–127V). Si enchufas un aparato diseñado únicamente para 110V–120V (como un secador de pelo doméstico, una plancha o una cafetera portátil) usando un simple adaptador físico en París, recibirá casi el doble de tensión y se quemará en cuestión de segundos. Por el contrario, los cargadores de iPhone, Android, MacBook, cámaras y Nintendo Switch son multivoltaje (100-240V) y solo requieren adaptar la forma de las patas."
+      ]
+    },
+    {
+      "id": "matriz-viajeros-espana-latam-francia",
+      "heading": "Qué necesita llevar un viajero desde España frente a América Latina o EE. UU.",
+      "paragraphs": [
+        "Si viajas desde España en avión o tren hacia París, Lyon o la Costa Azul, puedes dejar los adaptadores en casa. Revisa únicamente las regletas múltiples o ladrones antiguos que metas en la maleta para comprobar que cuentan con el orificio superior del estándar E/F.",
+        "Si vuelas desde México, Colombia o Estados Unidos, necesitarás un adaptador físico a Tipo E/F o Tipo C para absolutamente cada cargador que lleves. Si viajas desde Argentina o Chile, tus cargadores finos de dos patas redondas (Tipo C) entrarán directo en Francia, pero las clavijas anchas de tres patas planas en V (Tipo I argentino) o de tres patas en línea (Tipo L chileno) sí exigirán adaptador."
+      ]
+    },
+    {
+      "id": "secadores-planchas-dyson-portatiles-francia",
+      "heading": "Secadores, planchas Dyson/GHD y portátiles en hoteles de París",
+      "paragraphs": [
+        "Los hoteles en París y en buena parte de Francia suelen tener habitaciones compactas con pocos enchufes disponibles cerca de la cama. Llevar un adaptador europeo con varios puertos USB integrados (o una regleta pequeña si viajas desde España) te evitará tener que desconectar la lámpara de noche para cargar el reloj y el móvil.",
+        "Respecto a secadores de pelo y planchas Dyson Airwrap, Supersonic o GHD: si los compraste en España, Argentina o Chile (versión 220V–240V), funcionarán en Francia exactamente igual que en tu casa. Si los compraste en Estados Unidos o México (versión 110V–120V), NO los enchufes con un adaptador normal en Francia porque los dañarás de forma irreversible; utiliza el secador del hotel o verifica que tu plancha indique '100-240V' en el mango."
+      ],
+      "bullets": [
+        "Portátiles y móviles de cualquier país: 100% seguros en Francia con el adaptador físico adecuado.",
+        "Clavijas españolas Tipo C y Schuko E/F: encajan directo en el Tipo E francés.",
+        "Secadores y planchas de 110V–120V (EE. UU./México/Colombia): prohibido conectarlos sin transformador de potencia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los enchufes de España sirven en Francia y París?",
+      "answer": "Sí. Tanto los enchufes finos de dos patas (Tipo C) como los enchufes redondos modernos con toma de tierra híbrida (Tipo E/F) de España encajan directamente en los enchufes Tipo E de Francia y funcionan al mismo voltaje (230V / 50 Hz)."
+    },
+    {
+      "question": "¿Qué pasa si mi enchufe es Tipo F puro (sin agujero superior) en Francia?",
+      "answer": "Si llevas una regleta muy antigua o un cable de aparato alemán/español antiguo sin el orificio superior para la espiga macho de tierra francesa, chocará contra la varilla de la pared y no entrará. En ese caso necesitarás un adaptador intermedio Tipo C o E/F."
+    },
+    {
+      "question": "¿Necesito adaptador en Francia si viajo desde México, Colombia o EE. UU.?",
+      "answer": "Sí, es obligatorio porque tus clavijas planas (Tipo A o B) no entran en las tomas redondas francesas. Además, recuerda que Francia usa 230V: tus cargadores de móvil y laptop (100-240V) funcionarán con un adaptador simple, pero secadores o planchas de 110V se quemarán."
+    },
+    {
+      "question": "¿Qué tipo de enchufe hay en Disneyland París o en los trenes TGV?",
+      "answer": "Tanto los hoteles de Disneyland París como los trenes de alta velocidad TGV y Ouigo utilizan enchufes estándar franceses Tipo E (y Tipo C compatible) a 230V. Si viajas en Eurostar hacia Londres, ten en cuenta que algunos vagones tienen toma francesa y otros británica."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

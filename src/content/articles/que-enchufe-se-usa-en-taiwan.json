@@ -1,0 +1,213 @@
+{
+  "id": 124,
+  "slug": "que-enchufe-se-usa-en-taiwan",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Taiwán: Tipo A y B (110V 60Hz)",
+  "metaDescription": "Descubre que enchufe se usa en taiwan: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en taiwan",
+  "secondaryKeywords": [
+    "adaptador enchufe taiwan",
+    "voltaje en taiwan",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en taiwan con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa a USA Tipo B",
+    "Anker Nano Travel Adapter"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo A (dos clavijas planas) y Tipo B (dos planas + tierra redondo)",
+    "voltage": "110V (exactamente igual que EE. UU. y México)",
+    "frequency": "60Hz",
+    "adapterNeededFromSpain": "Sí, obligatorio adaptador de europeo (C/F) a Tipo A/B",
+    "adapterNeededFromLatamUS": "No desde EE. UU., México o Colombia (Tipo A/B); sí desde Argentina y Chile",
+    "keyAlert": "El voltaje es de 110V: revisa secadores, planchas de pelo o maquinillas europeas/sudamericanas de 220V antes de enchufarlos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "7 min de lectura",
+  "wordCount": 1417,
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ],
+  "directAnswer": "En Taiwán se utilizan enchufes de Tipo A (dos patas planas paralelas) y Tipo B (dos patas planas más una tercera clavija redonda de tierra), con un voltaje estándar de 110V y una frecuencia de 60Hz. Si viajas desde España, Argentina o Chile necesitarás un adaptador físico; si vienes de México, Colombia o EE. UU., tus clavijas encajan directamente.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de enchufes y voltaje para viajar a Taiwán (110V / 60Hz) según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Clavija habitual",
+      "¿Necesitas adaptador en Taiwán?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (230V 50Hz)",
+        "Sí (a Tipo A o B)",
+        "No en cargadores 100-240V; sí en aparatos solo 230V"
+      ],
+      [
+        "México",
+        "Tipo A / B (127V 60Hz)",
+        "No (compatible directo)",
+        "No"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B (110V 60Hz)",
+        "No (compatible directo)",
+        "No"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B (120V 60Hz)",
+        "No (compatible directo)",
+        "No"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C (220V 50Hz)",
+        "Sí (a Tipo A o B)",
+        "No en electrónica dual; sí en aparatos solo 220V"
+      ],
+      [
+        "Chile",
+        "Tipo C / L (220V 50Hz)",
+        "Sí (a Tipo A o B)",
+        "No en electrónica dual; sí en aparatos solo 220V"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C (220V 60Hz)",
+        "Solo si tu equipo usa clavija Tipo C redonda",
+        "No en electrónica dual; sí en aparatos solo 220V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa a USA Tipo B (con USB)",
+      "badge": "Sencillo y firme en pared",
+      "bestFor": "Viajeros desde España, Argentina o Chile que quieren un adaptador específico con buena sujeción",
+      "plugStandard": "Entrada europea Tipo C/F/E a salida americana/taiwanesa Tipo B (con tierra)",
+      "voltage": "100-250V ~ 50/60Hz (máx. 1875W a 125V; no convierte voltaje)",
+      "powerOrCapacity": "2 o 3 puertos USB integrados (según versión) + 1 toma CA",
+      "priceRange": "13 € – 19 € / $14 – $20 USD",
+      "keySpecs": [
+        "Clavija Tipo B con tercer pin de tierra para evitar que baile en la pared",
+        "Compatible con enchufes Schuko españoles sin holgura",
+        "Tamaño compacto ideal para llevar dos unidades en la maleta"
+      ],
+      "pros": [
+        "Muy económico y mucho más estable que un adaptador universal grande",
+        "Incluye puertos USB para cargar el móvil y el reloj sin ocupar la toma principal",
+        "La toma trasera admite clavija española redonda y gruesa (Tipo F)"
+      ],
+      "cons": [
+        "Solo sirve para países con enchufe Tipo A/B (no te valdrá si haces escala en Reino Unido o Europa)",
+        "Carga USB básica (12W-15W), insuficiente para cargar un portátil por USB"
+      ],
+      "analysis": "Si tu viaje se centra exclusivamente en Taiwán (o lo combinas con Japón, Estados Unidos o Canadá), un adaptador dedicado de Europa a Tipo B como el TESSAN resulta más práctico que un bloque universal pesado. Al incorporar la tercera clavija redonda de toma de tierra, encaja con firmeza en las paredes de los hoteles de Taipéi y Kaohsiung sin desconectarse por el peso del cargador del portátil/laptop. Además, añade puertos USB frontales útiles para el celular durante la noche.",
+      "queryES": "TESSAN adaptador enchufe Europa a USA tipo B",
+      "queryUS": "TESSAN European to US Type B plug adapter"
+    },
+    {
+      "name": "Anker Nano Travel Adapter 5 en 1",
+      "badge": "Multidestino ultracompacto",
+      "bestFor": "Quienes combinan Taiwán con otros países de Asia o escalas internacionales",
+      "plugStandard": "Clavijas retráctiles Tipo A, C, G e I + toma frontal universal",
+      "voltage": "100-240V ~ 50/60Hz (USB 20W max; toma CA hasta 6A)",
+      "powerOrCapacity": "20W totales (1x USB-C PD + 1x USB-A + toma CA)",
+      "priceRange": "24 € – 32 € / $25 – $35 USD",
+      "keySpecs": [
+        "Diseño ultradelgado que cabe en cualquier bolsillo de mochila",
+        "Cubre Taiwán (Tipo A), Europa (Tipo C), Reino Unido (Tipo G) y Oceanía (Tipo I)",
+        "Protección térmica ActiveShield de Anker"
+      ],
+      "pros": [
+        "Extremadamente ligero y compacto frente a adaptadores universales tradicionales",
+        "Te sirve para futuras rutas por Tailandia, Vietnam, Singapur o Japón",
+        "Calidad de fabricación superior y patas retráctiles muy seguras"
+      ],
+      "cons": [
+        "No tiene toma de tierra en la clavija Tipo A (dos patas planas sin tercer pin)",
+        "Los 20W USB-C cargan bien móviles, pero son lentos para portátiles"
+      ],
+      "analysis": "Para rutas por Asia donde Taiwán es solo una parada junto a Singapur, Hong Kong o Corea del Sur, el Anker Nano Travel Adapter 5 en 1 evita llevar varios adaptadores sueltos. Su perfil plano ocupa poquísimo espacio en la mochila y sus clavijas Tipo A encajan en cualquier hotel, cafetería o tren de alta velocidad taiwanés. Si llevas portátil, simplemente conecta tu propio cargador USB-C en la toma universal frontal.",
+      "queryES": "Anker Nano Travel Adapter 5 en 1 adaptador viaje",
+      "queryUS": "Anker Nano Travel Adapter 5-in-1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-clavija-taiwan",
+      "heading": "Tipos de enchufe en Taiwán: diferencia entre Tipo A y Tipo B",
+      "paragraphs": [
+        "El sistema eléctrico de Taiwán sigue el estándar norteamericano NEMA. En hoteles modernos, oficinas, cafeterías de Taipéi y vagones del tren de alta velocidad (THSR) encontrarás casi siempre tomas de Tipo B, reconocibles por sus dos ranuras planas paralelas acompañadas de un orificio semicircular inferior para la toma de tierra.",
+        "En edificios antiguos, hostales tradicionales o mercados nocturnos sigue siendo muy habitual ver enchufes de Tipo A (únicamente dos ranuras planas, sin toma de tierra). Un adaptador de Tipo A entra en ambos tipos de pared, pero si compras un adaptador Tipo B de tres patas, asegúrate de llevar uno de dos patas de respaldo por si te alojas en un edificio antiguo sin orificio de tierra."
+      ],
+      "bullets": [
+        "Tipo A: dos clavijas planas paralelas. A veces una pata es ligeramente más ancha (polarizada) en aparatos americanos antiguos.",
+        "Tipo B: dos clavijas planas más un pin redondo inferior de tierra. Mayor sujeción mecánica en la pared."
+      ]
+    },
+    {
+      "id": "voltaje-frecuencia-taiwan",
+      "heading": "Voltaje a 110V y frecuencia de 60Hz: qué debes revisar antes de enchufar",
+      "paragraphs": [
+        "La red eléctrica residencial en Taiwán funciona a 110 voltios y 60 hercios. Esto supone una diferencia importante respecto a España (230V / 50Hz), Argentina (220V / 50Hz), Chile (220V / 50Hz) o Perú (220V / 60Hz). Por el contrario, coincide prácticamente con Estados Unidos, Canadá, México y Colombia.",
+        "Para tu tranquilidad, la inmensa mayoría de la electrónica moderna —cargadores de móvil/celular, ordenadores portátiles/laptops, cámaras de fotos, power banks y consolas portátiles— son multivoltaje (100-240V ~ 50/60Hz). Puedes comprobarlo leyendo la letra pequeña impresa en el propio cargador: si pone 'INPUT: 100-240V', solo necesitas el adaptador físico de clavija."
+      ],
+      "callout": {
+        "label": "Cuidado en hoteles y trenes",
+        "text": "Algunos alojamientos rurales o baños de hoteles en Taiwán disponen de una toma especial etiquetada como '220V' únicamente para aires acondicionados o secadores fijos, pero todas las tomas de pared estándar junto a la cama y el escritorio son de 110V."
+      }
+    },
+    {
+      "id": "matriz-espana-latam",
+      "heading": "Qué llevar según viajes desde España o Latinoamérica",
+      "paragraphs": [
+        "Si vuelas desde México, Colombia, Ecuador, Centroamérica o Estados Unidos, no necesitas comprar ningún adaptador: tus enchufes Tipo A y B son idénticos a los de Taiwán. Únicamente si tu regleta/multicontacto o el cargador de tu portátil tiene tres patas (Tipo B) y te alojas en un hostal antiguo con tomas de dos ranuras (Tipo A), te vendrá bien un pequeño adaptador de 3 a 2 patas.",
+        "En cambio, si viajas desde España, Argentina, Chile o Uruguay, tus clavijas redondas (Tipo C/F/L) o inclinadas (Tipo I) no entran físicamente en las paredes taiwanesas. En Perú conviven enchufes Tipo A y Tipo C, por lo que te conviene revisar qué clavija exacta llevan los cables de tus cargadores antes de cerrar la maleta."
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles",
+      "heading": "Secadores de pelo, planchas Dyson/GHD y portátiles en Taiwán",
+      "paragraphs": [
+        "Las planchas de pelo GHD modernas suelen ser multivoltaje (110-240V) y funcionan en Taiwán solo con un adaptador de clavija, aunque tardarán unos segundos más en alcanzar la temperatura máxima. En cambio, los secadores Dyson Supersonic y Airwrap comprados en España o Europa están diseñados para 220-240V exclusivamente: no funcionarán en una toma de 110V en Taiwán y su electrónica interna puede bloquearse por bajo voltaje.",
+        "Con los ordenadores portátiles/laptops no hay ningún inconveniente: todos los cargadores USB-C y fuentes de alimentación actuales de Apple, Lenovo, Dell, HP o Asus trabajan sin problema entre 100V y 240V a 50/60Hz. Solo recuerda llevar un adaptador que aguante bien el peso de tu cargador si este va enchufado directamente a la pared."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El enchufe de Taiwán es igual al de Estados Unidos o Japón?",
+      "answer": "Sí, físicamente es idéntico al de Estados Unidos (Tipos A y B) y muy similar al de Japón (Tipo A). En cuanto a la electricidad, Taiwán opera a 110V y 60Hz, frente a los 120V/60Hz de EE. UU. y los 100V de Japón, por lo que cualquier cargador americano o japonés funciona directamente."
+    },
+    {
+      "question": "¿Necesito un transformador de voltaje si viajo desde España a Taiwán?",
+      "answer": "Para móviles, portátiles, tablets y cámaras fotográficas no necesitas transformador porque sus cargadores aceptan de 100V a 240V. Solo necesitarías un convertidor pesado si quisieras usar un aparato térmico español exclusivo de 230V (como un secador de pelo tradicional o una cafetera de viaje no dual)."
+    },
+    {
+      "question": "¿Puedo comprar un adaptador de enchufe en el aeropuerto de Taipéi?",
+      "answer": "Sí. Tanto en el Aeropuerto Internacional de Taoyuan (TPE) como en tiendas de conveniencia 7-Eleven o FamilyMart por toda la ciudad venden adaptadores básicos a Tipo A/B, aunque suelen ser sencillos sin carga rápida USB y más caros que llevar uno preparado desde casa."
+    },
+    {
+      "question": "¿Funcionan las regletas o multicontactos españoles en Taiwán?",
+      "answer": "Sí, siempre que no tengan protección contra sobretensiones pensada exclusivamente para 230V que pueda dar fallo a 110V, y siempre que conectes a la regleta únicamente cargadores multivoltaje (100-240V). Es una solución muy práctica para cargar varios equipos con un solo adaptador en la pared."
+    }
+  ]
+}

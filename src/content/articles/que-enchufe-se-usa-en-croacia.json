@@ -1,0 +1,218 @@
+{
+  "id": 82,
+  "slug": "que-enchufe-se-usa-en-croacia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Croacia: Tipo C y F (230V) en Hoteles y Barcos",
+  "metaDescription": "Descubre que enchufe se usa en croacia: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en croacia",
+  "secondaryKeywords": [
+    "adaptador enchufe croacia",
+    "voltaje en croacia",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en croacia con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa Tipo E/F",
+    "Anker 321 Power Strip Cube"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C (Europlug) y Tipo F (Schuko)",
+    "voltage": "230V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "No necesitas adaptador en hoteles ni apartamentos (igual que en España)",
+    "adapterNeededFromLatamUS": "Sí desde México, Colombia, EE. UU., Argentina y Perú; no para clavijas finas Tipo C de Chile",
+    "keyAlert": "En veleros y catamaranes por Dalmacia, las tomas de 230V Tipo F solo suelen tener corriente en puerto (toma de tierra) o con generador; en navegación dependen de tomas 12V tipo mechero."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1290,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Croacia se utilizan enchufes Tipo C (dos clavijas redondas) y Tipo F o Schuko (con toma de tierra lateral), con un voltaje estándar de 230V y 50 Hz. Si viajas desde España no necesitas adaptador; si viajas desde México, Colombia, Argentina, Perú o EE. UU., sí necesitarás un adaptador físico a Tipo C o Tipo F.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Croacia según país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe de origen",
+      "Voltaje origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C y Tipo F (Schuko)",
+        "230V / 50 Hz",
+        "No (compatibilidad total)",
+        "No"
+      ],
+      [
+        "México",
+        "Tipo A y B",
+        "127V / 60 Hz",
+        "Sí (a Tipo C o F)",
+        "Solo para aparatos exclusivos de 110-127V"
+      ],
+      [
+        "Colombia",
+        "Tipo A y B",
+        "110V / 60 Hz",
+        "Sí (a Tipo C o F)",
+        "Solo para aparatos de 110V sin multivoltaje"
+      ],
+      [
+        "Argentina",
+        "Tipo I (y C antiguo)",
+        "220V / 50 Hz",
+        "Sí (si llevas clavija Tipo I)",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Chile",
+        "Tipo C y Tipo L",
+        "220V / 50 Hz",
+        "No para Tipo C; Sí para Tipo L de 3 pines",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Perú",
+        "Tipo A, B y C",
+        "220V / 60 Hz",
+        "Sí para Tipo A/B; No para Tipo C",
+        "No (salvo aparatos de 60 Hz sensibles)"
+      ],
+      [
+        "EE. UU.",
+        "Tipo A y B",
+        "120V / 60 Hz",
+        "Sí (a Tipo C o F)",
+        "Solo para equipos exclusivos de 120V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa Tipo E/F",
+      "badge": "Recomendado para América",
+      "bestFor": "Viajeros desde EE. UU., México, Colombia o Argentina que visitan Dubrovnik, Split o Zagreb",
+      "plugStandard": "Entrada universal / Salida Tipo E/F (Schuko)",
+      "voltage": "100V – 250V AC (sin conversión de voltaje)",
+      "powerOrCapacity": "Hasta 2,500W (10A) + puertos USB integrados",
+      "priceRange": "15 – 26 EUR / USD",
+      "keySpecs": [
+        "Clavija Schuko compatible con todas las tomas de Croacia",
+        "Toma frontal universal más puertos USB-A y USB-C",
+        "Ajuste firme sin holguras en tomas empotradas"
+      ],
+      "pros": [
+        "Convierte un único enchufe del apartamento en estación para varios equipos",
+        "No se desconecta por el peso en las paredes de piedra de edificios antiguos",
+        "Muy fácil de conseguir antes del viaje en Amazon"
+      ],
+      "cons": [
+        "No transforma el voltaje de 230V a 110V",
+        "Limitado a Europa continental"
+      ],
+      "analysis": "En los populares 'sobe' (habitaciones turísticas) de Dubrovnik, Zadar o Hvar es habitual encontrar pocos enchufes disponibles por habitación. El adaptador TESSAN Tipo E/F permite a los viajeros americanos conectar su portátil en la toma frontal mientras cargan dos móviles por USB, encajando con firmeza en las tomas Schuko croatas.",
+      "queryES": "TESSAN adaptador Europa Tipo E F",
+      "queryUS": "TESSAN European travel plug adapter Type E F"
+    },
+    {
+      "name": "Anker 321 Power Strip Cube",
+      "badge": "Ideal Apartamentos y Barcos",
+      "bestFor": "Grupos o viajeros desde España/Europa que comparten pocos enchufes en apartamentos o puertos",
+      "plugStandard": "Clavija europea Tipo F (versión EU) o Tipo B (versión US)",
+      "voltage": "230V (versión EU) / 125V (versión US)",
+      "powerOrCapacity": "3 tomas AC + 2 USB-A + 1 USB-C (20W)",
+      "priceRange": "22 – 32 EUR / USD",
+      "keySpecs": [
+        "Cubo compacto con cable de 1.5 metros para llegar a la cama",
+        "3 enchufes Schuko + 3 puertos USB en un solo bloque",
+        "Protección contra sobrecargas y diseño estable sobre la mesa"
+      ],
+      "pros": [
+        "Resuelve el problema de enchufes lejos del cabecero en apartamentos antiguos",
+        "Permite cargar cámaras, drones, power banks y móviles a la vez",
+        "Ocupa muy poco espacio en la mochila"
+      ],
+      "cons": [
+        "La versión europea solo sirve directo en redes de 230V (como Croacia y España)",
+        "El puerto USB-C de 20W no carga portátiles grandes"
+      ],
+      "analysis": "Si viajas desde España a Croacia no necesitas adaptador de clavija, pero sí agradecerás llevar una regleta compacta como el Anker 321 Power Strip Cube. Tanto en apartamentos de la costa dálmata como en camarotes de veleros al conectar a la torre del puerto, tener 1.5 metros de cable y tres tomas Schuko adicionales evita peleas por el único enchufe libre.",
+      "queryES": "Anker 321 regleta cubo enchufes USB",
+      "queryUS": "Anker 321 Power Strip Cube"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tipos de enchufe en Croacia: Tipo C y Tipo F (Schuko)",
+      "paragraphs": [
+        "Croacia comparte exactamente el mismo estándar eléctrico que España, Alemania, Italia del norte (en tomas Schuko) y Austria. En todo el país —desde Zagreb hasta Dubrovnik, Split y las islas de Hvar o Korčula— encontrarás enchufes Tipo C (dos orificios redondos para clavijas planas Europlug) y Tipo F (Schuko redondo empotrado con dos clips metálicos de tierra).",
+        "Al formar parte de la Unión Europea, todas las instalaciones hoteleras, ferris de Jadrolinija y apartamentos turísticos modernos siguen la normativa europea estándar. No existen enchufes raros ni clavijas especiales de tres pines en línea dentro del territorio croata."
+      ],
+      "bullets": [
+        "Tipo C: clavija fina de dos pines de 4 mm, sin toma de tierra.",
+        "Tipo F (Schuko): pines de 4,8 mm con toma de tierra mediante clips laterales.",
+        "Cualquier clavija híbrida europea CEE 7/7 encaja sin adaptadores."
+      ]
+    },
+    {
+      "heading": "Voltaje (230V) y frecuencia (50 Hz) en apartamentos, hoteles y marinas",
+      "paragraphs": [
+        "La red eléctrica croata suministra 230V a 50 Hz. Quienes viajan desde España, Argentina o Chile tienen compatibilidad eléctrica directa en voltaje, mientras que los viajeros de México, Colombia, Ecuador o Estados Unidos (110V–127V) deben verificar que sus cargadores indiquen '100-240V' en la etiqueta.",
+        "Una particularidad muy frecuente en Croacia es el alquiler de veleros o catamaranes para recorrer las islas dálmatas. En estos barcos, los enchufes de 230V Tipo F de los camarotes únicamente funcionan cuando la embarcación está amarrada en puerto y conectada a la torreta eléctrica del muelle (o con el generador encendido). Durante la navegación a vela o fondeo en calas, solo tendrás corriente en los puertos USB del barco o en tomas de 12V tipo mechero de coche."
+      ],
+      "callout": {
+        "label": "Consejo náutico",
+        "text": "Si haces ruta en velero por Croacia, lleva un cargador USB-C de mechero de coche (12V/24V) de al menos 30W-45W y una power bank de 20,000 mAh: serán tu salvavidas cuando fondees fuera de puerto."
+      }
+    },
+    {
+      "heading": "Compatibilidad para viajeros desde España vs. Latinoamérica y EE. UU.",
+      "paragraphs": [
+        "Desde España no necesitas comprar ningún adaptador de enchufe para viajar a Croacia: tus cargadores, regletas y pequeños electrodomésticos funcionan tal cual al llegar. Lo único recomendable es una regleta compacta si viajas en grupo o en apartamentos antiguos con pocas tomas.",
+        "Desde México, Colombia y Estados Unidos es obligatorio llevar adaptadores de Tipo A/B a Tipo C o Tipo F. Desde Argentina (clavija Tipo I) y Chile (clavija Tipo L de tres pines) también necesitarás adaptador para cualquier equipo que tenga toma de tierra o patas oblicuas."
+      ]
+    },
+    {
+      "heading": "Secadores, planchas Dyson/GHD y portátiles en Croacia",
+      "paragraphs": [
+        "Los ordenadores portátiles modernos y las cámaras de fotos o drones funcionan sin problemas entre 100V y 240V, por lo que en Croacia solo dependen de que la clavija física encaje en la toma Tipo F. En hoteles de 3 a 5 estrellas y apartamentos turísticos bien valorados, el secador de pelo suele venir incluido en el baño.",
+        "Si viajas desde América con una plancha GHD multivoltaje solo necesitarás un adaptador físico, pero si llevas un secador o moldeador Dyson comprado para 110V–120V no debes enchufarlo en Croacia porque la red de 230V dañará el motor y la resistencia de inmediato. Tampoco conviene depender de los inversores pequeños de los barcos para usar secadores de 1,800W, ya que suelen hacer saltar el magnetotérmico de a bordo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador si viajo de España a Croacia?",
+      "answer": "No. Croacia utiliza exactamente los mismos enchufes Tipo C y Tipo F (Schuko) que España, además del mismo voltaje (230V) y frecuencia (50 Hz). Todos tus cargadores españoles funcionarán de forma directa."
+    },
+    {
+      "question": "¿Qué enchufe necesito en Croacia si viajo desde México, Colombia o EE. UU.?",
+      "answer": "Necesitarás un adaptador físico de clavija Tipo A/B a Tipo C o Tipo F (Schuko). Además, asegúrate de que tus dispositivos admitan 100-240V; los móviles y portátiles lo hacen, pero los secadores de 110V no son compatibles."
+    },
+    {
+      "question": "¿Funcionan los enchufes normales en un barco de alquiler en Croacia?",
+      "answer": "Las tomas Schuko de 230V de los veleros y catamaranes solo suelen tener electricidad cuando el barco está conectado a la toma de tierra del puerto o con el generador en marcha. Al navegar o fondear, solo funcionan las tomas de 12V y los puertos USB del panel."
+    },
+    {
+      "question": "¿Es seguro usar un adaptador universal barato en las tomas de Croacia?",
+      "answer": "Para cargadores de móvil ligeros sí, pero en tomas Tipo F muy empotradas los adaptadores baratos sin cuerpo Schuko pueden quedar sueltos. Para cargadores GaN pesados o portátiles es mucho mejor un adaptador europeo Tipo E/F robusto."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

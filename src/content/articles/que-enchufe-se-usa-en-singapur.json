@@ -1,0 +1,197 @@
+{
+  "id": 136,
+  "slug": "que-enchufe-se-usa-en-singapur",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Singapur: Tipo G Británico (230V 50Hz)",
+  "metaDescription": "Descubre que enchufe se usa en singapur: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en singapur",
+  "secondaryKeywords": [
+    "adaptador enchufe singapur",
+    "voltaje en singapur",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en singapur con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Tipo G UK",
+    "SKROSS Country Adapter UK"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo G británico (3 clavijas rectangulares planas en triángulo, estándar BS 1363)",
+    "voltage": "230V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "Sí, necesitas adaptador físico de Tipo C/F a Tipo G. No necesitas convertidor de voltaje (España usa 230V 50Hz).",
+    "adapterNeededFromLatamUS": "Sí, necesitas adaptador a Tipo G desde México, Colombia, Perú, EE. UU., Argentina y Chile. Si tu aparato es solo 110–120V (secador o plancha americana), también necesitas convertidor.",
+    "keyAlert": "Casi todos los enchufes de pared en Singapur llevan un interruptor lateral que debes encender para que pase corriente."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1342,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Singapur se utiliza el enchufe Tipo G de estándar británico, con tres clavijas rectangulares dispuestas en triángulo, a un voltaje de 230V y frecuencia de 50 Hz. Necesitarás adaptador de clavija si viajas desde España o Latinoamérica; tus cargadores modernos multivoltaje (100–240V) funcionarán sin transformador.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Singapur según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe habitual",
+      "¿Necesitas adaptador físico?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / Tipo F (230V 50Hz)",
+        "Sí, obligatorio a Tipo G",
+        "No (mismo voltaje y frecuencia)"
+      ],
+      [
+        "México, Colombia, Perú, EE. UU.",
+        "Tipo A / Tipo B (110–127V 60Hz)",
+        "Sí, obligatorio a Tipo G",
+        "No en cargadores 100–240V; sí en secadores/planchas de 120V"
+      ],
+      [
+        "Argentina",
+        "Tipo I / Tipo C (220V 50Hz)",
+        "Sí, obligatorio a Tipo G",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Chile",
+        "Tipo C / Tipo L (220V 50Hz)",
+        "Sí, obligatorio a Tipo G",
+        "No (voltaje compatible)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Tipo G UK",
+      "badge": "Más práctico",
+      "bestFor": "Viajeros desde España, Europa o América que buscan un adaptador compacto con puertos USB extra para Singapur",
+      "plugStandard": "Salida Tipo G (BS 1363) con entrada universal o Schuko",
+      "voltage": "100–250V (no convierte voltaje)",
+      "powerOrCapacity": "Hasta 2,500W–3,250W en toma AC + puertos USB integrados",
+      "priceRange": "15–24 EUR / USD",
+      "keySpecs": [
+        "Clavija Tipo G con fusible integrado y obturadores de seguridad",
+        "Añade puertos USB-A y USB-C para cargar el móvil sin ocupar la toma principal",
+        "Cuerpo firme que no baila ni se cae de la pared por el peso del cargador",
+        "Válido también para Reino Unido, Irlanda, Dubái, Hong Kong y Malasia"
+      ],
+      "pros": [
+        "Mucho más compacto y estable que los cubos universales deslizantes",
+        "Permite conectar el portátil en la toma frontal mientras cargas celular y reloj por USB",
+        "Precio económico y alta disponibilidad en Amazon"
+      ],
+      "cons": [
+        "Solo sirve para países con toma Tipo G, no para enchufes europeos o americanos",
+        "No transforma de 230V a 110V si llevas aparatos americanos de un solo voltaje"
+      ],
+      "analysis": "Para un viaje centrado en Singapur o una ruta por el Sudeste Asiático que incluya Malasia y Hong Kong, el TESSAN Adaptador Tipo G UK es la opción más cómoda. Al tener clavijas fijas en lugar de mecanismos retráctiles, queda anclado con firmeza en las tomas de pared singapurenses incluso cuando enchufas un cargador pesado de portátil. Además, sus puertos USB integrados multiplican las opciones de carga en habitaciones de hotel donde suele haber pocos tomacorrientes libres cerca de la cama.",
+      "queryES": "TESSAN Adaptador Enchufe UK Tipo G USB",
+      "queryUS": "TESSAN UK Travel Plug Adapter Type G"
+    },
+    {
+      "name": "SKROSS Country Adapter UK",
+      "badge": "Máxima seguridad suiza",
+      "bestFor": "Viajeros que conectan equipos con toma de tierra (portátiles metálicos, secadores europeos) y exigen certificación estricta",
+      "plugStandard": "Entrada universal / Euro a salida Tipo G con toma de tierra",
+      "voltage": "100–250V (hasta 13A en versión con tierra)",
+      "powerOrCapacity": "Hasta 2,990W a 230V",
+      "priceRange": "18–28 EUR / USD",
+      "keySpecs": [
+        "Diseño suizo con fusible reemplazable BS 1362 de 13A",
+        "Conexión de toma de tierra real para enchufes Schuko y americanos Tipo B",
+        "Materiales ignífugos de alta resistencia térmica",
+        "Tamaño reducido para guardar en cualquier bolsillo del equipaje"
+      ],
+      "pros": [
+        "Soporta electrodomésticos de alto consumo como secadores de 230V sin calentarse",
+        "Certificación de seguridad eléctrica superior a adaptadores genéricos sin marca",
+        "Encaje preciso sin holguras"
+      ],
+      "cons": [
+        "Las versiones básicas no incluyen puertos USB integrados",
+        "Coste algo mayor por unidad frente a adaptadores sencillos"
+      ],
+      "analysis": "El SKROSS Country Adapter UK destaca cuando la prioridad es la seguridad eléctrica pura y la capacidad de soportar cargas altas. A diferencia de los adaptadores turísticos baratos de dos polos que omiten la toma de tierra real, este modelo respeta el estándar británico exigido en Singapur e incorpora un fusible intercambiable de 13A. Es especialmente recomendable si viajas desde España, Argentina o Chile con un secador de pelo de 230V o una fuente de alimentación de portátil con clavija Schuko o Tipo I.",
+      "queryES": "SKROSS Adaptador UK Tipo G",
+      "queryUS": "SKROSS Country Adapter UK Type G"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipo-enchufe-singapur",
+      "heading": "Qué clavija exacta hay en Singapur y qué esperar en hoteles y aeropuerto",
+      "paragraphs": [
+        "Por su herencia histórica británica, Singapur emplea exclusivamente el estándar Tipo G (BS 1363). Lo reconocerás de inmediato por sus tres agujeros rectangulares dispuestos en forma de triángulo isósceles: uno superior vertical para la toma de tierra y dos inferiores horizontales para fase y neutro.",
+        "En hoteles modernos de Marina Bay, Orchard Road o Sentosa, así como en las terminales del aeropuerto de Changi, es habitual encontrar alguna toma universal junto al escritorio o puertos USB-A/USB-C integrados en la mesilla. Sin embargo, nunca debes fiarte de ello al 100 %: la inmensa mayoría de tomas en la habitación siguen siendo Tipo G puras, por lo que llevar al menos un adaptador en tu mochila resulta imprescindible."
+      ],
+      "bullets": [
+        "No intentes forzar un enchufe europeo fino (Tipo C) metiendo un bolígrafo en el agujero superior: es peligroso y puede dañar el mecanismo interno.",
+        "Los enchufes Tipo G en Singapur casi siempre incluyen un pequeño interruptor basculante al lado; si no se enciende tu cargador, comprueba que el interruptor esté bajado (posición ON)."
+      ]
+    },
+    {
+      "id": "voltaje-frecuencia-singapur",
+      "heading": "Voltaje (230V) y frecuencia (50 Hz): cuándo hay riesgo real",
+      "paragraphs": [
+        "La red eléctrica de Singapur opera a 230 voltios y 50 hercios, exactamente igual que España y prácticamente idéntica a los 220V 50Hz de Argentina, Chile o Uruguay. Si viajas desde estos países, el único problema es la forma física del enchufe: no existe riesgo de quemar ningún aparato por diferencia de tensión.",
+        "El panorama cambia si viajas desde México, Colombia, Perú, Centroamérica o Estados Unidos, donde la red doméstica funciona a 110V–127V y 60 Hz. Antes de meter nada en la maleta, revisa la letra pequeña del cargador o electrodoméstico: si indica INPUT: 100-240V ~ 50/60Hz, es multivoltaje y funcionará perfecto con un simple adaptador. Si solo marca 110V o 120V, conectarlo en Singapur lo quemará en segundos."
+      ]
+    },
+    {
+      "id": "matriz-espana-latinoamerica",
+      "heading": "Guía rápida para viajeros desde España y América",
+      "paragraphs": [
+        "Si sales desde España, cualquier adaptador sencillo de Tipo F/C a Tipo G o un adaptador universal de viaje cubre todas tus necesidades. Puedes incluso conectar una regleta española detrás del adaptador para cargar móvil, cámara y portátil desde un único enchufe de pared.",
+        "Si viajas desde México, Colombia, Perú o EE. UU., tus cargadores de celular, laptop, tableta y cámara ya suelen ser 100–240V. Eso sí, si planeas llevar una regleta americana con protección contra sobretensiones (surge protector) diseñada para 125V, déjala en casa: los varistores internos de 125V pueden dispararse o incendiarse al recibir 230V en Singapur."
+      ],
+      "callout": {
+        "label": "Atención si haces ruta por Asia",
+        "text": "Si combinas Singapur con Malasia o Hong Kong, el mismo adaptador Tipo G te servirá en los tres destinos. Si cruzas a Tailandia, Indonesia o Japón, necesitarás un adaptador universal multipaís."
+      }
+    },
+    {
+      "id": "secadores-planchas-portatiles",
+      "heading": "Qué pasa con secadores de pelo, planchas Dyson/GHD y portátiles",
+      "paragraphs": [
+        "Los cargadores de portátiles modernos (MacBook, Dell, Lenovo, HP, Asus) y los cargadores GaN USB-C son universales de 100–240V, así que en Singapur funcionarán a pleno rendimiento solo con el adaptador físico Tipo G.",
+        "Con el cuidado del cabello hay que extremar la precaución. Las planchas GHD modernas suelen ser multivoltaje, pero los secadores Dyson Supersonic y Airwrap están fabricados para una sola región eléctrica: un Dyson comprado en EE. UU. o México (120V) NO funciona en Singapur (230V) ni siquiera con un adaptador simple, y un convertidor de viaje barato tampoco soporta sus 1,600W. En cambio, un secador o plancha comprado en España o Argentina (220–230V) funcionará sin problemas usando un adaptador Tipo G de buena calidad que soporte al menos 10A–13A."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El enchufe de Singapur es el mismo que el de Reino Unido?",
+      "answer": "Sí, ambos países utilizan exactamente el mismo estándar Tipo G (BS 1363) de tres clavijas rectangulares a 230V y 50 Hz. Si ya tienes un adaptador de viaje para Londres, te servirá perfectamente en Singapur."
+    },
+    {
+      "question": "¿Puedo comprar el adaptador al llegar al aeropuerto de Changi?",
+      "answer": "Sí, en las tiendas de electrónica y farmacias del aeropuerto de Changi venden adaptadores Tipo G, aunque a precios turísticos bastante más altos que en Amazon. Conviene llevar uno en el equipaje de mano desde casa para cargar el móvil nada más aterrizar."
+    },
+    {
+      "question": "¿Necesito convertidor de voltaje en Singapur si viajo desde México o Colombia?",
+      "answer": "No para celulares, laptops, cámaras o consolas portátiles, porque sus cargadores aceptan 100–240V automáticamente. Solo necesitarías un convertidor si llevaras un aparato antiguo o de calor (secador, rizador, cafetera) que indique exclusivamente 110V–120V."
+    },
+    {
+      "question": "¿Por qué no funciona el enchufe de mi habitación en Singapur aunque el adaptador esté bien metido?",
+      "answer": "Revisa el pequeño interruptor situado justo al lado de la toma de pared. En Singapur es obligatorio que las bases Tipo G tengan interruptor propio; si está apagado o en posición superior, no llegará corriente al adaptador."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": 154,
+  "slug": "como-viajar-maquina-cpap-resmed-avion-extranjero-voltaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Cómo Viajar con Máquina CPAP (ResMed AirSense/AirMini) al Extranjero y en Avión",
+  "metaDescription": "Guía técnica clara y verificada sobre como viajar con maquina cpap resmed extranjero voltaje avion: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "como viajar con maquina cpap resmed extranjero voltaje avion",
+  "secondaryKeywords": [
+    "como viajar con maquina",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre como viajar con maquina cpap resmed extranjero voltaje avion con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "SKROSS PRO Light World 3-Pole",
+    "BESTEK MRJ201GU 300W Pure Sine Wave"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Adaptador con toma de tierra recomendado (según fuente PSU)",
+    "voltage": "100-240V (Fuentes ResMed AirSense 10/11 y AirMini)",
+    "frequency": "50/60Hz",
+    "adapterNeededFromSpain": "Solo adaptador físico de clavija fuera de Europa",
+    "adapterNeededFromLatamUS": "Solo adaptador físico fuera de América (sin convertidor)",
+    "keyAlert": "La máquina CPAP viaja SIEMPRE en cabina como equipo médico gratuito adicional (norma FAA/EASA). En vuelo nocturno apaga el humidificador térmico para que la batería dure."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1451,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las máquinas CPAP modernas de ResMed (AirSense 10, AirSense 11 y AirMini) incluyen fuentes de alimentación multivoltaje de 100-240V y 50/60Hz, por lo que NO necesitan convertidor de voltaje en el extranjero, solo un adaptador de enchufe. En avión deben ir en cabina como equipaje médico adicional sin coste.",
+  "comparisonTable": {
+    "caption": "Requisitos eléctricos y de vuelo para modelos ResMed CPAP más habituales",
+    "headers": [
+      "Modelo CPAP",
+      "Fuente de alimentación",
+      "Voltaje / Frecuencia",
+      "Consumo típico (sin/con humidificador)",
+      "¿Convertidor en extranjero?",
+      "Uso en avión"
+    ],
+    "rows": [
+      [
+        "ResMed AirSense 10",
+        "90W AC/DC externa",
+        "100-240V / 50-60Hz",
+        "20-35W / hasta 90W",
+        "No (solo adaptador)",
+        "Sí, con batería DC aprobada o toma 110V del asiento (sin humidificador)"
+      ],
+      [
+        "ResMed AirSense 11",
+        "65W AC/DC externa",
+        "100-240V / 50-60Hz",
+        "15-30W / hasta 65W",
+        "No (solo adaptador)",
+        "Sí, ideal apagar humidificador y tubo térmico en vuelo"
+      ],
+      [
+        "ResMed AirMini",
+        "20W AC/DC compacta",
+        "100-240V / 50-60Hz",
+        "6-20W (usa HumidX sin agua)",
+        "No (solo adaptador)",
+        "Excelente en vuelo; muy bajo consumo con batería de litio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SKROSS PRO Light World 3-Pole",
+      "badge": "Adaptador seguro con tierra",
+      "bestFor": "Conectar la fuente de tu ResMed en hoteles de más de 200 países",
+      "plugStandard": "Universal de 3 polos con toma de tierra (A, B, C, E, F, G, I, J, L, N)",
+      "voltage": "100-250V (hasta 7A / 1750W)",
+      "powerOrCapacity": "Fusible reemplazable T7A",
+      "priceRange": "28 € - 38 € / $30 - $42 USD",
+      "keySpecs": [
+        "Diseño suizo certificado con toma de tierra real de 3 polos",
+        "Compatible con clavijas europeas Schuko, americanas Tipo B y Reino Unido",
+        "Fusible integrado que protege la fuente médica ante picos en hotel",
+        "Bloqueo mecánico firme para que no se desconecte durante la noche"
+      ],
+      "pros": [
+        "Sujeción muy sólida en la pared para no perder terapia a mitad de noche",
+        "Acepta fuentes de alimentación de 2 o 3 clavijas con total seguridad",
+        "Certificación de seguridad europea estricta"
+      ],
+      "cons": [
+        "No incluye puertos USB (existen variantes USB aparte)",
+        "Precio más alto que un adaptador genérico sin tierra"
+      ],
+      "analysis": "Cuando dependes de un equipo médico para dormir, un adaptador barato que se suelta de la pared a las tres de la mañana arruina el descanso. El SKROSS PRO Light World de 3 polos ofrece uno de los mecanismos de anclaje más firmes del mercado, admite la toma de tierra de fuentes CPAP de tres clavijas y añade un fusible interno calibrado para cortar el paso ante anomalías eléctricas en hoteles antiguos. Al soportar 100-250V, funciona igual de bien para una ResMed comprada en España que para una adquirida en México, Colombia o EE. UU.",
+      "queryES": "SKROSS PRO Light World adaptador viaje",
+      "queryUS": "SKROSS PRO Light World Travel Adapter"
+    },
+    {
+      "name": "BESTEK MRJ201GU 300W Pure Sine Wave",
+      "badge": "Solo si usas inversores o CPAP antiguos",
+      "bestFor": "Equipos médicos antiguos 110V fijos o baterías con onda sinusoidal pura",
+      "plugStandard": "Cable desmontable con adaptadores EU / UK / AU / US",
+      "voltage": "Entrada 100-240V / Salida 110V onda sinusoidal pura",
+      "powerOrCapacity": "300W continuos",
+      "priceRange": "55 € - 75 € / $55 - $75 USD",
+      "keySpecs": [
+        "Onda sinusoidal pura obligatoria para motores CPAP y electrónica médica",
+        "Incluye múltiples puertos USB adicionales",
+        "Protección frente a sobrecarga, cortocircuito y sobretemperatura"
+      ],
+      "pros": [
+        "Seguro para dispositivos médicos sensibles que no son multivoltaje",
+        "Onda pura real que evita zumbidos y daños en la turbina",
+        "Incluye adaptadores intercambiables para varios continentes"
+      ],
+      "cons": [
+        "Innecesario si tu ResMed AirSense o AirMini ya indica 100-240V",
+        "Ocupa espacio y añade peso en el equipaje"
+      ],
+      "analysis": "La gran mayoría de máquinas ResMed fabricadas en los últimos diez años NO necesitan convertidor de voltaje. Sin embargo, si viajas con un equipo antiguo de 110V exclusivos o necesitas alimentar un accesorio médico no multivoltaje desde una red de 230V, un convertidor térmico barato de onda modificada puede quemar la placa base del CPAP. El BESTEK 300W de onda sinusoidal pura replica la corriente limpia doméstica y evita daños en la turbina.",
+      "queryES": "BESTEK 300W convertidor voltaje onda sinusoidal pura",
+      "queryUS": "BESTEK Pure Sine Wave Power Converter 300W"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Voltaje y adaptadores: qué dice la fuente de tu ResMed",
+      "paragraphs": [
+        "La primera duda al preparar la maleta es si la máquina CPAP resistirá la electricidad del país de destino. En la enorme mayoría de casos, la respuesta es tranquila: las fuentes oficiales de ResMed AirSense 10 (90W), AirSense 11 (65W) y AirMini (20W) indican claramente en su etiqueta trasera INPUT: 100-240V ~ 50/60Hz. Esto significa que gestionan de forma automática tanto los 110V-127V de América como los 220V-240V de Europa, Asia u Oceanía.",
+        "Por tanto, en el 99% de los viajes internacionales con una ResMed moderna no debes usar un convertidor de voltaje. Solo necesitas un adaptador físico de clavija que encaje en el enchufe de destino (por ejemplo Tipo G en Reino Unido o Tipo A en Estados Unidos). Si la fuente de tu equipo tiene cable de alimentación desmontable estilo 'trébol' (IEC C5) o 'ocho' (IEC C7), puedes incluso sustituir ese tramo de cable por uno local."
+      ],
+      "bullets": [
+        "Revisa siempre la pegatina del transformador antes de viajar: busca '100-240V ~ 50-60Hz'.",
+        "Nunca conectes un CPAP a un convertidor de viaje barato pensado para secadores de pelo (onda recortada), pues puede dañar la electrónica interna.",
+        "Lleva un cable alargador fino de 1,5 metros por si el enchufe del hotel queda lejos de la cama."
+      ],
+      "callout": {
+        "label": "Precaución con las tomas de los hoteles",
+        "text": "En habitaciones de hotel, la mesilla de noche a menudo solo tiene un enchufe ocupado por la lámpara o conectado al interruptor general de la puerta. Llevar una regleta simple sin supresor de picos voluminoso o un alargador ligero te ahorra tener que mover la cama."
+      }
+    },
+    {
+      "heading": "Normativa en avión: equipaje médico gratuito y uso en cabina",
+      "paragraphs": [
+        "Tanto la normativa estadounidense (FAA / DOT) como la europea (EASA) y la mayoría de aerolíneas internacionales clasifican la máquina CPAP como equipo médico esencial. Esto implica que puedes llevarla en cabina dentro de su bolsa de transporte ADICIONALMENTE a tu maleta de mano y mochila personal, sin pagar suplemento por equipaje extra. Nunca la factures en bodega, ya que los golpes y cambios de temperatura pueden descalibrar la turbina.",
+        "Si vas a dormir durante un vuelo nocturno de largo radio y planeas encender el CPAP en tu asiento, debes avisar a la aerolínea con al menos 48 horas de antelación y llevar el certificado médico o carta de cumplimiento FAA que ResMed publica en su web. Aunque algunos asientos de clase business o cabinas modernas tienen toma de 110V, la corriente de a bordo puede limitarse a unos 75W o desconectarse en despegue y aterrizaje, por lo que las aerolíneas suelen exigir una batería externa compatible con autonomía suficiente."
+      ]
+    },
+    {
+      "heading": "Baterías para CPAP en vuelo y por qué apagar el humidificador",
+      "paragraphs": [
+        "Un error muy frecuente al usar el CPAP con batería en el avión o en campings es dejar encendido el humidificador térmico y el tubo calefactado (ClimateLineAir). La resistencia que calienta el agua consume entre el 60% y el 75% de toda la energía del aparato. Con el humidificador activado, una batería de 99Wh se agota en apenas 2 o 3 horas; con el humidificador y el tubo térmico completamente desactivados, esa misma batería puede ofrecer entre 7 y 10 horas de terapia continua.",
+        "Además, en el avión no conviene llevar agua dentro de la cubeta del humidificador porque las turbulencias pueden derramar líquido dentro del motor y provocar una avería irreversible. Si necesitas humedad en vuelos largos, el modelo ResMed AirMini resuelve este problema mediante cápsulas pasivas HumidX que no consumen electricidad ni requieren agua destilada."
+      ]
+    },
+    {
+      "heading": "Checklist rápida antes de cruzar el control de seguridad",
+      "paragraphs": [
+        "En el control de seguridad del aeropuerto, los escáneres suelen pedir que saques el bloque principal del CPAP de su funda acolchada igual que un ordenador portátil. Guardar la máquina en una bolsa transparente limpia dentro de su estuche agiliza la inspección y evita que la bandeja del aeropuerto ensucie los conductos respiratorios.",
+        "Lleva siempre una copia impresa o en el móvil de la receta médica y la ficha de cumplimiento aéreo del fabricante, especialmente si haces escalas en países con controles estrictos. Si utilizas una batería externa específica para el CPAP (como Medistrom Pilot-24 Lite o baterías DC de 24V), recuerda que debe cumplir el límite aéreo estándar de menos de 100Wh (o hasta 160Wh con permiso expreso de la aerolínea) y viajar obligatoriamente contigo en cabina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Mi máquina CPAP cuenta como equipaje de mano extra en el avión?",
+      "answer": "No ocupa tu cupo habitual si la declaras como equipo médico. En la gran mayoría de aerolíneas de Europa, América y rutas internacionales puedes llevar tu CPAP en cabina sin coste adicional además de tu maleta de cabina y objeto personal."
+    },
+    {
+      "question": "¿Puedo usar un power bank USB-C normal para mi ResMed AirSense 11?",
+      "answer": "No directamente con un cable cualquiera, porque ResMed AirSense 11 funciona a 24V DC y requiere un cable adaptador USB-C PD a 24V específico (con chip disparador de voltaje) y un power bank capaz de entregar al menos 65W continuos, siempre con el humidificador apagado."
+    },
+    {
+      "question": "¿Qué pasa si no encuentro agua destilada en el país de destino?",
+      "answer": "Para unos pocos días puedes usar agua embotellada purificada o hervida y enfriada, limpiando la cubeta con frecuencia para evitar depósitos minerales, aunque lo ideal al regresar a casa es descalcificarla o volver al agua destilada."
+    },
+    {
+      "question": "¿Necesito adaptador si viajo de España a Estados Unidos con mi ResMed?",
+      "answer": "Sí, necesitas un adaptador físico de clavija europea a clavija americana Tipo A o B, pero no necesitas convertidor de voltaje porque la fuente de ResMed acepta 100-240V automáticamente."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

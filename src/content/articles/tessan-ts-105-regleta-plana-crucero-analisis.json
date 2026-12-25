@@ -1,0 +1,240 @@
+{
+  "id": 137,
+  "slug": "tessan-ts-105-regleta-plana-crucero-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "regletas-cables-accesorios-viaje",
+  "title": "TESSAN TS-105: Análisis de la Regleta Plana Sin Sobretensión para Cruceros",
+  "metaDescription": "Análisis detallado de TESSAN TS-105 Cruise Power Strip: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "tessan ts-105 regleta viaje crucero analisis",
+  "secondaryKeywords": [
+    "tessan ts-105 cruise power strip",
+    "tessan ts-105 cruise power strip opiniones amazon",
+    "tessan ts-105 cruise power strip especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en tessan ts-105 regleta viaje crucero analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "TESSAN TS-105 Cruise Power Strip",
+    "Anker 321 Power Strip Cube",
+    "NTONPOWER Mini Travel Strip"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Clavija plana en ángulo de 45° Tipo B (3 patas NEMA) o variante Tipo F/C según tienda regional",
+    "voltage": "125V nominal (1250W máx.) en versión USA/Cruceros; verificar versión europea si se compra en Amazon ES",
+    "frequency": "50/60 Hz (compatible con tomas de 110V de camarotes de crucero)",
+    "adapterNeededFromSpain": "Si compras la versión USA (Tipo B) para cruceros internacionales, encaja directo en la toma americana del camarote sin adaptador.",
+    "adapterNeededFromLatamUS": "Encaja directamente sin adaptador en camarotes con toma Tipo B (Royal Caribbean, Carnival, Norwegian, MSC en Caribe).",
+    "keyAlert": "Sin protección contra sobretensiones (Non-Surge Protected): cumple el requisito estricto de seguridad de las navieras para no ser confiscada."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1886,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La TESSAN TS-105 es una regleta de viaje ultrafina sin supresor de picos diseñada para superar los controles de embarque de cruceros como Royal Caribbean, Carnival o Norwegian. Ofrece 3 tomas AC distribuidas en tres caras y puertos USB integrados con cable de 1.5 metros y clavija plana en ángulo de 45 grados.",
+  "comparisonTable": {
+    "caption": "TESSAN TS-105 frente a sus dos competidoras directas para cruceros y hoteles",
+    "headers": [
+      "Modelo",
+      "Supresor de picos (Cruceros)",
+      "Tomas AC + Puertos USB",
+      "Longitud de cable",
+      "Formato y clavija"
+    ],
+    "rows": [
+      [
+        "TESSAN TS-105 Cruise Strip",
+        "No (Apta para cruceros)",
+        "3 AC + 3 USB (2 USB-A + 1 USB-C / 3 USB-A según versión)",
+        "1.5 m (5 pies)",
+        "Barra plana con enchufe angular 45°"
+      ],
+      [
+        "Anker 321 Power Strip Cube",
+        "No (Apta para cruceros)",
+        "3 AC + 2 USB-A + 1 USB-C (20W máx.)",
+        "1.5 m (5 pies)",
+        "Cubo compacto con enchufe plano 45°"
+      ],
+      [
+        "NTONPOWER Mini Travel Strip",
+        "No (Apta para cruceros)",
+        "2 AC o 3 AC + 3 USB-A (15W)",
+        "1.2 m envolvente",
+        "Mini regleta con cable enrollable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN TS-105 Cruise Power Strip",
+      "badge": "Protagonista del análisis",
+      "bestFor": "Pasajeros de crucero y viajeros de hotel que necesitan llevar corriente hasta la mesilla de noche sin bloquear otros enchufes",
+      "plugStandard": "Tipo B americana (NEMA 5-15) con 3 tomas AC + puertos USB",
+      "voltage": "125V / 10A (1250W máx. en versión US)",
+      "powerOrCapacity": "1250W AC + 15W USB compartidos (5V / 3A)",
+      "priceRange": "15–22 EUR / USD",
+      "keySpecs": [
+        "Diseño sin protección contra sobretensiones (Non-Surge Protected) apto para navieras",
+        "3 tomas AC en lados opuestos para que los cargadores grandes no se estorben",
+        "3 puertos USB integrados para recargar teléfonos y relojes durante la noche",
+        "Enchufe de pared ultrafino (0.31 pulgadas) inclinado a 45° para caber detrás de muebles",
+        "Cable de 1.5 metros de longitud con brida organizadora incluida"
+      ],
+      "pros": [
+        "La disposición en tres caras evita que un cargador de portátil tape los enchufes contiguos",
+        "Perfil muy plano que cabe en cualquier bolsillo exterior de la maleta",
+        "Clavija plana de 45° ideal para enchufes escondidos detrás de la cama del camarote",
+        "Precio muy accesible frente a alternativas de marcas más caras"
+      ],
+      "cons": [
+        "Sus puertos USB se quedan en 15W totales, lentos para cargar un portátil o dos móviles rápidos a la vez",
+        "La versión estándar americana está limitada a 125V y no debe enchufarse en tomas europeas de 230V"
+      ],
+      "analysis": "La TESSAN TS-105 se ha convertido en un clásico de las maletas de crucero por resolver dos problemas reales a la vez: la escasez de enchufes en los camarotes y la prohibición estricta de regletas con supresor de picos. Al repartir sus tres tomas de corriente alterna en la parte frontal y los dos laterales, puedes conectar un cargador GaN grande, el cargador de la cámara y una máquina CPAP sin que choquen entre sí. Su cable de 1.5 metros alcanza cómodamente desde el escritorio del camarote hasta la cama, y su enchufe plano en ángulo de 45 grados no bloquea la toma superior o inferior de la pared. Eso sí, sus puertos USB son básicos (5V/3A totales), pensados para carga nocturna tranquila.",
+      "queryES": "TESSAN TS-105 regleta viaje crucero",
+      "queryUS": "TESSAN TS-105 Cruise Power Strip"
+    },
+    {
+      "name": "Anker 321 Power Strip Cube",
+      "badge": "Alternativa cúbica",
+      "bestFor": "Quienes prefieren un bloque cúbico compacto sobre la mesilla y valoran tener USB-C de 20W",
+      "plugStandard": "Tipo B americana (NEMA 5-15) con 3 tomas AC + 2 USB-A + 1 USB-C",
+      "voltage": "125V / 10A (1250W máx.)",
+      "powerOrCapacity": "1250W AC + 20W máx. en USB-C",
+      "priceRange": "18–26 EUR / USD",
+      "keySpecs": [
+        "Sin supresor de picos (aprobada para uso en cruceros)",
+        "Puerto USB-C de hasta 20W para carga rápida de iPhone o Android",
+        "Base con goma antideslizante que no se mueve sobre la mesa",
+        "Cable de 1.5 metros con clavija plana en ángulo de 45°"
+      ],
+      "pros": [
+        "Carga por USB-C más ágil que los puertos de 15W de la TESSAN TS-105",
+        "Excelente estabilidad sobre mesillas pequeñas gracias a su forma de cubo",
+        "Garantía y control de calidad habituales de Anker"
+      ],
+      "cons": [
+        "El formato cúbico abulta más en una mochila plana que la barra delgada de TESSAN",
+        "Suele costar algo más y también está limitada a 125V en su versión norteamericana"
+      ],
+      "analysis": "La Anker 321 Power Strip Cube (A9135) compite directamente por el mismo espacio en tu equipaje de crucero. Mientras la TESSAN TS-105 apuesta por un cuerpo alargado y plano fácil de meter en bolsillos estrechos, la Anker opta por un cubo robusto que ocupa menos huella sobre la mesilla de noche. Su ventaja técnica clara es el puerto USB-C capaz de entregar hasta 20W en solitario, lo que reduce el tiempo de carga de un teléfono moderno. Si viajas con mochila muy ajustada, gana la TESSAN por delgadez; si priorizas estética de escritorio y USB-C de 20W, la Anker merece la diferencia.",
+      "queryES": "Anker 321 Power Strip Cube A9135",
+      "queryUS": "Anker 321 Power Strip Cube A9135"
+    },
+    {
+      "name": "NTONPOWER Mini Travel Strip",
+      "badge": "Más compacta para mochila",
+      "bestFor": "Viajeros minimalistas que solo quieren 2 o 3 tomas extra con cable corto enrollable",
+      "plugStandard": "Tipo B americana con cable envolvente",
+      "voltage": "100–240V en versiones seleccionadas / 1250W máx.",
+      "powerOrCapacity": "1250W–2500W según versión + 15W USB-A",
+      "priceRange": "14–20 EUR / USD",
+      "keySpecs": [
+        "Sin protección contra sobretensiones (apta para embarque)",
+        "Ranura perimetral para enrollar el cable alrededor del cuerpo",
+        "Peso ultraligero cercano a los 220 gramos",
+        "3 puertos USB-A con detección inteligente de corriente"
+      ],
+      "pros": [
+        "El cable queda recogido de forma limpia sin enredos en la mochila",
+        "Muy ligera y resistente para viajes de fin de semana",
+        "Algunas variantes admiten rango amplio de voltaje 100–240V"
+      ],
+      "cons": [
+        "El cable de 1.2 metros puede quedarse corto si el enchufe está lejos de la cama",
+        "No incluye puerto USB-C en sus versiones clásicas más económicas"
+      ],
+      "analysis": "La NTONPOWER Mini Travel Strip es la alternativa para quienes odian llevar cables sueltos dando vueltas por la maleta. Su canal perimetral permite enrollar todo el cordón alrededor del cuerpo, dejándola como un bloque compacto del tamaño de una baraja de cartas. A cambio de esa portabilidad extrema, pierdes unos 30 centímetros de alcance respecto a la TESSAN TS-105 y las tomas AC quedan algo más juntas entre sí, lo que puede dificultar conectar dos adaptadores voluminosos al mismo tiempo.",
+      "queryES": "NTONPOWER Mini regleta viaje sin sobretension",
+      "queryUS": "NTONPOWER Mini Travel Power Strip Cruise"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-plano-clavija-45",
+      "heading": "Diseño plano y clavija en ángulo de 45°: pensada para espacios estrechos",
+      "paragraphs": [
+        "Quien haya viajado en crucero o en hoteles económicos conoce el problema: el único enchufe libre suele estar detrás del cabecero de la cama o muy pegado a una repisa del escritorio. La TESSAN TS-105 soluciona ambos escenarios con una clavija plana de apenas unos milímetros de grosor orientada a 45 grados, lo que permite empujar el mueble casi hasta la pared sin doblar ni dañar el cable.",
+        "En el extremo opuesto, el cuerpo de la regleta mantiene un perfil estilizado con patas de goma en la base. Al colocar sus tres salidas AC en planos distintos (una arriba y dos a los costados), evita el clásico desperdicio de tomas cuando enchufas un cargador cuadrado de MacBook o un adaptador voluminoso."
+      ],
+      "bullets": [
+        "Indicador LED blanco muy tenue en la parte superior que no ilumina toda la habitación de noche.",
+        "Sin interruptor mecánico voluminoso que pueda apagarse por accidente dentro del equipaje o debajo de la almohada."
+      ]
+    },
+    {
+      "id": "pruebas-puertos-usb-potencia",
+      "heading": "Pruebas prácticas de carga: tomas AC frente a puertos USB integrados",
+      "paragraphs": [
+        "Conviene tener claras las expectativas eléctricas de la TESSAN TS-105. Sus tres tomas de corriente alterna soportan hasta 1,250W en red americana de 125V (10A), potencia más que sobrada para conectar varios cargadores de portátil, baterías externas, máquinas de afeitar o un equipo CPAP medicinal de forma simultánea.",
+        "En cambio, su módulo USB integrado es conservador: entrega un máximo combinado de 5V / 3A (15W). Funciona de maravilla para dejar cargando dos teléfonos, un smartwatch o unos auriculares durante las ocho horas de sueño, pero si necesitas carga rápida de 45W o 100W para un portátil, deberás enchufar tu propio cargador GaN en una de las tres tomas AC."
+      ],
+      "callout": {
+        "label": "Advertencia de seguridad en Europa",
+        "text": "La versión norteamericana de la TESSAN TS-105 (clavija Tipo B) está diseñada para 125V. No la conectes mediante un adaptador simple a enchufes europeos o latinoamericanos de 220V–240V."
+      }
+    },
+    {
+      "id": "normativa-cruceros-voltaje",
+      "heading": "Por qué las navieras exigen que no tenga supresor de picos",
+      "paragraphs": [
+        "Navieras como Royal Caribbean, Carnival, Norwegian Cruise Line, MSC o Disney confiscan en el escáner de embarque cualquier regleta que incluya protección contra sobretensiones (surge protector). El motivo no es capricho: los sistemas eléctricos de los barcos funcionan con tierra flotante, y los varistores (MOV) de las regletas domésticas pueden provocar cortocircuitos y riesgo de incendio a bordo.",
+        "La TESSAN TS-105 carece por completo de componentes supresores de picos, por lo que cumple la normativa marítima. Aun así, recuerda que Royal Caribbean ha endurecido recientemente sus normas en algunos puertos respecto a regletas con cable largo, mientras que los multiplicadores de pared sin cable o las regletas sin sobretensión siguen siendo aceptados en la mayoría de flotas (conviene revisar siempre la política vigente de tu naviera antes de embarcar)."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no",
+      "heading": "Para quién sí es la TESSAN TS-105 y cuándo buscar otra opción",
+      "paragraphs": [
+        "Es una compra redonda si viajas en pareja o en familia en camarotes con un solo tomacorriente americano cerca del espejo y quieres llevar la corriente hasta la cama para cargar móviles, tabletas y cámara sin gastar más de 20 euros o dólares.",
+        "No la recomendamos si buscas una regleta única para viajar por Europa o Asia a 230V (para eso necesitas un modelo certificado a 250V con toma europea), ni si pretendes prescindir por completo de tu cargador GaN confiando en sus puertos USB de 15W."
+      ]
+    },
+    {
+      "id": "comparativa-anker-ntonpower",
+      "heading": "TESSAN TS-105 vs Anker 321 Cube vs NTONPOWER",
+      "paragraphs": [
+        "Si comparamos los tres modelos de la tabla, la TESSAN TS-105 ofrece la mejor separación entre tomas AC y el perfil más delgado para guardar entre la ropa de la maleta. La Anker 321 Cube le gana en velocidad USB gracias a su puerto USB-C de 20W y en estabilidad vertical sobre mesillas diminutas, mientras que la NTONPOWER triunfa en orden de equipaje gracias a su cable enrollable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar una regleta de viaje para cruceros",
+    "paragraphs": [
+      "Lo primero y más importante es confirmar en la descripción del producto que especifica literalmente 'No Surge Protection' o 'Sin protección contra sobretensiones'. Si la caja o la etiqueta de la regleta menciona 'Surge Protector' o incluye un valor en Julios (Joules), el personal de seguridad del puerto la retendrá hasta el final del viaje.",
+      "El segundo punto crítico es el voltaje soportado. Los barcos que operan desde Miami, Orlando o el Caribe suelen tener al menos una toma americana de 110V–120V y otra europea de 220V–230V. Si compras una regleta estadounidense de 125V como la TESSAN TS-105, enchúfala únicamente en la toma americana del camarote. Si quieres usarla también en hoteles de Europa o Latinoamérica sur, busca una regleta multivoltaje certificada hasta 250V.",
+      "Finalmente, mide la necesidad real de longitud de cable: 1.5 metros (5 pies) suele ser el punto dulce para cruzar el camarote hasta la cama sin añadir demasiado peso en la maleta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La TESSAN TS-105 pasa el control de seguridad en cruceros?",
+      "answer": "Sí, al no incluir supresor de picos (non-surge protected), cumple el requisito técnico principal de Carnival, Norwegian, MSC y la mayoría de navieras. Ten en cuenta que algunas líneas como Royal Caribbean restringen en ciertos barcos las regletas con cable frente a los multiplicadores de pared sin cable."
+    },
+    {
+      "question": "¿Puedo enchufar un secador de pelo en la TESSAN TS-105?",
+      "answer": "No es recomendable. Aunque soporta hasta 1,250W en 125V, muchos secadores consumen entre 1,500W y 1,875W, lo que sobrepasaría su capacidad máxima. Además, los secadores suelen estar prohibidos o desaconsejados en regletas de viaje."
+    },
+    {
+      "question": "¿Sirve esta regleta para hoteles en España o Europa?",
+      "answer": "La versión estándar TS-105 con clavija americana está pensada para 125V. Si la usas en Europa (230V) mediante un adaptador simple, podrías dañarla o crear un riesgo eléctrico. Para Europa debes adquirir una regleta europea homologada para 230V–250V."
+    },
+    {
+      "question": "¿Cuántos dispositivos puedo cargar a la vez en la TS-105?",
+      "answer": "Puedes conectar hasta 6 dispositivos simultáneamente (3 en las tomas AC y 3 en los puertos USB), siempre que la suma total de potencia no supere los 1,250W y aceptes que los puertos USB comparten 15W entre sí."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cables-usb-c-carga-rapida-240w-viaje",
+    "mejores-organizadores-cables-accesorios-viaje",
+    "mejores-regletas-viaje-cruceros-sin-sobretension",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

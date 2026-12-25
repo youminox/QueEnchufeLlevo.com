@@ -1,0 +1,218 @@
+{
+  "id": 78,
+  "slug": "que-enchufe-se-usa-en-republica-checa-praga",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en República Checa y Praga: Tipo E y C (230V)",
+  "metaDescription": "Descubre que enchufe se usa en republica checa praga: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en republica checa praga",
+  "secondaryKeywords": [
+    "adaptador enchufe republica checa praga",
+    "voltaje en republica checa praga",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en republica checa praga con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa Tipo E/F",
+    "Anker Nano Travel Adapter"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C (Europlug) y Tipo E (francés con pin macho de tierra)",
+    "voltage": "230V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "No necesitas adaptador (los enchufes españoles CEE 7/7 y Tipo C encajan directo)",
+    "adapterNeededFromLatamUS": "Sí desde EE. UU., México, Colombia, Argentina y Perú; no para clavijas planas/finas Tipo C de Chile",
+    "keyAlert": "Los enchufes Tipo E tienen un pin metálico sobresaliendo en la toma de pared. Las clavijas Schuko antiguas sin orificio central no entran, pero las modernas CEE 7/7 sí."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1399,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En República Checa y Praga se utilizan enchufes Tipo C (dos clavijas redondas) y Tipo E (dos orificios redondos más un pin metálico superior de toma de tierra). El voltaje oficial es de 230V a 50 Hz. Si viajas desde España no necesitas adaptador; si viajas desde México, Colombia, Argentina, Perú o EE. UU., sí necesitarás un adaptador a Tipo C/E.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a República Checa y Praga según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe de origen",
+      "Voltaje origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C y Tipo F (CEE 7/7)",
+        "230V / 50 Hz",
+        "No (encaja directo)",
+        "No"
+      ],
+      [
+        "México",
+        "Tipo A y B",
+        "127V / 60 Hz",
+        "Sí (a Tipo C o E)",
+        "Solo para aparatos de 110-127V sin multivoltaje"
+      ],
+      [
+        "Colombia",
+        "Tipo A y B",
+        "110V / 60 Hz",
+        "Sí (a Tipo C o E)",
+        "Solo para secadores/planchas de 110V"
+      ],
+      [
+        "Argentina",
+        "Tipo I (y C antiguo)",
+        "220V / 50 Hz",
+        "Sí (si llevas clavija Tipo I)",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Chile",
+        "Tipo C y Tipo L",
+        "220V / 50 Hz",
+        "No para Tipo C; Sí para Tipo L de 3 pines",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Perú",
+        "Tipo A, B y C",
+        "220V / 60 Hz",
+        "Sí para Tipo A/B; No para Tipo C",
+        "No (salvo aparatos de 60 Hz sensibles)"
+      ],
+      [
+        "EE. UU.",
+        "Tipo A y B",
+        "120V / 60 Hz",
+        "Sí (a Tipo C o E)",
+        "Solo para aparatos de 120V sin 100-240V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa Tipo E/F",
+      "badge": "Recomendado Europa Central",
+      "bestFor": "Viajeros desde México, Colombia, EE. UU., Argentina o Chile con varios equipos",
+      "plugStandard": "Entrada universal / Salida Tipo E/F (CEE 7/7 con orificio para pin checo)",
+      "voltage": "100V – 250V AC (sin conversión de voltaje)",
+      "powerOrCapacity": "Hasta 2,500W (10A) + puertos USB integrados según versión",
+      "priceRange": "15 – 26 EUR / USD",
+      "keySpecs": [
+        "Clavija híbrida CEE 7/7 compatible al 100% con enchufes Tipo E de Praga",
+        "Toma frontal multipaís + puertos USB-A y USB-C",
+        "Tamaño compacto para enchufes profundos de hoteles"
+      ],
+      "pros": [
+        "Encaja firme en tomacorrientes checos sin quedar holgado",
+        "Permite conectar cargador de portátil y dos móviles a la vez",
+        "Muy económico si no necesitas un adaptador universal para otros continentes"
+      ],
+      "cons": [
+        "Solo sirve para Europa continental (no funciona en Reino Unido o EE. UU.)",
+        "No convierte el voltaje de 230V a 110V"
+      ],
+      "analysis": "Para quienes viajan a Praga desde América, el adaptador TESSAN Tipo E/F es la solución más fiable porque utiliza la clavija híbrida CEE 7/7 con el orificio superior exacto para recibir el pin metálico de tierra checo. A diferencia de los adaptadores Tipo C planos baratos que a veces quedan bailando en tomas profundas, este bloque se asienta con firmeza en la pared y suma puertos USB para no depender de un único cargador en la habitación.",
+      "queryES": "TESSAN adaptador enchufe Europa Tipo E F",
+      "queryUS": "TESSAN European travel plug adapter Type E F"
+    },
+    {
+      "name": "Anker Nano Travel Adapter",
+      "badge": "Opción Compacta Multipaís",
+      "bestFor": "Quienes combinan Praga con Londres o viajes posteriores a Asia y Norteamérica",
+      "plugStandard": "Universal retráctil (Tipo A, C, G, I)",
+      "voltage": "100V – 240V AC",
+      "powerOrCapacity": "20W USB-C + toma AC universal",
+      "priceRange": "25 – 35 EUR / USD",
+      "keySpecs": [
+        "Diseño ultradelgado fácil de llevar en bolso o chaqueta",
+        "Compatible con Tipo C en República Checa",
+        "Puertos USB-C y USB-A integrados con protección térmica Anker"
+      ],
+      "pros": [
+        "Sirve tanto en Praga como en escalas en Reino Unido o EE. UU.",
+        "Perfil muy fino que no estorba en mochilas pequeñas",
+        "Calidad de fabricación superior a adaptadores genéricos"
+      ],
+      "cons": [
+        "Potencia USB limitada para cargar portátiles exigentes",
+        "La clavija europea de dos polos no incluye toma de tierra"
+      ],
+      "analysis": "Si tu ruta por Centroeuropa incluye paradas en Reino Unido o prefieres invertir en un adaptador reutilizable en futuros viajes intercontinentales, el Anker Nano Travel Adapter encaja perfectamente en las tomas Tipo C y E de Praga. Aunque su potencia USB está pensada principalmente para móviles, auriculares y cámaras, su toma frontal permite conectar el cargador de tu portátil sin complicaciones.",
+      "queryES": "Anker Nano Travel Adapter adaptador viaje",
+      "queryUS": "Anker Nano Travel Adapter 5-in-1"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tipos de enchufe en República Checa: por qué importa el Tipo E",
+      "paragraphs": [
+        "En toda República Checa —desde los hoteles históricos de Malá Strana y Staré Město en Praga hasta los trenes RegioJet o České dráhy— el estándar eléctrico oficial combina las tomas Tipo C (Europlug de dos pines finos de 4 mm) y Tipo E (enchufe francés). La característica visual inconfundible del Tipo E es un vástago o pin metálico macho que sobresale en la parte superior del propio enchufe de la pared.",
+        "Este detalle explica por qué la gran mayoría de los cargadores europeos modernos llevan una clavija híbrida llamada CEE 7/7: tiene los contactos laterales del Schuko alemán (Tipo F) y también el orificio frontal necesario para alojar el pin de tierra checo. Cualquier cargador de móvil plano Tipo C o portátil comprado en España entrará sin necesidad de adaptadores."
+      ],
+      "bullets": [
+        "Tipo C (Europlug): dos clavijas redondas paralelas de 4 mm, sin toma de tierra.",
+        "Tipo E: dos orificios de 4,8 mm separados 19 mm más pin de tierra macho en la pared.",
+        "Clavijas Schuko antiguas sin agujero central: no encajan físicamente en tomas Tipo E."
+      ]
+    },
+    {
+      "heading": "Voltaje (230V) y frecuencia (50 Hz): cuándo hay riesgo real",
+      "paragraphs": [
+        "La red eléctrica checa opera a 230 voltios y 50 hercios, exactamente igual que España, Alemania, Francia o Argentina y Chile (con una diferencia mínima respecto a los 220V sudamericanos que los equipos modernos absorben sin problemas). Si vienes de estos países, no existe riesgo alguno de sobrecarga por voltaje.",
+        "El peligro aparece cuando viajas desde países de 110V–127V como Estados Unidos, México, Colombia o Ecuador. La electrónica portátil moderna (smartphones, portátiles, cámaras réflex, tabletas) incluye fuentes conmutadas multivoltaje marcadas como 'INPUT: 100-240V ~ 50/60Hz', por lo que solo necesitan un adaptador de clavija física. En cambio, un aparato de motor o resistencia térmica diseñado exclusivamente para 120V sufrirá daños irreversibles en segundos si se enchufa en Praga sin un transformador reductor."
+      ],
+      "callout": {
+        "label": "Regla de oro",
+        "text": "Revisa siempre la letra pequeña de tu cargador o electrodoméstico: si pone '100-240V', solo necesitas adaptador de clavija; si pone únicamente '110V' o '120V', déjalo en casa."
+      }
+    },
+    {
+      "heading": "Viajeros desde España vs. Latinoamérica y EE. UU.",
+      "paragraphs": [
+        "Si sales desde España, puedes olvidarte del adaptador de enchufe salvo que lleves algún aparato muy antiguo con clavija Schuko pura sin orificio central (algo rarísimo hoy en día). Tu cargador de móvil, el del ordenador y hasta tu regleta española funcionarán directamente en Praga, Brno o Český Krumlov.",
+        "Para viajeros de México, Colombia y Estados Unidos, la prioridad es llevar al menos un adaptador de Tipo A/B a Tipo C o Tipo E/F, o bien aprovechar un cargador GaN multipuerto con clavija europea. En el caso de Argentina (Tipo I) y Chile (Tipo L de tres pines en línea), los enchufes gruesos con toma de tierra tampoco encajan en República Checa, por lo que conviene meter un adaptador europeo en la maleta."
+      ]
+    },
+    {
+      "heading": "Qué pasa con secadores de pelo, planchas Dyson/GHD y portátiles",
+      "paragraphs": [
+        "Los ordenadores portátiles actuales (MacBook, Dell XPS, Lenovo ThinkPad, Asus) funcionan todos entre 100V y 240V; en Praga solo debes asegurarte de que la clavija encaje en el Tipo E. Si tu portátil estadounidense tiene enchufe Tipo B de tres patas, necesitarás un adaptador que admita toma de tierra o uno de 3 a 2 polos de calidad.",
+        "Con el cuidado personal hay que extremar la precaución. Las planchas GHD modernas suelen ser universales (110-240V), pero los secadores Dyson Supersonic y moldeadores Dyson Airwrap NO son multivoltaje: una unidad comprada en Estados Unidos o México (120V) no funcionará en República Checa y podría averiarse aunque uses adaptador. Además, casi todos los hoteles de Praga ofrecen secador en el baño, por lo que viajar sin él ahorra espacio y riesgos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el enchufe de España en Praga?",
+      "answer": "Sí. Los enchufes de España (Tipo C planos y Tipo F híbridos CEE 7/7) funcionan directamente en los tomacorrientes Tipo C y Tipo E de Praga y toda República Checa, ya que comparten exactamente el mismo voltaje (230V) y frecuencia (50 Hz)."
+    },
+    {
+      "question": "¿Un adaptador barato de dos pines funciona en enchufes Tipo E?",
+      "answer": "Sí, cualquier adaptador Tipo C de dos pines redondos encaja perfectamente en una toma Tipo E sin tocar el pin metálico de tierra superior. Eso sí, los equipos metálicos que requieren toma de tierra funcionan mejor con un adaptador híbrido Tipo E/F."
+    },
+    {
+      "question": "¿Puedo usar un convertidor de voltaje para mi secador de 110V en Praga?",
+      "answer": "Técnicamente necesitarías un transformador reductor de al menos 1,800W a 2,000W, que pesa varios kilos y resulta poco práctico para viajar. Los pequeños convertidores baratos de viaje suelen quemarse con secadores y planchas de pelo."
+    },
+    {
+      "question": "¿Hay enchufes USB en los hoteles y trenes de República Checa?",
+      "answer": "Los hoteles renovados de Praga y los trenes modernos como Leo Express o RegioJet suelen incluir puertos USB-A junto al enchufe de 230V, pero en edificios históricos es habitual encontrar solo tomas de pared Tipo E estándar, por lo que conviene llevar tu propio cargador."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "id": 1,
+  "slug": "mejores-adaptadores-enchufe-universales-viaje",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "adaptadores-universales",
+  "title": "Mejores Adaptadores de Enchufe Universales para Viajar (Comparativa)",
+  "metaDescription": "Comparamos los mejores adaptadores de enchufe universales en Amazon (TESSAN, EPICKA, SKROSS, Anker y MOMAX) para viajar a +200 países con seguridad.",
+  "primaryKeyword": "mejores adaptadores de enchufe universales para viajar",
+  "secondaryKeywords": [
+    "adaptador universal viaje amazon",
+    "adaptador enchufe internacional",
+    "mejor adaptador viaje mundial",
+    "adaptador clavijas europa usa uk"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking) centrada en mejores adaptadores de enchufe universales para viajar con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "TESSAN TS-WTA04 100W GaN",
+    "EPICKA TA-105 Max 75W",
+    "SKROSS PRO Light USB AC45PD",
+    "Anker Nano Travel Adapter 5-in-1",
+    "LENCENT PA055W 65W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipos A/B, C/E/F, G e I (cobertura +150-200 países)",
+    "voltage": "100V – 250V (paso directo, no convierte voltaje)",
+    "frequency": "50 Hz / 60 Hz",
+    "adapterNeededFromSpain": "Un solo bloque deslizable sustituye clavijas individuales para EE. UU., Reino Unido, Japón y Australia",
+    "adapterNeededFromLatamUS": "Imprescindible para viajar a Europa (Tipo C/E/F), Reino Unido (Tipo G) o Argentina/Australia (Tipo I)",
+    "keyAlert": "Ningún adaptador universal todo-en-uno transforma 230V a 110V; verifica siempre '100-240V' en tu secador o plancha."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "13 min de lectura",
+  "wordCount": 2586,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-adaptadores-enchufe-universales-viaje.webp",
+  "imageAlt": "Adaptador de enchufe universal negro mate con clavijas internacionales desplegadas junto a pasaporte y cable USB-C sobre escritorio de madera",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El TESSAN TS-WTA04 100W GaN es el mejor adaptador de enchufe universal para viajar si cargas portátil y móvil a máxima velocidad. Si buscas la opción más equilibrada por precio y potencia, destaca el EPICKA TA-105 Max 75W; para seguridad con toma de tierra real elige SKROSS PRO Light AC45PD, y para equipaje ultraligero, Anker Nano Travel Adapter 5-in-1.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los mejores adaptadores universales en Amazon (2026)",
+    "headers": [
+      "Modelo",
+      "Clavijas integradas",
+      "Potencia USB-C",
+      "Puertos totales",
+      "Fusible / Tierra",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "TESSAN TS-WTA04 100W GaN",
+        "US/JP (A), EU (C), UK (G), AU (I)",
+        "100W PD (GaN)",
+        "1 AC + 3 USB-C + 2 USB-A",
+        "Doble fusible 10A / Sin tierra",
+        "Portátiles exigentes y nómadas digitales"
+      ],
+      [
+        "EPICKA TA-105 Max 75W",
+        "US/JP (A), EU (C), UK (G), AU (I)",
+        "75W PD",
+        "1 AC + 3 USB-C + 2 USB-A",
+        "Fusible 10A + repuesto / Sin tierra",
+        "Mejor relación potencia-precio"
+      ],
+      [
+        "SKROSS PRO Light USB AC45PD",
+        "US/JP (B), EU (C/F), UK (G), AU (I)",
+        "45W PD",
+        "1 AC (3 polos) + 1 USB-C + 1 USB-A",
+        "Fusible 7A / Toma de tierra real",
+        "Equipos con clavija de 3 polos y máxima seguridad"
+      ],
+      [
+        "Anker Nano Travel Adapter 5-in-1",
+        "US (A), EU (C), UK (G), AU (I)",
+        "20W PD",
+        "1 AC + 2 USB-C + 2 USB-A",
+        "Protección térmica / Diseño fino",
+        "Viajeros ligeros con móvil, tablet y cámara"
+      ],
+      [
+        "LENCENT PA055W 65W GaN",
+        "US/JP (A), EU (C), UK (G), AU (I)",
+        "65W PD (GaN)",
+        "1 AC + 3 USB-C + 2 USB-A",
+        "Doble fusible 8A / Sin tierra",
+        "Ultrabooks de 65W con presupuesto ajustado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN TS-WTA04 100W GaN",
+      "badge": "Mejor Potencia GaN",
+      "bestFor": "Viajeros con MacBook Pro, portátil gaming ligero o varios dispositivos de carga rápida simultánea",
+      "plugStandard": "Tipos A, C, G e I integrados (entrada universal AC frontal)",
+      "voltage": "100V – 250V (máx. 2,500W a 250V / 1,000W a 100V)",
+      "powerOrCapacity": "100W USB-C PD + 3x USB-C + 2x USB-A + 1 toma AC",
+      "priceRange": "55 € – 69 € / $59 – $72 USD",
+      "keySpecs": [
+        "Arquitectura GaN de alta eficiencia térmica hasta 100W en un solo puerto USB-C",
+        "6 salidas totales simultáneas (1 toma universal AC + 5 puertos USB)",
+        "Doble fusible cerámico de 10A (uno activo y uno de repuesto integrado)"
+      ],
+      "pros": [
+        "Alimenta un portátil de 14 o 16 pulgadas y un teléfono rápido sin llevar cargador aparte",
+        "Mecanismo deslizante firme con botón de bloqueo que evita que las patas se hundan al enchufar",
+        "Acabado ignífugo de policarbonato resistente al calor en cargas prolongadas"
+      ],
+      "cons": [
+        "Volumen y peso (~255 g) superiores a los modelos de 20W–35W",
+        "No incluye toma de tierra física en el frontal AC (entrada de 2 polos con guías)"
+      ],
+      "analysis": "El TESSAN TS-WTA04 resuelve el problema clásico de llevar un ladrillo cargador para la laptop y otro adaptador de clavijas. Gracias a sus transistores de nitruro de galio (GaN), entrega hasta 100W reales por el puerto USB-C1 cuando se usa en solitario, suficiente para un MacBook Pro de 16 pulgadas o una estación portátil Windows. Si conectas dos ordenadores o móvil más tablet, reparte la energía de forma inteligente (65W + 30W). Sus deslizadores laterales cubren Europa continental, Reino Unido, Estados Unidos, Japón y Australia con un clic mecánico sólido. El fusible reemplazable de 10A protege frente a picos en hoteles antiguos, aunque conviene recordar que es un adaptador de paso sin conversión de voltaje.",
+      "queryES": "TESSAN TS-WTA04 100W GaN adaptador universal viaje",
+      "queryUS": "TESSAN 100W GaN universal travel adapter"
+    },
+    {
+      "name": "EPICKA TA-105 Max 75W",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Viajeros frecuentes que buscan equilibrio entre carga de ultrabook (65W–75W) y precio contenido",
+      "plugStandard": "Tipos A, C, G e I integrados",
+      "voltage": "100V – 240V (máx. 2,400W a 240V / 1,100W a 110V)",
+      "powerOrCapacity": "75W totales (USB-C PD hasta 70W + 2 USB-C + 2 USB-A + 1 AC)",
+      "priceRange": "34 € – 44 € / $36 – $45 USD",
+      "keySpecs": [
+        "Puerto USB-C principal de hasta 70W PD 3.0 para portátiles",
+        "Obturadores de seguridad infantil en el receptáculo AC",
+        "Incluye fusible de 10A instalado y repuesto oculto en bandeja"
+      ],
+      "pros": [
+        "Precio notablemente inferior a los modelos de 100W manteniendo carga de portátil",
+        "Carcasa compacta con indicadores LED discretos que no molestan al dormir",
+        "Muy estable en enchufes de pared verticales tipo A o G"
+      ],
+      "cons": [
+        "Al usar varios puertos USB a la vez, la potencia del USB-C1 baja a 45W",
+        "Tampoco cuenta con pin de toma de tierra para enchufes Schuko de 3 vías"
+      ],
+      "analysis": "EPICKA ha convertido la serie TA-105 en un referente de Amazon por su fiabilidad mecánica y sencillez. Esta versión Max de 75W da el salto necesario frente a los antiguos modelos de 18W que solo servían para teléfonos: ahora puedes recargar un MacBook Air, ThinkPad o Dell XPS por USB-C mientras mantienes conectados el reloj y los auriculares en los USB-A inferiores. Su chasis distribuye bien el peso para no desconectarse por gravedad en tomas estadounidenses desgastadas. Incluye un segundo fusible de 10A accesible con una moneda o uña, un detalle práctico si sufres una subida de tensión en alojamientos rurales.",
+      "queryES": "EPICKA TA-105 Max 75W adaptador viaje universal",
+      "queryUS": "EPICKA TA-105 Max 75W universal travel adapter"
+    },
+    {
+      "name": "SKROSS PRO Light USB AC45PD",
+      "badge": "Más Seguro con Tierra",
+      "bestFor": "Quienes enchufan equipos con toma de tierra obligatoria (cargadores metálicos, regletas o portátiles)",
+      "plugStandard": "Tipos B (con tierra), C/F (Euro/Schuko), G e I",
+      "voltage": "100V – 250V (máx. 1,750W a 250V / 700W a 100V)",
+      "powerOrCapacity": "45W USB-C PD + 1 USB-A (12W) + 1 toma AC de 3 polos",
+      "priceRange": "49 € – 62 € / $54 – $68 USD",
+      "keySpecs": [
+        "Diseño suizo modular con toma de tierra real de 3 polos",
+        "Puerto USB-C Power Delivery de 45W en el módulo superior desmontable",
+        "Certificación de seguridad IEC estricta y fusible de 7A"
+      ],
+      "pros": [
+        "Elimina el molesto cosquilleo eléctrico en chasis metálicos de portátiles al tener tierra física",
+        "Acepta clavijas europeas Schuko redondas y americanas de 3 patas sin forzar",
+        "Calidad de muelles y contactos internos superior a la media"
+      ],
+      "cons": [
+        "Potencia de fusible limitada a 7A (no apto para secadores potentes en ningún caso)",
+        "Solo incluye dos puertos USB y cuesta más que alternativas con 5 puertos"
+      ],
+      "analysis": "La gran debilidad de casi todos los adaptadores cúbicos baratos es que carecen de toma de tierra real. El SKROSS PRO Light USB AC45PD destaca precisamente por ofrecer conexión tripolar auténtica tanto para clavijas Tipo B estadounidenses como para tomas Schuko europeas o Tipo G británicas. Esto protege fuentes de alimentación metálicas, equipos de fotografía y consolas portátiles frente a derivaciones en instalaciones antiguas. Además, su cabezal superior USB-C de 45W permite cargar ultrabooks y tablets sin ocupar el enchufe AC principal. Es la elección predilecta para viajeros corporativos y técnicos audiovisuales que priorizan normas eléctricas estrictas sobre la cantidad de puertos.",
+      "queryES": "SKROSS PRO Light USB AC45PD adaptador universal",
+      "queryUS": "SKROSS PRO Light USB AC45PD travel adapter"
+    },
+    {
+      "name": "Anker Nano Travel Adapter 5-in-1",
+      "badge": "Más Compacto",
+      "bestFor": "Viajeros de mochila o cabina ligera que priorizan tamaño mínimo y marca de primer nivel",
+      "plugStandard": "Tipos A, C, G e I integrados",
+      "voltage": "100V – 240V (hasta 1,380W–2,300W según red)",
+      "powerOrCapacity": "20W USB-C PD + 1 USB-C + 2 USB-A + 1 toma AC",
+      "priceRange": "24 € – 29 € / $25 – $29 USD",
+      "keySpecs": [
+        "Perfil un 40% más delgado que un adaptador universal cúbico convencional",
+        "Patas retráctiles y plegables que no rayan la pantalla dentro de la mochila",
+        "Sistema ActiveShield de Anker para control continuo de temperatura"
+      ],
+      "pros": [
+        "Cabe sin abultar en el bolsillo delantero de cualquier mochila o estuche de cables",
+        "Calidad de fabricación y control térmico respaldados por Anker",
+        "Precio muy accesible para llevar uno por cada miembro de la familia"
+      ],
+      "cons": [
+        "Sus 20W por USB-C son lentos para portátiles; pensado para móviles y accesorios",
+        "No incluye fusible reemplazable por el usuario (usa protección electrónica interna)"
+      ],
+      "analysis": "Si viajas solo con teléfono móvil, reloj inteligente, cámara y lector electrónico, cargar con un bloque de 250 gramos carece de sentido. El Anker Nano Travel Adapter 5-in-1 apuesta por una silueta plana de apenas 2.5 centímetros de grosor que se guarda junto al pasaporte sin estorbar. Sus clavijas europeas, británicas, americanas y australianas quedan completamente enrasadas cuando se pliegan. Entrega 20W Power Delivery estables para cargar un iPhone o Samsung Galaxy al 50% en media hora, mientras deja libre la toma AC frontal para el cargador original de tu cámara o portátil ligero. Es minimalismo eléctrico bien ejecutado.",
+      "queryES": "Anker Nano Travel Adapter 5 in 1 adaptador viaje",
+      "queryUS": "Anker Nano Travel Adapter 5-in-1"
+    },
+    {
+      "name": "LENCENT PA055W 65W GaN",
+      "badge": "Alternativa Económica GaN",
+      "bestFor": "Presupuestos ajustados que necesitan carga GaN de 65W para portátil y varios móviles",
+      "plugStandard": "Tipos A, C, G e I integrados",
+      "voltage": "100V – 250V (máx. 2,000W a 250V / 880W a 110V)",
+      "powerOrCapacity": "65W USB-C PD (GaN) + 2 USB-C + 2 USB-A + 1 AC",
+      "priceRange": "28 € – 36 € / $29 – $38 USD",
+      "keySpecs": [
+        "Chip GaN de 65W con soporte PPS para carga súper rápida Samsung",
+        "Cuerpo compacto con botón de liberación lateral de seguridad",
+        "Doble fusible de 8A integrado en la base"
+      ],
+      "pros": [
+        "De los adaptadores GaN de 65W más económicos con buen historial de reseñas",
+        "Incluye compatibilidad PPS real para móviles Android de gama alta",
+        "Diseño ergonómico fácil de extraer de enchufes empotrados"
+      ],
+      "cons": [
+        "El plástico exterior marca huellas y microarañazos con facilidad",
+        "Fusible de 8A algo justo si conectas un hervidor de viaje en la toma AC"
+      ],
+      "analysis": "El LENCENT PA055W demuestra que la tecnología GaN ya no exige gastar más de 50 euros. Por alrededor de treinta euros ofrece 65W en su puerto USB-C principal, potencia exacta para mantener cargado un MacBook Air, un Lenovo Yoga o una Steam Deck mientras trabajas desde la habitación del hotel. Además incorpora protocolo PPS, un punto clave si usas móviles Samsung o Google Pixel que requieren regulación fina de voltaje para alcanzar su máxima velocidad de carga. Sus 5 puertos USB combinados evitan tener que pelear por el único enchufe disponible cerca de la mesita de noche.",
+      "queryES": "LENCENT 65W GaN adaptador enchufe universal",
+      "queryUS": "LENCENT 65W GaN universal travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesitas-adaptador-universal-con-gan",
+      "heading": "Por qué un adaptador universal con carga GaN sustituye a tres accesorios en la maleta",
+      "paragraphs": [
+        "Durante años, el equipaje eléctrico de cualquier viajero consistía en un adaptador plástico barato por cada país, el cargador voluminoso de la laptop y un ladrillo adicional para el celular. Los adaptadores universales modernos con tecnología de nitruro de galio (GaN) integran las cuatro familias de clavijas más extendidas del planeta —Tipo A (Norteamérica y Japón), Tipo C (Europa y gran parte de Latinoamérica), Tipo G (Reino Unido, Irlanda, Dubái, Singapur) y Tipo I (Australia, Nueva Zelanda, China y Argentina)— dentro de un mismo bloque con fuente de alimentación multipuerto.",
+        "La ventaja práctica del GaN frente al silicio tradicional radica en la disipación térmica. Permite concentrar entre 65W y 100W en un chasis que cabe en la palma de la mano sin sobrecalentarse durante noches enteras de carga simultánea. En lugar de ocupar el único tomacorriente libre de un tren o cafetería con una regleta improvisada, conectas directamente el adaptador a la pared y alimentas portátil, teléfono, batería externa y reloj desde sus salidas USB-C y USB-A."
+      ],
+      "callout": {
+        "label": "Regla de oro eléctrica",
+        "text": "Un adaptador universal solo cambia la forma física de las patas para encajar en la pared. Si el aparato que enchufas en su toma frontal AC no indica 'INPUT: 100-240V ~ 50/60Hz', necesitarás además un convertidor de voltaje."
+      }
+    },
+    {
+      "id": "diferencia-adaptador-universal-vs-convertidor-voltaje",
+      "heading": "Adaptador de enchufe frente a convertidor de voltaje: el error que quema secadores y planchas",
+      "paragraphs": [
+        "El fallo más costoso al viajar entre Europa (230V / 50 Hz) y América o Japón (100V–120V / 60 Hz) ocurre al conectar aparatos de resistencia térmica. Cargadores de móviles, cámaras, maquinillas de afeitar modernas y portátiles son multivoltaje de fábrica (100-240V), por lo que funcionan sin problemas con cualquier adaptador de esta comparativa.",
+        "Sin embargo, los secadores de pelo, planchas de cerámica (como modelos GHD o Dyson Airwrap comprados en una sola región) y hervidores de agua suelen fabricarse para un único voltaje. Si llevas una plancha estadounidense de 120V y la conectas a un adaptador universal en París o Madrid a 230V, recibirás el doble de tensión y el aparato se fundirá o disparará el fusible del hotel al instante. En sentido inverso, un secador europeo de 230V en Nueva York o Tokio funcionará a menos de la mitad de potencia y apenas templará el aire."
+      ],
+      "bullets": [
+        "Revisa siempre la etiqueta grabada cerca del cable o en la fuente de alimentación antes de empacar.",
+        "Si ves '100-240V', basta un adaptador universal como el TESSAN TS-WTA04 o el EPICKA TA-105 Max.",
+        "Si ves únicamente '110-120V' o '220-240V' en un aparato de calor, déjalo en casa o compra una versión dual-voltage específica para viaje."
+      ]
+    },
+    {
+      "id": "importancia-toma-de-tierra-y-fusibles",
+      "heading": "Toma de tierra física y fusibles reemplazables: qué exige la normativa en hoteles y vuelos",
+      "paragraphs": [
+        "La mayoría de adaptadores universales económicos —incluidos modelos populares de 65W o 100W— utilizan un diseño de dos polos sin conexión real a tierra en su toma frontal AC. Para cargadores de plástico con doble aislamiento (símbolo de dos cuadrados concéntricos), esto es totalmente seguro. No obstante, si enchufas una regleta de viaje con protección contra sobretensiones o un cargador de portátil con clavija Schuko gruesa de tres puntos, un adaptador sin tierra dejará el circuito flotante y puedes notar una ligera vibración estática al tocar la carcasa metálica del ordenador.",
+        "Para esos casos concretos, marcas europeas como SKROSS incorporan un tercer pin retráctil o un puente de tierra completo. Igualmente determinante es contar con un fusible térmico o cerámico accesible de 8A o 10A: si una tormenta eléctrica o un enchufe defectuoso provoca un pico de corriente, el fusible se sacrifica por unos céntimos antes de dañar la placa base de tu portátil."
+      ]
+    },
+    {
+      "id": "cobertura-real-por-regiones-espana-latam-asia",
+      "heading": "Cobertura real en Europa, América y Asia: dónde encaja sin holguras y dónde hace falta ajuste",
+      "paragraphs": [
+        "Aunque los fabricantes anuncian compatibilidad en 'más de 150 o 200 países', conviene conocer los matices físicos de cada región. El pin europeo integrado de estos adaptadores corresponde al formato Tipo C (dos varillas finas de 4 mm), que entra perfectamente en enchufes Tipo C, E (Francia/Bélgica), F (España/Alemania) y L (Italia de 10A). Sin embargo, en tomas Schuko profundas sin rebaje lateral, algunos cuerpos cuadrados muy anchos pueden quedar algo justos si el enchufe está dentro de un marco doble.",
+        "En destinos con enchufes específicos como Sudáfrica (Tipo M de tres pines gigantes), Suiza de tres polos empotrados (Tipo J) o Brasil antiguo, la parte frontal de dos pines del Tipo C funciona en la mayoría de habitaciones renovadas, pero para Sudáfrica siempre necesitarás un adaptador dedicado económico aparte."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cómo elegir el adaptador universal adecuado según tu equipo",
+    "paragraphs": [
+      "Antes de decidirte por un modelo en Amazon, suma los vatios que necesitas cargar al mismo tiempo durante la noche. Si viajas con un ordenador portátil de trabajo (MacBook Pro, Dell XPS, ThinkPad) más teléfono y reloj, apunta directamente a un adaptador GaN de 65W a 100W como el TESSAN TS-WTA04 o el LENCENT PA055W. Así evitarás cargar con el transformador original de tu laptop en la mochila y ganarás espacio real.",
+      "Verifica también la distribución de los puertos USB-C. Muchos adaptadores antiguos etiquetan '65W totales' sumando todos los puertos, pero solo entregan 20W por un único USB-C. Asegúrate de que el puerto principal soporte Power Delivery (PD 3.0) de al menos 45W–100W en una sola salida, y preferiblemente protocolo PPS si utilizas teléfonos Samsung Galaxy o Google Pixel.",
+      "Por último, evalúa el entorno donde sueles enchufar tus dispositivos. En habitaciones antiguas o trenes con tomas de pared flojas, los adaptadores muy pesados tienden a inclinarse hacia abajo por efecto palanca cuando conectas un cargador adicional en su frontal. Si usas sobre todo los puertos USB integrados, el peso recae cerca de la pared y la sujeción es mucho más firme. Si necesitas enchufar clavijas pesadas con toma de tierra, prioriza el SKROSS PRO Light AC45PD o combina un adaptador compacto con una regleta corta de viaje."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo llevar un adaptador de enchufe universal en el equipaje de mano del avión?",
+      "answer": "Sí, sin ninguna restricción. Al no contener baterías de litio internas (salvo modelos híbridos con power bank), los adaptadores universales como TESSAN, EPICKA, SKROSS o Anker pueden viajar tanto en la mochila de cabina como en la maleta facturada. De hecho, te resultarán muy útiles en los enchufes universales de asientos en vuelos de largo radio."
+    },
+    {
+      "question": "¿Un adaptador universal funciona como transformador de 220V a 110V?",
+      "answer": "No. Ninguno de los adaptadores universales todo-en-uno compactos transforma el voltaje de la red eléctrica. Solo adaptan la geometría de las clavijas y convierten la corriente alterna a corriente continua segura en sus puertos USB (5V–20V). Para aparatos de un solo voltaje como secadores o planchas de pelo, necesitas un transformador específico o un aparato dual-voltage."
+    },
+    {
+      "question": "¿Qué diferencia hay entre un adaptador de 100W GaN y uno normal de 20W?",
+      "answer": "La diferencia está en qué dispositivos puedes cargar a velocidad máxima desde sus puertos USB-C. Un modelo de 20W (como el Anker Nano 5-in-1) carga teléfonos y auriculares, pero no puede alimentar un ordenador portátil encendido. Un modelo GaN de 65W o 100W sustituye por completo al cargador oficial de tu MacBook o laptop Windows."
+    },
+    {
+      "question": "¿Sirven estos adaptadores si viajo desde México, Colombia, Argentina o Chile hacia España y Europa?",
+      "answer": "Sí, son totalmente válidos. Al llegar a España o Francia despliegas la clavija europea Tipo C y en la entrada frontal universal del adaptador conectas tus cargadores americanos (Tipo A/B) o argentinos/chilenos (Tipo I/L). Siempre que tus cargadores indiquen 100-240V, funcionarán sin riesgo."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-nano-travel-adapter-5-en-1-analisis",
+    "epicka-ta-105-max-75w-gan-adaptador-viaje-analisis",
+    "mejores-adaptadores-viaje-gan-carga-rapida-portatil",
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis"
+  ]
+}

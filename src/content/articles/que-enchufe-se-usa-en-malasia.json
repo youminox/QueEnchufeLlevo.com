@@ -1,0 +1,211 @@
+{
+  "id": 140,
+  "slug": "que-enchufe-se-usa-en-malasia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Malasia y Kuala Lumpur: Tipo G (240V 50Hz)",
+  "metaDescription": "Descubre que enchufe se usa en malasia: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en malasia",
+  "secondaryKeywords": [
+    "adaptador enchufe malasia",
+    "voltaje en malasia",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en malasia con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Tipo G UK",
+    "LENCENT PA055W 65W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo G (3 clavijas rectangulares británicas)",
+    "voltage": "240 V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "Sí (de Tipo C/F a Tipo G)",
+    "adapterNeededFromLatamUS": "Sí (de Tipo A/B/C/I a Tipo G)",
+    "keyAlert": "Voltaje de 240V: revisa la etiqueta de tus aparatos de 110V-127V (México, Colombia, EE. UU., Perú) antes de enchufar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1620,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Malasia y Kuala Lumpur se utiliza exclusivamente el enchufe Tipo G de tres clavijas rectangulares (estándar británico BS 1363), con un voltaje nominal de 240 V y frecuencia de 50 Hz. Necesitarás un adaptador de viaje si vienes de España o Latinoamérica. Los cargadores de móvil y portátil multivoltaje (100-240 V) funcionan sin convertidor, pero los equipos solo de 110 V requieren transformador.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica para viajar a Malasia desde España, Latinoamérica y EE. UU.",
+    "headers": [
+      "País de origen",
+      "Tu clavija habitual",
+      "Voltaje de origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / Tipo F",
+        "230 V / 50 Hz",
+        "Sí, a Tipo G",
+        "No (voltaje equivalente)"
+      ],
+      [
+        "México",
+        "Tipo A / Tipo B",
+        "127 V / 60 Hz",
+        "Sí, a Tipo G",
+        "Solo si el aparato no es 100-240 V"
+      ],
+      [
+        "Colombia",
+        "Tipo A / Tipo B",
+        "110 V / 60 Hz",
+        "Sí, a Tipo G",
+        "Solo si el aparato no es 100-240 V"
+      ],
+      [
+        "EE. UU. / Canadá",
+        "Tipo A / Tipo B",
+        "120 V / 60 Hz",
+        "Sí, a Tipo G",
+        "Solo si el aparato no es 100-240 V"
+      ],
+      [
+        "Argentina",
+        "Tipo I / Tipo C",
+        "220 V / 50 Hz",
+        "Sí, a Tipo G",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Chile / Perú",
+        "Tipo C / Tipo L (Chile) · A/C (Perú)",
+        "220 V / 50-60 Hz",
+        "Sí, a Tipo G",
+        "No en Chile; en Perú verifica 220V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador de Viaje Tipo G con 4 USB (TS-321-UK)",
+      "badge": "Recomendado para Malasia",
+      "bestFor": "Viajeros desde España o Latam que buscan un adaptador compacto Tipo G con toma Schuko/Universal y carga USB.",
+      "plugStandard": "Entrada compatible A/B/C/E/F/I → Salida Tipo G (Malasia, Reino Unido, Singapur)",
+      "voltage": "100-250 V (hasta 3,250 W / 13 A máx.)",
+      "powerOrCapacity": "1 toma CA + 2 USB-C + 2 USB-A (hasta 15 W-20 W USB)",
+      "priceRange": "15 € - 22 € / $16 - $24 USD",
+      "keySpecs": [
+        "Clavija Tipo G con fusible interno de 13 A reemplazable",
+        "4 puertos USB integrados para móvil, reloj y cámara",
+        "Diseño compacto de 125 g que no bloquea el interruptor de pared"
+      ],
+      "pros": [
+        "Encaje firme en tomacorrientes británicos/malayos sin holguras",
+        "Permite conectar un portátil en la toma frontal y cargar dos celulares a la vez",
+        "Incluye obturador de seguridad infantil y carcasa ignífuga"
+      ],
+      "cons": [
+        "No convierte voltaje de 240 V a 110 V",
+        "La carga USB no alcanza potencia PD de 65 W para laptops"
+      ],
+      "analysis": "El TESSAN TS-321-UK resuelve de forma práctica el viaje a Kuala Lumpur, Penang o Langkawi porque su enchufe trasero Tipo G incorpora el pin superior de tierra que desbloquea mecánicamente las tomas malayas. Su toma frontal acepta clavijas europeas Tipo C/F y americanas Tipo A/B, evitando tener que llevar varios adaptadores simples. Además, el bloque de cuatro puertos USB te ahorra llevar cargadores adicionales en la mesilla del hotel, siempre que tu laptop cuente con su propia fuente 100-240 V conectada a la toma principal.",
+      "queryES": "TESSAN adaptador enchufe tipo G UK Malasia",
+      "queryUS": "TESSAN UK Type G travel plug adapter Malaysia"
+    },
+    {
+      "name": "LENCENT PA055W Cargador de Viaje Universal 65W GaN",
+      "badge": "Todo en Uno GaN",
+      "bestFor": "Nómadas digitales y viajeros con MacBook, tablet y teléfono que quieren eliminar el ladrillo del portátil.",
+      "plugStandard": "Clavijas retráctiles Tipo G, C, A e I + toma CA universal",
+      "voltage": "100-240 V · 50/60 Hz",
+      "powerOrCapacity": "65 W USB-C Power Delivery (3 USB-C + 2 USB-A + 1 toma CA)",
+      "priceRange": "35 € - 45 € / $38 - $49 USD",
+      "keySpecs": [
+        "Tecnología GaN de 65 W reales por USB-C1",
+        "Doble fusible cerámico de 10 A (uno activo y uno de repuesto)",
+        "Cubre Malasia, Singapur, Tailandia, Europa y América"
+      ],
+      "pros": [
+        "Carga un ordenador portátil completo sin llevar su cargador original",
+        "Deslizadores con bloqueo firme para que la clavija Tipo G no se hunda",
+        "Ideal para rutas combinadas por el Sudeste Asiático"
+      ],
+      "cons": [
+        "Más voluminoso que un adaptador pasivo sencillo",
+        "En tomas de pared muy flojas su peso puede exigir un cable corto"
+      ],
+      "analysis": "Si tu itinerario combina Malasia con Tailandia, Vietnam o Singapur, el LENCENT PA055W es mucho más rentable que un adaptador simple. Su arquitectura de nitruro de galio entrega hasta 65 W por USB-C, potencia suficiente para mantener cargado un portátil de 13 o 14 pulgadas mientras alimentas el móvil y los auriculares. El mecanismo deslizante Tipo G bloquea los tres pines rectangulares con firmeza, e incluye fusible de repuesto integrado en el chasis para evitar imprevistos durante la estancia.",
+      "queryES": "LENCENT 65W GaN adaptador viaje universal",
+      "queryUS": "LENCENT 65W GaN universal travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tipo de enchufe en Malasia: el estándar británico Tipo G en detalle",
+      "paragraphs": [
+        "Malasia heredó su infraestructura eléctrica de la época británica, por lo que en todo el país —desde Kuala Lumpur y Putrajaya hasta George Town, Melaka o Borneo (Sabah y Sarawak)— encontrarás tomacorrientes Tipo G. Este conector se reconoce de inmediato por sus tres clavijas rectangulares gruesas dispuestas en triángulo: las dos inferiores conducen fase y neutro, mientras que la clavija superior vertical corresponde a la toma de tierra.",
+        "Un detalle que sorprende a muchos viajeros es el sistema de seguridad mecánico interno de las bases Tipo G. Sin la clavija superior de tierra, las compuertas internas que protegen los orificios de corriente permanecen cerradas. Por eso nunca debes forzar un enchufe europeo de dos pines redondos ni usar objetos metálicos para abrir el seguro; además de peligroso, podrías provocar un cortocircuito en la habitación."
+      ],
+      "bullets": [
+        "La mayoría de las bases de pared en Malasia incluyen un interruptor individual al lado del enchufe: si conectas el cargador y no carga, comprueba que la tecla esté en posición ON (normalmente marcada en rojo).",
+        "En hoteles modernos de 4 y 5 estrellas en Kuala Lumpur a veces hay una toma universal junto al escritorio, pero en alojamientos estándar, trenes y cafeterías solo habrá Tipo G.",
+        "Si viajas desde Singapur a Malasia por tierra o avión, el enchufe es exactamente el mismo (Tipo G a 230-240 V)."
+      ]
+    },
+    {
+      "heading": "Voltaje y frecuencia en Malasia: 240 V a 50 Hz y qué pasa con tus equipos",
+      "paragraphs": [
+        "La red eléctrica residencial y hotelera de Malasia opera a 240 voltios y 50 hercios, con una tolerancia estándar cercana al ±10 %. Esta tensión es prácticamente idéntica a los 230 V / 50 Hz de España y a los 220 V / 50 Hz de Argentina, Chile o Uruguay, por lo que los viajeros de estas regiones no sufren ninguna incompatibilidad de voltaje ni de frecuencia.",
+        "El riesgo real aparece si viajas desde México (127 V / 60 Hz), Colombia (110 V / 60 Hz), Ecuador, Centroamérica o Estados Unidos (120 V / 60 Hz). Aunque hoy casi toda la electrónica portátil moderna —cargadores de iPhone o Android, portátiles, cámaras sin espejo y consolas— incorpora fuentes conmutadas multivoltaje (100-240 V ~ 50/60 Hz), muchos aparatos de calor o motor siguen fabricándose para un único voltaje."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de enchufar",
+        "text": "Lee la etiqueta impresa en el adaptador o en la base del aparato. Si dice INPUT: 100-240V ~ 50/60Hz, solo necesitas adaptador de clavija Tipo G. Si dice únicamente 110V o 120V ~ 60Hz, no lo conectes directamente en Malasia o se quemará al instante."
+      }
+    },
+    {
+      "heading": "Secadores de pelo, planchas Dyson/GHD y portátiles en Malasia",
+      "paragraphs": [
+        "Los secadores de pelo, rizadores y planchas térmicas de gama alta merecen un capítulo aparte. Modelos populares como la Dyson Supersonic, el Dyson Airwrap o las planchas GHD no suelen ser multivoltaje: la versión comprada en Estados Unidos o México funciona exclusivamente a 110-120 V, mientras que la adquirida en España, Chile o Argentina trabaja a 220-240 V. Si traes una versión americana de 120 V a Malasia, ni siquiera un convertidor de viaje barato de 200 W podrá mover sus 1,600 W de potencia y tanto el secador como el convertidor se averiarán.",
+        "En cambio, si tu plancha o secador fue comprado en Europa o en un país de 220 V, funcionará perfectamente en Malasia usando un simple adaptador físico Tipo G capaz de soportar al menos 10 A o 13 A (2,500 W a 3,000 W). Para portátiles como MacBook Pro, Dell XPS o Lenovo ThinkPad, basta un cargador USB-C GaN con clavija Tipo G o un adaptador sencillo sin fusibles débiles."
+      ]
+    },
+    {
+      "heading": "Consejos prácticos para moverte por el Sudeste Asiático sin quedarte sin batería",
+      "paragraphs": [
+        "Es habitual combinar Malasia con Tailandia, Indonesia (Bali) o Vietnam en un mismo itinerario, y aquí cambia el mapa eléctrico. Mientras Malasia y Singapur usan Tipo G, Tailandia mezcla Tipo A/B/C/O y Bali utiliza Tipo C/F europeo. Llevar un adaptador universal multipuerto con fusible de seguridad te evita cargar con tres piezas sueltas y te permite conectar una regleta o multicontacto compacto si viajas en pareja o con equipo fotográfico.",
+        "Por último, recuerda que en los aeropuertos internacionales como KLIA (Kuala Lumpur) hay puntos de carga USB-A y tomas Tipo G en casi todas las puertas de embarque, aunque siempre es recomendable llevar un cable propio USB-C y una batería externa de menos de 100 Wh en el equipaje de mano para los trayectos largos en autobús o ferry hacia las islas Perhentian o Tioman."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los enchufes de España sirven directamente en Malasia?",
+      "answer": "No. En España se usan enchufes Tipo C y Tipo F de dos clavijas redondas, mientras que en Malasia todas las tomas son Tipo G de tres clavijas rectangulares. Aunque el voltaje es compatible (230 V frente a 240 V), necesitas obligatoriamente un adaptador físico de Tipo C/F a Tipo G."
+    },
+    {
+      "question": "¿Necesito convertidor de voltaje en Malasia si viajo desde México o Colombia?",
+      "answer": "Para el móvil, la tablet, el portátil y la cámara no necesitas convertidor, porque sus cargadores aceptan de 100 a 240 V. Solo necesitarías un transformador reductor de 240 V a 110 V si llevas un secador, plancha de pelo o máquina de afeitar antigua cuya etiqueta indique únicamente 110 V o 120 V."
+    },
+    {
+      "question": "¿Por qué mi cargador no recibe corriente al conectarlo en un hotel de Kuala Lumpur?",
+      "answer": "Casi todas las tomas de pared Tipo G en Malasia tienen un interruptor basculante integrado junto a los orificios. Si el enchufe está bien insertado pero el cargador no funciona, pulsa el interruptor lateral para encender la toma o prueba el adaptador en otro enchufe para descartar un fusible fundido."
+    },
+    {
+      "question": "¿Es el mismo enchufe en Malasia que en Singapur o Tailandia?",
+      "answer": "Malasia y Singapur comparten exactamente el mismo estándar Tipo G de tres patas rectangulares a 230-240 V. En cambio, en Tailandia predominan los enchufes híbridos compatibles con Tipo A, B y C, por lo que un adaptador exclusivo Tipo G no te servirá al cruzar la frontera tailandesa."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

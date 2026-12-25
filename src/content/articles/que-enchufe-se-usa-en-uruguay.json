@@ -1,0 +1,217 @@
+{
+  "id": 108,
+  "slug": "que-enchufe-se-usa-en-uruguay",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Uruguay: Tomas Tipo C, F, I y L a 220V",
+  "metaDescription": "Descubre que enchufe se usa en uruguay: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en uruguay",
+  "secondaryKeywords": [
+    "adaptador enchufe uruguay",
+    "voltaje en uruguay",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en uruguay con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN TS-WTA04 100W GaN",
+    "EPICKA TA-105 Universal"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C, Tipo F (Schuko), Tipo I (patas en V) y Tipo L (tres en línea)",
+    "voltage": "220 V (nominal 230 V)",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "A veces: tus clavijas Tipo C finas entran en casi todo, pero las Tipo F Schuko pueden requerir adaptador en tomas Tipo L o I",
+    "adapterNeededFromLatamUS": "Sí desde México, Colombia y EE. UU. (Tipo A/B); desde Argentina (Tipo I) o Chile (C/L) depende de la toma del hotel",
+    "keyAlert": "Cuidado si viajas desde EE. UU., México o Colombia: Uruguay trabaja a 220V, por lo que aparatos de 110V exclusivos se quemarán sin convertidor."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1649,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Uruguay conviven cuatro tipos de enchufe según la antigüedad del edificio: Tipo C (dos clavijas redondas finas), Tipo F (Schuko), Tipo I (tres clavijas planas en V, como en Argentina) y Tipo L (tres clavijas redondas en línea, como en Chile o Italia). El voltaje es de 220 V a 50 Hz, así que los viajeros de América del Norte y norte de Sudamérica necesitan adaptador físico y revisar el voltaje de sus equipos.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica en Uruguay (Montevideo, Punta del Este y Colonia) según origen",
+    "headers": [
+      "País de origen",
+      "Clavija habitual",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / Tipo F (Schuko)",
+        "Recomendable llevar un adaptador universal o Tipo L/I por si acaso",
+        "No (misma red de 220V–230V / 50Hz)"
+      ],
+      [
+        "México",
+        "Tipo A / Tipo B",
+        "Sí (de plano A/B a C, F o I)",
+        "Sí en secadores/planchas de 120V fijos; no en portátiles 100–240V"
+      ],
+      [
+        "Colombia",
+        "Tipo A / Tipo B",
+        "Sí (de A/B a C, F o I)",
+        "Sí en aparatos de 110V–120V exclusivos; no en móviles/laptops"
+      ],
+      [
+        "Argentina",
+        "Tipo I (tres planas en V)",
+        "Muy útil llevar adaptador a Tipo F/L para habitaciones sin toma Tipo I",
+        "No (mismo voltaje 220V / 50Hz)"
+      ],
+      [
+        "Chile",
+        "Tipo C / Tipo L",
+        "Casi nunca, aunque un adaptador a Tipo F/I cubre hoteles antiguos",
+        "No (mismo estándar 220V / 50Hz)"
+      ],
+      [
+        "Perú",
+        "Tipo A / Tipo B / Tipo C",
+        "Sí si llevas clavija plana Tipo A/B; Tipo C entra en la mayoría",
+        "No (mismo estándar 220V / 50Hz)"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / Tipo B",
+        "Sí (obligatorio hacia C, F o I)",
+        "Sí en equipos de 120V sin soporte 100–240V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "EPICKA TA-105 Universal Travel Adapter",
+      "badge": "Más completo para Uruguay",
+      "bestFor": "Viajeros desde México, Colombia, EE. UU. o España que no quieren adivinar qué toma tendrá su hotel en Montevideo",
+      "plugStandard": "Universal con salidas Tipo C, G, A/B e I",
+      "voltage": "100V – 240V (solo adaptador, no convierte voltaje)",
+      "powerOrCapacity": "4 puertos USB-A + 1 USB-C (5V/3A) + toma AC de hasta 2,000W a 220V",
+      "priceRange": "19 € – 24 € / $19 – $23 USD",
+      "keySpecs": [
+        "Incluye clavija Tipo C (compatible con tomas C, F y L sin toma de tierra) y Tipo I en V",
+        "Fusible reemplazable de 8A con repuesto incluido en el chasis",
+        "Toma frontal universal apta para clavijas americanas, españolas y argentinas",
+        "Puerto USB-C y 4 USB-A para cargar varios dispositivos de noche"
+      ],
+      "pros": [
+        "Cubre tanto enchufes Tipo C/F modernos como tomas Tipo I en casas y hoteles clásicos de Uruguay",
+        "Acepta directamente cargadores de EE. UU., México, Colombia y Europa",
+        "Muy popular y fácil de conseguir en Amazon ES y Amazon US"
+      ],
+      "cons": [
+        "No incluye clavija Tipo L de tres pines en línea, aunque la Tipo C entra en la toma L",
+        "Su USB-C integrado es de carga estándar (15W), no rápido para portátiles"
+      ],
+      "analysis": "Uruguay es uno de los destinos sudamericanos donde más variedad de tomacorrientes conviven bajo un mismo techo: en una misma habitación de Montevideo o Punta del Este puedes encontrar un enchufe Schuko Tipo F en la pared del escritorio y un Tipo L o Tipo I junto a la cama. El EPICKA TA-105 resuelve esta mezcla porque incorpora tanto la clavija europea de dos patas redondas (que encaja en tomas C, F y los dos polos exteriores de las L) como la clavija Tipo I de patas oblicuas en V.",
+      "queryES": "EPICKA TA-105 adaptador universal",
+      "queryUS": "EPICKA Universal Travel Adapter TA-105"
+    },
+    {
+      "name": "TESSAN TS-WTA04 100W GaN Universal",
+      "badge": "Para trabajo remoto con laptop",
+      "bestFor": "Nómadas digitales y viajeros de negocios que llevan portátil USB-C y quieren prescindir de varios cargadores",
+      "plugStandard": "Universal retráctil (Tipos A, C, G, I)",
+      "voltage": "100V – 250V (sin conversión de voltaje)",
+      "powerOrCapacity": "100W GaN repartidos en 2 USB-C (hasta 100W) + 2 USB-A + toma AC",
+      "priceRange": "45 € – 59 € / $49 – $59 USD",
+      "keySpecs": [
+        "Carga rápida USB-C PD de hasta 100W para MacBook Pro, Dell XPS o ThinkPad",
+        "Tecnología GaN que reduce calor y tamaño frente a cargadores convencionales",
+        "Clavijas retráctiles Tipo C y Tipo I compatibles con la red uruguaya",
+        "Doble fusible de 10A para soportar hasta 2,300W en la toma frontal a 230V"
+      ],
+      "pros": [
+        "Sustituye al cargador del portátil, el adaptador de viaje y la regleta USB en un solo bloque",
+        "Clavija Tipo C y Tipo I integradas para cubrir casi cualquier enchufe uruguayo",
+        "Entrega estable de 100W incluso trabajando largas horas desde cafeterías o coworkings"
+      ],
+      "cons": [
+        "Más voluminoso y pesado que un adaptador pasivo básico (~265 g)",
+        "Precio superior si solo necesitas cargar un teléfono móvil"
+      ],
+      "analysis": "Si viajas a Uruguay por trabajo y llevas ordenador portátil, tablet y teléfono, el TESSAN TS-WTA04 100W GaN simplifica muchísimo la mochila. En lugar de enchufar un adaptador de viaje y encima colgar el transformador pesado de tu laptop, conectas el cable USB-C directamente al adaptador y obtienes hasta 100W reales. Además, como incluye tanto clavija Tipo C como Tipo I, no te quedarás sin carga si el apartamento de alquiler solo tiene tomas de estilo argentino o tomas híbridas uruguayas.",
+      "queryES": "TESSAN 100W GaN adaptador universal",
+      "queryUS": "TESSAN 100W GaN universal travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "convivencia-enchufes-uruguay",
+      "heading": "Por qué conviven cuatro tipos de enchufe distintos en Uruguay",
+      "paragraphs": [
+        "A diferencia de otros países con un estándar único rígido, Uruguay ha pasado por distintas etapas de normalización eléctrica. En construcciones antiguas de Montevideo o Colonia del Sacramento todavía abundan las tomas Tipo L (tres orificios redondos en línea, idénticas a las italianas o chilenas) y las tomas Tipo I (tres ranuras planas con ángulo en V, compartidas con Argentina y Australia).",
+        "Desde hace más de una década, la normativa uruguaya impulsa el estándar Schuko (Tipo F) y las tomas híbridas llamadas 'tres en línea / Schuko' o las bases combinadas que aceptan Tipo C, Tipo F y Tipo L. Por eso, en hoteles renovados y edificios modernos de Punta del Este encontrarás tomas redondas profundas donde un enchufe europeo entra sin problema, mientras que en casas particulares o alojamientos familiares pueden predominar los tomacorrientes Tipo I o Tipo L."
+      ],
+      "bullets": [
+        "Tipo C (Europlug): dos patas redondas finas sin tierra; encaja físicamente en tomas C, F y L.",
+        "Tipo F (Schuko): dos patas redondas gruesas con clips laterales de tierra; estándar actual en obra nueva.",
+        "Tipo I: tres patas planas en V invertida; muy común en el mercado local y heredado de la cercanía comercial con Argentina.",
+        "Tipo L: tres patas redondas en línea (el pin central es la toma de tierra)."
+      ]
+    },
+    {
+      "id": "voltaje-220v-alerta-norteamerica",
+      "heading": "Voltaje de 220V y 50Hz: precaución clave si viajas desde México, Colombia o EE. UU.",
+      "paragraphs": [
+        "La red eléctrica uruguaya suministra 220 V (con tolerancia hacia 230 V según normativa moderna) a una frecuencia de 50 Hz. Para viajeros de España, Argentina, Chile o Perú, la tensión eléctrica es equivalente y no exige ningún convertidor de voltaje.",
+        "La situación cambia por completo si vuelas desde Estados Unidos, México, Colombia, Ecuador o Centroamérica, donde las casas operan a 110–127 V. Conectar un aparato de 120 V exclusivos en un enchufe uruguayo de 220 V mediante un simple adaptador de clavijas provocará una sobretensión inmediata que puede fundir la fuente o quemar las resistencias en cuestión de segundos. Antes de enchufar nada, comprueba que la etiqueta indique '100-240V'."
+      ],
+      "callout": {
+        "label": "Regla de oro para viajeros de 110V–120V",
+        "text": "Un adaptador universal nunca reduce los 220V de Uruguay a 110V. Tus cargadores de celular y laptop sí soportan 220V automáticamente, pero secadores, planchas de pelo, cafeteras o maquinillas de 120V fijos requieren un transformador reductor o quedarse en casa."
+      }
+    },
+    {
+      "id": "matriz-espana-latam-uruguay",
+      "heading": "Qué adaptador conviene llevar según salgas de España o Latinoamérica",
+      "paragraphs": [
+        "Si viajas desde España, tus cargadores de móvil con clavija fina Tipo C funcionarán en casi cualquier toma Tipo C, F o L de Uruguay. Sin embargo, si el cable de tu portátil lleva enchufe Schuko Tipo F grueso y te toca una habitación antigua con solo tomas Tipo I o Tipo L estrechas, no podrás enchufarlo sin un adaptador económico de viaje o un multiplicador local.",
+        "Si viajas desde Argentina, la mayoría de tus equipos Tipo I entrarán en las tomas Tipo I o híbridas, pero es muy sensato meter en la maleta un adaptador de Tipo I a Tipo C/F por si tu hotel en Montevideo ya renovó toda la instalación a Schuko. Y si llegas desde México, Colombia o EE. UU., llevar un adaptador universal con clavijas Tipo C e I es obligatorio para poder conectar siquiera el cargador del móvil."
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles-uruguay",
+      "heading": "Secadores, planchas Dyson o GHD y ordenadores portátiles en Uruguay",
+      "paragraphs": [
+        "Para quienes viajan desde España, Argentina o Chile, los secadores de pelo y planchas Dyson o GHD comprados en origen funcionan al 100 % de su potencia en Uruguay porque comparten los 220–230 V y 50 Hz. Solo asegúrate de llevar un adaptador compatible si tu clavija es Schuko o Tipo I y la pared del baño únicamente ofrece toma Tipo L o viceversa.",
+        "Para viajeros de México, Colombia o Estados Unidos, en cambio, los secadores y moldeadores Dyson Airwrap de 120 V no deben enchufarse jamás en Uruguay ni siquiera con un transformador barato, ya que superan los 1,500 W y el riesgo de avería es altísimo. En cuanto a ordenadores portátiles de cualquier país, todas las fuentes modernas trabajan en rango 100–240 V y 50/60 Hz, así que solo necesitarás adaptar la forma física de la clavija."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirven los enchufes españoles en Uruguay sin adaptador?",
+      "answer": "Los cargadores españoles de clavija fina Tipo C (como los de móviles) entran directamente en las tomas Tipo C, F y L de Uruguay. No obstante, los enchufes Schuko gruesos (Tipo F) de algunos portátiles no entran en tomas Tipo L o Tipo I antiguas, por lo que conviene llevar un adaptador compacto."
+    },
+    {
+      "question": "¿Puedo usar un enchufe argentino Tipo I en todo Uruguay?",
+      "answer": "En muchas casas, comercios y hoteles antiguos encontrarás tomas Tipo I o tomas combinadas que aceptan las tres patas en V argentinas. Sin embargo, los edificios nuevos y hoteles internacionales montan cada vez más tomas Schuko Tipo F o Tipo L, donde necesitarás un adaptador."
+    },
+    {
+      "question": "¿Necesito convertidor de voltaje si viajo de México o EE. UU. a Uruguay?",
+      "answer": "Para el móvil, la cámara, la tablet o el portátil no necesitas convertidor porque sus cargadores admiten 100–240 V. Sí lo necesitarás obligatoriamente si quieres usar un secador, una plancha de pelo o un electrodoméstico fabricado solo para 110–120 V."
+    },
+    {
+      "question": "¿Qué adaptador universal funciona mejor en Uruguay?",
+      "answer": "Cualquier adaptador universal que integre tanto clavija europea Tipo C (de dos pines redondos) como clavija Tipo I (patas planas en V). Con esas dos salidas cubres prácticamente el 100 % de los tomacorrientes instalados en Montevideo, Colonia y Punta del Este."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

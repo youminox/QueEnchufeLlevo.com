@@ -1,0 +1,224 @@
+{
+  "id": 104,
+  "slug": "que-enchufe-se-usa-en-chile",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Chile: Tipo C y Tipo L (220V 50Hz) y Adaptadores",
+  "metaDescription": "Descubre que enchufe se usa en chile: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en chile",
+  "secondaryKeywords": [
+    "adaptador enchufe chile",
+    "voltaje en chile",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en chile con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "SKROSS Country Adapter Italy/Chile Tipo L",
+    "TESSAN Adaptador Tipo L"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C (dos pines redondos) y Tipo L (tres pines redondos en línea)",
+    "voltage": "220V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "No para cargadores Tipo C finos; Sí recomendado para enchufes Schuko Tipo F gruesos",
+    "adapterNeededFromLatamUS": "Sí desde EE. UU., México, Colombia y Argentina (Tipo A/B e I no encajan)",
+    "keyAlert": "Los enchufes Schuko europeos gruesos (Tipo F, 4.8 mm) NO caben en las tomas chilenas Tipo L de 10A (4.0 mm) ni cuentan con el hueco lateral de tierra."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1569,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Chile se utilizan enchufes Tipo C (dos clavijas redondas finas) y Tipo L (tres clavijas redondas alineadas, idénticas al estándar italiano), con un voltaje de 220V y frecuencia de 50 Hz. Si viajas desde EE. UU., México, Colombia o Argentina necesitarás adaptador; si vienes de España tus cargadores finos de móvil entran directo, pero tu portátil Schuko grueso requerirá adaptador.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Chile según país de origen",
+    "headers": [
+      "País de origen",
+      "Clavija de tu equipo",
+      "Voltaje de origen",
+      "¿Necesitas adaptador físico?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (Schuko)",
+        "230V / 50Hz",
+        "No en Tipo C fino (móvil); Sí en Schuko Tipo F grueso (portátil)",
+        "No, voltaje y frecuencia compatibles (220V / 50Hz)"
+      ],
+      [
+        "México",
+        "Tipo A / B",
+        "127V / 60Hz",
+        "Sí, obligatorio a Tipo C / L",
+        "No en cargadores (100-240V); Sí en secadores/planchas de 127V"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B",
+        "110V / 60Hz",
+        "Sí, obligatorio a Tipo C / L",
+        "No en cargadores (100-240V); Sí en secadores/planchas de 110V"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C",
+        "220V / 50Hz",
+        "Sí en Tipo I (patas en V); No en Tipo C fino",
+        "No, mismo voltaje y frecuencia (220V / 50Hz)"
+      ],
+      [
+        "Chile",
+        "Tipo C / L",
+        "220V / 50Hz",
+        "No (red local)",
+        "No (red local)"
+      ],
+      [
+        "Perú",
+        "Tipo A / C",
+        "220V / 60Hz",
+        "Sí en Tipo A (patas planas); No en Tipo C",
+        "No, mismo voltaje (220V)"
+      ],
+      [
+        "EE. UU.",
+        "Tipo A / B",
+        "120V / 60Hz",
+        "Sí, obligatorio a Tipo C / L",
+        "No en electrónica multivoltaje; Sí en calor 120V exclusivo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SKROSS Country Adapter Europa/Mundo a Italia y Chile (Tipo L)",
+      "badge": "Estándar suizo específico para Chile",
+      "bestFor": "Viajeros con portátiles Schuko españoles, clavijas estadounidenses Tipo B o argentinas Tipo I que van a Chile o Italia",
+      "plugStandard": "Entrada universal (acepta Schuko Tipo F, Tipo A/B, Tipo I) -> Salida Tipo L (3 pines en línea)",
+      "voltage": "100V - 250V (hasta 10A / 2200W en 220V)",
+      "powerOrCapacity": "Adaptador pasivo de alta potencia con toma de tierra",
+      "priceRange": "15€ - 22€ / $17 - $24 USD",
+      "keySpecs": [
+        "Diseñado específicamente para el estándar Tipo L de 3 pines en línea (CEI 23-50 / Chile)",
+        "Acepta enchufes europeos Schuko gruesos de 4.8 mm con total seguridad",
+        "Soporta hasta 10 amperios (2,200W en la red chilena de 220V)",
+        "Construcción suiza ignífuga sin piezas sueltas"
+      ],
+      "pros": [
+        "Mantiene la conexión a tierra real para tu laptop o regleta española",
+        "Encaja firme y sin holguras en las tomas chilenas de 10A",
+        "Sirve tanto para viajes a Chile como a Italia"
+      ],
+      "cons": [
+        "No incluye puertos USB integrados (es un adaptador puro)",
+        "No convierte el voltaje de 220V a 110V"
+      ],
+      "analysis": "Muchos adaptadores universales baratos fallan en Chile porque solo traen una clavija Tipo C de dos pines sin toma de tierra, o porque sus pines son demasiado gruesos o finos y bailan en la pared. El adaptador específico de SKROSS para Italia/Chile resuelve esto usando exactamente la geometría Tipo L oficial chilena de tres pines en línea. Es la pieza clave si viajas desde España con una regleta o cargador de portátil Schuko (Tipo F), o si vienes desde Norteamérica con un cargador de tres patas Tipo B y quieres conservar la toma de tierra.",
+      "queryES": "SKROSS Adaptador Italia Chile Tipo L",
+      "queryUS": "SKROSS Country Adapter Italy Chile Type L"
+    },
+    {
+      "name": "TESSAN Adaptador Tipo L para Chile e Italia (con 3 USB y 1 toma Schuko)",
+      "badge": "Mejor opción con puertos USB integrados",
+      "bestFor": "Viajeros que quieren conectar su regleta o cargador y además sumar 3 puertos USB en la mesita del hotel",
+      "plugStandard": "Salida Tipo L (3 pines en línea) + 1 toma frontal Schuko/Euro + 2 USB-A + 1 USB-C",
+      "voltage": "100V - 250V (hasta 2500W máx.)",
+      "powerOrCapacity": "1 toma AC + 1 USB-C (15W) + 2 USB-A",
+      "priceRange": "16€ - 23€ / $18 - $25 USD",
+      "keySpecs": [
+        "Clavija Tipo L de 4 mm compatible con tomas chilenas residenciales y hoteleras",
+        "Añade 3 puertos USB para cargar reloj, cámara y teléfono de noche",
+        "Toma frontal compatible con clavijas españolas Tipo C y Schuko Tipo F",
+        "Diseño compacto de unos 120 gramos"
+      ],
+      "pros": [
+        "Multiplica un solo enchufe de hotel en 4 puntos de carga simultáneos",
+        "Sujeción muy firme gracias al tercer pin central de tierra",
+        "Excelente precio para incluir puertos USB-C y USB-A"
+      ],
+      "cons": [
+        "La toma frontal es específica para clavija europea (si vienes de EE. UU. o México necesitarás otro modelo universal)",
+        "El puerto USB-C entrega 15W (carga estándar, no rápida para portátil)"
+      ],
+      "analysis": "Si viajas a Santiago de Chile, Valparaíso o la Patagonia desde España o Europa, este adaptador TESSAN Tipo L es una compra muy práctica. En lugar de ocupar el único enchufe junto a la cama con un adaptador simple, te da una toma Schuko completa para tu portátil o secador y tres puertos USB extra para los accesorios pequeños. En cabañas de San Pedro de Atacama o Torres del Paine, donde los tomacorrientes escasean, se agradece muchísimo.",
+      "queryES": "TESSAN Adaptador Tipo L Italia Chile USB",
+      "queryUS": "TESSAN Type L Travel Adapter Italy Chile"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-de-clavija-chile",
+      "heading": "Clavijas Tipo C y Tipo L en Chile: el detalle de los 10A y 16A",
+      "paragraphs": [
+        "El sistema eléctrico chileno sigue exactamente la misma normativa física que Italia. En las paredes de hoteles, departamentos y aeropuertos desde Arica hasta Punta Arenas encontrarás dos tipos de enchufe oficiales: el Tipo C (dos orificios redondos) y el Tipo L (tres orificios redondos dispuestos en línea recta, siendo el central la toma de tierra).",
+        "Dentro del estándar Tipo L existen dos variantes de grosor: la toma doméstica habitual de 10 amperios (con pines finos de 4.0 mm de diámetro) y la toma de potencia de 16 amperios (pines más gruesos de 5.0 mm, usada en cocinas, estufas o electrodomésticos grandes). Un dato fundamental para viajeros españoles: las clavijas Tipo C finas de los cargadores de móvil entran sin problema en cualquier toma chilena, pero la clavija redonda gruesa Schuko (Tipo F, de 4.8 mm) de los portátiles y regletas europeas NO entra en las tomas chilenas de 10A."
+      ],
+      "bullets": [
+        "Tipo C (Europlug, 2.5A): dos pines redondos de 4.0 mm. Entra directo en tomas chilenas C y L.",
+        "Tipo L (10A): tres pines redondos de 4.0 mm en línea recta. El más común en habitaciones de hotel.",
+        "Schuko (Tipo F español): dos pines de 4.8 mm con contactos laterales. Demasiado grueso para el Tipo L de 10A; requiere adaptador."
+      ]
+    },
+    {
+      "id": "voltaje-220v-50hz-riesgos",
+      "heading": "Voltaje de 220V y 50 Hz: compatibilidad total con Europa y alertas para América",
+      "paragraphs": [
+        "Chile opera con una tensión nominal de 220 voltios y una frecuencia de 50 hercios (220V / 50Hz), idéntica a la de Argentina y prácticamente igual a la de España (230V / 50Hz). Por tanto, cualquier viajero europeo o argentino tiene compatibilidad eléctrica total en voltaje y frecuencia.",
+        "El riesgo aparece para quienes viajan desde Estados Unidos, Canadá, México, Colombia o Ecuador (países de 110V–127V). Al necesitar un adaptador físico para pasar de clavija plana Tipo A/B a Tipo C/L, el viajero debe recordar que el adaptador solo cambia la forma de las patas, no el voltaje. Conectar un aparato exclusivo de 110V a los 220V de Chile lo averiará de inmediato."
+      ],
+      "callout": {
+        "label": "Precaución con adaptadores universales en Chile",
+        "text": "Muchos adaptadores universales tienen una clavija europea con pines de 4.8 mm (tipo Schuko sin tierra) que cuesta muchísimo encajar o directamente no entra en las tomas chilenas nuevas con protección infantil. Busca adaptadores con pines finos de 4.0 mm (Tipo C o Tipo L)."
+      }
+    },
+    {
+      "id": "matriz-espana-vs-america-chile",
+      "heading": "Qué llevar en la maleta si viajas a Chile desde España o Latinoamérica",
+      "paragraphs": [
+        "Si sales desde España, tus cargadores de móvil, tablet y cámara con enchufe fino Tipo C funcionarán directo en la pared sin adaptador. Solo necesitarás un adaptador Tipo L (o una regleta de viaje con adaptador Tipo L) si llevas un ordenador portátil con enchufe grueso Schuko, una plancha de pelo o un secador español.",
+        "Si viajas desde Argentina, tus cargadores Tipo C entran directo, pero los enchufes argentinos de tres patas planas en V (Tipo I) requieren adaptador a Tipo L/C. Desde México, Colombia, Centroamérica o Estados Unidos es obligatorio llevar adaptador físico a Tipo C/L para todos tus dispositivos, y comprobar que todos sean multivoltaje (100–240V)."
+      ]
+    },
+    {
+      "id": "secadores-planchas-y-portatiles-chile",
+      "heading": "Secadores, planchas Dyson/GHD y portátiles en hoteles y Patagonia",
+      "paragraphs": [
+        "Los ordenadores portátiles, cargadores GaN, drones y cámaras fotográficas cargan sin problema en todo Chile con un adaptador pasivo si hace falta. En destinos remotos como San Pedro de Atacama, Isla de Pascua o los refugios de Torres del Paine, es habitual que las habitaciones tengan pocos enchufes disponibles, por lo que llevar un adaptador con puertos USB adicionales o una regleta pequeña marca la diferencia.",
+        "En cuanto a secadores y planchas de pelo (Dyson Airwrap, GHD, Babyliss): los modelos comprados en España, Argentina o la propia Unión Europea funcionan perfectamente en Chile porque operan a 220V–240V y 50Hz. Solo asegúrate de llevar adaptador si su clavija es Schuko gruesa. Por el contrario, una plancha o secador comprado en Estados Unidos o México (120V fijo) no se puede usar en Chile sin un transformador pesado de 2,000W."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los enchufes de España sirven en Chile sin adaptador?",
+      "answer": "Los enchufes finos de dos patas (Tipo C, como los cargadores de móvil) sí entran directo. Sin embargo, los enchufes gruesos con toma de tierra lateral (Schuko Tipo F, habituales en portátiles y secadores españoles) no caben en las tomas estándar chilenas de 10A y necesitan adaptador a Tipo L."
+    },
+    {
+      "question": "¿Es el mismo enchufe en Chile que en Italia?",
+      "answer": "Sí, ambos países comparten el estándar Tipo C y Tipo L de tres pines redondos en línea recta. Un adaptador etiquetado para Italia (Tipo L de 10A) funciona exactamente igual en Chile."
+    },
+    {
+      "question": "¿Necesito convertidor de voltaje en Chile si viajo desde México o EE. UU.?",
+      "answer": "No para cargadores de móvil, laptops o cámaras (que aceptan 100–240V), pero sí necesitarías un transformador para secadores o planchas de pelo que funcionen solo a 110V–120V. La opción más práctica en ese caso es usar el secador del hotel."
+    },
+    {
+      "question": "¿Puedo encontrar adaptadores fácilmente al llegar a Santiago de Chile?",
+      "answer": "Sí, en ferreterías, supermercados grandes (Jumbo, Lider) y tiendas de electrónica de Santiago venden adaptadores sencillos llamados 'ladrón' o adaptador de estadounidense/Schuko a chileno por pocos pesos, aunque en el aeropuerto suelen ser bastante más caros."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

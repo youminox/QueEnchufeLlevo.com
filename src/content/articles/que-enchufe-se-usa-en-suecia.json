@@ -1,0 +1,222 @@
+{
+  "id": 72,
+  "slug": "que-enchufe-se-usa-en-suecia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Suecia y Estocolmo: Tipo C y F Schuko (230V)",
+  "metaDescription": "Descubre que enchufe se usa en suecia: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en suecia",
+  "secondaryKeywords": [
+    "adaptador enchufe suecia",
+    "voltaje en suecia",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en suecia con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa Tipo E/F",
+    "UGREEN Nexode 65W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C (Europlug) y Tipo F (Schuko)",
+    "voltage": "230V",
+    "frequency": "50Hz",
+    "adapterNeededFromSpain": "NO necesitas adaptador (compatibilidad 100%)",
+    "adapterNeededFromLatamUS": "SÍ necesitas adaptador (excepto Uruguay/Chile Tipo C parcial)",
+    "keyAlert": "Si viajas desde México, Colombia, EE. UU. o Perú (110V-127V), no conectes secadores o planchas de un solo voltaje en los 230V de Suecia"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1197,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Suecia y Estocolmo se utilizan enchufes de Tipo C (dos clavijas redondas) y Tipo F Schuko (dos clavijas redondas con toma de tierra lateral) a un voltaje de 230V y frecuencia de 50Hz. Si viajas desde España no necesitas adaptador. Si sales desde México, Colombia, Argentina, Perú o EE. UU., sí necesitarás un adaptador a Tipo C/F.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica hacia Suecia según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Clavija local",
+      "Voltaje local",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F",
+        "230V / 50Hz",
+        "No, encaja directo",
+        "No"
+      ],
+      [
+        "México",
+        "Tipo A / B",
+        "127V / 60Hz",
+        "Sí (a Tipo C o F)",
+        "Solo en aparatos de 110V-127V fijos"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B",
+        "110V / 60Hz",
+        "Sí (a Tipo C o F)",
+        "Solo en aparatos de 110V fijos"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B",
+        "120V / 60Hz",
+        "Sí (a Tipo C o F)",
+        "Solo en aparatos de 120V fijos"
+      ],
+      [
+        "Argentina",
+        "Tipo I (y C antiguo)",
+        "220V / 50Hz",
+        "Sí (para clavijas Tipo I)",
+        "No (220V compatible con 230V)"
+      ],
+      [
+        "Chile",
+        "Tipo C / L",
+        "220V / 50Hz",
+        "No para Tipo C; sí para Tipo L (3 pines)",
+        "No"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C",
+        "220V / 60Hz",
+        "Sí para clavijas planas Tipo A/B",
+        "No (220V compatible con 230V)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa Tipo E/F",
+      "badge": "Recomendado para América",
+      "bestFor": "Viajeros desde México, Colombia, Argentina, Chile, Perú y EE. UU.",
+      "plugStandard": "Entrada universal / Salida Tipo E/F (Schuko)",
+      "voltage": "100V - 250V (hasta 2500W, no convierte voltaje)",
+      "powerOrCapacity": "2 tomas AC + 2 USB-A + 1 USB-C (15W)",
+      "priceRange": "15 € - 21 € / $16 - $22 USD",
+      "keySpecs": [
+        "Clavija europea Tipo F con toma de tierra lateral para encajar firme en Suecia",
+        "Admite clavijas americanas Tipo A/B y argentinas/australianas en su frontal",
+        "Puertos USB integrados para cargar el móvil sin ocupar las tomas AC",
+        "Diseño compacto cúbico que no bloquea el enchufe contiguo"
+      ],
+      "pros": [
+        "Encaje sólido en las cajas empotradas profundas típicas de Suecia",
+        "Permite conectar hasta 5 dispositivos en una sola toma de hotel",
+        "Muy ligero para llevar en el equipaje de mano"
+      ],
+      "cons": [
+        "La salida USB-C es básica (15W-18W), no sirve para cargar un portátil",
+        "No transforma el voltaje de 230V a 110V"
+      ],
+      "analysis": "Para quienes vuelan a Estocolmo o Gotemburgo desde Latinoamérica o EE. UU., este adaptador TESSAN es la solución más práctica. Su cuerpo Tipo F Schuko encaja firme en las cajas empotradas escandinavas evitando desconexiones nocturnas, mientras sus dos tomas AC frontales y puertos USB permiten cargar varios equipos a la vez.",
+      "queryES": "TESSAN adaptador enchufe Europa Tipo F",
+      "queryUS": "TESSAN European travel plug adapter Type E F"
+    },
+    {
+      "name": "UGREEN Nexode 65W GaN",
+      "badge": "Mejor Cargador Directo",
+      "bestFor": "Viajeros con portátil, tablet y móvil que buscan carga rápida",
+      "plugStandard": "Clavija EU (Tipo C) o US con adaptador",
+      "voltage": "100V - 240V ~ 50/60Hz",
+      "powerOrCapacity": "65W GaN (2 USB-C + 1 USB-A)",
+      "priceRange": "29 € - 39 € / $32 - $42 USD",
+      "keySpecs": [
+        "Potencia máxima de 65W USB-C Power Delivery para laptops",
+        "Compatible de forma nativa con 230V en Suecia y 110V en América",
+        "Triple puerto para cargar portátil, celular y cámara a la vez"
+      ],
+      "pros": [
+        "En su versión EU entra directo en cualquier enchufe sueco sin adaptadores",
+        "Sustituye al cargador grande del portátil con la mitad de peso",
+        "Excelente estabilidad térmica en uso continuo"
+      ],
+      "cons": [
+        "Si compras la versión americana necesitarás un adaptador pasivo a Tipo C/F",
+        "No incluye cables USB-C en todos los packs básicos"
+      ],
+      "analysis": "Si viajas desde España, la versión europea del UGREEN Nexode 65W GaN entra directo en Suecia y carga portátil y móvil en un bloque de bolsillo. Desde América puedes combinarlo con un adaptador pasivo pequeño.",
+      "queryES": "UGREEN Nexode 65W GaN cargador",
+      "queryUS": "UGREEN Nexode 65W GaN charger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-enchufe-suecia",
+      "heading": "Tipos de clavija exactos en Suecia: Tipo C y Tipo F (Schuko)",
+      "paragraphs": [
+        "Suecia sigue el estándar de Europa continental: tomas Tipo C (Europlug de dos clavijas redondas de 4 mm) y Tipo F (Schuko de 4,8 mm con clips de tierra laterales). Las clavijas Tipo C entran en cualquier toma Schuko sin problema.",
+        "Para aparatos con toma de tierra gruesa (portátiles de tres polos o regletas), el adaptador debe ser Tipo F o híbrido E/F para encajar en la cavidad circular sueca."
+      ],
+      "bullets": [
+        "Tipo C: clavija delgada de 2 pines redondos (hasta 2,5A), compatible con todos los enchufes del país.",
+        "Tipo F (Schuko): clavija redonda robusta de 2 pines de 4,8 mm con toma de tierra lateral (hasta 16A)."
+      ]
+    },
+    {
+      "id": "voltaje-frecuencia-riesgos",
+      "heading": "Voltaje y frecuencia en Suecia: cuándo hay riesgo de quemar un aparato",
+      "paragraphs": [
+        "La red sueca opera a 230V y 50Hz. Desde España, Argentina, Chile o Perú (220V-230V) no hay riesgo de sobretensión en ningún dispositivo.",
+        "Desde países de 110V-127V (México, Colombia, EE. UU.), la electrónica multivoltaje (100-240V) funciona solo con adaptador, pero secadores o planchas fijas de 110V se quemarán en 230V."
+      ],
+      "callout": {
+        "label": "Revisa la etiqueta antes de viajar",
+        "text": "Busca el texto 'INPUT: 100-240V ~ 50/60Hz' en el cargador o base de tu dispositivo. Si dice únicamente '110V' o '120V', no lo enchufes en Suecia sin un transformador reductor."
+      }
+    },
+    {
+      "id": "compatibilidad-espana-latam",
+      "heading": "Guía rápida para viajeros desde España vs. Latinoamérica y EE. UU.",
+      "paragraphs": [
+        "Si sales desde España, puedes dejar el adaptador en casa: tus cargadores de móvil, ordenador portátil, cámara y cepillo de dientes eléctrico encajarán de forma nativa en Estocolmo, Gotemburgo, Malmö o Kiruna. Lo único recomendable en viajes en grupo o en cabañas rurales con pocos enchufes es llevar una regleta múltiple ligera.",
+        "Desde Latinoamérica la situación cambia según el país. Quienes viajan desde México, Colombia o Estados Unidos usan clavijas planas Tipo A y B, totalmente incompatibles con los orificios redondos suecos, por lo que necesitan un adaptador de clavija Tipo C o F. Desde Argentina (clavija Tipo I en V invertida) también hace falta adaptador físico. Desde Chile, tus cargadores delgados Tipo C encajan directo, pero las clavijas chilenas de tres pines en línea (Tipo L) no entran en las tomas Schuko de Suecia."
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles",
+      "heading": "Secadores, planchas de pelo Dyson/GHD y portátiles en Suecia",
+      "paragraphs": [
+        "Los ordenadores portátiles actuales (Apple MacBook, Dell, HP, Lenovo) utilizan fuentes conmutadas de 100-240V y funcionan en Suecia sin inconvenientes con el adaptador físico adecuado. En cuanto a planchas de pelo como las GHD vendidas en Europa o modelos universales dual-voltage, tampoco tendrás problemas si soportan 230V.",
+        "El caso delicado son los secadores de pelo y moldeadores Dyson Airwrap o Shark comprados en Estados Unidos o México: estos aparatos de alta potencia están diseñados exclusivamente para 120V y no son bivolts. Tampoco funcionan bien con convertidores de viaje compactos baratos por su alto consumo y electrónica digital. Si necesitas secador o moldeador durante tu estancia en Suecia, utiliza el del hotel o compra uno económico compatible con 230V al llegar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador para viajar a Suecia desde España?",
+      "answer": "No. España y Suecia comparten exactamente los mismos enchufes Tipo C y Tipo F (Schuko), además del mismo voltaje (230V) y frecuencia (50Hz). Todos tus cargadores y aparatos españoles funcionarán directamente."
+    },
+    {
+      "question": "¿Qué adaptador necesito para Suecia desde México, Colombia o EE. UU.?",
+      "answer": "Necesitas un adaptador de clavija plana americana (Tipo A/B) a clavija europea redonda (Tipo C o preferiblemente Tipo F Schuko). Asegúrate de que tus aparatos indiquen 100-240V en su etiqueta antes de enchufarlos."
+    },
+    {
+      "question": "¿En los hoteles y trenes de Suecia hay puertos USB?",
+      "answer": "Los trenes modernos de SJ y la mayoría de hoteles recientes en Estocolmo incluyen tomas USB-A o USB-C junto a la cama, aunque suelen ofrecer carga lenta (5W a 10W). Lleva tu propio cargador rápido si necesitas recargar el móvil o portátil en poco tiempo."
+    },
+    {
+      "question": "¿Puedo usar una regleta española o americana en Suecia?",
+      "answer": "Una regleta española funciona sin problemas en Suecia. Una regleta americana (de 120V) con protección contra sobretensiones o piloto luminoso diseñado para 110V puede dañarse o disparar su fusible al conectarse a 230V; usa regletas simples multivoltaje sin supresor de picos de 120V."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

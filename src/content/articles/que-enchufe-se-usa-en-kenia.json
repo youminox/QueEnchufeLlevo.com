@@ -1,0 +1,212 @@
+{
+  "id": 188,
+  "slug": "que-enchufe-se-usa-en-kenia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Kenia: Tipo G Británico (240V 50Hz)",
+  "metaDescription": "Descubre que enchufe se usa en kenia: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en kenia",
+  "secondaryKeywords": [
+    "adaptador enchufe kenia",
+    "voltaje en kenia",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en kenia con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Tipo G UK",
+    "EPICKA TA-105 Universal"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo G (Británico de 3 clavijas rectangulares)",
+    "voltage": "240V",
+    "frequency": "50Hz",
+    "adapterNeededFromSpain": "Sí (adaptador Tipo C/F a Tipo G; sin convertidor)",
+    "adapterNeededFromLatamUS": "Sí (adaptador a Tipo G; verifica 100–240V en equipos de 110V)",
+    "keyAlert": "Los enchufes Tipo G en Kenia llevan interruptor de pared y obturador de seguridad accionado por el pin de tierra: no fuerces clavijas de dos patas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1100,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Kenia se utiliza exclusivamente el enchufe Tipo G británico, de tres clavijas rectangulares en triángulo, a 240V y 50Hz. Tanto si viajas desde España como desde México, Colombia, Argentina, Chile, Perú o Estados Unidos, necesitarás un adaptador a Tipo G; además, quienes viajan desde países de 110V–127V deben comprobar que sus secadores o planchas soporten 240V.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica para viajar a Kenia (Tipo G, 240V, 50Hz)",
+    "headers": [
+      "País de origen",
+      "Enchufe y voltaje",
+      "¿Adaptador a Tipo G?",
+      "¿Convertidor?",
+      "Precaución principal"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C/F (230V, 50Hz)",
+        "Sí, obligatorio",
+        "No",
+        "Equipos de 230V funcionan directo con adaptador"
+      ],
+      [
+        "México",
+        "Tipo A/B (127V, 60Hz)",
+        "Sí, obligatorio",
+        "Solo en equipos 120V",
+        "Cuidado con secadores o planchas sin dual voltage"
+      ],
+      [
+        "Colombia",
+        "Tipo A/B (110V, 60Hz)",
+        "Sí, obligatorio",
+        "Solo en equipos 110V",
+        "Móviles y laptops son 100–240V; cuidado con calor"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A/B (120V, 60Hz)",
+        "Sí, obligatorio",
+        "Solo en equipos 120V",
+        "Usa adaptador Tipo G con fusible integrado"
+      ],
+      [
+        "Argentina",
+        "Tipo I/C (220V, 50Hz)",
+        "Sí, obligatorio",
+        "No",
+        "Voltaje compatible; solo cambia la clavija"
+      ],
+      [
+        "Chile",
+        "Tipo C/L (220V, 50Hz)",
+        "Sí, obligatorio",
+        "No",
+        "Clavija Tipo C/L no encaja; lleva adaptador Tipo G"
+      ],
+      [
+        "Perú",
+        "Tipo A/B/C (220V, 60Hz)",
+        "Sí, obligatorio",
+        "No",
+        "Electrónica moderna funciona sin problema a 50Hz"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Tipo G UK",
+      "badge": "Mejor para Kenia y safaris",
+      "bestFor": "Conectar enchufes europeos o americanos según modelo en Kenia con puertos USB extra",
+      "plugStandard": "Salida Tipo G (Kenia / Reino Unido) con fusible 13A",
+      "voltage": "100–250V AC (adaptador pasivo)",
+      "powerOrCapacity": "Hasta 3250W en 250V + puertos USB",
+      "priceRange": "13€ – 18€ / $14 – $19 USD",
+      "keySpecs": [
+        "Clavija Tipo G sólida con pin de tierra completo",
+        "Incluye toma AC principal y puertos USB",
+        "Tamaño compacto para lodges",
+        "Fusible integrado estándar británico"
+      ],
+      "pros": [
+        "Encaja firme sin caerse de tomas verticales desgastadas",
+        "Permite cargar cámaras y móviles desde un solo enchufe",
+        "Más compacto que un cubo universal"
+      ],
+      "cons": [
+        "No convierte de 240V a 110V",
+        "Debes elegir la variante EU o US según tu país"
+      ],
+      "analysis": "Para un viaje centrado en Kenia (Nairobi, Masái Mara o Mombasa), un adaptador específico Tipo G como el TESSAN resulta más cómodo que un bloque universal grande. Su tercer pin completo desbloquea sin esfuerzo el obturador de las tomas kenianas y soporta cargadores de cámaras y portátiles en lodges con pocos enchufes.",
+      "queryES": "TESSAN adaptador enchufe tipo G Reino Unido Kenia",
+      "queryUS": "TESSAN UK Type G travel plug adapter"
+    },
+    {
+      "name": "EPICKA TA-105 Universal",
+      "badge": "Ideal si haces escala",
+      "bestFor": "Viajeros desde México, Colombia o EE. UU. que hacen escala en Europa o Oriente Medio",
+      "plugStandard": "Universal retráctil (Tipo A, C, G, I)",
+      "voltage": "100–240V AC (sin conversión)",
+      "powerOrCapacity": "Hasta 2000W a 240V + USB-C y USB-A",
+      "priceRange": "20€ – 26€ / $20 – $26 USD",
+      "keySpecs": [
+        "Clavijas deslizantes para más de 150 países",
+        "Entrada compatible con clavijas de España, Latam y USA",
+        "Fusible de repuesto integrado",
+        "Múltiples salidas USB"
+      ],
+      "pros": [
+        "Acepta clavijas americanas planas y europeas redondas",
+        "Útil en escalas en aeropuertos europeos o de Doha",
+        "Evita llevar varios adaptadores"
+      ],
+      "cons": [
+        "Más voluminoso que un adaptador dedicado",
+        "Limitado a 8A–10A en aparatos potentes"
+      ],
+      "analysis": "Si tu ruta hacia Kenia incluye escalas en Madrid, París, Doha o Estambul, el EPICKA TA-105 te sirve en todos los aeropuertos y en destino gracias a su clavija Tipo G retráctil. Acepta tanto clavijas planas americanas como redondas europeas.",
+      "queryES": "EPICKA adaptador viaje universal TA-105",
+      "queryUS": "EPICKA universal travel adapter TA-105"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipo-enchufe-y-voltaje-kenia",
+      "heading": "Tipo de clavija en Kenia y detalles del estándar Tipo G",
+      "paragraphs": [
+        "Por herencia británica, Kenia emplea el sistema BS 1363 o Tipo G: tres clavijas rectangulares dispuestas en triángulo, dos horizontales abajo y una vertical más larga arriba para la toma de tierra.",
+        "Casi todos los enchufes de pared en Kenia incluyen un interruptor basculante junto a la toma. Si no llega corriente, revisa ese interruptor. Además, el orificio superior abre un obturador interno de seguridad, por lo que nunca debes forzar clavijas europeas de dos patas."
+      ],
+      "bullets": [
+        "Clavija oficial: Tipo G (tres pines rectangulares con fusible).",
+        "Voltaje nominal: 240V a 50Hz.",
+        "En algunos lodges antiguos hay regletas múltiples, pero conviene usar tu propio adaptador."
+      ]
+    },
+    {
+      "id": "viajeros-espana-vs-latam-eeuu",
+      "heading": "Diferencias según viajes desde España, Sudamérica o Norteamérica",
+      "paragraphs": [
+        "Si viajas desde España, Argentina, Chile o Perú, tu red doméstica ya opera entre 220V y 230V, compatible con los 240V de Kenia. No necesitas transformador: basta un adaptador físico a Tipo G.",
+        "Si viajas desde México (127V), Colombia (110V) o Estados Unidos (120V), el voltaje de Kenia duplica el de tu país. La electrónica moderna (móviles, portátiles, cámaras y drones) es 100–240V y funciona solo con adaptador, pero los aparatos de calor de 120V se quemarán sin dual voltage."
+      ],
+      "callout": {
+        "label": "Cortes de luz en safaris",
+        "text": "En muchos campamentos de Masái Mara o Amboseli los generadores se apagan de noche. Lleva una power bank cargada para recargar cámaras y móviles."
+      }
+    },
+    {
+      "id": "secadores-planchas-portatiles-kenia",
+      "heading": "Qué pasa con secadores, planchas Dyson/GHD y portátiles en Kenia",
+      "paragraphs": [
+        "Los cargadores de portátiles (MacBook, Dell, Lenovo, HP) y cargadores GaN USB-C funcionan sin problemas a 240V y 50Hz. Si llevas regleta múltiple desde tu país, comprueba que no tenga protector de sobretensión limitado a 120V.",
+        "Con secadores y planchas de pelo (Dyson Airwrap, Dyson Corrale, GHD), los modelos europeos (220–240V) trabajan bien con un adaptador Tipo G de 10A/13A. En cambio, un aparato comprado en EE. UU., México o Colombia marcado solo como «120V» se dañará de inmediato salvo que sea Dual Voltage."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El adaptador de Reino Unido sirve para viajar a Kenia?",
+      "answer": "Sí, es exactamente el mismo estándar Tipo G (BS 1363) de tres clavijas rectangulares a 240V y 50Hz, por lo que sirve en Nairobi, Mombasa y lodges de safari."
+    },
+    {
+      "question": "¿Puedo usar una regleta española en Kenia?",
+      "answer": "Sí, puedes conectar una regleta española sencilla (sin protección limitada a 110V) a un adaptador Tipo G de al menos 10A o 13A para cargar varias baterías de cámara a la vez."
+    },
+    {
+      "question": "¿Se consiguen adaptadores Tipo G al llegar al aeropuerto de Nairobi?",
+      "answer": "Sí, se venden en tiendas del aeropuerto Jomo Kenyatta y supermercados, pero a mayor precio y calidad variable. Conviene llevar al menos uno desde casa."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

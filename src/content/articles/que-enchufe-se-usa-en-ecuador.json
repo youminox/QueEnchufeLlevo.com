@@ -1,0 +1,216 @@
+{
+  "id": 106,
+  "slug": "que-enchufe-se-usa-en-ecuador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Ecuador y Galápagos: Tipo A y B (120V 60Hz)",
+  "metaDescription": "Descubre que enchufe se usa en ecuador: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en ecuador",
+  "secondaryKeywords": [
+    "adaptador enchufe ecuador",
+    "voltaje en ecuador",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en ecuador con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa a USA Tipo B",
+    "Anker Nano Travel Adapter"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo A (dos clavijas planas) y Tipo B (dos planas + tierra)",
+    "voltage": "120 V",
+    "frequency": "60 Hz",
+    "adapterNeededFromSpain": "Sí, adaptador de clavija europea C/F a Tipo A/B obligatorio",
+    "adapterNeededFromLatamUS": "No desde EE. UU., México o Colombia; sí desde Argentina, Chile o Perú (Tipo C/I)",
+    "keyAlert": "Red de 120V: secadores y planchas de pelo europeos de 230V perderán potencia o no funcionarán sin ser bivoltaje."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1633,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Ecuador y las Islas Galápagos se utilizan enchufes Tipo A (dos patillas planas paralelas) y Tipo B (dos planas más una clavija redonda de toma de tierra), con un voltaje estándar de 120 V y frecuencia de 60 Hz. Si viajas desde España, Argentina, Chile o la mayoría de tomas europeas, necesitarás un adaptador físico; si llegas desde México, Colombia o Estados Unidos, tus cargadores encajarán directamente.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica para viajar a Ecuador y Galápagos según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Clavija habitual",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / Tipo F (Schuko)",
+        "Sí (de C/F a Tipo A o B)",
+        "No en móvil/portátil; sí en secadores de 230V fijos"
+      ],
+      [
+        "México",
+        "Tipo A / Tipo B",
+        "No (compatibilidad directa)",
+        "No (mismo estándar de 120V–127V / 60Hz)"
+      ],
+      [
+        "Colombia",
+        "Tipo A / Tipo B",
+        "No (compatibilidad directa)",
+        "No (red equivalente de 110V–120V / 60Hz)"
+      ],
+      [
+        "Argentina",
+        "Tipo I (tres planas en V)",
+        "Sí (de Tipo I a Tipo A/B)",
+        "Solo en aparatos de 220V sin soporte 100–240V"
+      ],
+      [
+        "Chile",
+        "Tipo C / Tipo L",
+        "Sí (de C/L a Tipo A/B)",
+        "Solo en electrodomésticos de 220V exclusivos"
+      ],
+      [
+        "Perú",
+        "Tipo A / Tipo B / Tipo C",
+        "Depende (si tu clavija es Tipo C, sí)",
+        "Solo en equipos de 220V no multivoltaje"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / Tipo B",
+        "No (compatibilidad directa)",
+        "No (idéntico estándar de 120V / 60Hz)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa a USA Tipo B con USB",
+      "badge": "Práctico para España y Cono Sur",
+      "bestFor": "Viajeros desde España, Chile o Argentina que necesitan tomas Tipo B compactas con puertos USB integrados",
+      "plugStandard": "Entrada universal/europea a clavija Tipo B (NEMA 5-15)",
+      "voltage": "100V – 250V (solo adaptador, no convierte voltaje)",
+      "powerOrCapacity": "Hasta 1,875 W a 125V + 2 USB-A y 1 USB-C (15W)",
+      "priceRange": "14 € – 19 € / $14 – $18 USD",
+      "keySpecs": [
+        "Clavija Tipo B con toma de tierra firme para hoteles y hostales",
+        "Entrada compatible con enchufes Schuko Tipo F y Europlug Tipo C",
+        "Puertos USB integrados para móvil, reloj y cámara sin ocupar el enchufe AC",
+        "Peso ligero de unos 105 g ideal para equipaje de mano a Galápagos"
+      ],
+      "pros": [
+        "Sujeción muy estable en tomacorrientes desgastados de Ecuador gracias a la tercera pata de tierra",
+        "Permite conectar un portátil con clavija europea y cargar el celular al mismo tiempo",
+        "Precio económico y tamaño compacto sin piezas móviles frágiles"
+      ],
+      "cons": [
+        "No convierte los 120V a 230V para secadores europeos de voltaje único",
+        "Su puerto USB-C entrega potencia básica de carga lenta para laptops"
+      ],
+      "analysis": "Para quien vuela desde España o el Cono Sur hacia Quito, Guayaquil o las Islas Galápagos, un adaptador dedicado de Europa a Tipo B como este TESSAN suele ser más fiable que los cubos universales deslizantes. Al contar con la tercera clavija cilíndrica de tierra, queda bien anclado en la pared incluso cuando conectas un cargador pesado de laptop o una regleta pequeña. Además, al integrar puertos USB directos, ahorras espacio en la mesilla del hotel o en la cabina de un crucero por Galápagos, donde los enchufes libres escasean.",
+      "queryES": "TESSAN adaptador Europa a USA Tipo B",
+      "queryUS": "TESSAN European to US Type B plug adapter"
+    },
+    {
+      "name": "Anker Nano Travel Adapter 5 en 1",
+      "badge": "Compacto Multidestino",
+      "bestFor": "Viajeros frecuentes que combinan Ecuador con Europa, Reino Unido o Asia en la misma mochila",
+      "plugStandard": "Universal retráctil (Tipos A, C, G, I)",
+      "voltage": "100V – 240V (sin conversión de voltaje)",
+      "powerOrCapacity": "20W USB-C PD + USB-A + toma AC multipolar",
+      "priceRange": "24 € – 30 € / $25 – $30 USD",
+      "keySpecs": [
+        "Clavijas retráctiles para EE. UU./Ecuador (Tipo A), Europa, UK y Australia",
+        "Puerto USB-C de 20W válido para carga rápida de iPhone y Android",
+        "Diseño ultrafino de bolsillo pensado para mochileros",
+        "Protección interna contra sobretensiones y obturadores de seguridad"
+      ],
+      "pros": [
+        "Sirve tanto en Ecuador como en escalas internacionales en Europa o Panamá",
+        "Acabados sólidos y mecanismo de bloqueo que evita que las patas se hundan al enchufar",
+        "Carga el móvil a buena velocidad sin llevar otro ladrillo USB aparte"
+      ],
+      "cons": [
+        "La salida Tipo A carece de tercera pata de tierra, por lo que es menos firme en tomas flojas",
+        "Sus 20W USB-C no alcanzan para alimentar una laptop mientras trabajas"
+      ],
+      "analysis": "Si tu itinerario por Sudamérica incluye paradas en países con tomas distintas, como Brasil, Chile o Argentina, el Anker Nano Travel Adapter resuelve el problema con un volumen mínimo. En Ecuador usarás su clavija plana Tipo A de dos patas, suficiente para la inmensa mayoría de cargadores modernos de cámaras, drones y teléfonos. Ten en cuenta que no sustituye a un cargador GaN de alta potencia si necesitas alimentar un portátil exigente, aunque su toma frontal acepta sin problemas el cargador original de tu laptop.",
+      "queryES": "Anker Nano Travel Adapter 5 en 1",
+      "queryUS": "Anker Nano Travel Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-clavija-ecuador",
+      "heading": "Tipos de clavija exactos que encontrarás en Ecuador y Galápagos",
+      "paragraphs": [
+        "La infraestructura eléctrica ecuatoriana sigue el estándar norteamericano NEMA. En hoteles de Quito, Cuenca, Guayaquil y alojamientos de Santa Cruz o San Cristóbal en Galápagos, casi todas las paredes montan tomas Tipo A (dos ranuras planas paralelas) o Tipo B (las mismas dos ranuras planas acompañadas de un orificio inferior semicircular para la toma de tierra).",
+        "En edificios antiguos, hostales rurales o embarcaciones pequeñas de las islas todavía es habitual encontrar enchufes Tipo A sin toma de tierra. Por ese motivo conviene que tu adaptador de viaje tenga clavija Tipo A o un adaptador intermedio de tres a dos patas si llevas un equipo con clavija Tipo B fija. Si usas un cargador europeo Tipo C (dos clavijas redondas finas) o Schuko Tipo F, nunca entrará de forma física ni segura sin un adaptador."
+      ],
+      "bullets": [
+        "Tipo A (NEMA 1-15): dos clavijas planas paralelas sin conexión a tierra, muy común en lámparas y tomas antiguas.",
+        "Tipo B (NEMA 5-15): dos clavijas planas paralelas y una clavija redonda de tierra; es el estándar actual en construcciones modernas y oficinas.",
+        "Ausencia casi total de tomas europeas: salvo algún hotel internacional muy concreto con enchufe universal en el escritorio, no cuentes con tomas Tipo C o F."
+      ]
+    },
+    {
+      "id": "voltaje-frecuencia-riesgos",
+      "heading": "Voltaje de 120V, frecuencia de 60Hz y riesgos reales en el equipaje",
+      "paragraphs": [
+        "Ecuador opera a una tensión nominal de 120 V y 60 Hz. Si procedes de España, Argentina, Chile, Uruguay o Bolivia, donde la red trabaja entre 220 V y 230 V a 50 Hz, la diferencia es sustancial. Afortunadamente, la gran mayoría de cargadores de portátil, móvil, tablet, cámara réflex, dron y baterías externas modernas son fuentes conmutadas multivoltaje con rango 100–240 V y 50/60 Hz.",
+        "Antes de conectar cualquier dispositivo, revisa la etiqueta impresa en el propio transformador buscando el texto 'INPUT: 100-240V ~ 50/60Hz'. Si aparece ese rango, solo necesitas un adaptador de clavija mecánico. El riesgo real aparece cuando alguien enchufa un aparato de voltaje único europeo (220–240V) en una red de 120V: aunque no suele quemarse al instante como ocurre a la inversa, perderá hasta tres cuartas partes de su potencia térmica o su motor trabajará forzado y fuera de régimen."
+      ],
+      "callout": {
+        "label": "Nota técnica sobre Galápagos y zonas rurales",
+        "text": "En islas habitadas de Galápagos y alojamientos de la Amazonía o los Andes pueden darse pequeñas caídas de tensión o microcortes por el uso de generadores locales. Llevar un cargador GaN de marca fiable con protección contra picos y una power bank cargada evita sustos con cámaras y teléfonos."
+      }
+    },
+    {
+      "id": "matriz-espana-america",
+      "heading": "Qué necesita cada viajero según salga de España o de América",
+      "paragraphs": [
+        "Quienes vuelan desde México, Colombia, Venezuela, Panamá o Estados Unidos juegan con ventaja: comparten tanto las clavijas Tipo A y B como el rango de 110–127 V a 60 Hz. Pueden enchufar sus cargadores, cepillos eléctricos y equipos de peluquería directamente en la pared sin llevar adaptadores adicionales.",
+        "En cambio, los viajeros procedentes de España, Argentina o Chile deben preparar un adaptador de Tipo C/F o Tipo I hacia Tipo A/B. En el caso de Perú, conviene revisar cada cable del equipaje: allí conviven tomas híbridas donde muchos cargadores ya traen clavija plana Tipo A, pero otros electrodomésticos o portátiles montan clavija redonda Tipo C, que sí exigirá adaptador en Ecuador."
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles",
+      "heading": "Qué ocurre con secadores, planchas Dyson o GHD y laptops en Ecuador",
+      "paragraphs": [
+        "Las resistencias térmicas de viaje son el punto crítico. Un secador de pelo comprado en España o Argentina pensado solo para 220–240 V expulsará aire tibio y apenas tendrá fuerza en un enchufe ecuatoriano de 120 V. En el caso de planchas de pelo como GHD, los modelos más recientes suelen incorporar electrónica universal 110–240 V, mientras que varios secadores y moldeadores Dyson Airwrap vendidos en Europa funcionan únicamente a 220–240 V y ni siquiera arrancarán en Ecuador.",
+        "Si necesitas sí o sí un secador o plancha desde Europa o el Cono Sur, comprueba que sea explícitamente 'Dual Voltage' (bivoltaje) o utiliza el secador que facilitan la mayoría de hoteles de gama media y alta en Quito, Guayaquil y cruceros de Galápagos. Con tu portátil o laptop no tendrás inconveniente alguno: prácticamente el 100 % de fuentes USB-C y cargadores propietarios de MacBook, Lenovo, Dell o HP aceptan 100–240 V y 60 Hz de forma automática."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito convertidor de voltaje para cargar mi móvil o portátil en Ecuador?",
+      "answer": "No. Todos los cargadores oficiales de teléfonos, tablets, cámaras y ordenadores portátiles fabricados en los últimos años admiten un rango de entrada de 100 a 240 V y 50/60 Hz. Si vienes de España, Argentina o Chile solo necesitas un adaptador físico de clavija a Tipo A o B, nunca un transformador pesado."
+    },
+    {
+      "question": "¿Qué enchufe se usa en las Islas Galápagos?",
+      "answer": "Las Islas Galápagos utilizan exactamente el mismo estándar eléctrico que Ecuador continental: enchufes Tipo A y Tipo B a 120 V y 60 Hz. Tanto en hoteles de Puerto Ayora o Puerto Baquerizo Moreno como en los camarotes de barcos de crucero encontrarás tomas planas norteamericanas."
+    },
+    {
+      "question": "¿Puedo llevar una regleta o multicontacto español a Ecuador?",
+      "answer": "Sí, pero con matices importantes. Puedes conectar una regleta española estándar mediante un único adaptador a Tipo B para cargar varios móviles y portátiles de 100–240 V a la vez, siempre que la regleta no tenga protector contra sobretensiones diseñado exclusivamente para 230 V ni conectes aparatos de alto consumo."
+    },
+    {
+      "question": "¿Funcionará mi plancha de pelo GHD o Dyson europea en Quito?",
+      "answer": "Depende del modelo exacto. Muchas planchas GHD modernas son multivoltaje (110–240 V) y calientan sin problemas con un simple adaptador de clavija, pero los secadores y moldeadores Dyson Airwrap comprados en Europa suelen ser exclusivos de 220–240 V y no funcionarán en los 120 V de Ecuador."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

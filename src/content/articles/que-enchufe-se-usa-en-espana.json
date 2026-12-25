@@ -1,0 +1,224 @@
+{
+  "id": 37,
+  "slug": "que-enchufe-se-usa-en-espana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en España: Tipo F Schuko y C (230V) para Viajeros de América",
+  "metaDescription": "Descubre que enchufe se usa en espana: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en espana",
+  "secondaryKeywords": [
+    "adaptador enchufe espana",
+    "voltaje en espana",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en espana con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador América a Europa Tipo E/F",
+    "BESTEK 300W Convertidor 220V a 110V"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo F (Schuko de 2 pines redondos con tierra lateral) y Tipo C (Europlug de 2 pines finos)",
+    "voltage": "230V",
+    "frequency": "50Hz",
+    "adapterNeededFromSpain": "No, estándar local en toda la península, Baleares y Canarias.",
+    "adapterNeededFromLatamUS": "Sí, viajeros de México, Colombia, Argentina y EE. UU. necesitan adaptador Tipo F/C; Chile y Perú con Tipo C fino encajan.",
+    "keyAlert": "Si viajas desde México (127V), Colombia (110V) o EE. UU. (120V), el voltaje de 230V en España quemará secadores o planchas que no sean 100-240V."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1485,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En España se utilizan los enchufes Tipo F (Schuko, dos clavijas redondas gruesas con contactos laterales de tierra) y Tipo C (Europlug de dos pines finos), a un voltaje de 230V y frecuencia de 50Hz. Quienes viajan desde México, Colombia, Argentina o Estados Unidos necesitan un adaptador a Tipo F/C, y deben comprobar si sus aparatos admiten 230V.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica y adaptadores necesarios para viajar a España según país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe en origen",
+      "Voltaje en origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España (uso local)",
+        "Tipo F / C",
+        "230V / 50Hz",
+        "No",
+        "No"
+      ],
+      [
+        "México",
+        "Tipo A / B",
+        "127V / 60Hz",
+        "Sí (a Tipo F / C)",
+        "Solo en aparatos de 120V fijos (secadores, rizadores)"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B",
+        "110V / 60Hz",
+        "Sí (a Tipo F / C)",
+        "Solo en aparatos de 110V fijos"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C",
+        "220V / 50Hz",
+        "Sí (a Tipo F / C, salvo clavija Tipo C)",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Chile",
+        "Tipo L / C",
+        "220V / 50Hz",
+        "Solo para clavijas Tipo L de 3 pines; Tipo C entra directo",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C",
+        "220V / 60Hz",
+        "Sí para clavijas planas A y B; no para Tipo C",
+        "No en electrónica 100-240V"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B",
+        "120V / 60Hz",
+        "Sí (a Tipo F / C)",
+        "Solo en aparatos de 120V fijos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador América a Europa Tipo E/F con USB-C",
+      "badge": "Favorito para viajeros de América",
+      "bestFor": "Viajeros de México, Colombia, Argentina o EE. UU. que quieren conectar clavijas planas o Tipo I en tomas Schuko de España",
+      "plugStandard": "Entrada Tipo A/B americana o universal a salida Tipo E/F Schuko",
+      "voltage": "100V-250V (no convierte voltaje)",
+      "powerOrCapacity": "2500W máx. en toma CA + 2 USB-A y 1 USB-C",
+      "priceRange": "14 € - 20 €",
+      "keySpecs": [
+        "Clavija Schuko Tipo E/F de 4,8 mm con toma de tierra lateral",
+        "Encaja profundamente en el hueco redondo de las paredes españolas sin tambalearse",
+        "Incluye puertos USB-A y USB-C para cargar celulares y relojes",
+        "Compatible con España, Francia, Alemania, Italia y casi toda la Unión Europea"
+      ],
+      "pros": [
+        "Sujeción muy sólida dentro de las tomas empotradas Schuko de hoteles españoles",
+        "Permite aprovechar la toma de tierra cuando conectas un portátil de 3 patas",
+        "Sirve para todo el circuito europeo (Madrid, Barcelona, París, Roma)"
+      ],
+      "cons": [
+        "No reduce el voltaje de 230V a 110V para secadores americanos",
+        "La carga USB integrada es estándar (no sirve para cargar laptops por USB-C)"
+      ],
+      "analysis": "Muchos adaptadores baratos con pines finos Tipo C quedan flojos o se desconectan con el peso de un cargador de laptop en las tomas Schuko de España. El TESSAN Tipo E/F utiliza el cuerpo redondo completo del estándar Schuko con pines de 4,8 mm, logrando un encaje firme que soporta sin problema el peso de fuentes de alimentación de portátiles o multicontactos multivoltaje.",
+      "queryES": "TESSAN adaptador enchufe espana europa tipo F",
+      "queryUS": "TESSAN European Type E F travel plug adapter"
+    },
+    {
+      "name": "BESTEK 300W Convertidor de Voltaje 220V a 110V para Viaje",
+      "badge": "Solución para equipos de 110V",
+      "bestFor": "Viajeros de México, Colombia o EE. UU. que llevan máquinas CPAP antiguas, consolas o pequeños aparatos de 110V fijos",
+      "plugStandard": "Cable Tipo F/C europeo con tomas de salida estadounidenses Tipo A/B (110V)",
+      "voltage": "Entrada 100-240V a salida regulada 110V-120V",
+      "powerOrCapacity": "300W continuos en CA + 4 puertos USB",
+      "priceRange": "38 € - 52 €",
+      "keySpecs": [
+        "Transformación real de 230V europeos a 110V/60Hz estables",
+        "Incluye adaptadores intercambiables (Tipo F para España, G para UK, I para Australia)",
+        "Protección automática contra sobrecarga, cortocircuito y exceso de temperatura",
+        "Ventilador silencioso integrado para disipar calor durante sesiones largas"
+      ],
+      "pros": [
+        "Protege aparatos costosos de 110V que no son multivoltaje",
+        "Integra múltiples salidas americanas y puertos USB en la misma caja",
+        "Cable desmontable cómodo para mesillas de noche de hotel"
+      ],
+      "cons": [
+        "Limitado a 300W: no sirve para secadores de pelo ni planchas de alta potencia",
+        "Ocupa más espacio y peso en la maleta que un adaptador pasivo"
+      ],
+      "analysis": "Si viajas desde México, Colombia o Estados Unidos a España con algún dispositivo médico, maquinilla de afeitar o consola diseñada únicamente para 110V-120V, un simple adaptador de clavija lo destruiría. El BESTEK 300W realiza una conversión activa a 110V seguros, siempre que el consumo del aparato no supere los 300 vatios (es decir, ideal para electrónica y motores pequeños, nunca para resistencias térmicas de 1,500W).",
+      "queryES": "BESTEK convertidor voltaje 220V a 110V viaje",
+      "queryUS": "BESTEK 220V to 110V voltage converter travel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "schuko-tipo-f-y-tipo-c",
+      "heading": "Diferencias entre el enchufe Tipo F (Schuko) y el Tipo C en España",
+      "paragraphs": [
+        "En cualquier vivienda, hotel, tren AVE o aeropuerto de España encontrarás prácticamente siempre tomas empotradas de forma circular llamadas Schuko (Tipo F). Tienen dos agujeros redondos de 4,8 mm separados por 19 mm y dos pestañas metálicas arriba y abajo que proporcionan la toma de tierra. Estas tomas aceptan tanto clavijas gruesas Tipo F como clavijas finas planas de dos pines Tipo C (Europlug), habituales en cargadores de celulares.",
+        "Un detalle práctico importante para viajeros de Europa o Sudamérica: las tomas Schuko de España no son compatibles con el pin central saliente que tienen los enchufes franceses (Tipo E) si la clavija del aparato no tiene el agujero receptor, aunque la inmensa mayoría de cargadores modernos llevan una clavija híbrida Tipo E/F que funciona en ambos países sin problemas."
+      ],
+      "bullets": [
+        "Tipo F (Schuko): presente en el 98% de las paredes de hoteles y apartamentos en España.",
+        "Tipo C (Europlug): clavija fina de 4 mm sin tierra; entra perfectamente en las tomas Tipo F.",
+        "Tomas Tipo L de Chile o Tipo N de Brasil: las clavijas de 3 pines en línea o triángulo no entran en el enchufe español."
+      ]
+    },
+    {
+      "id": "voltaje-230v-america-espana",
+      "heading": "El salto de 110V/127V a 230V: qué deben revisar los viajeros de América",
+      "paragraphs": [
+        "España opera a 230 voltios y 50 hercios en todo el país, incluidas las Islas Baleares y las Islas Canarias. Para viajeros procedentes de Argentina, Chile o Perú (220V), el voltaje es compatible y basta con solucionar la forma física de la clavija mediante un adaptador a Tipo F/C.",
+        "En cambio, si vuelas desde México (127V), Colombia (110V), Ecuador, Centroamérica o Estados Unidos (120V), estás duplicando el voltaje de tu país. Antes de conectar cualquier aparato, lee la etiqueta técnica de su fuente de alimentación: si pone 100-240V ~ 50/60Hz, es multivoltaje y solo requiere un adaptador económico. Si pone únicamente 110V o 120V, conectarlo directo a la pared en Madrid o Barcelona lo quemará de inmediato."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de viajar",
+        "text": "Un adaptador de 15 euros cambia la forma de las patas, pero NO cambia los 230V de la pared. Nunca conectes un aparato de 120V fijo en España sin un transformador adecuado."
+      }
+    },
+    {
+      "id": "ciudades-y-hoteles-espana",
+      "heading": "Qué encontrarás en hoteles, apartamentos turísticos y trenes de España",
+      "paragraphs": [
+        "Los hoteles urbanos modernos de Madrid, Barcelona, Sevilla o Valencia suelen incorporar puertos USB-A (y cada vez más USB-C) en el cabecero de la cama, aunque la toma principal de corriente siempre será Schuko Tipo F. En apartamentos turísticos o edificios históricos rehabilitados, algunas tomas antiguas pueden no tener el hueco redondo profundo, pero siguen admitiendo clavijas Tipo C finas.",
+        "En trenes de alta velocidad (AVE, Iryo, Ouigo) hay enchufes Schuko Tipo F debajo o entre los asientos para cargar el portátil durante el trayecto, por lo que llevar un adaptador compacto en la mochila de mano resulta muy útil desde el primer día."
+      ]
+    },
+    {
+      "id": "secadores-dyson-ghd-portatiles-espana",
+      "heading": "Secadores de pelo, planchas Dyson o GHD y ordenadores portátiles en España",
+      "paragraphs": [
+        "El error más costoso de los turistas que llegan a España desde México, Colombia o Estados Unidos es enchufar su secador de pelo o su moldeador Dyson Airwrap/Supersonic comprado en América (120V fijos) a una toma española de 230V. Incluso si usas un convertidor pequeño de viaje, la resistencia interna de un secador (1,400W-1,800W) suele provocar fallos térmicos o dañar el motor digital. La opción más segura es usar el secador del hotel o comprar uno económico de 230V al llegar.",
+        "Las planchas de pelo GHD fabricadas en los últimos años suelen ser multivoltaje (110-240V), pero conviene comprobarlo en la etiqueta interna antes de salir. Por su parte, todos los portátiles, tabletas, cámaras y teléfonos actuales aceptan 230V / 50Hz sin inconvenientes: con un buen adaptador Schuko Tipo F y un cargador GaN multipuerto tendrás cubierta toda tu electrónica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los cargadores de iPhone o MacBook de México o Colombia sirven en España sin convertidor?",
+      "answer": "Sí, todos los cargadores originales de Apple, Samsung, Dell, Lenovo y otras marcas principales están diseñados para trabajar entre 100V y 240V (50/60Hz). Solo necesitas un adaptador físico de clavija americana (Tipo A) a europea (Tipo F o Tipo C)."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre un adaptador Tipo C y uno Tipo F para viajar a España?",
+      "answer": "El adaptador Tipo C tiene dos pines finos sin toma de tierra y sirve para cargadores pequeños. El adaptador Tipo F (Schuko) es redondo y más grueso, incluye toma de tierra lateral y encaja mucho más firme en los enchufes de España sin caerse por el peso de cargadores grandes."
+    },
+    {
+      "question": "¿Sirve el mismo adaptador de España para Francia, Italia, Alemania o Portugal?",
+      "answer": "Sí, un adaptador Tipo F (o híbrido E/F) funciona en España, Portugal, Alemania, Francia, Austria, Países Bajos y en la gran mayoría de enchufes modernos de Italia y Grecia, lo que lo convierte en el estándar más práctico para recorrer Europa."
+    },
+    {
+      "question": "¿Puedo llevar una regleta americana de 120V a España con un adaptador?",
+      "answer": "No es recomendable si la regleta tiene protector contra sobretensiones (supresor de picos), ya que sus componentes internos están calibrados para 120V y pueden quemarse o disparar el diferencial eléctrico del hotel al recibir 230V."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

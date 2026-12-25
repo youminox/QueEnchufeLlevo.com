@@ -1,0 +1,224 @@
+{
+  "id": 35,
+  "slug": "que-enchufe-se-usa-en-brasil",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Brasil: Tipo N y Diferencias de Voltaje 127V vs 220V",
+  "metaDescription": "Descubre que enchufe se usa en brasil: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en brasil",
+  "secondaryKeywords": [
+    "adaptador enchufe brasil",
+    "voltaje en brasil",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en brasil con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Ceptics Brazil Type N Adapter",
+    "SKROSS World to Brazil Tipo N"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo N (3 pines redondos en triángulo plano) y Tipo C (2 pines redondos)",
+    "voltage": "127V o 220V según la ciudad y el estado",
+    "frequency": "60Hz",
+    "adapterNeededFromSpain": "Sí para clavija Tipo F (Schuko) o aparatos con tierra; los Europlug Tipo C finos sí encajan.",
+    "adapterNeededFromLatamUS": "Sí, necesitas adaptador Tipo N para cualquier clavija plana Tipo A o B.",
+    "keyAlert": "Brasil no tiene un voltaje único nacional: Río de Janeiro y São Paulo usan 127V en tomas estándar, mientras que Brasilia, Recife o Florianópolis usan 220V."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1543,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Brasil se utiliza oficialmente el enchufe Tipo N (tres clavijas redondas con el pin de tierra ligeramente desplazado en el centro) y el Tipo C de dos pines redondos. La frecuencia es de 60Hz, pero el voltaje varía según la ciudad entre 127V (Río de Janeiro, São Paulo) y 220V (Brasilia, Florianópolis, Nordeste). Casi todos los viajeros requieren adaptador Tipo N.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica y adaptadores necesarios para viajar a Brasil según país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe en origen",
+      "Voltaje en origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo F / C",
+        "230V / 50Hz",
+        "Sí para Tipo F (Schuko); no para Europlug Tipo C fino",
+        "No en electrónica multivoltaje; ojo con aparatos 230V en zonas 127V"
+      ],
+      [
+        "México",
+        "Tipo A / B",
+        "127V / 60Hz",
+        "Sí (a Tipo N)",
+        "Solo si usas equipos de 120V en ciudades brasileñas de 220V"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B",
+        "110V / 60Hz",
+        "Sí (a Tipo N)",
+        "Solo si usas equipos de 110V en ciudades de 220V"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C",
+        "220V / 50Hz",
+        "Sí (a Tipo N)",
+        "No en electrónica 100-240V; equipos de 220V pierden fuerza en zonas 127V"
+      ],
+      [
+        "Chile",
+        "Tipo L / C",
+        "220V / 50Hz",
+        "Sí para Tipo L con tierra; no para Tipo C fino",
+        "No en electrónica 100-240V"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C",
+        "220V / 60Hz",
+        "Sí para clavijas A y B",
+        "No en electrónica 100-240V"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B",
+        "120V / 60Hz",
+        "Sí (a Tipo N)",
+        "Solo para aparatos de 120V en zonas de 220V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ceptics Brazil Type N Adapter con 2 USB y entrada universal",
+      "badge": "Especialista en Brasil",
+      "bestFor": "Viajeros con cargadores de América o Europa que necesitan encajar con firmeza en el hueco hexagonal Tipo N",
+      "plugStandard": "Entrada universal + americana a salida Tipo N (NBR 14136)",
+      "voltage": "100V-250V (no convierte voltaje)",
+      "powerOrCapacity": "2500W máx. en toma CA + 2 puertos USB-A (2.4A)",
+      "priceRange": "14 € - 20 €",
+      "keySpecs": [
+        "Clavija Tipo N de 3 pines de 4,0 mm (10A estándar doméstico)",
+        "Cuerpo diseñado específicamente para entrar en el hueco hexagonal empotrado de Brasil",
+        "Indicador LED de voltaje para identificar si la toma es de 127V o 220V",
+        "Dos puertos USB integrados para carga simultánea de móviles"
+      ],
+      "pros": [
+        "Encaja dentro del rebaje hexagonal brasileño donde muchos adaptadores universales chocan",
+        "El LED de estado ayuda a comprobar rápidamente si la toma tiene corriente",
+        "Ligero y fácil de localizar en la mochila"
+      ],
+      "cons": [
+        "La versión de 10A no admite clavijas brasileñas industriales de 20A (aunque sí todas las tomas de pared de hoteles)",
+        "No convierte el voltaje entre 127V y 220V"
+      ],
+      "analysis": "Muchos viajeros compran un adaptador universal genérico y descubren al llegar al hotel en Río de Janeiro o São Paulo que la carcasa cuadrada choca contra el borde hexagonal hundido de la toma brasileña Tipo N. El Ceptics Brazil Type N soluciona ese problema con un cuello estrecho moldeado exactamente bajo la norma NBR 14136. Además, permite enchufar clavijas planas de México o Estados Unidos y redondas europeas sin holguras peligrosas.",
+      "queryES": "Ceptics adaptador brasil tipo N",
+      "queryUS": "Ceptics Brazil Type N travel adapter"
+    },
+    {
+      "name": "SKROSS World to Brazil Tipo N con Toma de Tierra",
+      "badge": "Máxima seguridad IEC",
+      "bestFor": "Viajeros de negocios con portátiles Tipo F (España) o Tipo B (América) con toma de tierra",
+      "plugStandard": "Entrada multipaís con tierra a salida Tipo N",
+      "voltage": "100V-250V / 10A",
+      "powerOrCapacity": "1270W a 127V / 2200W a 220V",
+      "priceRange": "18 € - 25 €",
+      "keySpecs": [
+        "Compatible con clavijas Tipo A, B, C, E, F, G, I, J, L y N",
+        "Mantiene la conexión de tierra real en el pin central desplazado",
+        "Certificación de seguridad europea contra sobrecargas térmicas",
+        "Diseño compacto de una sola pieza sin partes móviles"
+      ],
+      "pros": [
+        "Acepta el enchufe Schuko grueso español sin necesidad de forzar los contactos",
+        "Ajuste muy firme en tomas de pared verticales u horizontales",
+        "Excelente vida útil para múltiples viajes por Sudamérica"
+      ],
+      "cons": [
+        "No incorpora puertos USB propios",
+        "Precio algo mayor que los adaptadores sencillos de dos pines"
+      ],
+      "analysis": "El SKROSS World to Brazil es la apuesta más fiable cuando viajas con un ordenador portátil cuya fuente de alimentación termina en un enchufe Schuko europeo o un Tipo B americano de tres patas. Al conservar la toma de tierra a través del tercer pin central del estándar brasileño Tipo N, evita las descargas estáticas molestas en portátiles de chasis de aluminio y protege fuentes de alimentación sensibles.",
+      "queryES": "SKROSS adaptador brasil tipo N",
+      "queryUS": "SKROSS World to Brazil Type N adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "estandar-tipo-n-brasil",
+      "heading": "Por qué el enchufe Tipo N de Brasil confunde a tantos adaptadores universales",
+      "paragraphs": [
+        "Brasil adoptó en exclusiva el estándar NBR 14136, conocido internacionalmente como Tipo N. Consta de tres pines redondos dispuestos en un triángulo muy abierto (el pin central de tierra está desplazado apenas 3 milímetros respecto a la línea media) y, lo más importante, la toma de pared está hundida dentro de un pozo hexagonal diseñado para evitar que los dedos toquen las clavijas parcialmente insertadas.",
+        "Ese rebaje hexagonal es el motivo por el que muchos adaptadores universales cúbicos no logran entrar hasta el fondo. En contraste, los enchufes finos de dos pines redondos sin tierra (Tipo C Europlug, habituales en cargadores de móvil europeos) sí encajan directamente en la mayoría de tomas Tipo N de 10 amperios. Sin embargo, si viajas desde España con un enchufe Schuko Tipo F redondo y grueso, chocará contra el borde hexagonal y necesitarás un adaptador específico a Tipo N."
+      ],
+      "bullets": [
+        "Tipo N 10A (pines de 4,0 mm): el formato estándar en dormitorios, salones y escritorios de hotel.",
+        "Tipo N 20A (pines de 4,8 mm): usado en aires acondicionados, microondas o secadores fijos; admite clavijas de 10A pero no al revés.",
+        "Tomas antiguas Tipo A/C combinadas: todavía visibles en posadas rurales o edificios previos a 2010."
+      ]
+    },
+    {
+      "id": "voltaje-127v-vs-220v-ciudades",
+      "heading": "El mapa eléctrico de Brasil: 127V frente a 220V según tu destino",
+      "paragraphs": [
+        "A diferencia de casi todos los países de Europa o Sudamérica, Brasil no unificó el voltaje en toda su geografía. Ciudades como Río de Janeiro, São Paulo, Belo Horizonte, Salvador de Bahía, Manaos y Curitiba operan principalmente a 127V. En cambio, Brasilia, Florianópolis, Fortaleza, Recife, Natal, Porto Alegre y Maceió utilizan 220V de forma mayoritaria.",
+        "Además, incluso dentro de una ciudad de 127V como São Paulo o Río de Janeiro, algunos hoteles modernos instalan tomas de 220V en los baños para secadores o afeitadoras, identificadas normalmente con una etiqueta o con un color diferente (rojo o amarillo). La frecuencia sí es uniforme en todo el país: 60Hz. Antes de conectar cualquier aparato que no sea multivoltaje (100-240V), confirma siempre la tensión indicada en la toma de la habitación."
+      ],
+      "callout": {
+        "label": "Precaución en hoteles",
+        "text": "Si viajas desde México, Colombia o EE. UU. con un secador de 120V a ciudades como Florianópolis, Recife o Brasilia (220V), se quemará al instante si lo conectas sin convertidor."
+      }
+    },
+    {
+      "id": "diferencias-espana-latam-brasil",
+      "heading": "Qué necesita cada viajero según salga de España o de Latinoamérica",
+      "paragraphs": [
+        "Si viajas desde España, tus cargadores de móvil pequeños con clavija plana Europlug (Tipo C) entrarán en las tomas brasileñas sin adaptador, pero el cargador de tu laptop o secador con clavija Schuko gruesa (Tipo F) no cabrá en el hueco hexagonal. Por ello, llevar un adaptador a Tipo N sigue siendo obligatorio en la práctica.",
+        "Si sales desde México, Colombia, Ecuador o Estados Unidos con clavijas planas Tipo A o B, ninguna toma moderna brasileña aceptará tus enchufes directamente. Y si procedes de Argentina o Chile, tampoco podrás enchufar tus clavijas Tipo I o Tipo L de tres pines en línea recta, ya que en el estándar brasileño el pin central está desplazado formando un triángulo plano."
+      ]
+    },
+    {
+      "id": "secadores-dyson-ghd-portatiles",
+      "heading": "Secadores, planchas Dyson o GHD y cargadores de portátil en Brasil",
+      "paragraphs": [
+        "Con un cargador de portátil, cámara, tablet o teléfono móvil moderno no tendrás ningún inconveniente eléctrico en Brasil, porque todos trabajan en el rango de 100V a 240V y 50/60Hz. Basta con encajar el adaptador Tipo N adecuado para garantizar que el cargador no quede suelto.",
+        "Donde debes extremar el cuidado es con secadores de pelo y moldeadores como Dyson Airwrap o Supersonic. Un secador comprado en España (230V) conectado en Río de Janeiro (127V) no se quemará, pero funcionará a la mitad de potencia y apenas calentará. Al revés, un secador de 120V comprado en México o Estados Unidos conectado en Brasilia o Recife (220V) sufrirá una sobrecarga destructiva en segundos. Las planchas GHD recientes suelen ser multivoltaje (110-240V), pero siempre revisa la etiqueta técnica antes de enchufarlas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El enchufe europeo Tipo C entra en los tomacorrientes de Brasil?",
+      "answer": "Sí, la clavija europea fina de dos pines redondos de 4 mm (Europlug Tipo C) encaja perfectamente en las tomas brasileñas Tipo N de 10A. En cambio, la clavija Schuko gruesa (Tipo F) usada en España para portátiles o electrodomésticos no entra en el hueco hexagonal y requiere adaptador."
+    },
+    {
+      "question": "¿Cómo sé si una ciudad de Brasil tiene 127V o 220V?",
+      "answer": "Río de Janeiro, São Paulo, Salvador, Belo Horizonte y Curitiba usan 127V en las tomas normales, mientras que Brasilia, Florianópolis, Recife, Fortaleza y Porto Alegre usan 220V. Aun así, en muchos hoteles coexisten tomas de ambos voltajes debidamente etiquetadas cerca del lavabo o del escritorio."
+    },
+    {
+      "question": "¿Necesito un adaptador de 10A o de 20A para viajar a Brasil?",
+      "answer": "Para un viajero convencional basta con un adaptador Tipo N de 10A (pines de 4 mm), ya que entra tanto en las tomas de pared de 10A como en las de 20A. Un adaptador con pines gruesos de 20A (4,8 mm) no cabría en la mayoría de los enchufes de dormitorio de los hoteles."
+    },
+    {
+      "question": "¿Puedo usar un adaptador universal de viaje en Brasil?",
+      "answer": "Muchos adaptadores universales con módulo deslizante Tipo C pueden entrar si su cuerpo es estrecho, pero los modelos cúbicos anchos chocan contra el borde hundido de las tomas brasileñas Tipo N. Para evitar sorpresas, es preferible llevar un adaptador dedicado Tipo N."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "que-enchufe-se-usa-en-espana",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

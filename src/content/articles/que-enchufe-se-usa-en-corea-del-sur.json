@@ -1,0 +1,220 @@
+{
+  "id": 122,
+  "slug": "que-enchufe-se-usa-en-corea-del-sur",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Corea del Sur y Seúl: Tipo C y F (220V 60Hz)",
+  "metaDescription": "Descubre que enchufe se usa en corea del sur: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en corea del sur",
+  "secondaryKeywords": [
+    "adaptador enchufe corea del sur",
+    "voltaje en corea del sur",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en corea del sur con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa Tipo E/F",
+    "LENCENT PA055W 65W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C (dos patas redondas) y Tipo F (Schuko europeo de dos patas redondas gruesas con toma de tierra lateral)",
+    "voltage": "220V AC",
+    "frequency": "60 Hz",
+    "adapterNeededFromSpain": "No necesitas adaptador: las clavijas españolas Tipo C y Tipo F encajan exactamente igual que en España",
+    "adapterNeededFromLatamUS": "Sí desde México, Colombia y EE. UU. (Tipo A/B no entran) y desde Argentina (Tipo I) o Chile (Tipo L 3 pines); además revisa que soporten 220V",
+    "keyAlert": "Corea del Sur usa 220V a 60 Hz (frecuencia distinta a los 50 Hz de Europa). La electrónica moderna funciona sin problema, pero cuidado con relojes síncronos o motores antiguos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1372,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Corea del Sur (Seúl, Busán, Jeju) se utilizan enchufes Tipo C y Tipo F (Schuko), exactamente los mismos de España y gran parte de Europa, con un voltaje de 220V y frecuencia de 60 Hz. Si viajas desde España no necesitas adaptador. Si viajas desde México, Colombia, Estados Unidos, Argentina o Chile (3 pines) necesitarás un adaptador físico Tipo E/F.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica en Corea del Sur según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe habitual",
+      "Voltaje origen",
+      "¿Necesitas adaptador en Corea del Sur?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / Tipo F (Schuko)",
+        "230V / 50Hz",
+        "No (100 % compatible directo)",
+        "No (mismo rango de voltaje 220-230V)"
+      ],
+      [
+        "México",
+        "Tipo A / Tipo B",
+        "127V / 60Hz",
+        "Sí, adaptador Tipo E/F obligatorio",
+        "No en cargadores 100-240V; sí en secadores/planchas de 120V"
+      ],
+      [
+        "Colombia",
+        "Tipo A / Tipo B",
+        "110V / 60Hz",
+        "Sí, adaptador Tipo E/F obligatorio",
+        "No en electrónica 100-240V; sí en aparatos de calor 110V"
+      ],
+      [
+        "Argentina",
+        "Tipo I / Tipo C",
+        "220V / 50Hz",
+        "Sí para clavija Tipo I (Tipo C fino sí entra)",
+        "No (mismo voltaje 220V)"
+      ],
+      [
+        "Chile",
+        "Tipo C / Tipo L",
+        "220V / 50Hz",
+        "Solo para Tipo L de 3 pines; Tipo C/F entra directo",
+        "No (mismo voltaje 220V)"
+      ],
+      [
+        "Perú",
+        "Tipo A / Tipo B / Tipo C",
+        "220V / 60Hz",
+        "Sí para clavijas Tipo A/B; Tipo C entra directo",
+        "No en equipos 220V o 100-240V"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / Tipo B",
+        "120V / 60Hz",
+        "Sí, adaptador Tipo E/F obligatorio",
+        "No en electrónica 100-240V; sí en aparatos solo 120V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa Tipo E/F",
+      "badge": "Recomendado desde América",
+      "bestFor": "Viajeros de México, Colombia, EE. UU. o Argentina con clavijas planas",
+      "plugStandard": "Entrada americana Tipo A/B (y universal) / Salida Tipo E/F (Schuko)",
+      "voltage": "100-250V máx. 2500W (no convierte voltaje)",
+      "powerOrCapacity": "1 toma AC + 2x USB-A + 1x USB-C",
+      "priceRange": "15 € - 22 € / $15 - $23 USD",
+      "keySpecs": [
+        "Clavija gruesa Tipo E/F (4,8 mm) con toma de tierra para encaje firme en Seúl",
+        "Convierte enchufes americanos planos Tipo A/B al estándar coreano",
+        "Puertos USB integrados para cargar móvil, eSIM router o power bank",
+        "Diseño compacto que no se cae de las tomas empotradas profundas"
+      ],
+      "pros": [
+        "Encaja con total firmeza en los enchufes empotrados coreanos",
+        "Evita que los adaptadores finos bailen o hagan mal contacto",
+        "Sirve también para viajar por España, Alemania, Francia o Italia"
+      ],
+      "cons": [
+        "No convierte el voltaje de 220V a 110V",
+        "Innecesario si viajas directamente desde España"
+      ],
+      "analysis": "Para quienes viajan a Corea del Sur desde México, Colombia, Estados Unidos o Argentina, el TESSAN Tipo E/F es mucho mejor opción que los miniadaptadores planos de dos patas finas. Las tomas coreanas suelen ser profundas (igual que el Schuko alemán o español), por lo que una clavija Tipo E/F robusta garantiza contacto eléctrico continuo y toma de tierra segura para portátiles y cámaras, añadiendo puertos USB directos en la misma pieza.",
+      "queryES": "TESSAN adaptador enchufe Europa Tipo E F",
+      "queryUS": "TESSAN European travel plug adapter Type E F"
+    },
+    {
+      "name": "LENCENT PA055W 65W GaN",
+      "badge": "Ideal si combinas Corea y Japón",
+      "bestFor": "Rutas por Seúl, Busán, Tokio y Kioto en el mismo viaje",
+      "plugStandard": "Universal retráctil (Tipo C/E/F, Tipo A, Tipo G, Tipo I)",
+      "voltage": "100-240V ~ 50/60Hz",
+      "powerOrCapacity": "65W GaN (USB-C + USB-A) + toma AC",
+      "priceRange": "35 € - 49 € / $38 - $52 USD",
+      "keySpecs": [
+        "Clavijas retráctiles compatibles tanto con Corea (Tipo C/F) como con Japón (Tipo A)",
+        "Salida USB-C de 65W GaN capaz de cargar un MacBook o ultrabook",
+        "Múltiples puertos para cargar teléfono, Wi-Fi portátil y cámara a la vez",
+        "Doble fusible de seguridad integrado"
+      ],
+      "pros": [
+        "Un solo cargador-adaptador para combinar Corea del Sur y Japón",
+        "65W reales para ordenador portátil sin llevar transformador aparte",
+        "Muy práctico para hoteles pequeños en Seúl con pocos enchufes"
+      ],
+      "cons": [
+        "Más voluminoso que un enchufe español sencillo",
+        "No conviene si solo viajas desde España a Corea sin pasar por otro país"
+      ],
+      "analysis": "Es muy habitual combinar Corea del Sur con Japón en un mismo viaje por Asia Oriental, y ahí es donde surge el choque eléctrico: Corea usa Tipo C/F a 220V mientras Japón usa Tipo A a 100V. El LENCENT PA055W 65W GaN cubre ambos países con clavijas deslizantes y ofrece 65W de potencia USB-C para cargar tu portátil y tu teléfono sin preocuparte por los cambios de enchufe al cruzar el estrecho de Corea.",
+      "queryES": "LENCENT 65W GaN adaptador viaje universal",
+      "queryUS": "LENCENT 65W GaN universal travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-de-clavija-corea",
+      "heading": "Tipos de enchufe en Corea del Sur: por qué es idéntico al español",
+      "paragraphs": [
+        "Quienes viajan desde España se llevan una grata sorpresa al aterrizar en el aeropuerto de Incheon: Corea del Sur utiliza exactamente los enchufes Tipo C (dos clavijas redondas finas) y Tipo F (Schuko con dos clavijas redondas de 4,8 mm y clips laterales de toma de tierra). No necesitas comprar ningún adaptador físico ni en el aeropuerto ni antes de salir de casa.",
+        "Las tomas de pared coreanas suelen ser circulares y profundas, igual que las europeas continentales. Por esa razón, si viajas desde Latinoamérica con un adaptador universal barato de patas finas, notarás que queda un poco flojo o inclinado si no llega al fondo. Usar un adaptador con cuerpo Schuko (Tipo E/F) resuelve esa holgura al instante."
+      ],
+      "callout": {
+        "label": "Ojo si combinas Corea con Japón",
+        "text": "Aunque están a dos horas de vuelo, Corea del Sur (Tipo C/F, 220V) y Japón (Tipo A, 100V) son incompatibles físicamente. Si visitas ambos países, lleva un adaptador multipaís o un enchufe Tipo A adicional."
+      }
+    },
+    {
+      "id": "voltaje-220v-y-frecuencia-60hz",
+      "heading": "Voltaje de 220V y frecuencia de 60 Hz: qué implica realmente",
+      "paragraphs": [
+        "La red eléctrica surcoreana funciona a 220 voltios y 60 hercios. En el apartado del voltaje coincide con España (230V), Argentina, Chile y Perú (220V). La pequeña diferencia está en la frecuencia: 60 Hz frente a los 50 Hz europeos y del Cono Sur.",
+        "¿Afecta esto a tus dispositivos? En el 99 % de la electrónica de viaje actual (cargadores de móvil, portátiles, cámaras, power banks, maquinillas recargables), no afecta en absoluto porque sus fuentes conmutadas indican '50/60 Hz'. Únicamente aparatos antiguos con motores de corriente alterna directa o despertadores digitales sincronizados por red podrían variar ligeramente su velocidad o ritmo."
+      ],
+      "bullets": [
+        "Electrónica USB-C y portátiles: 100 % compatibles con 220V / 60 Hz.",
+        "Viajeros desde México, Colombia y EE. UU. (110V–127V): revisa siempre la etiqueta '100-240V' en cada aparato.",
+        "Cafeterías y trenes KTX: en Corea del Sur casi todas las cafeterías y trenes de alta velocidad KTX disponen de tomas Tipo F limpias y funcionales."
+      ]
+    },
+    {
+      "id": "matriz-espana-latam-corea",
+      "heading": "Compatibilidad práctica desde España, México, Colombia y Cono Sur",
+      "paragraphs": [
+        "Si sales desde España, puedes enchufar directamente tanto los cargadores finos del móvil como el cable grueso Schuko de tu ordenador portátil o regleta de viaje. Si viajas desde Chile, tus cargadores finos Tipo C entran directo, pero necesitarás adaptador si llevas algún aparato con clavija italiana/chilena Tipo L de tres patas alineadas. En el caso de Argentina, solo las clavijas finas sin tierra entran directo; las de tres patas planas en V (Tipo I) requieren adaptador.",
+        "Para viajeros de México, Colombia, Perú (clavijas Tipo A/B) y Estados Unidos, ningún enchufe americano plano entra en las tomas coreanas. Necesitarás un adaptador Tipo E/F para cada toma que quieras usar, siendo muy recomendable llevar un cargador GaN multipuerto o un adaptador con salidas USB integradas para cargar todo desde un único punto."
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles-corea",
+      "heading": "Secadores, planchas Dyson/GHD y portátiles en Seúl",
+      "paragraphs": [
+        "Cualquier secador o moldeador Dyson comprado en España (220-240V) funciona en Corea del Sur con su enchufe original sin adaptador. Si bien la frecuencia en Corea es de 60 Hz, los modelos europeos toleran el uso ocasional en viaje; aun así, conviene confirmar la etiqueta de tu modelo concreto antes de viajar.",
+        "Por el contrario, si viajas desde Estados Unidos, México o Colombia con un secador de pelo o plancha diseñada exclusivamente para 110V–120V, conectarlo en Corea del Sur con un adaptador pasivo lo quemará por exceso de voltaje (220V). En ese caso, utiliza el secador que proporcionan casi todos los hoteles coreanos o adquiere una plancha multivoltaje (100-240V) como los modelos recientes de GHD."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador de enchufe si viajo a Corea del Sur desde España?",
+      "answer": "No. Corea del Sur utiliza tomas Tipo C y Tipo F (Schuko) exactamente iguales a las de España, con un voltaje compatible de 220V. Puedes enchufar tus cargadores españoles directamente en la pared."
+    },
+    {
+      "question": "¿Afectan los 60 Hz de Corea del Sur a los cargadores europeos de 50 Hz?",
+      "answer": "No en cargadores de móvil, portátiles, cámaras ni baterías externas, ya que prácticamente todos aceptan tanto 50 Hz como 60 Hz (100-240V ~ 50/60Hz). Solo algunos motores o relojes analógicos antiguos muy específicos dependen de la frecuencia."
+    },
+    {
+      "question": "¿Sirve el enchufe de Estados Unidos o México en Corea del Sur?",
+      "answer": "No encaja físicamente. Las clavijas planas americanas Tipo A y Tipo B requieren un adaptador hacia Tipo E/F europeo. Además, los aparatos de calor de 110V–120V no deben conectarse sin convertidor de voltaje."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

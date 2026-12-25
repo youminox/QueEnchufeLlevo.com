@@ -1,0 +1,189 @@
+{
+  "id": 174,
+  "slug": "nuevas-reglas-aerolineas-uso-power-bank-en-vuelo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Nuevas Normas de Aerolíneas Sobre Uso y Carga de Power Banks Durante el Vuelo",
+  "metaDescription": "Guía técnica clara y verificada sobre nuevas reglas aerolineas uso carga power bank en vuelo: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "nuevas reglas aerolineas uso carga power bank en vuelo",
+  "secondaryKeywords": [
+    "nuevas reglas aerolineas uso",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre nuevas reglas aerolineas uso carga power bank en vuelo con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "Anker Nano 10000mAh 30W",
+    "UGREEN Nexode 20000mAh 145W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Puerto USB-A / USB-C en asiento o toma universal 110V (máx. 75W–100W en avión)",
+    "voltage": "Límite IATA: <= 100 Wh sin permiso; 101–160 Wh con aprobación",
+    "frequency": "Equipaje de mano obligatorio (nunca bodega ni compartimento superior)",
+    "adapterNeededFromSpain": "No para USB del asiento; opcional clavija Tipo A/C para toma de avión",
+    "adapterNeededFromLatamUS": "No para USB del asiento; clavija Tipo A compatible con casi todos los aviones",
+    "keyAlert": "Varias aerolíneas asiáticas y europeas prohíben usar o recargar la power bank en vuelo y exigen llevarla a la vista, nunca en el maletero superior."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "8 min de lectura",
+  "wordCount": 1509,
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ],
+  "directAnswer": "Las nuevas normas de seguridad aérea en aerolíneas como Korean Air, Air Busan, EVA Air, Thai Airways, Singapore Airlines o Lufthansa restringen el uso activo y la recarga de power banks durante el vuelo. Además de cumplir el límite IATA de 100 Wh en equipaje de mano, debes llevarlas debajo del asiento delantero o contigo, nunca en el compartimento superior.",
+  "comparisonTable": {
+    "caption": "Restricciones actualizadas sobre uso, carga y ubicación de power banks en aerolíneas clave",
+    "headers": [
+      "Aerolínea / Grupo",
+      "¿Permite usarla para cargar móvil?",
+      "¿Permite recargarla en el asiento?",
+      "Dónde debe viajar en cabina"
+    ],
+    "rows": [
+      [
+        "Singapore Airlines / Scoot",
+        "Prohibido durante todo el vuelo",
+        "Prohibido",
+        "Bolsa personal / debajo del asiento (no en maletero superior)"
+      ],
+      [
+        "Thai Airways / EVA Air / AirAsia",
+        "Prohibido durante todo el vuelo",
+        "Prohibido",
+        "Contigo o debajo del asiento delantero"
+      ],
+      [
+        "Korean Air / Asiana / Air Busan",
+        "Prohibido cargar; terminales cubiertos",
+        "Prohibido",
+        "En el bolsillo del asiento o bolsa transparente contigo"
+      ],
+      [
+        "Emirates / Lufthansa / Iberia",
+        "Uso restringido en despegue/aterrizaje (sujeto a revisión)",
+        "Desaconsejado / prohibido en varias rutas",
+        "Equipaje de mano; recomendado bajo el asiento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker Nano 10000mAh 30W",
+      "badge": "Compacta y 100% legible en Wh",
+      "bestFor": "Viajeros que buscan una batería ligera de 37 Wh con cable USB-C integrado para pasar controles sin dudas",
+      "plugStandard": "USB-C bidireccional de 30 W + cable USB-C integrado",
+      "voltage": "37 Wh (10,000 mAh / 3,7 V) — muy por debajo del límite de 100 Wh",
+      "powerOrCapacity": "10,000 mAh / 30 W PD",
+      "priceRange": "34 € – 45 € / $34 – $45 USD",
+      "keySpecs": [
+        "Capacidad exacta de 37 Wh claramente serigrafiada en la carcasa",
+        "Cable USB-C integrado que sirve también de asa de transporte",
+        "Carga rápida bidireccional de 30 W para iPhone, Android y tablets",
+        "Pantalla LCD frontal con porcentaje exacto de batería restante"
+      ],
+      "pros": [
+        "Etiqueta de vatios-hora (37 Wh) visible y nítida para inspecciones en aeropuerto",
+        "Cabe en el bolsillo del pantalón o en el bolsillo delantero del asiento del avión",
+        "Carga un iPhone o Samsung del 0% al 50% en unos 25–30 minutos"
+      ],
+      "cons": [
+        "30 W no bastan para cargar un portátil potente a pleno rendimiento",
+        "Un solo ciclo completo para móviles grandes de 5000 mAh"
+      ],
+      "analysis": "La Anker Nano 10000mAh 30W responde exactamente a lo que piden los controles aeroportuarios modernos: tamaño diminuto para llevarla contigo debajo del asiento delantero, cable integrado para evitar enredos y una serigrafía nítida de 37 Wh que despeja cualquier duda ante el personal de tierra. En aerolíneas asiáticas que exigen guardar las baterías de litio fuera del maletero superior o en bolsas individuales, su formato compacto resulta comodísimo. Aunque no está pensada para alimentar un portátil pesado, ofrece la carga rápida ideal en tierra entre escalas.",
+      "queryES": "Anker Nano power bank 10000mAh 30W",
+      "queryUS": "Anker Nano Power Bank 10000mAh 30W"
+    },
+    {
+      "name": "UGREEN Nexode 20000mAh 145W",
+      "badge": "Máxima potencia legal para portátiles",
+      "bestFor": "Nómadas digitales que necesitan autonomía extra para MacBook o laptop sin superar los 100 Wh",
+      "plugStandard": "2x USB-C (hasta 140 W PD 3.1) + 1x USB-A",
+      "voltage": "72 Wh (20,000 mAh / 3,6 V) — apta para cabina IATA",
+      "powerOrCapacity": "20,000 mAh / 145 W totales",
+      "priceRange": "75 € – 99 € / $79 – $99 USD",
+      "keySpecs": [
+        "72 Wh de capacidad real certificada bajo el límite IATA de 100 Wh",
+        "Salida USB-C1 de hasta 140 W PD 3.1 para MacBook Pro y portátiles exigentes",
+        "Carga simultánea de tres dispositivos con reparto inteligente",
+        "Celdas de alta densidad con protección térmica continua"
+      ],
+      "pros": [
+        "Supera el tope de potencia de los enchufes de avión (75–100 W) para trabajar en tierra",
+        "Etiqueta técnica clara (72 Wh) sin necesidad de pedir permiso a la aerolínea",
+        "Recarga rápida propia a 65 W para llenarla en menos de dos horas antes de embarcar"
+      ],
+      "cons": [
+        "Peso cercano a los 400 g, algo más pesada en la mochila de cabina",
+        "Recuerda no usarla en vuelo en aerolíneas con prohibición expresa"
+      ],
+      "analysis": "Para quienes viajan con portátil y no pueden permitirse llegar a destino sin batería, la UGREEN Nexode 20000mAh 145W apura al máximo la seguridad aérea sin cruzar la frontera de los 100 Wh. Con 72 Wh certificados, entra en cabina sin trámites especiales y entrega hasta 140 W por USB-C, más potencia que la que ofrecen las tomas de corriente de muchos asientos de avión (que suelen cortar entre 75 W y 100 W). Su estrategia óptima hoy es recargarla al 100% en la sala de embarque o en la escala, y guardarla apagada bajo el asiento durante el trayecto si vuelas con compañías que prohíben su uso a bordo.",
+      "queryES": "UGREEN Nexode power bank 20000mAh 145W",
+      "queryUS": "UGREEN 145W Power Bank 20000mAh"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué las aerolíneas están prohibiendo usar y cargar power banks en pleno vuelo",
+      "paragraphs": [
+        "Hasta hace poco, la única regla universal que preocupaba a los viajeros era no facturar baterías externas en la maleta de bodega y respetar el límite de 100 Wh en cabina. Sin embargo, varios incidentes recientes de humo y conatos de incendio por embalamiento térmico en compartimentos superiores de aviones comerciales —especialmente en Asia— han llevado a decenas de aerolíneas a endurecer sus protocolos internos.",
+        "El problema ocurre por dos motivos técnicos: primero, cuando una power bank queda guardada dentro de una mochila en el maletero superior aplastada por otras maletas o conectada cargando un móvil, el calor no se disipa y un cortocircuito interno tarda minutos en ser detectado por la tripulación. Segundo, conectar la batería externa al puerto USB del asiento del avión para recargarla durante horas añade estrés térmico innecesario en una cabina presurizada."
+      ]
+    },
+    {
+      "heading": "Las tres nuevas reglas prácticas en cabina que debes conocer",
+      "paragraphs": [
+        "La primera regla que se está extendiendo rápidamente (obligatoria ya en Singapore Airlines, Thai Airways, EVA Air, Korean Air y Air Busan, entre otras) es la prohibición total de utilizar la power bank durante el vuelo, tanto para cargar tu teléfono o tablet como para recargar la propia batería externa en el enchufe o USB del asiento.",
+        "La segunda regla afecta al lugar donde la guardas: las tripulaciones exigen cada vez más que las baterías de litio viajen contigo en el bolsillo del asiento delantero o en la mochila debajo del asiento, nunca en los compartimentos superiores sobre las cabezas. La tercera regla, aplicada sobre todo en Corea del Sur y rutas asiáticas, pide proteger los puertos o meter cada batería en una bolsa plástica individual para evitar cortocircuitos con llaves o monedas."
+      ],
+      "callout": {
+        "label": "Cómo cargar tus dispositivos si no puedes usar la power bank a bordo",
+        "text": "En aerolíneas que prohíben la power bank en vuelo, sí puedes enchufar tu móvil o portátil directamente al puerto USB del asiento o a la toma universal de corriente alterna del avión usando un cable USB-C o un cargador GaN compacto."
+      }
+    },
+    {
+      "heading": "Límites IATA vigentes: 100 Wh, 160 Wh y la etiqueta obligatoria",
+      "paragraphs": [
+        "Las restricciones de uso a bordo no sustituyen a la normativa clásica de capacidad de IATA, que sigue plenamente vigente en todos los filtros de seguridad de Europa, América y Asia. Toda batería de hasta 100 Wh (aproximadamente 27,000 mAh a 3,7 V) puede viajar en equipaje de mano sin autorización previa, normalmente hasta un máximo de 2 unidades por pasajero (aunque algunas aerolíneas permiten hasta 5 baterías pequeñas dentro de un tope conjunto).",
+        "Entre 101 Wh y 160 Wh necesitas aprobación explícita de la aerolínea antes de volar, y por encima de 160 Wh están terminantemente prohibidas en vuelos comerciales de pasajeros. Un detalle crítico en los controles de China, Corea o Tailandia: si la batería tiene la inscripción de capacidad borrada o no muestra los Wh o mAh de forma legible, los agentes de seguridad la confiscarán en el acto."
+      ]
+    },
+    {
+      "heading": "Recomendaciones para viajar tranquilo sin quedarte sin batería",
+      "paragraphs": [
+        "Antes de embarcar, carga al 100% tanto tu teléfono y portátil como tu power bank en las tomas de la terminal o con tu adaptador de viaje en la puerta de embarque. Lleva siempre un cable USB-C largo (de 1,5 m o 1,8 m) y un cargador GaN ligero en el bolsillo exterior de la mochila: si el avión dispone de toma AC bajo el asiento, podrás alimentar tu portátil directamente sin tocar la batería externa.",
+        "Por último, revisa el apartado de mercancías peligrosas de tu aerolínea 48 horas antes de volar. Las normativas de cabina están cambiando rápido y lo que el año pasado era una simple recomendación de seguridad, hoy puede ser motivo de aviso por parte de los tripulantes de cabina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo llevar una power bank de 20,000 mAh en el avión con las nuevas normas?",
+      "answer": "Sí. Una batería externa de 20,000 mAh equivale normalmente a 72–74 Wh, por debajo del límite IATA de 100 Wh. Sigue siendo apta para viajar en equipaje de mano (nunca facturada en bodega), aunque en ciertas aerolíneas no podrás usarla durante el vuelo y deberás llevarla bajo el asiento."
+    },
+    {
+      "question": "¿Me quitarán la power bank en el control si la aerolínea prohíbe usarla en vuelo?",
+      "answer": "No, siempre que cumpla el límite de 100 Wh y tenga la etiqueta legible. La prohibición de aerolíneas como Singapore Airlines o Thai Airways es sobre su uso y carga a bordo durante el trayecto, no sobre su transporte apagada en la mochila debajo del asiento."
+    },
+    {
+      "question": "¿Puedo cargar la power bank enchufándola al puerto USB del asiento del avión?",
+      "answer": "No es recomendable y está expresamente prohibido en un número creciente de aerolíneas. Además de infringir las normas de seguridad en cabina, los puertos USB antiguos de los aviones entregan muy poca potencia (5 W) y someten la batería a calentamiento prolongado."
+    },
+    {
+      "question": "¿Qué pasa si mi power bank no indica los Wh en la carcasa?",
+      "answer": "En controles estrictos de Asia y en varios aeropuertos europeos pueden confiscarla si no pueden verificar la capacidad. Si solo indica mAh (por ejemplo, 10,000 mAh a 3,7 V = 37 Wh), conviene que los números estén perfectamente visibles y no desgastados."
+    }
+  ]
+}

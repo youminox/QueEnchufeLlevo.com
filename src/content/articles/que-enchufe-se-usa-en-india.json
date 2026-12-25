@@ -1,0 +1,211 @@
+{
+  "id": 144,
+  "slug": "que-enchufe-se-usa-en-india",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en India: Tipo D, M y C (230V 50Hz) y Qué Adaptador Sirve",
+  "metaDescription": "Descubre que enchufe se usa en india: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en india",
+  "secondaryKeywords": [
+    "adaptador enchufe india",
+    "voltaje en india",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en india con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Ceptics India Type D Grounded",
+    "TESSAN Adaptador Tipo D India"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo D (principal), Tipo M (alta potencia) y Tipo C (compatible en tomas híbridas)",
+    "voltage": "230 V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "Sí (recomendado Tipo D aunque Tipo C a veces entra con holgura)",
+    "adapterNeededFromLatamUS": "Sí (de Tipo A/B/I/L a Tipo D)",
+    "keyAlert": "Evita forzar clavijas europeas gruesas Tipo F en bases Tipo D: las patas no tienen el mismo diámetro y producen chispazos por mal contacto."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1509,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En India se utilizan principalmente enchufes Tipo D (tres clavijas redondas gruesas en triángulo, 5 A) y Tipo M para aparatos de gran consumo (15 A), además de bases híbridas compatibles con el Tipo C europeo de clavija fina. La red eléctrica opera a 230 V y 50 Hz. Lleva un adaptador Tipo D dedicado para evitar holguras peligrosas y chispazos.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica para viajar a India desde España, Latinoamérica y EE. UU.",
+    "headers": [
+      "País de origen",
+      "Tu clavija habitual",
+      "Voltaje de origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / Tipo F",
+        "230 V / 50 Hz",
+        "Sí, lleva Tipo D (el Tipo F no encaja bien)",
+        "No (mismo voltaje 230 V)"
+      ],
+      [
+        "México",
+        "Tipo A / Tipo B",
+        "127 V / 60 Hz",
+        "Sí, a Tipo D",
+        "Solo si el equipo no es 100-240 V"
+      ],
+      [
+        "Colombia",
+        "Tipo A / Tipo B",
+        "110 V / 60 Hz",
+        "Sí, a Tipo D",
+        "Solo si el equipo no es 100-240 V"
+      ],
+      [
+        "EE. UU. / Canadá",
+        "Tipo A / Tipo B",
+        "120 V / 60 Hz",
+        "Sí, a Tipo D",
+        "Solo si el equipo no es 100-240 V"
+      ],
+      [
+        "Argentina",
+        "Tipo I / Tipo C",
+        "220 V / 50 Hz",
+        "Sí, a Tipo D",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Chile / Perú",
+        "Tipo C / Tipo L (Chile) · A/C (Perú)",
+        "220 V / 50-60 Hz",
+        "Sí, a Tipo D",
+        "No en Chile; en Perú verifica 220V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ceptics Adaptador de Viaje India Tipo D con Toma de Tierra (CT-9)",
+      "badge": "Especialista en India",
+      "bestFor": "Viajeros que buscan un encaje exacto en tomas indias Tipo D sin chispazos ni adaptadores universales que se caen.",
+      "plugStandard": "Salida Tipo D (3 clavijas redondas BS 546) → Entrada universal A/B/C/E/F",
+      "voltage": "100-250 V (hasta 10 A / 2,500 W)",
+      "powerOrCapacity": "2 tomas CA (1 frontal + 1 superior) + 2 puertos USB-A (2.4 A)",
+      "priceRange": "14 € - 19 € / $15 - $21 USD",
+      "keySpecs": [
+        "Clavijas redondas macizas calibradas para el estándar indio IS 1293",
+        "Doble toma de corriente alterna más dos salidas USB",
+        "Indicador LED de voltaje para detectar tomas sin corriente"
+      ],
+      "pros": [
+        "Se queda firme en enchufes de pared desgastados de hoteles y trenes",
+        "Soporta clavijas europeas gruesas Schuko y planas americanas",
+        "Incluye toma de tierra real para portátiles metálicos"
+      ],
+      "cons": [
+        "No tiene puerto USB-C Power Delivery nativo",
+        "No convierte el voltaje de 230 V a 110 V"
+      ],
+      "analysis": "A diferencia de los adaptadores universales deslizantes que suelen quedar flojos en las paredes de Delhi o Jaipur, el Ceptics CT-9 utiliza tres clavijas fijas redondas con el diámetro exacto del estándar Tipo D. Eso elimina el clásico problema del cargador que se desconecta por su propio peso o genera microarcos eléctricos. Sus dos tomas frontales permiten enchufar una regleta o el cargador del portátil mientras los dos USB mantienen cargados el teléfono y la batería externa.",
+      "queryES": "Ceptics adaptador India tipo D",
+      "queryUS": "Ceptics India Type D travel adapter"
+    },
+    {
+      "name": "TESSAN Adaptador Enchufe Tipo D India con USB-C",
+      "badge": "Con USB-C integrado",
+      "bestFor": "Viajeros con smartphone moderno que quieren cargar varios equipos desde una sola toma de hotel en India.",
+      "plugStandard": "Salida Tipo D (3 pines redondos) · Entrada A/B/C/E/F",
+      "voltage": "100-250 V (máx. 2,500 W / 10 A)",
+      "powerOrCapacity": "1 toma CA universal + 1 USB-C (15 W) + 2 USB-A",
+      "priceRange": "15 € - 21 € / $16 - $23 USD",
+      "keySpecs": [
+        "Tres clavijas redondas sólidas con tierra para India, Nepal y Sri Lanka",
+        "Puerto USB-C y doble USB-A integrados en la parte superior",
+        "Carcasa ignífuga compacta de 115 g"
+      ],
+      "pros": [
+        "Compatible con trenes, hoteles y hostales de toda la India",
+        "Permite cargar hasta 4 dispositivos simultáneamente",
+        "No requiere manipular piezas retráctiles frágiles"
+      ],
+      "cons": [
+        "El puerto USB-C es de 15 W (no sirve para cargar portátiles)",
+        "En tomas dobles muy juntas puede tapar el interruptor cercano"
+      ],
+      "analysis": "El adaptador Tipo D de TESSAN es una alternativa muy equilibrada si viajas con móvil, cámara y power bank. Su cuerpo compacto aprovecha la clavija superior de tierra del estándar indio para anclarse con seguridad a la pared, evitando que el peso del cargador de tu portátil desconecte el conjunto. Al tener salida Tipo D fija, también te servirá si extiendes tu ruta hacia Nepal o Sri Lanka.",
+      "queryES": "TESSAN adaptador tipo D India",
+      "queryUS": "TESSAN India Type D plug adapter USB C"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tipo D, Tipo M y Tipo C: cómo son los enchufes reales en India",
+      "paragraphs": [
+        "India utiliza el sistema eléctrico heredado del estándar británico antiguo (BS 546, hoy regulado por la norma india IS 1293). En casi cualquier habitación de hotel, oficina o estación ferroviaria te encontrarás con dos formatos muy parecidos a simple vista: el Tipo D (de 5 A o 6 A, para iluminación, cargadores y televisores) y el Tipo M (de 15 A o 16 A, con clavijas mucho más gruesas y separadas, pensado para aires acondicionados o calentadores).",
+        "Además, en hoteles renovados de ciudades como Nueva Delhi, Bombay o Bangalore es frecuente ver tomas híbridas que aceptan tanto Tipo D como Tipo C europeo de dos patas finas (4.0 mm). Sin embargo, confiar en que tu enchufe europeo entrará sin adaptador es un error frecuente: las clavijas Tipo F (Schuko) tienen patas más gruesas de 4.8 mm y una separación distinta que solo entra forzando el plástico de la pared."
+      ],
+      "bullets": [
+        "Tipo D: tres patas redondas en triángulo; las dos inferiores miden 5.08 mm de diámetro y la superior de tierra 7.06 mm.",
+        "Tipo M: idéntico diseño triangular pero de tamaño gigante, con patas de 7.06 mm y tierra de 8.71 mm.",
+        "Muchos adaptadores universales baratos NO incluyen clavija Tipo D y se desconectan con facilidad en India porque sus pines son planos o más delgados."
+      ]
+    },
+    {
+      "heading": "Voltaje y frecuencia en India: 230 V a 50 Hz y estabilidad de la red",
+      "paragraphs": [
+        "La red eléctrica de India suministra 230 voltios a 50 hercios, exactamente los mismos valores nominales que España y muy cercanos a los 220 V de Argentina o Chile. Por lo tanto, cualquier dispositivo europeo o de 220 V funciona sin transformador. Si vienes de México, Colombia, Perú (en zonas de 110 V si usas equipos americanos) o Estados Unidos, debes comprobar la etiqueta de tus cargadores para confirmar que aceptan 100-240 V.",
+        "Más allá del voltaje nominal, el verdadero reto eléctrico en India son las fluctuaciones de tensión y los microcortes, especialmente fuera de los grandes hoteles urbanos o durante la época del monzón. Es habitual que la luz parpadee o que el hotel active su generador diésel de respaldo durante unos segundos."
+      ],
+      "callout": {
+        "label": "Protege tu portátil ante picos de tensión",
+        "text": "Si viajas con un ordenador portátil caro o equipo fotográfico profesional, conecta un buen cargador GaN certificado (con protección contra sobretensiones) o una regleta de viaje compacta con fusible térmico en lugar de enchufar equipos sensibles a adaptadores sin marca."
+      }
+    },
+    {
+      "heading": "Qué ocurre con secadores, planchas de pelo y trenes nocturnos",
+      "paragraphs": [
+        "Las planchas de pelo y secadores comprados en España o países de 220-240 V pueden usarse en India siempre que el adaptador Tipo D soporte al menos 10 A (2,300 W) y tenga buena sujeción metálica. En cambio, si traes una plancha o secador de 110-120 V comprado en México, Colombia o EE. UU., no lo enchufes ni siquiera con adaptador físico: el exceso de voltaje quemará la resistencia en segundos.",
+        "Si vas a recorrer el país en trenes de Indian Railways (clases 1AC, 2AC o 3AC), encontrarás enchufes junto a las literas, aunque suelen ser tomas universales desgastadas o Tipo D antiguas con poca retención. En esos trayectos resulta mucho más práctico recargar tu móvil desde una batería externa (power bank) guardada en la mochila que dejar el teléfono colgando de una toma floja."
+      ]
+    },
+    {
+      "heading": "Recomendación final según tu origen de viaje",
+      "paragraphs": [
+        "Tanto si sales desde Madrid o Barcelona como desde Ciudad de México, Bogotá o Buenos Aires, la inversión más inteligente antes de volar a India es un adaptador dedicado Tipo D de tres clavijas redondas con toma de tierra. Evita depender exclusivamente de un adaptador universal multipieza si no especifica compatibilidad real con BS 546 / Tipo D.",
+        "Recuerda que el mismo adaptador Tipo D te servirá sin cambios si combinas tu viaje con Nepal, Sri Lanka o Bután, destinos donde el estándar eléctrico y el voltaje de 230 V son prácticamente idénticos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el enchufe europeo normal (Tipo C o F) en India sin adaptador?",
+      "answer": "Un enchufe Tipo C de dos patas muy finas (como el de algunos cargadores básicos de móvil) suele entrar en tomas híbridas modernas, aunque a veces queda suelto. Un enchufe Tipo F (Schuko) de portátil no encaja correctamente y forzarlo puede dañar la toma. Lo más seguro es llevar un adaptador Tipo D específico."
+    },
+    {
+      "question": "¿Un adaptador universal normal funciona en los enchufes de India?",
+      "answer": "Muchos adaptadores universales estándar solo traen clavijas Tipo A, C, G e I, y omiten el Tipo D de tres patas redondas gruesas. Aunque el bloque Tipo C del adaptador universal pueda entrar en algunos hoteles, bailará con el peso y perderás la toma de tierra. Busca un adaptador que indique explícitamente Tipo D / India."
+    },
+    {
+      "question": "¿Necesito convertidor de voltaje para cargar el móvil o el portátil en India?",
+      "answer": "No. Todos los cargadores de teléfonos inteligentes, tablets, cámaras y portátiles modernos son multivoltaje (100-240 V, 50/60 Hz). Solo necesitarías un convertidor de voltaje si llevas desde América del Norte o Centroamérica un aparato de calor o motor antiguo fabricado exclusivamente para 110-120 V."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el enchufe Tipo D y el Tipo M en India?",
+      "answer": "Ambos tienen tres patas redondas en triángulo, pero el Tipo D es para cargas estándar (hasta 5-6 A) y el Tipo M es mucho más grande y grueso para aparatos de alto consumo (15-16 A) como aires acondicionados. Las habitaciones de hotel siempre disponen de tomas Tipo D o híbridas para tus cargadores."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

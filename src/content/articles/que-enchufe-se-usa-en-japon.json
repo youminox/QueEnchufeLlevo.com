@@ -1,0 +1,214 @@
+{
+  "id": 29,
+  "slug": "que-enchufe-se-usa-en-japon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Japón: Tipo A/B, 100V y Diferencia 50 Hz / 60 Hz",
+  "metaDescription": "Descubre que enchufe se usa en japon: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en japon",
+  "secondaryKeywords": [
+    "adaptador enchufe japon",
+    "voltaje en japon",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en japon con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN TS-WTA02 35W Universal",
+    "Anker Nano Travel Adapter 5-in-1"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo A (dos patas planas paralelas, mayoritario) y Tipo B (muy minoritario)",
+    "voltage": "100V (el voltaje doméstico más bajo del mundo)",
+    "frequency": "50 Hz (Tokio y este) / 60 Hz (Osaka, Kioto y oeste)",
+    "adapterNeededFromSpain": "SÍ, obligatorio adaptador de Tipo C/F a Tipo A en todos los dispositivos",
+    "adapterNeededFromLatamUS": "NO desde EE. UU., México o Colombia para clavijas Tipo A de 2 patas; SÍ si llevas clavija Tipo B de 3 patas o enchufe de Argentina/Chile",
+    "keyAlert": "La mayoría de enchufes japoneses NO tienen orificio para la tercera pata redonda de tierra (Tipo B) de cargadores americanos."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1602,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Japón se utiliza el enchufe Tipo A (dos clavijas planas paralelas sin toma de tierra) y, en menor medida, el Tipo B. El voltaje nacional es de 100V, con frecuencia de 50 Hz en el este (Tokio) y 60 Hz en el oeste (Kioto y Osaka). Si viajas desde España, Argentina o Chile necesitas adaptador obligatorio; desde México o EE. UU. solo si tu cargador tiene tercera pata de tierra.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica en Japón según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Tu enchufe habitual",
+      "¿Necesitas adaptador en Japón?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (230V, 50 Hz)",
+        "Sí (de C/F a Tipo A)",
+        "No para móviles/portátiles (100-240V); secadores/planchas de 230V no rinden a 100V"
+      ],
+      [
+        "México",
+        "Tipo A / B (127V, 60 Hz)",
+        "No para Tipo A (2 patas); Sí para Tipo B (3 patas)",
+        "No en electrónica multivoltaje; aparatos de 120V funcionan con ligera pérdida"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B (110V, 60 Hz)",
+        "No para Tipo A (2 patas); Sí para Tipo B (3 patas)",
+        "No en electrónica 100-240V; secadores 110V funcionan casi igual"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C (220V, 50 Hz)",
+        "Sí (de Tipo I/C a Tipo A)",
+        "No en móviles/laptops; planchas/secadores de 220V requieren versión dual o de hotel"
+      ],
+      [
+        "Chile",
+        "Tipo C / L (220V, 50 Hz)",
+        "Sí (de Tipo C/L a Tipo A)",
+        "No en electrónica 100-240V; secadores 220V quedan sin fuerza a 100V"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C (220V, 60 Hz)",
+        "No para Tipo A; Sí para Tipo C o B de 3 patas",
+        "No en electrónica 100-240V; aparatos exclusivos de 220V no sirven a 100V"
+      ],
+      [
+        "EE. UU.",
+        "Tipo A / B (120V, 60 Hz)",
+        "No para Tipo A (2 patas); Sí adaptador 3-a-2 para Tipo B",
+        "No en electrónica 100-240V; secadores 120V funcionan algo más lentos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN TS-WTA02 35W Universal",
+      "badge": "Recomendado para Japón",
+      "bestFor": "Viajeros desde España, Argentina, Chile o Latinoamérica que buscan adaptador a Tipo A con puertos USB-C",
+      "plugStandard": "Clavijas retráctiles Tipo A (Japón/EE. UU.), C, G e I",
+      "voltage": "100V – 250V",
+      "powerOrCapacity": "35W USB-C PD + 2 USB-C + 2 USB-A + 1 toma AC frontal",
+      "priceRange": "22 € – 28 € / $23 – $29 USD",
+      "keySpecs": [
+        "Clavija Tipo A estrecha que encaja en tomas japonesas de pared y trenes Shinkansen",
+        "Carga rápida de 35W por USB-C ideal para móviles y tablets",
+        "Doble fusible de 10A integrado"
+      ],
+      "pros": [
+        "Muy compacto y ligero para recorridos largos por Tokio, Kioto y Osaka",
+        "Permite cargar cinco dispositivos USB a la vez ocupando un solo enchufe del hotel",
+        "Precio económico y útil para futuros viajes fuera de Japón"
+      ],
+      "cons": [
+        "35W no bastan para cargar un portátil potente a máxima velocidad mientras trabajas",
+        "No cuenta con toma de tierra física de 3 polos"
+      ],
+      "analysis": "Para un viaje turístico estándar por Japón, el TESSAN TS-WTA02 35W ofrece justo lo que hace falta sin ocupar media mochila. Su clavija deslizable Tipo A encaja sin holguras tanto en las habitaciones compactas de hoteles japoneses como en las tomas bajo los asientos del tren bala Shinkansen. Con sus tres puertos USB-C (hasta 35W) y dos USB-A recargas móvil, pocket Wi-Fi, batería externa y cámara durante la noche desde un único punto de pared, dejando la entrada AC frontal libre por si necesitas enchufar el cargador de tu portátil.",
+      "queryES": "TESSAN adaptador enchufe japon universal 35W",
+      "queryUS": "TESSAN 35W universal travel adapter japan"
+    },
+    {
+      "name": "Anker Nano Travel Adapter 5-in-1",
+      "badge": "Ultraligero de Marca",
+      "bestFor": "Quienes viajan con equipaje minimalista y priorizan perfil extraplano",
+      "plugStandard": "Tipos A, C, G e I integrados",
+      "voltage": "100V – 240V",
+      "powerOrCapacity": "20W USB-C PD + 1 USB-C + 2 USB-A + 1 toma AC",
+      "priceRange": "24 € – 29 € / $25 – $29 USD",
+      "keySpecs": [
+        "Grosor ultradelgado para llevar en bolso o mochila diaria",
+        "Control térmico ActiveShield de Anker",
+        "Compatible con clavijas europeas y americanas en su entrada AC"
+      ],
+      "pros": [
+        "No hace palanca ni se cae de tomas de pared japonesas algo desgastadas",
+        "Fiabilidad electrónica de primer nivel",
+        "Patas completamente plegables"
+      ],
+      "cons": [
+        "Potencia USB-C limitada a 20W",
+        "La toma AC frontal no admite el tercer pin de tierra americano (Tipo B)"
+      ],
+      "analysis": "En muchos alojamientos tradicionales japoneses (ryokan) y hoteles de negocios, los enchufes están situados junto a la cabecera o en zócalos bajos con poco margen. El perfil plano del Anker Nano Travel Adapter 5-in-1 evita que el adaptador se desconecte por su propio peso. Sus 20W USB-C recargan un teléfono moderno con rapidez mientras alimentas accesorios adicionales en sus otros puertos, y te sirve también como adaptador fiable para el cargador oficial de tu cámara o portátil.",
+      "queryES": "Anker Nano Travel Adapter 5 in 1",
+      "queryUS": "Anker Nano Travel Adapter 5-in-1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-de-clavija-en-japon-a-y-b",
+      "heading": "Tipos de enchufe en Japón: por qué el Tipo A domina y el Tipo B casi no existe",
+      "paragraphs": [
+        "El estándar oficial en casi todo Japón es el enchufe Tipo A: dos clavijas planas paralelas idénticas a las de Estados Unidos, Canadá o México, pero sin el tercer pin redondo de toma de tierra. En Japón, además, ambas ranuras de la pared suelen tener exactamente el mismo tamaño (a diferencia de las tomas americanas modernas donde una ranura es ligeramente más ancha para polarizar la fase).",
+        "El enchufe Tipo B (de tres patas, con el pin inferior de tierra) es muy raro en viviendas, hoteles estándar y cafeterías japonesas; suele limitarse a cuartos de baño para lavadoras, cocinas o edificios corporativos modernos. Si viajas desde México, Colombia o Estados Unidos con un cargador de laptop de tres patas, te encontrarás con que la tercera pata choca contra la pared y no entra: necesitarás llevar un adaptador simple de 3 a 2 polos o un cable con clavija de dos patas."
+      ],
+      "callout": {
+        "label": "Precaución en hoteles antiguos",
+        "text": "Aunque las clavijas americanas Tipo A suelen entrar directamente en Japón, las clavijas polarizadas con una pata más ancha en la punta pueden no caber en tomas japonesas antiguas. Un adaptador universal simétrico soluciona este problema al instante."
+      }
+    },
+    {
+      "id": "voltaje-100v-y-frecuencia-50-60-hz",
+      "heading": "Voltaje de 100V y la curiosa división eléctrica de 50 Hz y 60 Hz",
+      "paragraphs": [
+        "Japón opera a 100 voltios, la tensión doméstica más baja del mundo. Además, conserva una peculiaridad histórica única: la mitad oriental del país (incluida Tokio, Yokohama y Sapporo) funciona a 50 Hz, mientras que la mitad occidental (incluidos Kioto, Osaka, Hiroshima y Fukuoka) opera a 60 Hz.",
+        "¿Supone esto un riesgo para tus dispositivos de viaje? Para teléfonos móviles, portátiles, cámaras digitales, consolas portátiles y baterías externas, ninguno. Todos sus cargadores actuales son fuentes conmutadas multivoltaje diseñadas para aceptar entre 100V y 240V a 50/60 Hz indistintamente. El único efecto perceptible en 100V es que algunos cargadores muy básicos pueden tardar unos minutos más o calentarse un poco menos, pero funcionan de manera segura en todo el país."
+      ]
+    },
+    {
+      "id": "comparativa-viajeros-espana-vs-america",
+      "heading": "Qué llevar si viajas a Japón desde España frente a Latinoamérica o EE. UU.",
+      "paragraphs": [
+        "Si sales desde España, Argentina o Chile (redes de 220V–230V con clavijas redondas Tipo C/F, I o L), ningún cargador de tu país encajará físicamente en una pared japonesa. Necesitas llevar al menos un adaptador a Tipo A por persona, preferiblemente con varios puertos USB integrados para no saturar los escasos enchufes de las habitaciones.",
+        "Si viajas desde México, Colombia, Perú o Estados Unidos, tus cargadores de móvil de dos patas planas (Tipo A) encajarán directamente sin adaptador. No obstante, revisa el cable de tu ordenador portátil y cualquier regleta que pienses llevar: si tienen el tercer pin redondo de tierra (Tipo B), no podrás conectarlos en el 90% de los hoteles japoneses a menos que empaques un pequeño adaptador de 3 a 2 clavijas."
+      ]
+    },
+    {
+      "id": "secadores-planchas-dyson-portatiles-japon",
+      "heading": "Qué pasa con secadores, planchas Dyson/GHD y portátiles en Japón",
+      "paragraphs": [
+        "Aquí es donde surgen la mayoría de problemas en destino. Un secador de pelo o una plancha comprados en España, Argentina o Chile están fabricados para 220V–240V. Al enchufarlos en Japón a 100V recibirán menos de la mitad de tensión: no se quemarán, pero el aire saldrá tibio y sin fuerza, o la plancha tardará muchísimo en alcanzar temperatura (y modelos electrónicos avanzados como el Dyson Airwrap europeo directamente darán error y no encenderán por protección de bajo voltaje).",
+        "Por su parte, los modelos Dyson o planchas compradas en EE. UU. o México para 120V tampoco garantizan funcionamiento óptimo a 100V en aparatos de alto consumo térmico. La mejor decisión en Japón es dejar secadores y planchas monovoltaje en casa: prácticamente todos los hoteles y ryokan japoneses incluyen secadores de buena calidad en el baño, o bien usar una plancha etiquetada expresamente como '100-240V' (como la GHD Platinum+ o modelos de viaje duales). Los portátiles funcionan sin problema con un adaptador físico simple."
+      ],
+      "bullets": [
+        "Portátiles y cargadores USB-C: 100% compatibles en Tokio y Kioto usando adaptador a Tipo A.",
+        "Secadores y planchas de 220V–240V: no funcionan correctamente a 100V (no los lleves).",
+        "Dyson Airwrap / Supersonic: solo funcionan si son versión japonesa o dual-voltage; los europeos/americanos suelen bloquearse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito un transformador de voltaje para viajar a Japón desde España o Latinoamérica?",
+      "answer": "Para móviles, portátiles, cámaras, relojes y baterías externas, no necesitas transformador de voltaje. Basta con comprobar que en la etiqueta del cargador ponga '100-240V' y usar un adaptador físico a Tipo A si tu clavija es redonda o de tres patas."
+    },
+    {
+      "question": "¿Sirven los enchufes de México o Estados Unidos en Japón?",
+      "answer": "Las clavijas de dos patas planas simétricas (Tipo A) de México, Colombia y Estados Unidos sí entran directamente en Japón. Sin embargo, los enchufes de tres patas con tierra (Tipo B) no caben en la mayoría de tomas japonesas porque no tienen el tercer orificio."
+    },
+    {
+      "question": "¿Puedo usar mi plancha de pelo GHD o Dyson en Japón?",
+      "answer": "Las planchas GHD modernas suelen ser multivoltaje (110-240V) y funcionan en Japón con adaptador Tipo A, aunque pueden tardar algo más en calentar a 100V. En cambio, los secadores y moldeadores Dyson no son multivoltaje y se bloquean por seguridad si los conectas en un país con tensión distinta a la de compra."
+    },
+    {
+      "question": "¿Hay enchufes en los trenes bala Shinkansen de Japón?",
+      "answer": "Sí, pero no en todos los asientos de los trenes antiguos. En los Shinkansen modernos (como la serie N700S entre Tokio, Kioto y Osaka) hay tomas Tipo A de 100V en cada asiento o junto a la ventana. Llevar un adaptador compacto o una power bank de cabina asegura batería todo el trayecto."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "id": 117,
+  "slug": "anker-nano-45w-usb-c-cargador-ultracompacto-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cargadores-gan-viaje",
+  "title": "Anker Nano 45W USB-C: Análisis del Cargador Ultraligero para Escapadas",
+  "metaDescription": "Análisis detallado de Anker Nano 45W USB-C: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "anker nano 45w usb c cargador analisis",
+  "secondaryKeywords": [
+    "anker nano 45w usb-c",
+    "anker nano 45w usb-c opiniones amazon",
+    "anker nano 45w usb-c especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en anker nano 45w usb c cargador analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "Anker Nano 45W USB-C",
+    "Anker 735 Nano II 65W",
+    "UGREEN Nexode 45W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "1x USB-C (versión enchufe europeo Tipo C o versión americana plegable Tipo A según tienda Amazon)",
+    "voltage": "100V – 240V AC (multivoltaje universal automático)",
+    "frequency": "50 Hz / 60 Hz compatible internacionalmente",
+    "adapterNeededFromSpain": "La versión EU se conecta directo en España y Europa; en EE. UU., Reino Unido o Japón requiere adaptador pasivo",
+    "adapterNeededFromLatamUS": "La versión US con patas plegables encaja directa en México, EE. UU., Colombia y Perú; en Europa necesita adaptador simple",
+    "keyAlert": "Un único puerto USB-C con soporte PPS hasta 45W: ideal para carga rápida Samsung SFC 2.0 y MacBook Air en escapadas ligeras."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "9 min de lectura",
+  "wordCount": 1707,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Anker Nano 45W USB-C es uno de los cargadores GaN monopuerto más equilibrados para viajar ligero. Con soporte completo de Power Delivery 3.0 y PPS hasta 45W, activa la Carga Superrápida 2.0 en teléfonos Samsung Galaxy, alimenta un iPhone al máximo ritmo y mantiene un MacBook Air durante jornadas de trabajo en ruta. Su único límite frente a opciones de 65W es tener un solo puerto.",
+  "comparisonTable": {
+    "caption": "Anker Nano 45W USB-C frente a Anker 735 Nano II 65W y UGREEN Nexode 45W",
+    "headers": [
+      "Modelo",
+      "Potencia máx.",
+      "Puertos",
+      "Soporte PPS",
+      "Peso aprox.",
+      "Perfil de viajero ideal"
+    ],
+    "rows": [
+      [
+        "Anker Nano 45W USB-C",
+        "45W",
+        "1x USB-C",
+        "Sí (hasta 45W SFC 2.0)",
+        "~52 g",
+        "Escapadas de fin de semana y mochilas ultraligeras"
+      ],
+      [
+        "Anker 735 Nano II 65W",
+        "65W",
+        "2x USB-C + 1x USB-A",
+        "Sí (hasta 45W en C1)",
+        "~105 g",
+        "Viajeros con portátil, móvil y reloj a la vez"
+      ],
+      [
+        "UGREEN Nexode 45W",
+        "45W",
+        "2x USB-C",
+        "Sí (hasta 45W)",
+        "~98 g",
+        "Quien busca 45W pero necesita dos puertos USB-C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker Nano 45W USB-C",
+      "badge": "Protagonista del análisis",
+      "bestFor": "Viajeros minimalistas con móvil Samsung/iPhone, tablet o ultrabook ligero",
+      "plugStandard": "Tipo C (EU) o Tipo A plegable (US)",
+      "voltage": "100-240V ~ 50/60Hz",
+      "powerOrCapacity": "45W USB-C PD 3.0 + PPS",
+      "priceRange": "22 € - 29 € / $20 - $28 USD",
+      "keySpecs": [
+        "1x puerto USB-C con salida hasta 20V/2.25A (45W)",
+        "Tecnología GaN de alta densidad térmica",
+        "Compatible con Samsung Super Fast Charging 2.0 (PPS)",
+        "Control térmico ActiveShield integrado",
+        "Peso pluma cercano a 52 gramos"
+      ],
+      "pros": [
+        "Volumen diminuto que cabe en el bolsillo del pantalón o estuche pequeño",
+        "Activa 45W reales en Samsung Galaxy Ultra y Plus sin caídas bruscas",
+        "No se descuelga de enchufes verticales flojos en trenes o cafeterías",
+        "Suficiente para cargar un MacBook Air o iPad Pro mientras trabajas"
+      ],
+      "cons": [
+        "Solo dispone de un puerto USB-C, obliga a turnar dispositivos",
+        "No incluye cable USB-C a USB-C de 5A en todas las variantes regionales"
+      ],
+      "analysis": "El Anker Nano 45W USB-C resuelve una necesidad concreta: ofrecer 45W reales en un bloque que apenas abulta más que un cargador antiguo de 18W. En teléfonos Samsung con protocolo PPS y portátiles ligeros como el MacBook Air M2 o M3, mantiene una entrega estable sin calentamientos incómodos. Su mayor virtud en ruta es mecánica: al pesar ~52 gramos y quedar pegado a la pared, no hace palanca en enchufes desgastados de aviones o trenes.",
+      "queryES": "Anker Nano 45W USB-C cargador",
+      "queryUS": "Anker Nano 45W USB-C charger"
+    },
+    {
+      "name": "Anker 735 Nano II 65W",
+      "badge": "Alternativa multipuerto",
+      "bestFor": "Quienes viajan con portátil de 14 pulgadas, teléfono y auriculares",
+      "plugStandard": "Tipo C (EU) o Tipo A plegable (US)",
+      "voltage": "100-240V ~ 50/60Hz",
+      "powerOrCapacity": "65W totales (2x USB-C + 1x USB-A)",
+      "priceRange": "39 € - 55 € / $39 - $55 USD",
+      "keySpecs": [
+        "2 puertos USB-C (hasta 65W individuales) + 1 USB-A (22.5W)",
+        "Reparto inteligente 45W + 20W al conectar portátil y móvil",
+        "Arquitectura GaN II con disipación optimizada",
+        "Compatible con PD 3.0, PPS y QC 3.0"
+      ],
+      "pros": [
+        "Sustituye tres cargadores independientes por un solo bloque",
+        "Margen de 65W para portátiles Windows y MacBook Pro de 14 pulgadas",
+        "Mantiene 45W en el puerto principal mientras carga un móvil a 20W"
+      ],
+      "cons": [
+        "Pesa el doble que el Anker Nano 45W",
+        "Precio sensiblemente superior y mayor volumen en la mochila"
+      ],
+      "analysis": "El Anker 735 Nano II 65W es el paso lógico si descubres que un único puerto USB-C se te queda corto al llegar al hotel por la noche. Al repartir 45W en el primer USB-C y 20W en el segundo, te permite cargar simultáneamente un ultrabook y un teléfono sin tener que levantarte de madrugada a cambiar cables. Además, añade un puerto USB-A muy práctico para relojes deportivos, lectores electrónicos o cámaras antiguas. A cambio, duplicas el peso respecto al Nano 45W y ocupas más espacio en el enchufe de pared, un detalle importante si sueles usar tomas empotradas estrechas o adaptadores universales.",
+      "queryES": "Anker 735 Nano II 65W",
+      "queryUS": "Anker 735 Nano II 65W charger"
+    },
+    {
+      "name": "UGREEN Nexode 45W",
+      "badge": "Rival directo 2 puertos",
+      "bestFor": "Viajeros que quieren techo de 45W pero con doble puerto USB-C",
+      "plugStandard": "Tipo C (EU) o Tipo A plegable (US)",
+      "voltage": "100-240V ~ 50/60Hz",
+      "powerOrCapacity": "45W totales (2x USB-C)",
+      "priceRange": "25 € - 35 € / $25 - $34 USD",
+      "keySpecs": [
+        "2 puertos USB-C con hasta 45W en uso individual",
+        "Reparto combinado de 25W + 20W al usar ambos puertos",
+        "Chip GaN con protecciones contra sobretensión y cortocircuito",
+        "Acabado gris metalizado resistente a roces en mochila"
+      ],
+      "pros": [
+        "Permite cargar dos teléfonos o móvil y tablet durante la noche",
+        "Precio muy competitivo frente a alternativas de un solo puerto",
+        "Buena estabilidad térmica en cargas nocturnas prolongadas"
+      ],
+      "cons": [
+        "Casi el doble de peso y mayor profundidad que el Anker Nano 45W",
+        "Al conectar dos dispositivos baja a 25W+20W, insuficiente para un portátil exigente"
+      ],
+      "analysis": "El UGREEN Nexode 45W compite directamente en rango de precio y potencia nominal con el Anker Nano 45W, pero apuesta por dividir esa energía entre dos puertos USB-C. En modo monopuerto entrega los mismos 45W con soporte PPS para carga rápida de Samsung o alimentación de un MacBook Air. Sin embargo, cuando conectas un segundo cable, la electrónica redistribuye la potencia a 25W más 20W. Esto lo convierte en una opción excelente para parejas o para cargar móvil y power bank al mismo tiempo, aunque pierde la ventaja de peso pluma y tamaño mínimo que define al modelo de Anker.",
+      "queryES": "UGREEN Nexode 45W USB-C",
+      "queryUS": "UGREEN Nexode 45W USB-C charger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-construccion",
+      "heading": "Diseño, dimensiones y estabilidad en enchufes de viaje",
+      "paragraphs": [
+        "Cuando viajas solo con equipaje de mano, el volumen de los accesorios importa tanto como su potencia. El Anker Nano 45W USB-C reduce el cargador de portátil a un cubo de 52 gramos con carcasa mate resistente a roces.",
+        "Su perfil corto y bajo centro de gravedad evitan que se caiga de tomas verticales flojas en trenes o cafeterías, incluso al usarlo sobre un adaptador internacional pasivo."
+      ],
+      "callout": {
+        "label": "Detalle clave de versión regional",
+        "text": "En Amazon España se comercializa con clavija europea Tipo C fija, mientras que en Amazon EE. UU. incorpora patas Tipo A plegables. Verifica la variante antes de comprar según tu enchufe habitual."
+      }
+    },
+    {
+      "id": "rendimiento-y-protocolos",
+      "heading": "Pruebas prácticas de potencia, PPS y gestión térmica",
+      "paragraphs": [
+        "El Anker Nano 45W soporta Power Delivery 3.0 (5V/3A, 9V/3A, 15V/3A y 20V/2.25A) y rangos PPS esenciales para Samsung Galaxy de gama alta (Super Fast Charging 2.0), llegando al 50 % en unos 20 minutos con un cable de 5A.",
+        "En iPhone 15/16 o iPad Air entrega su máximo admitido con total fluidez, y en un MacBook Air Apple Silicon sostiene tareas de oficina y videollamadas mientras sube la batería."
+      ],
+      "bullets": [
+        "Teléfonos Samsung Galaxy S Ultra / Plus: activa Carga Superrápida 2.0 si usas cable de 5A.",
+        "iPhone y Google Pixel: carga al tope de su curva PD/PPS sin saturar el transformador.",
+        "MacBook Air / ultrabooks USB-C: mantiene la carga en uso activo y recarga completa en ~2 horas en reposo.",
+        "Consolas portátiles (Nintendo Switch / Steam Deck): alimenta Switch en modo portátil y ayuda a sostener Steam Deck con menor margen en juegos exigentes."
+      ]
+    },
+    {
+      "id": "compatibilidad-enchufes-y-voltaje",
+      "heading": "Compatibilidad internacional de voltaje y clavijas",
+      "paragraphs": [
+        "Al igual que toda la gama moderna de cargadores GaN de Anker, este modelo opera con entrada universal de 100V a 240V en 50 y 60 Hz. Esto significa que no necesitas ningún convertidor o transformador de voltaje si viajas desde España (230V) hacia Estados Unidos, México, Colombia o Japón (100V–120V), ni en el sentido inverso desde América hacia Europa o Asia.",
+        "Lo único que cambia según tu destino es la forma física de las clavijas. Si compras la versión europea (Tipo C), funcionará directo en España, gran parte de Europa continental, Corea del Sur, Chile o Perú (tomas híbridas), pero necesitarás un adaptador pasivo económico para enchufes Tipo A/B americanos o Tipo G de Reino Unido. Si adquieres la versión americana con patas plegables, ahorrarás aún más espacio y la usarás directo en Norteamérica, Centroamérica y Japón, requiriendo únicamente un adaptador simple al cruzar el Atlántico."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Para quién merece la pena y cuándo elegir un rival",
+      "paragraphs": [
+        "El Anker Nano 45W USB-C brilla especialmente en viajes cortos de 2 a 5 días, escapadas urbanas con mochila bajo el asiento del avión o como segundo cargador dedicado en el bolsillo exterior del equipaje. También es un acierto rotundo si ya llevas un power bank con carga bidireccional rápida y prefieres recargar primero la batería externa o el móvil a máxima velocidad sin cargar con un ladrillo pesado.",
+        "Por el contrario, no es la mejor compra si viajas con portátil de trabajo y necesitas enchufar móvil, reloj y laptop al mismo tiempo cada noche en el hotel. En ese escenario, saltar al Anker 735 Nano II 65W o al UGREEN Nexode 45W de dos puertos te ahorrará malabares con cables antes de dormir. Asimismo, si tu portátil es un MacBook Pro de 16 pulgadas o una estación de trabajo Windows que demanda 90W o 100W bajo carga pesada, 45W se quedarán cortos y conviene mirar un modelo de 100W."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un cargador compacto de 45W para viajar",
+    "paragraphs": [
+      "Antes de elegir el Anker Nano 45W USB-C o una alternativa multipuerto, evalúa qué dispositivos llevas realmente en tu mochila. Si solo cargas teléfono, auriculares y tablet ligera, un monopuerto de 45W cubre todo en ~52 gramos. Si necesitas cargar portátil y móvil a la vez cada noche, un modelo de 65W multipuerto evita turnar cables.",
+      "El segundo factor clave es el cable USB-C: para aprovechar los 45W PPS en Samsung necesitas un cable certificado de 5A (100W o 240W con chip E-Marker), preferiblemente trenzado de 1,5 o 2 metros. Por último, verifica en Amazon si estás comprando la clavija europea fija (Tipo C) o la americana plegable (Tipo A) según tu lugar de residencia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Anker Nano 45W USB-C incluye el cable en la caja?",
+      "answer": "Depende de la edición concreta que compres en Amazon. Algunas variantes de lanzamiento en caja estándar incluyen solo el bloque cargador, mientras que ciertos packs promocionales añaden un cable USB-C a USB-C de 1,8 metros. Revisa siempre la sección de contenido de la caja antes de finalizar el pedido."
+    },
+    {
+      "question": "¿Sirve el Anker Nano 45W para cargar un MacBook Air o portátil ligero?",
+      "answer": "Sí, funciona sin problemas con un MacBook Air M1, M2 o M3 y con la mayoría de ultrabooks que aceptan carga USB-C Power Delivery. Puede mantener el equipo funcionando durante tareas de oficina y navegación mientras recarga la batería, aunque tardará algo más que con un cargador de 65W o 70W."
+    },
+    {
+      "question": "¿Activa la carga rápida de 45W en móviles Samsung Galaxy Ultra?",
+      "answer": "Sí. Gracias a su compatibilidad con el protocolo PPS de alta corriente, activa la Carga Superrápida 2.0 (45W) en modelos como Galaxy S23 Ultra, S24 Ultra y S25 Ultra, siempre que lo utilices junto a un cable USB-C certificado para 5 amperios."
+    },
+    {
+      "question": "¿Necesito un convertidor de voltaje para usarlo en Estados Unidos o Japón?",
+      "answer": "No. El Anker Nano 45W admite automáticamente corriente de 100V a 240V en frecuencias de 50 y 60 Hz. Si compras la versión europea solo necesitarás un adaptador físico de clavija Tipo C a Tipo A, sin transformador de voltaje."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis",
+    "mejores-cargadores-gan-viaje-multipuerto-usb-c",
+    "mejores-cargadores-inalambricos-plegables-3-en-1-qi2-viaje",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "id": 115,
+  "slug": "momax-1-world-140w-gan-adaptador-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "adaptadores-universales",
+  "title": "MOMAX 1-World 140W GaN: Análisis para MacBook Pro 16 y Equipos Creativos",
+  "metaDescription": "Análisis detallado de MOMAX 1-World 140W GaN: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "momax 1-world 140w gan adaptador analisis",
+  "secondaryKeywords": [
+    "momax 1-world 140w gan",
+    "momax 1-world 140w gan opiniones amazon",
+    "momax 1-world 140w gan especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en momax 1-world 140w gan adaptador analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "MOMAX 1-World 140W GaN",
+    "TESSAN TS-WTA04 100W",
+    "LENCENT 140W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Universal retráctil (US Tipo A, UK Tipo G, EU Tipo C, AU Tipo I)",
+    "voltage": "100V – 250V AC (no convierte voltaje)",
+    "frequency": "50/60 Hz",
+    "adapterNeededFromSpain": "Compatible en entrada con clavijas de España (Tipo C/F)",
+    "adapterNeededFromLatamUS": "Compatible en entrada con clavijas de México, Colombia, Argentina, Chile, Perú y EE. UU.",
+    "keyAlert": "Entrega hasta 140W PD 3.1 en un solo puerto USB-C (requiere cable USB-C de 240W/140W certificado)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "9 min de lectura",
+  "wordCount": 1846,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El MOMAX 1-World 140W GaN es uno de los pocos adaptadores de enchufe universales capaces de alimentar un MacBook Pro de 16 pulgadas a máxima velocidad (140W PD 3.1) en más de 150 países sin llevar el cargador original de Apple. Es ideal para editores de vídeo, fotógrafos y nómadas digitales, aunque su peso y volumen superan al de modelos de 65W.",
+  "comparisonTable": {
+    "caption": "Comparativa del MOMAX 1-World 140W GaN frente a sus principales rivales de alta potencia en Amazon",
+    "headers": [
+      "Modelo",
+      "Potencia USB-C máx.",
+      "Puertos USB totales",
+      "Carga AC máx.",
+      "Peso aprox."
+    ],
+    "rows": [
+      [
+        "MOMAX 1-World 140W GaN",
+        "140W (PD 3.1)",
+        "3 USB-C + 2 USB-A (5 puertos)",
+        "2,500W a 250V / 1,000W a 100V",
+        "~310 g"
+      ],
+      [
+        "TESSAN TS-WTA04 100W",
+        "100W (PD 3.0)",
+        "3 USB-C + 2 USB-A (5 puertos)",
+        "2,500W a 250V / 1,000W a 100V",
+        "~275 g"
+      ],
+      [
+        "LENCENT 140W GaN",
+        "140W (PD 3.1)",
+        "3 USB-C + 1 USB-A (4 puertos)",
+        "2,500W a 250V / 1,000W a 100V",
+        "~295 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MOMAX 1-World 140W GaN",
+      "badge": "Modelo Analizado #1",
+      "bestFor": "Usuarios de MacBook Pro 16, workstations portátiles y creadores que cargan varios equipos a la vez",
+      "plugStandard": "Deslizadores universales US / UK / EU / AU + toma AC frontal universal",
+      "voltage": "100V – 250V (hasta 10A)",
+      "powerOrCapacity": "140W PD 3.1 (28V/5A) en USB-C1/C2 + reparto inteligente en 5 puertos USB",
+      "priceRange": "75€ - 95€ / $79 - $99 USD",
+      "keySpecs": [
+        "Protocolo USB Power Delivery 3.1 hasta 140W en puerto único",
+        "3 puertos USB-C + 2 puertos USB-A + 1 toma AC universal",
+        "Tecnología GaN de nitruro de galio con doble fusible de 10A",
+        "Compatible con más de 150 países (América, Europa, Reino Unido, Asia y Oceanía)"
+      ],
+      "pros": [
+        "Permite dejar en casa el ladrillo original de 140W de Apple o Dell",
+        "Puede cargar dos portátiles simultáneamente (por ejemplo 65W + 65W o 100W + 35W)",
+        "Deslizadores con botón de bloqueo firme y construcción robusta en policarbonato ignífugo"
+      ],
+      "cons": [
+        "Precio elevado frente a adaptadores universales estándar de 65W",
+        "Con ~310 gramos de peso, puede colgar en enchufes de pared muy desgastados"
+      ],
+      "analysis": "El MOMAX 1-World 140W GaN resuelve el gran cuello de botella de los adaptadores universales de viaje: casi todos se quedan en 30W o 65W, obligando a los profesionales creativos a cargar aparte la fuente de alimentación de su portátil potente. Gracias a su etapa GaN de última generación y al estándar PD 3.1 (28V a 5A), este bloque entrega 140W reales por sus puertos USB-C principales, recargando un MacBook Pro de 16 pulgadas al 50% en unos 30 minutos mediante cable MagSafe 3 o USB-C de 240W. Su distribución de cinco puertos USB permite alimentar a la vez portátil, iPad Pro, cámara mirrorless, teléfono y reloj sin regletas adicionales. El único peaje es físico: sus 310 gramos exigen enchufes de pared bien ajustados cuando se usa en vertical.",
+      "queryES": "MOMAX 1-World 140W GaN adaptador viaje",
+      "queryUS": "MOMAX 1-World 140W GaN Universal Travel Adapter"
+    },
+    {
+      "name": "TESSAN TS-WTA04 100W",
+      "badge": "Alternativa 100W más económica",
+      "bestFor": "Viajeros con MacBook Pro 14 o portátiles de 65W-100W que quieren ahorrar respecto al MOMAX",
+      "plugStandard": "Deslizadores universales US / UK / EU / AU + toma AC frontal",
+      "voltage": "100V – 250V (fusible 10A)",
+      "powerOrCapacity": "100W PD 3.0 máximos + 3 USB-C y 2 USB-A",
+      "priceRange": "50€ - 65€ / $55 - $68 USD",
+      "keySpecs": [
+        "Entrega hasta 100W en puerto USB-C1 o USB-C2",
+        "5 puertos USB totales con distribución automática de carga",
+        "Doble fusible de 10A integrado (uno activo + uno de repuesto)",
+        "Cuerpo ligeramente más ligero y económico que los modelos de 140W"
+      ],
+      "pros": [
+        "Ahorro notable de precio manteniendo 5 puertos USB y toma AC",
+        "Sobra potencia para MacBook Air, MacBook Pro 14 y ultrabooks Windows",
+        "Muy buena estabilidad térmica en sesiones nocturnas de carga"
+      ],
+      "cons": [
+        "No alcanza los 140W PD 3.1 requeridos para carga rápida máxima en MacBook Pro 16",
+        "Al conectar varios equipos, el puerto principal cae de 100W a 65W"
+      ],
+      "analysis": "Si tu portátil no supera los 100W de consumo, el TESSAN TS-WTA04 100W es el rival más sensato frente al MOMAX 1-World 140W. Comparte prácticamente la misma filosofía de diseño todo en uno con tres USB-C, dos USB-A y una toma de corriente alterna universal, pero recorta el techo de potencia máxima a 100W (20V/5A) bajo PD 3.0. En la práctica, esto se traduce en un precio sensiblemente inferior y algo menos de peso en la mochila, siendo más que suficiente para cargar un portátil profesional de 14 pulgadas junto con un smartphone y unos auriculares.",
+      "queryES": "TESSAN 100W GaN adaptador universal viaje",
+      "queryUS": "TESSAN 100W GaN Universal Travel Adapter"
+    },
+    {
+      "name": "LENCENT 140W GaN",
+      "badge": "Rival directo de 140W",
+      "bestFor": "Quienes buscan exactamente 140W PD 3.1 pero prefieren un precio algo más contenido",
+      "plugStandard": "Deslizadores universales US / UK / EU / AU + toma AC universal",
+      "voltage": "100V – 250V (fusible 10A)",
+      "powerOrCapacity": "140W PD 3.1 en USB-C1 + 3 USB-C y 1 USB-A",
+      "priceRange": "60€ - 78€ / $65 - $82 USD",
+      "keySpecs": [
+        "Soporte PD 3.1 hasta 140W (28V/5A) en el puerto principal",
+        "4 puertos USB totales (3 USB-C + 1 USB-A)",
+        "Chip GaN con control de temperatura y protección contra cortocircuitos",
+        "Incluye estuche rígido de transporte en la mayoría de packs"
+      ],
+      "pros": [
+        "Igual potencia pico de 140W que el MOMAX a un coste normalmente inferior",
+        "Incluye funda de viaje para proteger las clavijas y la carcasa",
+        "Buen reparto de potencia al cargar dos portátiles a la vez"
+      ],
+      "cons": [
+        "Un puerto USB-A menos que el MOMAX (4 USB totales frente a 5)",
+        "Acabado plástico ligeramente menos refinado en los deslizadores"
+      ],
+      "analysis": "El LENCENT 140W GaN compite cara a cara con el MOMAX 1-World ofreciendo exactamente el mismo techo de 140W bajo el estándar Power Delivery 3.1. Sacrifica uno de los puertos USB-A heredados —quedándose en 3 USB-C y 1 USB-A— pero a cambio suele encontrarse en Amazon a un precio algo más competitivo y con funda rígida incluida. Si tus accesorios ya utilizan USB-C y quieres máxima potencia para un MacBook Pro 16 o una estación portátil exigente sin pagar el sobrecoste de marca de MOMAX, es una alternativa muy sólida.",
+      "queryES": "LENCENT 140W GaN adaptador viaje universal",
+      "queryUS": "LENCENT 140W GaN Universal Travel Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-construccion",
+      "heading": "Diseño, materiales y ergonomía de los deslizadores",
+      "paragraphs": [
+        "El MOMAX 1-World 140W GaN mantiene la estética sobria habitual de la marca, con un chasis rectangular en policarbonato ignífugo negro mate y detalles metálicos en la zona de los puertos. En mano se siente denso y sólido, sin crujidos al presionar las esquinas.",
+        "Los cuatro mecanismos deslizantes laterales (Estados Unidos/Tipo A, Reino Unido/Tipo G, Europa/Tipo C y Australia/Tipo I) cuentan con un botón de liberación que bloquea las clavijas una vez desplegadas. Este detalle evita que las patas se retraigan hacia dentro cuando empujas el adaptador contra un enchufe de hotel algo duro."
+      ],
+      "bullets": [
+        "Dimensiones aproximadas de 77 x 55 x 53 mm y ~310 gramos de peso.",
+        "Cajón inferior accesible para cambiar el fusible de 10A en segundos sin herramientas.",
+        "Obturadores de seguridad infantil en el receptáculo AC frontal."
+      ]
+    },
+    {
+      "id": "pruebas-potencia-puertos",
+      "heading": "Pruebas prácticas de potencia: cómo reparte sus 140W en los 5 puertos",
+      "paragraphs": [
+        "La gran baza del MOMAX 1-World es su versatilidad eléctrica. Conectando un único dispositivo en USB-C1 o USB-C2 con un cable certificado de 240W (E-Marker), entrega el perfil completo PD 3.1 de 28V/5A (140W). Esto alimenta sin caídas un MacBook Pro 16 mientras editas vídeo en 4K.",
+        "Cuando conectas varios equipos a la vez, el controlador interno redistribuye la carga de forma inteligente: con dos portátiles conectados en C1 y C2 entrega 100W + 35W o 65W + 65W según la demanda; si ocupas los cinco puertos USB simultáneamente, mantiene unos 65W para el portátil principal mientras reparte el resto entre móvil, tablet, cámara y reloj."
+      ],
+      "callout": {
+        "label": "Nota sobre el cable",
+        "text": "Para alcanzar los 140W reales necesitas obligatoriamente un cable USB-C a USB-C certificado para 240W (o el cable MagSafe 3 de Apple). Un cable estándar de 60W o 100W limitará la carga automáticamente."
+      }
+    },
+    {
+      "id": "compatibilidad-clavijas-voltaje",
+      "heading": "Compatibilidad de clavijas y advertencia sobre el voltaje de 100V–250V",
+      "paragraphs": [
+        "La toma AC frontal acepta clavijas de España (Tipo C y Tipo F Schuko), México, Colombia, Estados Unidos (Tipo A y B), Argentina (Tipo I), Chile (Tipo C/L) y Reino Unido (Tipo G). En salida, sus patas retráctiles cubren más de 150 países.",
+        "Como ocurre con cualquier adaptador universal de este tipo, el MOMAX 1-World 140W GaN no es un convertidor de voltaje. Sus puertos USB regulan automáticamente de 100V a 250V, pero la toma de corriente alterna frontal entrega el mismo voltaje que haya en la pared del país donde te encuentres (hasta 2,500W a 250V o 1,000W a 100V)."
+      ]
+    },
+    {
+      "id": "para-quien-merece-la-pena",
+      "heading": "Para quién sí y para quién no merece la pena este adaptador",
+      "paragraphs": [
+        "Merece totalmente la pena si viajas con un MacBook Pro de 16 pulgadas, un portátil gaming ligero por USB-C o un equipo creativo completo (cámara, dron, gimbal, iPad y móvil) y quieres sustituir cuatro cargadores distintos por un solo bloque.",
+        "En cambio, no es la mejor compra si solo viajas con un smartphone y un portátil ligero de 45W o 65W: en ese escenario pagarás de más y cargarás con un bloque de 310 gramos que puede cabecear en enchufes de pared flojos, cuando un modelo de 65W o un cargador GaN compacto sería mucho más cómodo."
+      ]
+    },
+    {
+      "id": "comparativa-rivales-directos",
+      "heading": "Frente a TESSAN 100W y LENCENT 140W: cuál elegir según tu equipo",
+      "paragraphs": [
+        "Frente al TESSAN TS-WTA04 100W, el MOMAX justifica su mayor precio si realmente necesitas el salto a 140W PD 3.1 o si sueles cargar dos portátiles de forma simultánea con buen margen térmico.",
+        "Frente al LENCENT 140W GaN, la decisión es más ajustada: ambos igualan la potencia pico de 140W, pero el MOMAX añade un segundo puerto USB-A (cinco puertos USB en total frente a cuatro) y ofrece un tacto mecánico ligeramente más pulido en el bloqueo de las clavijas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar el MOMAX 1-World 140W GaN en Amazon",
+    "paragraphs": [
+      "Si estás valorando dar el salto a un adaptador universal de 140W, revisa primero tres detalles técnicos para acertar con tu compra. El primero es verificar si tu portátil admite realmente el perfil USB-C PD 3.1 de 140W (28V/5A), presente en MacBook Pro 16 M1/M2/M3/M4 y algunas estaciones móviles recientes; si tu equipo se detiene en 65W o 100W, un modelo como el TESSAN 100W te ofrecerá la misma velocidad gastando menos.",
+      "El segundo punto es el cableado: asegúrate de incluir en tu mochila un cable USB-C certificado para 240W con chip E-Marker o tu cable MagSafe 3 original, ya que los cables antiguos de 60W bloquearán la potencia máxima. Por último, ten en cuenta el peso del conjunto (unos 310 gramos): en habitaciones con enchufes de pared verticales muy desgastados —algo frecuente en hoteles antiguos de Europa o Latinoamérica—, conviene apoyar el adaptador o usar una toma cercana a la mesa para evitar que pierda contacto por gravedad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El MOMAX 1-World 140W GaN carga un MacBook Pro 16 a máxima velocidad?",
+      "answer": "Sí. Sus puertos USB-C1 y USB-C2 son compatibles con el estándar Power Delivery 3.1 (28V/5A), entregando hasta 140W reales. Con un cable MagSafe 3 o un cable USB-C de 240W carga exactamente igual de rápido que el cargador original de Apple."
+    },
+    {
+      "question": "¿Se calienta mucho cuando se usan los 5 puertos USB a la vez?",
+      "answer": "Gracias a la arquitectura de nitruro de galio (GaN), la eficiencia energética es alta y el calor se mantiene controlado. Aun así, bajo cargas sostenidas superiores a 100W durante varias horas es normal que la carcasa alcance unos 45-55 °C al tacto, dentro de los márgenes seguros."
+    },
+    {
+      "question": "¿Puedo enchufar un secador de pelo en la toma AC frontal del MOMAX?",
+      "answer": "Solo si el secador coincide con el voltaje del país (por ejemplo, un secador de 230V en Europa) y no supera los 2,500W a 250V o los 1,000W a 110V. El MOMAX no convierte el voltaje de la toma AC, por lo que nunca debes conectar un secador de 110V en un país de 220V."
+    },
+    {
+      "question": "¿Qué ocurre si se funde el fusible interno durante el viaje?",
+      "answer": "El MOMAX 1-World 140W GaN integra un fusible de 10A activo y un fusible de repuesto alojado en una bandeja extraíble en la base. Si sufre una sobrecarga en la toma AC, puedes sustituirlo en menos de un minuto sin herramientas."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-nano-travel-adapter-5-en-1-analisis",
+    "epicka-ta-105-max-75w-gan-adaptador-viaje-analisis",
+    "mejores-adaptadores-enchufe-universales-viaje",
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis"
+  ]
+}

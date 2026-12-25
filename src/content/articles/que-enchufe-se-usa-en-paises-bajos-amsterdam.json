@@ -1,0 +1,218 @@
+{
+  "id": 64,
+  "slug": "que-enchufe-se-usa-en-paises-bajos-amsterdam",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Países Bajos y Ámsterdam: Tipo C y F Schuko",
+  "metaDescription": "Descubre que enchufe se usa en paises bajos amsterdam: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en paises bajos amsterdam",
+  "secondaryKeywords": [
+    "adaptador enchufe paises bajos amsterdam",
+    "voltaje en paises bajos amsterdam",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en paises bajos amsterdam con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa Tipo E/F",
+    "Anker Nano Travel Adapter"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C (Europlug) y Tipo F (Schuko)",
+    "voltage": "230 V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "No necesitas adaptador (enchufes idénticos a España)",
+    "adapterNeededFromLatamUS": "Sí desde México, Colombia, Perú, EE. UU. y Argentina; no en clavija C fina desde Chile",
+    "keyAlert": "En casas históricas estrechas y barcos-hotel de los canales de Ámsterdam los enchufes pueden estar lejos de la cama; lleva un cable USB-C de 2 metros."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "7 min de lectura",
+  "wordCount": 1450,
+  "directAnswer": "En Países Bajos y Ámsterdam se utilizan los enchufes Tipo C (dos clavijas redondas finas sin tierra) y Tipo F o Schuko (dos clavijas redondas gruesas con clips laterales de toma de tierra), a 230 V y 50 Hz. Si viajas desde España no necesitas adaptador; si viajas desde México, Colombia, Perú, EE. UU. o Argentina, necesitarás un adaptador hacia Tipo C o F.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Países Bajos y Ámsterdam según país de origen",
+    "headers": [
+      "País de origen",
+      "Clavija / Voltaje origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor de voltaje?",
+      "Recomendación práctica"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (230V 50Hz)",
+        "No",
+        "No",
+        "Conexión directa en Ámsterdam, Róterdam y Utrecht. Útil llevar cable largo o regleta."
+      ],
+      [
+        "México",
+        "Tipo A / B (127V 60Hz)",
+        "Sí (hacia Tipo F / C)",
+        "Solo en aparatos de 110-127V fijos",
+        "Adaptador Schuko Tipo F para portátiles y móviles; evita secadores mexicanos de 127V."
+      ],
+      [
+        "Colombia",
+        "Tipo A / B (110V 60Hz)",
+        "Sí (hacia Tipo F / C)",
+        "Solo en aparatos de 110-120V fijos",
+        "Cargadores 100-240V funcionan solo con adaptador físico; no conectes planchas de 110V."
+      ],
+      [
+        "Argentina",
+        "Tipo I / C (220V 50Hz)",
+        "Sí para Tipo I; no para Tipo C",
+        "No (220V compatible con 230V)",
+        "Usa adaptador de Tipo I a Tipo F para notebooks y cargadores con tres patas oblicuas."
+      ],
+      [
+        "Chile",
+        "Tipo C / L (220V 50Hz)",
+        "No en Tipo C; sí en Tipo L grueso",
+        "No (220V compatible con 230V)",
+        "Clavijas Tipo C entran directo; el tercer pin central de la Tipo L no encaja en Schuko."
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C (220V 60Hz)",
+        "Sí para A/B; no para C",
+        "No (220V compatible con 230V)",
+        "Necesitarás adaptador europeo Tipo F si tus cargadores tienen patas planas americanas."
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B (120V 60Hz)",
+        "Sí (hacia Tipo F / C)",
+        "Sí en equipos de 120V exclusivamente",
+        "Lleva adaptador Tipo F con tierra y verifica siempre la etiqueta INPUT 100-240V."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador de Enchufe Europeo Tipo E/F con 2 USB-A y 1 USB-C",
+      "badge": "Práctico para hoteles de Ámsterdam",
+      "bestFor": "Viajeros desde México, Colombia, Perú, EE. UU. o Argentina que quieren adaptar sus clavijas al estándar neerlandés y ganar puertos USB",
+      "plugStandard": "Entrada universal / Salida Tipo E/F (Schuko)",
+      "voltage": "100-250V AC (solo adaptador físico)",
+      "powerOrCapacity": "2500W máx. AC + 15W USB compartidos",
+      "priceRange": "15 € - 22 € / $16 - $24 USD",
+      "keySpecs": [
+        "Conector Schuko Tipo E/F con toma de tierra real",
+        "1 toma AC frontal + 2 USB-A + 1 USB-C (5V/3A)",
+        "Capacidad hasta 2500W (10A a 250V)"
+      ],
+      "pros": [
+        "Ajuste muy firme en tomas Schuko empotradas de Ámsterdam",
+        "Multiplica un solo enchufe de habitación en 4 salidas útiles",
+        "Diseño compacto que no bloquea el interruptor de luz contiguo"
+      ],
+      "cons": [
+        "El USB-C de 15W no ofrece carga rápida para laptops",
+        "No convierte el voltaje de 230V a 110V"
+      ],
+      "analysis": "En las clásicas casas estrechas del centro de Ámsterdam convertidas en hoteles boutique o apartamentos, los enchufes disponibles suelen ubicarse junto al escritorio o detrás de la mesa y casi nunca sobran. Este adaptador TESSAN Tipo E/F permite a quienes viajan desde América conectar su portátil en la toma frontal AC de 2500W mientras recargan el teléfono, el reloj y la batería externa en los tres puertos USB integrados. Su base Schuko encaja sin holguras incluso en placas dobles verticales.",
+      "queryES": "TESSAN Adaptador Enchufe Europeo Tipo E F USB C",
+      "queryUS": "TESSAN European Travel Plug Adapter Type E F USB C"
+    },
+    {
+      "name": "Anker Nano Travel Adapter (5-en-1)",
+      "badge": "Compacto para rutas por Europa",
+      "bestFor": "Viajeros que combinan Países Bajos con Reino Unido (Eurostar a Londres) u otros países europeos",
+      "plugStandard": "Universal retráctil (Tipo A, C, G, I)",
+      "voltage": "100-240V AC (sin conversión de voltaje)",
+      "powerOrCapacity": "20W USB-C PD + USB-A + toma AC",
+      "priceRange": "24 € - 32 € / $25 - $33 USD",
+      "keySpecs": [
+        "Clavijas deslizantes para Europa (Tipo C), Reino Unido (Tipo G), EE. UU. y Australia",
+        "Puerto USB-C de 20W para carga rápida de smartphones",
+        "Obturadores de seguridad y tamaño de bolsillo"
+      ],
+      "pros": [
+        "Ideal si tu itinerario incluye tren de Ámsterdam a Londres (cambio de Tipo F a Tipo G)",
+        "Carga rápida de 20W en el USB-C sin llevar cargador extra de móvil",
+        "Acabado de alta calidad y peso muy contenido"
+      ],
+      "cons": [
+        "La clavija Tipo C carece de toma de tierra física",
+        "No apto para electrodomésticos de gran potencia continua"
+      ],
+      "analysis": "Muchos viajeros aprovechan su estancia en Ámsterdam para cruzar en tren Eurostar hacia Londres o continuar hacia otros destinos internacionales. En esos casos, el Anker Nano Travel Adapter es más versátil que un adaptador fijo europeo porque incorpora también el deslizador británico Tipo G y el americano Tipo A. Su puerto USB-C de 20W recarga un iPhone o Android al 50 % en media hora, dejando libre la toma AC frontal para el cargador de tu ordenador portátil.",
+      "queryES": "Anker Nano Travel Adapter 5 en 1",
+      "queryUS": "Anker Nano Travel Adapter 5 in 1"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tipos de clavija exactos en Países Bajos: Tipo C y Tipo F (Schuko)",
+      "paragraphs": [
+        "Países Bajos sigue íntegramente el estándar eléctrico europeo continental. En Ámsterdam, Róterdam, La Haya y Utrecht encontrarás bases de enchufe Tipo F (Schuko), reconocibles por su hueco circular con dos orificios redondos de 4,8 mm y dos clips metálicos superior e inferior para la toma de tierra, junto con tomas planas Tipo C (Europlug) en luminarias o alojamientos antiguos.",
+        "La compatibilidad entre ambos formatos es total para clavijas finas de dos pines: cualquier enchufe Tipo C entra de forma segura en una base Schuko Tipo F. En los trenes NS (Nederlandse Spoorwegen) y en el aeropuerto de Schiphol, los puntos de carga también utilizan bases Schuko estándar."
+      ],
+      "bullets": [
+        "Tipo C: dos pines redondos de 4 mm sin tierra, común en cargadores de móvil y cámaras.",
+        "Tipo F (Schuko): dos pines de 4,8 mm con tierra lateral, estándar en portátiles, regletas y electrodomésticos.",
+        "En barcos-hotel (houseboats) y edificios históricos de canales es frecuente encontrar regletas múltiples ya instaladas por la escasez de tomas de pared."
+      ]
+    },
+    {
+      "heading": "Voltaje, frecuencia y particularidades de los alojamientos neerlandeses",
+      "paragraphs": [
+        "La red eléctrica de Países Bajos opera a 230 V y 50 Hz, exactamente igual que España, Francia o Alemania. La estabilidad del suministro es excelente tanto en grandes ciudades como en pueblos rurales, por lo que no tendrás problemas de caídas de tensión al cargar equipos sensibles.",
+        "El único detalle práctico que sorprende a muchos viajeros en Ámsterdam es la distribución de los enchufes en edificios históricos estrechos de los siglos XVII y XVIII: a menudo hay solo una o dos tomas en la pared opuesta a la cama. Llevar un cable USB-C de al menos 2 metros o una batería externa evita tener que dejar el teléfono cargando lejos de la mesita de noche."
+      ],
+      "callout": {
+        "label": "Verificación rápida",
+        "text": "Antes de viajar desde América, revisa la letra pequeña de tus cargadores: si pone INPUT 100-240V ~ 50/60Hz, funcionan directo en los 230V de Países Bajos usando solo un adaptador de clavija."
+      }
+    },
+    {
+      "heading": "Viajeros desde España vs. Latinoamérica y Estados Unidos",
+      "paragraphs": [
+        "Si viajas desde España, no necesitas comprar ningún adaptador ni convertidor para Países Bajos. Todos tus cargadores, secadores de pelo, cepillos eléctricos y portátiles encajan de forma nativa en Ámsterdam y en el aeropuerto de Schiphol.",
+        "Si llegas desde México, Colombia, Perú o Estados Unidos con clavijas planas Tipo A o B, necesitarás obligatoriamente un adaptador hacia Tipo C o Tipo F. Desde Argentina, las clavijas Tipo I en diagonal también requieren adaptador hacia Schuko; mientras que desde Chile los cargadores de dos patas redondas Tipo C entran directo, pero el tercer pin central de la clavija Tipo L no es compatible con el Schuko neerlandés."
+      ]
+    },
+    {
+      "heading": "Qué ocurre con secadores, planchas Dyson/GHD y portátiles",
+      "paragraphs": [
+        "Cualquier ordenador portátil, tablet, smartphone, consola portátil o cámara moderna integra fuentes multivoltaje de 100-240 V. Esto garantiza que un MacBook o portátil Windows comprado en México, Colombia o EE. UU. cargará sin riesgos en Ámsterdam con un simple adaptador físico.",
+        "En cambio, los secadores de pelo, planchas GHD y moldeadores Dyson Airwrap no suelen ser multivoltaje. Los adquiridos en España, Argentina o Chile (220-240 V) funcionan con total normalidad en Países Bajos, pero los modelos comprados en EE. UU., México o Colombia (120 V fijos) se averiarán o quemarán si los conectas a 230 V mediante un adaptador simple. En ese caso, aprovecha el secador del alojamiento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador de enchufe para viajar a Ámsterdam desde España?",
+      "answer": "No. Países Bajos utiliza los mismos enchufes Tipo C y Tipo F (Schuko) a 230 V y 50 Hz que España. Todos tus cargadores y aparatos españoles se conectan directamente sin adaptador."
+    },
+    {
+      "question": "¿El adaptador europeo sirve tanto en Países Bajos como en Bélgica o Alemania?",
+      "answer": "Sí. Un adaptador Tipo F (Schuko) con orificio central compatible (Tipo E/F) funciona sin problemas en Países Bajos, Alemania, Bélgica, Francia, España y la mayor parte de Europa continental."
+    },
+    {
+      "question": "¿Puedo usar mi secador o plancha de pelo de México o EE. UU. en Ámsterdam?",
+      "answer": "Solo si indica expresamente 100-240V o tiene selector manual de voltaje. La gran mayoría de secadores y planchas de Norteamérica funcionan solo a 120V y se dañarán al enchufarlos a los 230V de Países Bajos."
+    },
+    {
+      "question": "¿Hay enchufes en los trenes de Países Bajos y en el aeropuerto de Schiphol?",
+      "answer": "Sí. Los trenes Intercity modernos de NS cuentan con tomas Tipo F (y muchos puertos USB) en primera y segunda clase, y el aeropuerto de Schiphol dispone de abundantes zonas de carga Schuko y USB."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

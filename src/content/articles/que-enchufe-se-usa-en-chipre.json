@@ -1,0 +1,223 @@
+{
+  "id": 58,
+  "slug": "que-enchufe-se-usa-en-chipre",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Chipre: Tipo G de 3 Clavijas (230V 50Hz)",
+  "metaDescription": "Descubre que enchufe se usa en chipre: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en chipre",
+  "secondaryKeywords": [
+    "adaptador enchufe chipre",
+    "voltaje en chipre",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en chipre con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Tipo G UK",
+    "EPICKA TA-105 Universal"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo G (3 clavijas rectangulares gruesas, estándar británico)",
+    "voltage": "230V",
+    "frequency": "50Hz",
+    "adapterNeededFromSpain": "Sí, necesitas adaptador Tipo G; los enchufes europeos Tipo F y C no encajan en las tomas chipriotas.",
+    "adapterNeededFromLatamUS": "Sí, necesitas adaptador Tipo G; además verifica que tus cargadores acepten 100-240V si viajas desde países de 110V-127V.",
+    "keyAlert": "Tanto en la República de Chipre (Lárnaca, Limasol, Pafos) como en Chipre del Norte se utiliza el enchufe Tipo G con interruptor de pared."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1338,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En todo Chipre se utiliza el enchufe Tipo G de tres clavijas rectangulares (estándar británico), con un voltaje de 230V y frecuencia de 50Hz. Cualquier viajero que llegue desde España, Latinoamérica o Estados Unidos necesita un adaptador Tipo G, tanto en la República de Chipre como en la zona norte de la isla.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Chipre según país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe en origen",
+      "Voltaje en origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo F / C",
+        "230V / 50Hz",
+        "Sí (a Tipo G)",
+        "No (mismo voltaje y frecuencia)"
+      ],
+      [
+        "México",
+        "Tipo A / B",
+        "127V / 60Hz",
+        "Sí (a Tipo G)",
+        "Solo en aparatos de 120V fijos (secadores, planchas)"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B",
+        "110V / 60Hz",
+        "Sí (a Tipo G)",
+        "Solo en aparatos de 110V fijos"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C",
+        "220V / 50Hz",
+        "Sí (a Tipo G)",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Chile",
+        "Tipo L / C",
+        "220V / 50Hz",
+        "Sí (a Tipo G)",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C",
+        "220V / 60Hz",
+        "Sí (a Tipo G)",
+        "No (revisar motores sensibles a 50Hz)"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B",
+        "120V / 60Hz",
+        "Sí (a Tipo G)",
+        "Solo en equipos de 120V no multivoltaje"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Tipo G UK/Chipre con 2 USB-A y 1 USB-C",
+      "badge": "Más vendido",
+      "bestFor": "Viajeros que buscan un adaptador específico para Chipre compacto, fiable y con salidas USB integradas",
+      "plugStandard": "Entrada universal / europea hacia salida Tipo G",
+      "voltage": "100V-250V (hasta 3250W / 13A)",
+      "powerOrCapacity": "3250W AC + USB-C 15W + 2 USB-A 12W",
+      "priceRange": "15 € - 20 € / $16 - $22",
+      "keySpecs": [
+        "Clavija Tipo G con fusible reemplazable de 13A",
+        "1 toma AC compatible con Schuko y Tipo A/B/C",
+        "3 puertos USB frontales para carga nocturna",
+        "Carcasa compacta resistente al calor"
+      ],
+      "pros": [
+        "Fijación sólida en tomas Tipo G sin descolgarse de la pared",
+        "Admite sin problema cargadores de portátil y secadores europeos de 230V",
+        "Evita llevar múltiples adaptadores sueltos en la maleta"
+      ],
+      "cons": [
+        "El puerto USB-C de 15W no alcanza potencia de carga rápida para laptops",
+        "Solo sirve para países con enchufe Tipo G"
+      ],
+      "analysis": "El adaptador TESSAN Tipo G es la opción más cómoda si Chipre es tu único destino del viaje. Al estar diseñado exclusivamente para tomas británicas, resulta mucho más compacto y firme en la pared que un adaptador universal deslizante. Su toma AC de hasta 3250W te permite conectar un cargador GaN potente o un secador europeo de 230V mientras cargas el móvil y los auriculares en los tres puertos USB.",
+      "queryES": "TESSAN Adaptador Enchufe UK Chipre Tipo G",
+      "queryUS": "TESSAN Type G Cyprus UK Travel Adapter"
+    },
+    {
+      "name": "EPICKA TA-105 Adaptador Universal de Viaje con USB-C",
+      "badge": "Multidestino",
+      "bestFor": "Quienes combinan Chipre con escalas en Grecia, Turquía o Medio Oriente en un mismo itinerario",
+      "plugStandard": "Salida retráctil Tipos A, C, G e I",
+      "voltage": "100V-240V (máx. 2400W a 240V / 10A)",
+      "powerOrCapacity": "4 USB-A + 1 USB-C + toma AC universal",
+      "priceRange": "22 € - 28 € / $22 - $27",
+      "keySpecs": [
+        "Clavijas retráctiles para más de 150 países incluido Tipo G",
+        "Fusible de 10A con repuesto integrado en la carcasa",
+        "Carga simultánea de hasta 6 dispositivos",
+        "Funda rígida de viaje incluida"
+      ],
+      "pros": [
+        "Sirve tanto en Chipre (Tipo G) como en Grecia o Turquía (Tipo F/C)",
+        "Incluye fusible de repuesto dentro del propio cuerpo",
+        "Funda protectora muy útil para llevarlo en mochila"
+      ],
+      "cons": [
+        "Más voluminoso que un adaptador fijo Tipo G",
+        "Límite de 10A (2400W), algo justo para secadores muy potentes"
+      ],
+      "analysis": "Si tu ruta por el Mediterráneo oriental incluye escala en Atenas o Estambul antes de aterrizar en Lárnaca o Pafos, el EPICKA TA-105 te evita llevar adaptadores distintos. En Chipre despliegas la clavija Tipo G y tienes cubierta la toma principal más cinco puertos USB para la familia, recordando siempre que su fusible de 10A está pensado para electrónica y no para estufas o planchas industriales.",
+      "queryES": "EPICKA TA-105 Adaptador Universal Viaje",
+      "queryUS": "EPICKA TA-105 Universal Travel Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "enchufes-en-chipre",
+      "heading": "Qué enchufe hay en Chipre: estándar Tipo G en toda la isla",
+      "paragraphs": [
+        "Muchos viajeros asocian Chipre con Grecia por el idioma y la cercanía cultural, pero en electricidad ocurre lo contrario: Grecia usa clavijas europeas Tipo F y C, mientras que Chipre mantiene el estándar británico Tipo G de tres clavijas rectangulares desde su etapa bajo administración británica hasta 1960.",
+        "Esta norma aplica por igual en toda la geografía de la isla, incluyendo Lárnaca, Limasol, Pafos, Ayia Napa, Nicosia y la parte norte (Girne/Kyrenia o Famagusta). Todas las tomas de pared cuentan con un interruptor individual junto al enchufe y obturadores internos de seguridad que impiden introducir enchufes europeos de dos pines redondos sin un adaptador."
+      ],
+      "bullets": [
+        "En resorts de costa y hoteles modernos de Limasol o Pafos es frecuente encontrar puertos USB-A en las mesillas de noche, pero siempre necesitarás adaptador Tipo G para el cargador del portátil.",
+        "En los baños chipriotas solo verás tomas de baja potencia para maquinilla de afeitar ('Shavers Only' 115V/230V), nunca tomas Tipo G normales."
+      ],
+      "callout": {
+        "label": "Escalas en Grecia o Turquía",
+        "text": "Si vuelas a Chipre haciendo escala en Atenas o Estambul, recuerda que allí las tomas son Tipo F/C (europeas). Si quieres un solo accesorio para todo el viaje, elige un adaptador universal que incluya tanto Tipo G como Tipo C/F."
+      }
+    },
+    {
+      "id": "voltaje-frecuencia-chipre",
+      "heading": "Voltaje y frecuencia en Chipre según tu país de salida",
+      "paragraphs": [
+        "La red eléctrica chipriota funciona a 230V y 50Hz. Esto significa que quienes viajan desde España, Argentina o Chile tienen exactamente el mismo voltaje nominal que en casa y no requieren transformador ni convertidor para ningún aparato, únicamente el adaptador físico a Tipo G.",
+        "Quienes viajan desde México (127V / 60Hz), Colombia (110V / 60Hz) o Estados Unidos (120V / 60Hz) deben revisar que sus equipos indiquen '100-240V ~ 50/60Hz'. Los cargadores de móviles, portátiles, cámaras y baterías externas cumplen esa especificación sin excepción; los secadores, rizadores o planchas de pelo americanos de 120V fijos no pueden enchufarse directamente."
+      ]
+    },
+    {
+      "id": "aire-acondicionado-calor-secadores-chipre",
+      "heading": "Aparatos de calor, secadores y carga en verano en Chipre",
+      "paragraphs": [
+        "Durante los meses de verano en Chipre, las temperaturas superan con facilidad los 35 grados y los alojamientos exigen un uso intensivo del aire acondicionado. En muchos apartamentos turísticos y villas de alquiler, el aire acondicionado y el termo del agua caliente tienen sus propios interruptores de alta potencia en la pared; no los confundas con el interruptor del enchufe de la habitación.",
+        "Si llevas un secador o plancha de pelo europea de 230V (como una GHD o Dyson comprada en España), asegúrate de conectarla a un adaptador Tipo G certificado de 13A. Evita adaptadores turísticos baratos de supermercado sin toma de tierra real o limitados a 6A, ya que pueden calentarse en exceso al alimentar resistencias de 2000W."
+      ]
+    },
+    {
+      "id": "donde-comprar-adaptador-chipre",
+      "heading": "Dónde comprar un adaptador en Chipre y qué llevar desde casa",
+      "paragraphs": [
+        "En los aeropuertos de Lárnaca (LCA) y Pafos (PFO), así como en minimarkets de Ayia Napa o Protaras, venden adaptadores Tipo G simples por unos 5 a 10 euros. Sin embargo, suelen ser adaptadores pasivos básicos de plástico ligero sin puertos USB y, en ocasiones, con poca tolerancia para clavijas Schuko gruesas con toma de tierra.",
+        "La alternativa más práctica es llevar desde casa un adaptador Tipo G de marca contrastada con USB-C integrado o un cargador GaN de 65W junto con tu adaptador. Si viajas con varios dispositivos fotográficos, drones y teléfonos, añadir una pequeña regleta de viaje europea conectada a un único adaptador Tipo G de 13A resuelve la falta de enchufes en habitaciones antiguas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El enchufe de Chipre es igual que el de Grecia?",
+      "answer": "No. Grecia utiliza enchufes europeos Tipo F y Tipo C de dos clavijas redondas, mientras que Chipre utiliza el enchufe Tipo G británico de tres clavijas rectangulares. Aunque el voltaje (230V y 50Hz) es idéntico en ambos países, tu cargador europeo no entrará en Chipre sin adaptador."
+    },
+    {
+      "question": "¿Se usa el mismo enchufe en Chipre del Sur y en Chipre del Norte?",
+      "answer": "Sí. Toda la isla de Chipre, tanto la República de Chipre (Lárnaca, Limasol, Pafos, Nicosia sur) como la zona norte (Kyrenia, Famagusta, Nicosia norte), utiliza el estándar Tipo G a 230V y 50Hz."
+    },
+    {
+      "question": "¿Necesito convertidor de voltaje en Chipre si viajo desde España o Argentina?",
+      "answer": "No. España (230V/50Hz) y Argentina (220V/50Hz) comparten voltaje y frecuencia compatibles con Chipre. Solo necesitas un adaptador físico de tu clavija hacia el Tipo G."
+    },
+    {
+      "question": "¿Qué adaptador necesito si viajo a Chipre desde México o Colombia?",
+      "answer": "Necesitas un adaptador hacia Tipo G para todos tus cargadores multivoltaje (100-240V) de móvil, portátil y cámara. Si además quisieras usar un secador o plancha de pelo que solo funcione a 110V-127V, necesitarías un convertidor de voltaje específico, por lo que es mejor usar el del hotel."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

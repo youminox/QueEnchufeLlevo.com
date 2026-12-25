@@ -1,0 +1,222 @@
+{
+  "id": 68,
+  "slug": "que-enchufe-se-usa-en-dinamarca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Dinamarca y Copenhague: Tipo K, E y C (230V)",
+  "metaDescription": "Descubre que enchufe se usa en dinamarca: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en dinamarca",
+  "secondaryKeywords": [
+    "adaptador enchufe dinamarca",
+    "voltaje en dinamarca",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en dinamarca con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "SKROSS World to Denmark Type K",
+    "TESSAN Adaptador Europa Tipo E/F"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo K, Tipo E, Tipo F y Tipo C",
+    "voltage": "230V",
+    "frequency": "50Hz",
+    "adapterNeededFromSpain": "Ocasional (las clavijas C y E/F entran físicamente en Tipo K, pero pierden la toma a tierra salvo en tomas modernas)",
+    "adapterNeededFromLatamUS": "Sí (obligatorio para México, Colombia, EE. UU., Argentina, Chile y Perú)",
+    "keyAlert": "El enchufe Tipo K danés tiene un tercer orificio inferior semicircular para tierra; un Schuko español entra, pero queda sin conexión a tierra."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1403,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Dinamarca y Copenhague se emplea principalmente el enchufe Tipo K (tres orificios: dos redondos superiores y una ranura semicircular inferior para tierra) junto con el Tipo C, y en edificios renovados el Tipo E y F. La red eléctrica funciona a 230V y 50Hz. Desde España los cargadores entran directo; desde Latinoamérica o EE. UU. necesitas adaptador.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Dinamarca según país de origen",
+    "headers": [
+      "País de origen",
+      "Clavijas habituales",
+      "¿Necesitas adaptador?",
+      "Voltaje y frecuencia origen vs. Dinamarca",
+      "Recomendación técnica"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C y F (Schuko)",
+        "No para cargar / Sí para tierra real en Tipo K",
+        "230V / 50Hz -> 230V / 50Hz",
+        "Cargadores C y F encajan en Tipo K; usa adaptador K en equipos médicos o metálicos"
+      ],
+      [
+        "México",
+        "Tipo A y B (planas)",
+        "Sí, obligatorio",
+        "127V / 60Hz -> 230V / 50Hz",
+        "Adaptador a Tipo K o E/F; revisa que tus equipos soporten 100-240V"
+      ],
+      [
+        "Colombia",
+        "Tipo A y B (planas)",
+        "Sí, obligatorio",
+        "110V / 60Hz -> 230V / 50Hz",
+        "Adaptador Tipo K/C; no conectes secadores de 110V sin transformador"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A y B (planas)",
+        "Sí, obligatorio",
+        "120V / 60Hz -> 230V / 50Hz",
+        "Adaptador a Tipo K o europeo; ideal llevar cargador GaN multivoltaje"
+      ],
+      [
+        "Argentina",
+        "Tipo I (oblicuas) y C",
+        "Sí para Tipo I / No para Tipo C",
+        "220V / 50Hz -> 230V / 50Hz",
+        "Mismo voltaje y frecuencia; adapta solo la forma de la clavija Tipo I"
+      ],
+      [
+        "Chile",
+        "Tipo C y L (3 en línea)",
+        "Sí para Tipo L / No para Tipo C",
+        "220V / 50Hz -> 230V / 50Hz",
+        "El Tipo L de 3 patas en línea no encaja; lleva adaptador Tipo K o Tipo C"
+      ],
+      [
+        "Perú",
+        "Tipo A, B y C",
+        "Sí para A y B / No para C",
+        "220V / 60Hz -> 230V / 50Hz",
+        "Adaptador para clavijas planas; 220V a 230V es totalmente seguro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SKROSS World to Denmark (Adaptador Tipo K con Tierra)",
+      "badge": "Específico certificado Tipo K",
+      "bestFor": "Viajeros con laptops de carcasa metálica, equipos de trabajo o viajeros desde Latam/EE. UU.",
+      "plugStandard": "Entrada universal (A, B, C, E/F, G, I, J, L, N) a salida danesa Tipo K",
+      "voltage": "100V-250V (sin conversión de voltaje)",
+      "powerOrCapacity": "Hasta 2500W (10A / 250V) con pin de tierra danés real",
+      "priceRange": "14€ - 21€ / $15 - $23 USD",
+      "keySpecs": [
+        "Pin inferior semicircular exacto para activar la toma a tierra Tipo K",
+        "Acepta clavijas Schuko españolas sin perder la protección a tierra",
+        "Diseño suizo compacto con protección infantil integrada"
+      ],
+      "pros": [
+        "Garantiza toma a tierra real en tomas danesas clásicas (algo que un Schuko directo no hace)",
+        "Compatible también en alojamientos antiguos de Copenhague o Jutlandia",
+        "Sujeción muy firme sin holguras ni chispazos al enchufar fuentes de portátil"
+      ],
+      "cons": [
+        "No incluye puertos USB integrados en el cuerpo",
+        "No reduce voltaje de 230V a 110V"
+      ],
+      "analysis": "El SKROSS World to Denmark es la referencia técnica cuando viajas a Dinamarca y quieres respetar al 100 % la normativa eléctrica local. Aunque muchos adaptadores europeos genéricos entran en los dos agujeros superiores del Tipo K, dejan al aire el contacto de tierra. Este modelo incorpora la tercera clavija semicircular inferior, protegiendo tanto cargadores de aluminio como estaciones de trabajo portátiles.",
+      "queryES": "SKROSS adaptador Dinamarca tipo K",
+      "queryUS": "SKROSS World to Denmark Type K adapter"
+    },
+    {
+      "name": "TESSAN Adaptador Europa Tipo E/F con USB-C",
+      "badge": "Polivalente para ruta nórdica",
+      "bestFor": "Rutas que combinan Dinamarca, Suecia y Noruega con dispositivos multivoltaje",
+      "plugStandard": "Salida CEE 7/7 (encaja en Tipo K danés y en Tipo F sueco/noruego)",
+      "voltage": "100V-250V (adaptador pasivo)",
+      "powerOrCapacity": "2500W CA + 2 USB-A y 1 USB-C",
+      "priceRange": "15€ - 22€ / $16 - $24 USD",
+      "keySpecs": [
+        "Compatible físicamente con los enchufes daneses, suecos y noruegos",
+        "Multiplica un solo enchufe de hotel en una toma CA y tres puertos USB",
+        "Peso ligero inferior a 110 gramos"
+      ],
+      "pros": [
+        "Sirve en toda Escandinavia sin cambiar de adaptador entre países",
+        "Práctico para cargar móvil, auriculares y cámara a la vez en la mesilla",
+        "Precio contenido y disponibilidad inmediata en Amazon"
+      ],
+      "cons": [
+        "En tomas Tipo K antiguas sin clips laterales, el bloque no conecta la tierra",
+        "Carga USB pensada para noche (no sustituye a un cargador GaN de portátil)"
+      ],
+      "analysis": "Si tu itinerario cruza el puente de Øresund hacia Malmö o continúa en ferry hacia Noruega, el TESSAN europeo Tipo E/F resulta mucho más práctico que un adaptador exclusivo Tipo K. Sus dos clavijas de 4,8 mm entran sin resistencia en los tomacorrientes de Copenhague y añaden tres puertos USB para despejar la mochila.",
+      "queryES": "TESSAN adaptador enchufe europeo tipo E F",
+      "queryUS": "TESSAN European travel plug adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "enchufe-tipo-k-dinamarca",
+      "heading": "El enchufe Tipo K de Dinamarca: la famosa 'carita sonriente' y su compatibilidad",
+      "paragraphs": [
+        "Dinamarca mantiene uno de los estándares eléctricos más peculiares de Europa: el Tipo K (norma DS 60884-2-D1). Al mirarlo en la pared parece una cara sonriente: dos orificios redondos superiores de 4,8 mm separados por 19 mm y, justo debajo en el centro, una tercera ranura semicircular destinada a la toma a tierra.",
+        "La buena noticia es que Dinamarca armonizó progresivamente sus instalaciones permitiendo también el Tipo E (en edificios modernos desde 2008) y el Tipo F (Schuko desde 2011). Además, cualquier clavija Tipo C (Europlug de dos patas finas) entra directamente en un enchufe Tipo K sin necesidad de adaptador."
+      ],
+      "bullets": [
+        "Tipo K: estándar tradicional danés presente en la mayoría de hoteles, apartamentos y oficinas.",
+        "Tipo C: compatible al 100 % en Dinamarca para cargadores de móvil, tablet y cámaras.",
+        "Tipo F (Schuko español/alemán): entra físicamente en la toma Tipo K, pero la conexión a tierra queda desconectada."
+      ]
+    },
+    {
+      "id": "voltaje-frecuencia-dinamarca",
+      "heading": "Voltaje y frecuencia en Dinamarca: 230V a 50Hz bajo lupa",
+      "paragraphs": [
+        "Toda la red eléctrica danesa opera a 230V y 50Hz, idéntica al estándar de España, Unión Europea, Argentina, Chile y Uruguay. Si viajas desde estos países, ninguno de tus cargadores ni electrodomésticos sufrirá alteraciones por diferencia de tensión.",
+        "En cambio, quienes vuelan desde México (127V), Colombia (110V) o Estados Unidos (120V) deben comprobar la etiqueta de cada aparato antes de enchufarlo. La electrónica moderna (laptops, cámaras mirrorless, consolas portátiles y smartphones) es casi siempre bitensión 100-240V y solo requiere un adaptador de clavija física."
+      ],
+      "callout": {
+        "label": "Dato clave para viajeros con portátil",
+        "text": "Si notas un ligero cosquilleo estático en el chasis metálico de tu MacBook o portátil al enchufarlo en Copenhague con un adaptador sin tierra, es consecuencia de usar una toma Tipo K sin el tercer pin semicircular."
+      }
+    },
+    {
+      "id": "espana-vs-latam-dinamarca",
+      "heading": "Qué necesita un viajero desde España frente a Latinoamérica y EE. UU.",
+      "paragraphs": [
+        "Desde España puedes viajar a Dinamarca sin adaptador para tus cargadores de móvil, cepillo de dientes o portátil de dos patas. Si llevas un ordenador con enchufe grueso Schuko, también entrará en la pared, aunque lo hará sin toma a tierra en tomas Tipo K antiguas; si trabajas con equipos sensibles o quieres eliminar la estática en chasis metálicos, un adaptador específico a Tipo K cuesta menos de 20 euros.",
+        "Desde México, Colombia, EE. UU., Argentina (Tipo I) o Chile (Tipo L), el adaptador es obligatorio para cualquier clavija que no sea Europlug Tipo C. Ten presente que en muchos alojamientos nórdicos de diseño minimalista los enchufes tienen interruptores individuales justo encima del tomacorriente: asegúrate de que el interruptor esté encendido si notas que el móvil no carga."
+      ]
+    },
+    {
+      "id": "electrodomesticos-secadores-cruceros",
+      "heading": "Secadores, planchas de pelo y enchufes en hoteles y ferris daneses",
+      "paragraphs": [
+        "En los hoteles de Copenhague, Aarhus u Odense es habitual encontrar secadores de pelo integrados en el baño. Llevar tu propio secador desde América (110V-120V) es desaconsejable: necesitarías un transformador reductor de alta potencia (2000W) que pesa varios kilos y no cabe en una maleta de cabina.",
+        "Las planchas de pelo GHD recientes y los cargadores USB-C GaN funcionan sin inconvenientes en Dinamarca gracias a su rango universal 100-240V. Si además vas a embarcar en un crucero por el Báltico o un ferry nocturno hacia Noruega desde el puerto de Copenhague, encontrarás mayoritariamente tomas europeas Tipo F/C en los camarotes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador en Dinamarca si viajo desde España?",
+      "answer": "Para cargar el móvil, la cámara o un portátil estándar, no necesitas adaptador porque las clavijas españolas Tipo C y F entran en los enchufes daneses Tipo K. Solo necesitarías un adaptador específico a Tipo K si requieres toma a tierra activa en un equipo de tres polos."
+    },
+    {
+      "question": "¿Por qué no carga mi móvil al enchufarlo en un hotel de Copenhague?",
+      "answer": "En Dinamarca casi todos los enchufes de pared incorporan un pequeño interruptor basculante justo encima de la toma. Por normativa local de ahorro y seguridad, suele estar apagado por defecto hasta que lo pulsas hacia abajo."
+    },
+    {
+      "question": "¿Sirve un adaptador europeo común (Tipo C o E/F) en Dinamarca?",
+      "answer": "Sí, un adaptador europeo Tipo C de dos clavijas finas o uno híbrido E/F entra en las tomas Tipo K danesas y suministra 230V sin problemas para cargadores de viaje, aunque sin activar el circuito de tierra del tercer orificio inferior."
+    },
+    {
+      "question": "¿Puedo usar mi secador Dyson o plancha de México o Colombia en Dinamarca?",
+      "answer": "Solo si en la etiqueta del cable pone '100-240V'. La mayoría de secadores Dyson vendidos en México, Colombia o EE. UU. son exclusivos de 120V y se averiarían al instante en los 230V de Dinamarca."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "id": 184,
+  "slug": "que-enchufe-se-usa-en-tanzania-zanzibar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Tanzania y Zanzíbar: Tipo G y D en Safaris (230V)",
+  "metaDescription": "Descubre que enchufe se usa en tanzania zanzibar: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en tanzania zanzibar",
+  "secondaryKeywords": [
+    "adaptador enchufe tanzania zanzibar",
+    "voltaje en tanzania zanzibar",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en tanzania zanzibar con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Tipo G UK",
+    "Anker Prime 20000mAh 200W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo G (británico, 3 patas rectangulares) mayoritario y Tipo D (3 patas redondas en triángulo) en instalaciones antiguas",
+    "voltage": "230 V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "Sí, adaptador obligatorio a Tipo G (y recomendable llevar uno Tipo D de respaldo para lodges antiguos)",
+    "adapterNeededFromLatamUS": "Sí, adaptador obligatorio a Tipo G/D; además verifica que tus aparatos soporten 100–240V si viajas desde EE. UU., México o Colombia",
+    "keyAlert": "En tented camps del Serengueti y Ngorongoro es común que los generadores se apaguen por la noche; lleva power bank de hasta 100Wh para cargar cámaras y móviles."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "9 min de lectura",
+  "wordCount": 1683,
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ],
+  "directAnswer": "En Tanzania y Zanzíbar se utiliza principalmente el enchufe Tipo G (el británico de tres clavijas rectangulares), acompañado en algunos alojamientos antiguos o lodges rurales por el Tipo D (tres clavijas redondas en triángulo). La red eléctrica funciona a 230V y 50 Hz. Necesitarás un adaptador de viaje tanto si viajas desde España como desde Latinoamérica o Estados Unidos.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Tanzania y Zanzíbar según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Clavija / Voltaje origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor de voltaje?",
+      "Recomendación rápida"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (230V, 50Hz)",
+        "Sí (a Tipo G y opcional Tipo D)",
+        "No (mismo voltaje 230V)",
+        "Adaptador Tipo G con puertos USB"
+      ],
+      [
+        "México",
+        "Tipo A / B (127V, 60Hz)",
+        "Sí (a Tipo G y opcional Tipo D)",
+        "Solo si tu aparato NO es 100–240V",
+        "Revisar etiqueta 100-240V en planchas o secadores"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B (110V, 60Hz)",
+        "Sí (a Tipo G y opcional Tipo D)",
+        "Solo si tu aparato NO es 100–240V",
+        "Móviles y cámaras OK; secadores de 110V no sirven"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C (220V, 50Hz)",
+        "Sí (a Tipo G)",
+        "No (voltaje compatible 220-230V)",
+        "Adaptador universal o Tipo G directo"
+      ],
+      [
+        "Chile",
+        "Tipo C / L (220V, 50Hz)",
+        "Sí (a Tipo G)",
+        "No (voltaje compatible 220-230V)",
+        "Adaptador a Tipo G con varias salidas USB"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C (220V, 60Hz)",
+        "Sí (a Tipo G)",
+        "No (salvo aparatos exclusivos 60Hz con motor)",
+        "Adaptador Tipo G + regleta simple si llevas equipo foto"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B (120V, 60Hz)",
+        "Sí (a Tipo G y opcional Tipo D)",
+        "Sí para aparatos de 120V fijos",
+        "Dejar secadores de 120V en casa; usar dual voltage"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador de Enchufe Tipo G (Reino Unido / Tanzania) con USB",
+      "badge": "Más práctico para hoteles y lodges",
+      "bestFor": "Viajeros que buscan un adaptador sólido que no se suelte de la pared y permita cargar móvil, cámara y reloj desde un solo enchufe.",
+      "plugStandard": "Tipo G (3 clavijas rectangulares con fusible)",
+      "voltage": "100V – 250V (hasta 13A / 3.250W a 250V)",
+      "powerOrCapacity": "1 toma AC universal + 2× USB-A + 1× USB-C (o 3× USB)",
+      "priceRange": "15 € – 22 € / $14 – $19 USD",
+      "keySpecs": [
+        "Compatible con clavijas europeas (Tipo C/F) y americanas (Tipo A/B) en la entrada",
+        "Anclaje firme de 3 patas rectangulares Tipo G con fusible integrado",
+        "Puertos USB incorporados para cargar varios dispositivos en la tienda del safari",
+        "Tamaño compacto de bloque único sin partes móviles frágiles"
+      ],
+      "pros": [
+        "Mucho más estable en la pared que un adaptador universal grande",
+        "Permite cargar baterías de cámara por la toma AC y móviles por USB a la vez",
+        "Precio económico para llevar dos unidades (una por maleta)"
+      ],
+      "cons": [
+        "No entra en tomas Tipo D antiguas de 3 patas redondas (poco frecuentes pero posibles)",
+        "Los puertos USB integrados suelen entregar 15W–20W, no sirven para laptops"
+      ],
+      "analysis": "Para un viaje a Arusha, el Serengueti y las playas de Zanzíbar, un adaptador dedicado Tipo G como el de TESSAN es más fiable que un adaptador universal cúbico con piezas deslizantes. El polvo fino de los safaris suele atascar los mecanismos retráctiles baratos, mientras que un bloque fijo Tipo G encaja con precisión británica en casi todos los hoteles y resorts de Zanzíbar. Además, al integrar puertos USB en el lateral, aprovechas al máximo los enchufes únicos que suelen tener las cabañas de safari.",
+      "queryES": "TESSAN adaptador enchufe tipo G UK USB",
+      "queryUS": "TESSAN UK Type G travel plug adapter USB"
+    },
+    {
+      "name": "Anker Prime Power Bank 20,000mAh (200W)",
+      "badge": "Salvavidas en safaris",
+      "bestFor": "Fotógrafos y viajeros en tented camps donde apagan el generador por la noche o la carga en el 4x4 es limitada.",
+      "plugStandard": "USB-C bidireccional + USB-A",
+      "voltage": "Batería interna 72Wh (apta en equipaje de mano)",
+      "powerOrCapacity": "20.000 mAh / 72Wh, salida total hasta 200W",
+      "priceRange": "110 € – 135 € / $109 – $129 USD",
+      "keySpecs": [
+        "Capacidad de 72Wh: cumple holgadamente el límite IATA de 100Wh para volar",
+        "Dos puertos USB-C de hasta 100W cada uno para cargar cámara, dron y portátil",
+        "Pantalla digital con porcentaje exacto y tiempo restante de carga",
+        "Se recarga al 100 % en poco más de una hora con cargador de 100W"
+      ],
+      "pros": [
+        "Garantiza energía nocturna en campamentos sin electricidad continua",
+        "Carga rápido baterías de cámaras mirrorless y móviles durante las rutas en 4x4",
+        "Aceptada en vuelos internacionales y avionetas domésticas hacia Zanzíbar"
+      ],
+      "cons": [
+        "Peso cercano a 540 gramos en la mochila de mano",
+        "Precio superior a baterías externas básicas de 20W"
+      ],
+      "analysis": "En Tanzania el verdadero reto eléctrico no es solo la forma del enchufe, sino la continuidad del suministro en parques nacionales. Muchos campamentos de tiendas (tented camps) apagan los generadores diésel entre las 23:00 y las 05:30 o dependen de placas solares compartidas. Llevar una batería externa potente como la Anker Prime de 20.000 mAh (72Wh, legal en cabina de avión) te permite recargar todas tus baterías de cámara, teléfono y reloj dentro de la tienda durante la noche, y volver a llenarla rápidamente en el almuerzo o en el hotel de Stone Town.",
+      "queryES": "Anker Prime 20000mAh 200W power bank",
+      "queryUS": "Anker Prime 20000mAh 200W portable charger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-enchufe-tanzania-zanzibar",
+      "heading": "Tipos de enchufe en Tanzania y Zanzíbar: Tipo G mayoritario y Tipo D residual",
+      "paragraphs": [
+        "Como herencia de su etapa bajo administración británica, Tanzania continental (Dar es-Salam, Arusha, Kilimanjaro) y el archipiélago de Zanzíbar utilizan de forma estándar el enchufe Tipo G. Lo reconocerás al instante por sus tres orificios rectangulares dispuestos en triángulo y porque las tomas modernas suelen incluir un pequeño interruptor de encendido junto al enchufe.",
+        "En hoteles internacionales, resorts de Zanzíbar (Nungwi, Kendwa, Paje) y lodges de safari renovados encontrarás exclusivamente Tipo G, e incluso algunas tomas universales en los alojamientos más nuevos. No obstante, en hostales antiguos de Stone Town o en campamentos veteranos todavía puede aparecer alguna toma Tipo D (tres agujeros redondos en triángulo, más grandes que los europeos). Llevar un adaptador Tipo G principal y un pequeño adaptador Tipo D en el fondo de la maleta te cubre al 100 %."
+      ]
+    },
+    {
+      "id": "voltaje-frecuencia-riesgos",
+      "heading": "Voltaje de 230V, frecuencia de 50 Hz y estabilidad en safaris",
+      "paragraphs": [
+        "La red eléctrica tanzana trabaja a 230 voltios y 50 hercios. Esto coincide con el estándar de España, Argentina, Chile y Uruguay, por lo que los viajeros de esos países no necesitan convertidor de voltaje para sus equipos. Si viajas desde México (127V), Colombia (110V) o Estados Unidos (120V), debes revisar la etiqueta de cada aparato: si pone INPUT: 100-240V ~ 50/60Hz, funcionará sin problema solo con el adaptador de clavija.",
+        "Un detalle importante fuera de las grandes ciudades es la calidad de la onda eléctrica. En Tanzania y Zanzíbar son frecuentes los microcortes y las fluctuaciones de tensión cuando los hoteles conmutan de la red pública (TANESCO o ZECO) a sus generadores diésel de respaldo. Para portátiles o cámaras caras, evita cargarlos durante tormentas eléctricas fuertes y usa cargadores de marcas reconocidas con buena protección interna."
+      ],
+      "callout": {
+        "label": "Electricidad en los coches 4x4 de safari",
+        "text": "La mayoría de Land Cruisers de safari llevan inversores de corriente en la consola central o bajo los asientos con tomas Tipo G o USB. Sin embargo, solo funcionan con el motor encendido y a menudo entregan poca potencia; no confíes en ellos para cargar un portátil."
+      }
+    },
+    {
+      "id": "matriz-espana-vs-america",
+      "heading": "Qué cambia si viajas desde España frente a México, Colombia o Cono Sur",
+      "paragraphs": [
+        "Quienes vuelan desde España, Argentina, Chile o Perú solo tienen que preocuparse por la forma física de las patas: sus cargadores ya están preparados para 220V–230V. El error más común entre viajeros españoles es pensar que la clavija fina Tipo C entra forzando el obturador de seguridad del enchufe Tipo G; aunque algunos viajeros lo hacen introduciendo algo en el pin de tierra superior, es peligroso, puede dañar el enchufe del hotel y provocar chispazos.",
+        "Por el contrario, los viajeros de México, Colombia, Centroamérica o Estados Unidos tienen doble tarea: llevar adaptador a Tipo G y comprobar que ningún aparato de calor (plancha de pelo, rizador, secador) sea exclusivo de 110V–120V. Enchufar una plancha de 110V en una toma de 230V de Zanzíbar la quemará en segundos y hará saltar el diferencial de la habitación."
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles",
+      "heading": "Qué pasa con secadores, planchas Dyson/GHD y portátiles",
+      "paragraphs": [
+        "Los teléfonos móviles, cámaras mirrorless, drones, lectores electrónicos y ordenadores portátiles (MacBook, Dell, Lenovo, HP) son prácticamente siempre multivoltaje (100–240V). En ellos solo necesitas el adaptador Tipo G.",
+        "El problema surge con secadores y planchas de cabello de gama alta como Dyson Airwrap o Supersonic: estos equipos NO son multivoltaje por su altísimo consumo térmico. Si compraste tu Dyson en España o Argentina (220–240V), funcionará en Tanzania con un buen adaptador Tipo G con fusible de 13A; pero si la compraste en Estados Unidos o México (110–120V), no debes llevarla ni intentar usarla con un convertidor pequeño de viaje."
+      ]
+    },
+    {
+      "id": "consejos-practicos-zanzibar-safaris",
+      "heading": "Consejos prácticos para cargar equipos en Zanzíbar y parques nacionales",
+      "paragraphs": [
+        "En muchos lodges de Tarangire, Ngorongoro o Serengueti las habitaciones tienen un único enchufe libre cerca de la zona común o una estación de carga central en recepción. Si viajas en pareja con dos móviles, cámaras y baterías de repuesto, llevar una regleta pequeña sin protección contra sobretensiones (o un cargador GaN multipuerto conectado al adaptador Tipo G) te ahorrará turnos nocturnos.",
+        "Recuerda también que, si tomas avionetas pequeñas entre Arusha y Zanzíbar (como Coastal Aviation o Auric Air), las baterías de litio y power banks deben ir siempre contigo en la bolsa de mano y nunca en el equipaje facturado en bodega."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve un adaptador universal normal en Tanzania y Zanzíbar?",
+      "answer": "Sí, en la gran mayoría de hoteles, resorts de Zanzíbar y lodges modernos, ya que todos los adaptadores universales incluyen la clavija británica Tipo G. Solo en alojamientos muy antiguos podrías encontrar tomas Tipo D, para las que un adaptador universal estándar no suele traer clavija específica."
+    },
+    {
+      "question": "¿Puedo usar un secador de pelo de España o Argentina en Zanzíbar?",
+      "answer": "Sí, porque tanto España y Argentina como Tanzania operan a 220V–230V y 50 Hz. Solo asegúrate de usar un adaptador Tipo G que soporte al menos 10A o 13A (2.300W–3.000W) y evita los adaptadores universales baratos sin certificación que se calientan con cargas altas."
+    },
+    {
+      "question": "¿Hay enchufes en las tiendas de campaña de los safaris?",
+      "answer": "Depende de la categoría del campamento. En tented camps de gama media y alta suele haber tomas Tipo G dentro de la tienda alimentadas por energía solar o generador durante ciertas horas del día. En campamentos básicos, la carga suele centralizarse en la carpa del comedor."
+    },
+    {
+      "question": "¿Se puede llevar una power bank en los vuelos internos a Zanzíbar?",
+      "answer": "Sí, siempre que no supere los 100Wh (unos 27.000 mAh) y la lleves en tu equipaje de mano dentro de la cabina. Está terminantemente prohibido facturar baterías externas o baterías sueltas de cámara en las maletas que van en la bodega del avión."
+    }
+  ]
+}

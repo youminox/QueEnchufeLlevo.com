@@ -1,0 +1,214 @@
+{
+  "id": 92,
+  "slug": "que-enchufe-se-usa-en-republica-dominicana-punta-cana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en República Dominicana y Punta Cana: Tipo A/B (110V)",
+  "metaDescription": "Descubre que enchufe se usa en republica dominicana punta cana: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en republica dominicana punta cana",
+  "secondaryKeywords": [
+    "adaptador enchufe republica dominicana punta cana",
+    "voltaje en republica dominicana punta cana",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en republica dominicana punta cana con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa a USA Tipo B",
+    "LENCENT PA055W 65W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo A y Tipo B (dos patas planas, con o sin toma de tierra)",
+    "voltage": "110V (110-120V)",
+    "frequency": "60 Hz",
+    "adapterNeededFromSpain": "Sí, obligatorio (adaptador de enchufe europeo Tipo C/F a Tipo A/B)",
+    "adapterNeededFromLatamUS": "México/Colombia/EE. UU.: no; Argentina/Chile: sí obligatorio; Perú: solo si tu clavija es Tipo C",
+    "keyAlert": "Los secadores y planchas de pelo europeos de 230V (como Dyson Airwrap comprado en España) no funcionan bien a 110V; usa el secador del resort."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1388,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En República Dominicana y Punta Cana se utilizan enchufes Tipo A y Tipo B (clavijas planas estadounidenses) con un voltaje de 110V y una frecuencia de 60 Hz. Si viajas desde España, Argentina o Chile necesitarás un adaptador físico a Tipo A/B, pero no convertidor de voltaje para móviles, cámaras ni portátiles modernos.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de enchufes en República Dominicana y Punta Cana según tu país",
+    "headers": [
+      "País de origen",
+      "Tu clavija / voltaje",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (230V, 50Hz)",
+        "Sí, obligatorio (a Tipo A o Tipo B)",
+        "No para móviles/laptops (100-240V); sí para secadores solo 230V"
+      ],
+      [
+        "México",
+        "Tipo A / B (127V, 60Hz)",
+        "No (compatibilidad directa)",
+        "No"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B (110V, 60Hz)",
+        "No (compatibilidad directa)",
+        "No"
+      ],
+      [
+        "EE. UU. / Canadá",
+        "Tipo A / B (120V, 60Hz)",
+        "No (compatibilidad total)",
+        "No"
+      ],
+      [
+        "Argentina",
+        "Tipo I (220V, 50Hz)",
+        "Sí, obligatorio (de Tipo I a Tipo A/B)",
+        "No en cargadores bivoltaje; sí en aparatos fijos de 220V"
+      ],
+      [
+        "Chile",
+        "Tipo C / L (220V, 50Hz)",
+        "Sí, obligatorio (de Tipo C/L a Tipo A/B)",
+        "No en electrónica bivoltaje; sí en electrodomésticos solo 220V"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C (220V, 60Hz)",
+        "No si llevas clavija plana A/B; sí si tu cargador es redondo Tipo C",
+        "No en cargadores 100-240V; cuidado con planchas solo 220V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa a USA Tipo B",
+      "badge": "Ideal desde España",
+      "bestFor": "Viajeros españoles o europeos que van a resorts de Punta Cana y Bayahíbe",
+      "plugStandard": "Entrada EU (Tipo C/F Schuko) a salida USA/RD (Tipo B)",
+      "voltage": "100-250V (no convierte voltaje)",
+      "powerOrCapacity": "1 toma Schuko + puertos USB-A / USB-C según modelo (15W-20W)",
+      "priceRange": "13 € – 19 € / $14 – $20",
+      "keySpecs": [
+        "Encaje firme en tomas Tipo B de hoteles y aeropuertos dominicanos",
+        "Acepta clavijas gruesas Schuko con toma de tierra sin holgura",
+        "Puertos USB integrados para cargar móvil y smartwatch sin ocupar la toma principal"
+      ],
+      "pros": [
+        "Muy económico, ligero y sin piezas móviles frágiles",
+        "Sujeta mejor el peso de cargadores europeos que los adaptadores universales deslizantes",
+        "Multiplica un solo tomacorriente de habitación en 3 o 4 salidas"
+      ],
+      "cons": [
+        "Solo sirve para países con enchufe Tipo A/B (no es universal para Reino Unido o Asia)",
+        "Sus puertos USB integrados son de carga estándar, no para portátil"
+      ],
+      "analysis": "El adaptador específico de Europa a Estados Unidos Tipo B de TESSAN es la compra más inteligente si viajas desde España a Punta Cana, Santo Domingo o Samaná. A diferencia de los bloques universales cúbicos que a veces quedan flojos en la pared, su conexión directa ofrece un agarre sólido para tu cargador europeo y añade puertos USB extra en la mesita de noche.",
+      "queryES": "TESSAN adaptador enchufe Europa a USA Tipo B",
+      "queryUS": "TESSAN European to US plug adapter Type B"
+    },
+    {
+      "name": "LENCENT PA055W 65W GaN",
+      "badge": "Universal con carga rápida",
+      "bestFor": "Viajeros frecuentes desde España o Latam que quieren un todo-en-uno con 65W",
+      "plugStandard": "Universal (Tipo A, C, G, I)",
+      "voltage": "100-240V ~ 50/60Hz",
+      "powerOrCapacity": "1 toma AC + 3× USB-C (hasta 65W PD) + 2× USB-A",
+      "priceRange": "32 € – 42 € / $34 – $44",
+      "keySpecs": [
+        "Potencia GaN de 65W capaz de cargar MacBook Air, iPad Pro y móviles rápidos",
+        "Deslizadores compatibles con República Dominicana, Europa, Reino Unido y Asia",
+        "Doble fusible de 10A de protección frente a picos eléctricos"
+      ],
+      "pros": [
+        "Sustituye al adaptador y al cargador del portátil en un solo dispositivo",
+        "Carga hasta 6 dispositivos simultáneamente desde la toma de la habitación",
+        "Te sirve para futuros viajes a cualquier continente"
+      ],
+      "cons": [
+        "Más caro y pesado que un adaptador simple Tipo B",
+        "En tomas de pared muy desgastadas conviene apoyarlo bien por su peso"
+      ],
+      "analysis": "Si además de Punta Cana planeas hacer otros viajes internacionales o trabajas con tu portátil desde el hotel, el LENCENT PA055W de 65W GaN te permite viajar con un único bloque para todo. Conecta directamente en las tomas Tipo A de República Dominicana y entrega carga rápida real por USB-C sin necesidad de llevar ladrillos adicionales.",
+      "queryES": "LENCENT PA055W 65W GaN adaptador viaje universal",
+      "queryUS": "LENCENT 65W GaN universal travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "enchufes-republica-dominicana",
+      "heading": "Qué tipo de enchufe hay en República Dominicana y en los resorts de Punta Cana",
+      "paragraphs": [
+        "En todo el territorio de República Dominicana —desde Santo Domingo y Santiago hasta las zonas turísticas de Punta Cana, Bávaro, Bayahíbe y Samaná— el estándar eléctrico oficial utiliza enchufes Tipo A (dos clavijas planas paralelas) y Tipo B (dos clavijas planas más un tercer pin redondo de toma de tierra). Es exactamente el mismo sistema que se emplea en Estados Unidos, Canadá, México y Colombia.",
+        "En algunos resorts todo incluido construidos por cadenas hoteleras españolas en Punta Cana es posible encontrar ocasionalmente una toma universal en el escritorio o un enchufe Tipo C en el baño pensado para máquinas de afeitar. Sin embargo, no debes confiarte: la gran mayoría de tomas junto a las camas siguen siendo Tipo A/B, por lo que llevar tu propio adaptador es imprescindible si vienes de Europa o el Cono Sur."
+      ],
+      "callout": {
+        "label": "Ojo en hoteles",
+        "text": "Muchos resorts modernos añaden puertos USB-A integrados en las lámparas de la mesita de noche, pero suelen ser muy lentos (5W) y a menudo están desgastados. Lleva siempre tu propio cargador."
+      }
+    },
+    {
+      "id": "voltaje-frecuencia-riesgos",
+      "heading": "Voltaje de 110V, frecuencia de 60 Hz y protección eléctrica",
+      "paragraphs": [
+        "La red eléctrica dominicana funciona a 110V (con oscilaciones normales entre 110V y 120V) y una frecuencia de 60 Hz. Si vienes de España (230V / 50Hz), Argentina o Chile (220V / 50Hz), esa diferencia de tensión es la razón por la que debes revisar la etiqueta de cada aparato antes de enchufarlo.",
+        "Por suerte, toda la electrónica portátil moderna —smartphones, tablets, portátiles, cámaras réflex, drones, relojes inteligentes y baterías externas— incorpora fuentes conmutadas bivoltaje marcadas como «100-240V ~ 50/60Hz». Estos equipos se adaptan automáticamente a los 110V y 60 Hz de República Dominicana con solo poner un adaptador físico de clavija. En zonas fuera de los grandes resorts puede haber pequeños cortes o bajadas de tensión, por lo que un adaptador con fusible aporta un extra de tranquilidad."
+      ]
+    },
+    {
+      "id": "espana-vs-latinoamerica-matriz",
+      "heading": "Qué necesitas llevar según viajes desde España o Latinoamérica",
+      "paragraphs": [
+        "Para viajeros de España, Argentina y Chile, el adaptador de clavija es obligatorio antes de subir al avión. Comprarlo en el aeropuerto o en las tiendas de los resorts de Punta Cana suele costar entre 15 y 25 dólares por una pieza básica sin USB; adquirirlo previamente en Amazon te ahorra dinero y te garantiza mejores protecciones.",
+        "Si viajas desde México, Colombia, Estados Unidos o Canadá, tus clavijas planas Tipo A y B encajan directamente en cualquier pared del país sin adaptador ni transformador. En el caso de Perú, donde conviven tomas planas y redondas, revisa tus cargadores antes de salir: si tienen patas planas entrarán sin problema, pero si usas un cargador redondo Tipo C necesitarás un adaptador."
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles",
+      "heading": "Secadores, planchas de pelo Dyson/GHD y portátiles en Punta Cana",
+      "paragraphs": [
+        "Con el portátil, el iPad y el móvil no tendrás ningún contratiempo: cargarán exactamente igual que en casa. El único punto crítico en vacaciones de playa suele ser el equipamiento de peluquería y calor: secadores de pelo, tenacillas, planchas y vaporizadores de ropa.",
+        "Un secador o una plancha Dyson Airwrap comprados en España, Argentina o Chile están fabricados exclusivamente para 220V-240V. Al conectarlos a la red de 110V de República Dominicana no se quemarán, pero girarán sin fuerza y apenas calentarán. En cambio, las planchas GHD modernas suelen ser bivoltaje (110-240V) y sí funcionan perfectamente con un adaptador de clavija. Como casi todos los hoteles de Punta Cana incluyen secador en el baño, lo más cómodo es dejar el tuyo en casa."
+      ],
+      "bullets": [
+        "Cargadores de móvil, GoPro, dron y laptop: 100 % compatibles (100-240V).",
+        "Dyson Airwrap / Supersonic europeos: NO funcionan bien a 110V (no son bivoltaje).",
+        "Planchas de pelo GHD recientes: sí son bivoltaje, solo requieren adaptador a Tipo A/B."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador de enchufe en Punta Cana si viajo desde España?",
+      "answer": "Sí, es obligatorio. En República Dominicana y Punta Cana las tomas de pared son Tipo A y B (patas planas americanas). Aunque algún hotel tenga tomas universales puntuales, necesitas un adaptador de Tipo C/F a Tipo A/B para cargar tus dispositivos sin problemas."
+    },
+    {
+      "question": "¿Los cargadores de Colombia o México sirven en República Dominicana?",
+      "answer": "Sí. Tanto el formato físico de clavija (Tipo A y B) como el voltaje (110V a 60 Hz) coinciden con Colombia, México y Estados Unidos, por lo que no necesitas adaptador ni convertidor."
+    },
+    {
+      "question": "¿Funciona un secador o plancha de pelo de España en Punta Cana?",
+      "answer": "Solo si indica en su etiqueta «100-240V» o «Dual Voltage». Si tu secador o plancha es exclusivamente de 220V-240V (como la mayoría de secadores europeos y Dyson), en los 110V de Punta Cana funcionará a menos de la mitad de potencia y no calentará."
+    },
+    {
+      "question": "¿Es seguro cargar el iPhone o MacBook directamente con un adaptador sin transformador?",
+      "answer": "Totalmente seguro. Los cargadores originales de Apple y de cualquier marca de portátiles o móviles modernos soportan entre 100V y 240V de forma automática, por lo que solo necesitas adaptar la forma física del enchufe."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

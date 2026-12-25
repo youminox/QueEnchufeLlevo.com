@@ -1,0 +1,216 @@
+{
+  "id": 110,
+  "slug": "que-enchufe-se-usa-en-bolivia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Bolivia: Tipo A y C (230V y Casos 115V en La Paz)",
+  "metaDescription": "Descubre que enchufe se usa en bolivia: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en bolivia",
+  "secondaryKeywords": [
+    "adaptador enchufe bolivia",
+    "voltaje en bolivia",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en bolivia con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN TS-WTA02 35W Universal",
+    "EPICKA TA-105 Universal"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo A (dos patas planas) y Tipo C (dos patas redondas) en tomas combinadas",
+    "voltage": "230 V estándar (algunos circuitos antiguos en La Paz conservan 115 V)",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "A veces: cargadores Tipo C entran directo; clavijas Schuko Tipo F gruesas necesitan adaptador",
+    "adapterNeededFromLatamUS": "No para clavijas Tipo A; sí desde Argentina (Tipo I) o Chile (Tipo L)",
+    "keyAlert": "Si viajas desde EE. UU., México o Colombia, revisa que tus aparatos soporten 230V; en La Paz aún existen tomas antiguas de 115V junto a las de 230V."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1661,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Bolivia se utilizan principalmente enchufes Tipo A (dos clavijas planas) y Tipo C (dos clavijas redondas finas), a menudo integrados en un mismo tomacorriente mixto. El voltaje oficial del país es de 230 V a 50 Hz, aunque en barrios antiguos de La Paz todavía pueden encontrarse líneas de 115 V. Quienes viajan con cargadores Tipo A o Tipo C suelen enchufar sin adaptador, pero equipos de 110 V fijos corren riesgo si no son multivoltaje.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica para viajar a Bolivia (La Paz, Uyuni, Santa Cruz y Sucre)",
+    "headers": [
+      "País de origen",
+      "Clavija habitual",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / Tipo F (Schuko)",
+        "Solo para clavijas Schuko Tipo F gruesas; Tipo C entra directo",
+        "No (230V estándar, y equipos 100–240V toleran 115V si aparece en La Paz)"
+      ],
+      [
+        "México",
+        "Tipo A / Tipo B",
+        "No en Tipo A; sí si tu cable tiene tierra Tipo B",
+        "Sí en secadores/planchas de 120V exclusivos; no en móviles/portátiles"
+      ],
+      [
+        "Colombia",
+        "Tipo A / Tipo B",
+        "No en Tipo A; sí si tu cable lleva tercera pata Tipo B",
+        "Sí en aparatos de 110V–120V sin soporte 100–240V"
+      ],
+      [
+        "Argentina",
+        "Tipo I (tres planas en V)",
+        "Sí (de Tipo I a Tipo A o C)",
+        "No (mismo voltaje 220V–230V / 50Hz)"
+      ],
+      [
+        "Chile",
+        "Tipo C / Tipo L",
+        "Solo si el aparato usa clavija Tipo L de 3 pines",
+        "No (mismo estándar de 220V–230V / 50Hz)"
+      ],
+      [
+        "Perú",
+        "Tipo A / Tipo B / Tipo C",
+        "No en Tipo A/C; sí para clavijas Tipo B de tres patas",
+        "No (equivalente en 220V–230V)"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / Tipo B",
+        "Solo si el enchufe tiene tercera clavija Tipo B",
+        "Sí en aparatos de 120V fijos (riesgo de quemarse en tomas de 230V)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN TS-WTA02 35W Adaptador Universal con USB-C",
+      "badge": "Compacto y ligero",
+      "bestFor": "Viajeros de Argentina, Chile, España o Norteamérica que buscan un adaptador pequeño con USB-C para Uyuni y La Paz",
+      "plugStandard": "Universal retráctil (Tipos A, C, G, I)",
+      "voltage": "100V – 250V (sin conversión de voltaje)",
+      "powerOrCapacity": "1 USB-C (hasta 20W–35W según versión) + puertos USB-A + toma AC frontal",
+      "priceRange": "22 € – 28 € / $23 – $29 USD",
+      "keySpecs": [
+        "Clavijas retráctiles Tipo A y Tipo C para encajar en cualquier pared boliviana",
+        "Entrada frontal compatible con enchufes Schuko españoles, Tipo I argentinos y Tipo B",
+        "Puertos USB integrados para cargar teléfono, power bank y reloj sin múltiples cubos",
+        "Fusible de seguridad reemplazable con repuesto integrado"
+      ],
+      "pros": [
+        "Soluciona el problema de los enchufes Schuko gruesos y de tres patas Tipo B o Tipo I",
+        "Tamaño contenido para mochilas de trekking o tours al Salar de Uyuni",
+        "Permite cargar varios dispositivos a la vez cuando la habitación solo tiene un enchufe libre"
+      ],
+      "cons": [
+        "No convierte el voltaje de 230V a 115V",
+        "No sirve para portátiles exigentes únicamente por USB-C si superan los 35W (para eso usa su toma AC frontal)"
+      ],
+      "analysis": "En Bolivia la mayoría de paredes combinan ranuras planas y redondas para Tipo A y Tipo C, pero en cuanto llevas un portátil español con clavija Schuko Tipo F o un cargador estadounidense Tipo B con toma de tierra, te topas con que no cabe en el zócalo de la pared. El TESSAN TS-WTA02 resuelve ese bloqueo de forma limpia: despliegas su clavija Tipo C o Tipo A según la firmeza del enchufe del hostal y conectas tu equipo en la toma universal frontal, aprovechando además sus puertos USB para el celular y la batería externa.",
+      "queryES": "TESSAN TS-WTA02 adaptador universal",
+      "queryUS": "TESSAN universal travel adapter USB-C"
+    },
+    {
+      "name": "EPICKA TA-105 Universal Travel Adapter",
+      "badge": "Alternativa económica",
+      "bestFor": "Quienes buscan máxima compatibilidad multipuerto a bajo precio para rutas por Perú, Bolivia y Chile",
+      "plugStandard": "Universal (Tipos A, C, G, I)",
+      "voltage": "100V – 240V (solo adaptador)",
+      "powerOrCapacity": "1 USB-C + 4 USB-A + toma AC hasta 2,000W",
+      "priceRange": "19 € – 24 € / $19 – $23 USD",
+      "keySpecs": [
+        "Deslizadores independientes para clavijas Tipo A y Tipo C",
+        "Cuatro puertos USB-A y un USB-C de carga simultánea",
+        "Protección con fusible de 8A y obturadores infantiles",
+        "Compatible con clavijas Tipo F, I, B y L sin tierra"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio para rutas mochileras por el Altiplano",
+        "Cinco puertos USB útiles en hostales de Uyuni o Copacabana con un solo enchufe",
+        "Acepta prácticamente cualquier clavija del mundo en su frontal"
+      ],
+      "cons": [
+        "Carga USB limitada a 15W compartidos",
+        "Algo más cuadrado que un cargador GaN plano"
+      ],
+      "analysis": "Si estás preparando un circuito combinado entre Perú, Bolivia y Chile, el EPICKA TA-105 es un comodín muy práctico. En Bolivia te garantiza encaje tanto en las tomas planas Tipo A como en las redondas Tipo C, y si en algún hotel de Santa Cruz o Sucre te encuentras con un tomacorriente antiguo algo holgado, siempre puedes alternar entre la clavija plana y la redonda para lograr mejor sujeción mecánica. Además, sus cinco salidas USB facilitan cargar cámaras, linternas frontales y teléfonos durante la noche.",
+      "queryES": "EPICKA TA-105 adaptador universal",
+      "queryUS": "EPICKA Universal Travel Adapter TA-105"
+    }
+  ],
+  "sections": [
+    {
+      "id": "enchufes-mixtos-bolivia",
+      "heading": "El sistema mixto de enchufes Tipo A y Tipo C en Bolivia",
+      "paragraphs": [
+        "Quien viaja a Bolivia suele sorprenderse al mirar la pared del hotel: casi todos los tomacorrientes instalados en La Paz, Santa Cruz de la Sierra, Cochabamba, Sucre y Uyuni son placas universales binorma que combinan dos ranuras planas paralelas con dos orificios redondos en el mismo espacio. Eso permite conectar directamente tanto clavijas Tipo A (planas, estilo norteamericano) como clavijas Tipo C (redondas finas, estilo europeo).",
+        "Sin embargo, esa comodidad tiene dos límites frecuentes. El primero es que casi ninguno de esos enchufes admite la tercera clavija de toma de tierra (Tipo B norteamericano o Tipo L chileno). El segundo es que los enchufes Schuko europeos gruesos (Tipo F, con 4.8 mm de diámetro frente a los 4.0 mm del Tipo C) tampoco entran en las tomas bolivianas estándar porque sus patas son más anchas y el cuerpo circular choca contra la placa plana."
+      ],
+      "bullets": [
+        "Tipo A: dos clavijas planas paralelas; entra directamente en la gran mayoría de tomas.",
+        "Tipo C (Europlug): dos clavijas redondas de 4 mm; entra sin adaptador en casi todo el país.",
+        "Tipo F (Schuko) y Tipo B (con tierra): suelen quedar bloqueados y requieren adaptador a Tipo A o Tipo C."
+      ]
+    },
+    {
+      "id": "voltaje-230v-y-115v-la-paz",
+      "heading": "Voltaje de 230V a 50Hz y la particularidad histórica de 115V en La Paz",
+      "paragraphs": [
+        "De forma oficial, toda Bolivia opera a 230 V y 50 Hz, incluyendo Santa Cruz, Cochabamba, Tarija, Sucre y la zona del Salar de Uyuni. No obstante, en barrios antiguos y edificios históricos del centro de La Paz todavía sobreviven algunas instalaciones heredadas que suministran 115 V a 50 Hz, e incluso habitaciones donde conviven tomas de 115 V y 230 V debidamente etiquetadas (o sin etiquetar).",
+        "¿Qué significa esto en la práctica? Para tus dispositivos electrónicos modernos (móviles, cámaras, tablets, laptops con etiqueta '100-240V') no supone ningún peligro: se adaptan solos tanto a 115 V como a 230 V. El peligro real recae sobre los viajeros de México, Colombia o Estados Unidos que llevan aparatos de voltaje único de 110–120 V: si los enchufan en una toma de 230 V de Santa Cruz o de un hotel renovado de La Paz, se quemarán al instante."
+      ],
+      "callout": {
+        "label": "Precaución en hoteles antiguos de La Paz",
+        "text": "Si llevas un aparato de voltaje único (220–240V o 110–120V), pregunta en recepción antes de enchufarlo en edificios antiguos de La Paz o busca la etiqueta junto al tomacorriente. Con cargadores multivoltaje 100–240V puedes conectar con total tranquilidad."
+      }
+    },
+    {
+      "id": "matriz-viajeros-espana-america",
+      "heading": "Compatibilidad práctica desde España y otros países de América",
+      "paragraphs": [
+        "Los viajeros desde España pueden usar sus cargadores de móvil Tipo C directamente, pero deberán meter en la mochila un adaptador sencillo si el cargador del ordenador portátil tiene clavija Schuko Tipo F gruesa. Lo mismo ocurre desde Perú: los cables Tipo A y Tipo C entran sin problema, mientras que los de tres patas Tipo B necesitan adaptador.",
+        "Desde Argentina (Tipo I) y Chile (Tipo L en electrodomésticos) es imprescindible llevar adaptador hacia Tipo A o C, ya que las patas oblicuas o de tres pines en línea no encajan. Por último, si vienes de México, Colombia o Estados Unidos, tus clavijas planas Tipo A entrarán en la pared, pero recuerda verificar siempre el voltaje de cada aparato antes de enchufarlo para evitar averías por los 230 V."
+      ]
+    },
+    {
+      "id": "secadores-planchas-altiplano",
+      "heading": "Secadores de pelo, planchas Dyson/GHD y equipos de trabajo en el Altiplano",
+      "paragraphs": [
+        "Si viajas desde España, Argentina o Chile con una plancha GHD o un secador europeo de 220–240 V, funcionarán bien en casi todo el país a 230 V; únicamente en el raro caso de toparte con una toma antigua de 115 V en La Paz notarás que calientan muy poco. Si el equipo trae enchufe Schuko grueso, recuerda llevar un adaptador compacto que soporte al menos 10 A (2,200 W).",
+        "Para viajeros de Norteamérica y Colombia, los secadores y moldeadores Dyson Airwrap de 120 V no deben conectarse en Bolivia por el riesgo de sobretensión a 230 V. En cuanto a ordenadores portátiles y baterías externas, todos los modelos modernos aceptan 100–240 V y 50/60 Hz sin problemas; además, en zonas frías y de gran altitud como Uyuni o Potosí conviene llevar una power bank cargada, ya que el frío intenso reduce temporalmente la autonomía de las baterías de litio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es verdad que en La Paz hay enchufes de 115V y de 230V?",
+      "answer": "Sí. Aunque el estándar nacional de Bolivia es 230 V y 50 Hz, algunos edificios antiguos de La Paz conservan circuitos de 115 V. Los hoteles modernos ya trabajan íntegramente a 230 V, pero los cargadores modernos de 100–240 V funcionan en ambos sin problema."
+    },
+    {
+      "question": "¿Necesito adaptador en Bolivia si viajo desde España?",
+      "answer": "Para cargadores de móvil de clavija fina (Tipo C) no necesitas adaptador porque los zócalos bolivianos son mixtos (A y C). Sin embargo, si tu portátil o secador usa clavija Schuko gruesa (Tipo F), sí necesitarás un adaptador a Tipo C o Tipo A."
+    },
+    {
+      "question": "¿Puedo conectar un enchufe de EE. UU., México o Colombia en Bolivia?",
+      "answer": "Físicamente una clavija plana de dos patas (Tipo A) entra en casi todos los enchufes bolivianos, aunque las de tres patas (Tipo B) requieren adaptador. Además, debes verificar que el dispositivo admita 230 V (100–240 V) para que no se queme."
+    },
+    {
+      "question": "¿Qué ocurre con los enchufes de Argentina y Chile en Bolivia?",
+      "answer": "Los enchufes argentinos Tipo I (patas en V) y las clavijas chilenas Tipo L de tres pines en línea no encajan en las tomas Tipo A/C de Bolivia. Necesitarás un adaptador físico, aunque no convertidor de voltaje porque comparten los 220–230 V a 50 Hz."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

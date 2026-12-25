@@ -1,0 +1,213 @@
+{
+  "id": 128,
+  "slug": "que-enchufe-se-usa-en-indonesia-bali",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Indonesia y Bali: Tipo C y F Europeo a 230V",
+  "metaDescription": "Descubre que enchufe se usa en indonesia bali: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en indonesia bali",
+  "secondaryKeywords": [
+    "adaptador enchufe indonesia bali",
+    "voltaje en indonesia bali",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en indonesia bali con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa Tipo E/F",
+    "EPICKA TA-105 Universal"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C (dos patas redondas) y Tipo F Schuko (dos patas redondas con clips de tierra)",
+    "voltage": "230V",
+    "frequency": "50Hz",
+    "adapterNeededFromSpain": "No necesitas adaptador: es exactamente el mismo enchufe que en España",
+    "adapterNeededFromLatamUS": "Sí desde EE. UU., México, Colombia, Argentina y parte de Perú (necesitas adaptador a Tipo C/F)",
+    "keyAlert": "El voltaje es de 230V: si viajas desde EE. UU., México o Colombia, no conectes secadores o planchas de 110V sin convertidor."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "7 min de lectura",
+  "wordCount": 1379,
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ],
+  "directAnswer": "En Indonesia y Bali se utilizan enchufes de Tipo C y Tipo F (Schuko europeo de dos clavijas redondas), con una corriente eléctrica de 230V y 50Hz. Si viajas desde España no necesitas ningún adaptador ni convertidor. En cambio, si vienes de México, Colombia, Estados Unidos, Argentina o Chile necesitarás un adaptador físico hacia Tipo C/F.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de enchufes y voltaje para viajar a Indonesia y Bali (230V / 50Hz) según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Clavija habitual",
+      "¿Necesitas adaptador en Indonesia/Bali?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (230V 50Hz)",
+        "No (100% compatible directo)",
+        "No"
+      ],
+      [
+        "México",
+        "Tipo A / B (127V 60Hz)",
+        "Sí (a Tipo C o F)",
+        "No en electrónica 100-240V; sí en aparatos solo 110-127V"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B (110V 60Hz)",
+        "Sí (a Tipo C o F)",
+        "No en electrónica 100-240V; sí en aparatos solo 110V"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B (120V 60Hz)",
+        "Sí (a Tipo C o F)",
+        "No en electrónica 100-240V; sí en aparatos solo 120V"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C (220V 50Hz)",
+        "Sí si tu equipo usa clavija Tipo I inclinada",
+        "No"
+      ],
+      [
+        "Chile",
+        "Tipo C / L (220V 50Hz)",
+        "Solo si tu clavija es Tipo L de 3 patas",
+        "No"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C (220V 60Hz)",
+        "Sí para clavijas planas Tipo A/B; no para Tipo C",
+        "No"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador de USA/Latam a Europa Tipo E/F (con USB)",
+      "badge": "Ideal desde América a Bali",
+      "bestFor": "Viajeros desde México, Colombia, EE. UU. o Perú que buscan un adaptador firme tipo Schuko con puertos USB",
+      "plugStandard": "Entrada americana/universal a salida europea Tipo E/F (dos patas redondas gruesas con tierra)",
+      "voltage": "100-250V ~ 50/60Hz (máx. 2500W; no convierte voltaje)",
+      "powerOrCapacity": "2 o 3 puertos USB integrados + 1 toma CA frontal",
+      "priceRange": "13 € – 19 € / $14 – $20 USD",
+      "keySpecs": [
+        "Clavija Tipo F Schuko que encaja sin holgura en las tomas hundidas de hoteles en Bali",
+        "Admite clavijas americanas Tipo A y Tipo B (de 2 y 3 patas)",
+        "Tamaño compacto para llevar en equipaje de mano"
+      ],
+      "pros": [
+        "Mucho más estable en tomas hundidas Tipo F que los adaptadores universales cuadrados",
+        "Permite cargar dos móviles por USB mientras conectas el portátil en la toma frontal",
+        "Precio muy económico"
+      ],
+      "cons": [
+        "No convierte el voltaje de 230V a 110V",
+        "No sirve para viajeros españoles (quienes ya tienen este enchufe de serie)"
+      ],
+      "analysis": "En Bali, muchas villas y hoteles tienen tomas de pared Tipo F redondas y profundas donde un adaptador universal ancho a veces queda apretado o hace mal contacto. Si viajas desde México, Colombia o Estados Unidos, un adaptador dedicado a Tipo E/F como el de TESSAN entra hasta el fondo del hueco circular y queda completamente sujeto. Además, te da puertos USB extra en la mesilla para cargar relojes y teléfonos.",
+      "queryES": "TESSAN adaptador enchufe USA a Europa tipo F",
+      "queryUS": "TESSAN US to Europe Type E F plug adapter"
+    },
+    {
+      "name": "EPICKA TA-105 Universal Adaptador de Viaje",
+      "badge": "Si haces escala en Singapur, Dubái o Asia",
+      "bestFor": "Quienes combinan Bali con escalas en Singapur (Tipo G), Catar/Dubái (Tipo G) o Tailandia",
+      "plugStandard": "Clavijas retráctiles Tipo A, C, G e I + toma frontal universal",
+      "voltage": "100-250V ~ 50/60Hz (no convierte voltaje)",
+      "powerOrCapacity": "4x USB-A + 1x USB-C (o versiones GaN 75W) + toma CA",
+      "priceRange": "22 € – 42 € / $24 – $45 USD",
+      "keySpecs": [
+        "Cubre enchufes de Indonesia (C), Singapur/Malasia (G), Australia (I) y EE. UU. (A)",
+        "Doble fusible de seguridad integrado",
+        "Compatible con clavijas de España y toda Latinoamérica en su entrada frontal"
+      ],
+      "pros": [
+        "Imprescindible si tu vuelo a Denpasar (Bali) hace escala larga en Singapur, Doha o Dubái",
+        "Permite cargar varios dispositivos USB desde un solo punto de pared",
+        "Válido para futuros viajes a cualquier continente"
+      ],
+      "cons": [
+        "La clavija europea retráctil es Tipo C (fina, sin hueco lateral), más corta que un Schuko Tipo F",
+        "Si solo vas de España directo a Bali sin escalas, no lo necesitas"
+      ],
+      "analysis": "Aunque dentro de Indonesia un viajero español no necesita adaptador, la mayoría de vuelos hacia Bali desde Europa o América hacen escala en grandes hubs como Doha, Dubái o Singapur (todos con enchufe británico Tipo G) o incluyen paradas en Tailandia y Australia. Llevar un EPICKA TA-105 te garantiza conexión tanto en las salas de espera de esos aeropuertos como en hoteles de Bali que aún tengan tomas mixtas.",
+      "queryES": "EPICKA TA-105 adaptador viaje universal",
+      "queryUS": "EPICKA universal travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "enchufes-tipo-c-f-bali",
+      "heading": "Tipo C y Tipo F en Indonesia: herencia europea en las tomas de pared",
+      "paragraphs": [
+        "Gracias a la influencia histórica neerlandesa en el archipiélago, Indonesia —incluida la isla de Bali, Yakarta, Yogyakarta y las islas Gili— adoptó exactamente el mismo estándar eléctrico que Europa continental: los enchufes de Tipo C (dos clavijas redondas finas) y Tipo F (Schuko con dos clavijas redondas y clips laterales de toma de tierra).",
+        "En la práctica, esto significa que cualquier enchufe español o europeo encaja a la perfección en las paredes de villas, hoteles, restaurantes y coworkings de Ubud, Canggu o Seminyak. Solo en algunos resorts muy exclusivos orientados al turismo australiano o británico encontrarás ocasionalmente una toma universal extra junto al escritorio."
+      ],
+      "bullets": [
+        "Tipo C (Europlug): dos patas redondas de 4 mm, habitual en cargadores de móvil.",
+        "Tipo F (Schuko): dos patas redondas de 4,8 mm dentro de un hueco circular con toma de tierra lateral, habitual en portátiles y secadores."
+      ]
+    },
+    {
+      "id": "voltaje-230v-cortes-bali",
+      "heading": "Voltaje a 230V / 50Hz y estabilidad eléctrica en Bali e islas",
+      "paragraphs": [
+        "La red eléctrica indonesia funciona a 230 voltios y 50 hercios. Es exactamente la misma tensión y frecuencia que en España, y prácticamente idéntica a los 220V/50Hz de Argentina y Chile. Sin embargo, para quienes viajan desde Estados Unidos, México o Colombia (110V-127V), el voltaje en Bali es el doble.",
+        "Un aspecto técnico real que conviene conocer en Bali y en islas pequeñas como Nusa Penida o las islas Gili son las caídas puntuales de tensión o cortes breves de luz durante la temporada de lluvias o en horas punta nocturnas. Tener una power bank cargada y evitar dejar equipos caros enchufados durante tormentas eléctricas es una buena costumbre."
+      ],
+      "callout": {
+        "label": "Nota sobre escalas hacia Bali",
+        "text": "Si vuelas desde España no necesitas adaptador en Bali, pero si haces escala en Londres, Doha, Dubái o Singapur necesitarás un adaptador Tipo G para cargar el móvil en las puertas de embarque del aeropuerto."
+      }
+    },
+    {
+      "id": "viajeros-espana-vs-america-bali",
+      "heading": "Qué necesita cada viajero según salga de España o de América",
+      "paragraphs": [
+        "Si sales desde España, puedes guardar tus cargadores de móvil, portátil/laptop, cámara y regleta en la maleta tal cual los usas en casa: todo encajará directamente en Indonesia. Si viajas desde Chile, tus clavijas finas de dos patas Tipo C también entrarán directo, pero necesitarás adaptador si algún cable lleva la clavija chilena Tipo L de tres patas en línea.",
+        "Si vuelas desde México, Colombia, Estados Unidos o Argentina (con clavijas Tipo I inclinadas), el adaptador físico a Tipo C/F es obligatorio desde el primer minuto. En el caso de viajeros de Norteamérica y Colombia, verifica también que ningún aparato térmico de tu equipaje sea exclusivo de 110V."
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles-bali",
+      "heading": "Secadores, planchas Dyson/GHD y portátiles en hoteles de Bali",
+      "paragraphs": [
+        "Los secadores de pelo y planchas Dyson o GHD comprados en España, Argentina o Chile (220V-240V) funcionan sin problemas en Indonesia, y los españoles ni siquiera requieren adaptador. Por el contrario, si compraste tu secador o plancha en Estados Unidos o México y en la etiqueta solo pone '120V', no lo enchufes en Bali bajo ningún concepto o se quemará al instante.",
+        "En cuanto a ordenadores portátiles/laptops, tablets y cámaras fotográficas, todos los cargadores modernos son multivoltaje (100-240V ~ 50/60Hz) y trabajan con total normalidad en Bali. Si eres nómada digital en Canggu o Ubud, una regleta/multicontacto ligera con protección básica te permitirá conectar portátil, móvil y cámara en habitaciones con pocos enchufes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador de enchufe para ir de España a Bali (Indonesia)?",
+      "answer": "No. Indonesia y Bali usan enchufes Tipo C y Tipo F (Schuko) a 230V y 50Hz, exactamente los mismos que España. Tus cargadores españoles encajarán directamente en cualquier hotel o villa sin necesidad de adaptador."
+    },
+    {
+      "question": "¿Necesito adaptador si viajo desde México, Colombia o Estados Unidos a Bali?",
+      "answer": "Sí. Tus clavijas planas (Tipo A y B) no entran en las tomas redondas de Indonesia. Además, el voltaje en Bali es de 230V, por lo que tus cargadores de móvil y portátil funcionarán bien con un adaptador simple (son 100-240V), pero no debes conectar aparatos exclusivos de 110V."
+    },
+    {
+      "question": "¿Funcionan los enchufes argentinos o chilenos en Indonesia?",
+      "answer": "Los enchufes argentinos de patas planas inclinadas (Tipo I) y los chilenos de tres patas (Tipo L) necesitan un adaptador físico hacia Tipo C o F. El voltaje de 230V/50Hz es totalmente compatible con los equipos de ambos países."
+    },
+    {
+      "question": "¿Hay enchufes suficientes en los hoteles y villas de Bali?",
+      "answer": "En villas modernas y hoteles de zonas turísticas suele haber enchufes junto a la cama y el escritorio, pero en alojamientos más sencillos o antiguos a veces solo hay una o dos tomas libres. Llevar un cargador GaN multipuerto o una regleta pequeña evita tener que desconectar lámparas o el router."
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": 74,
+  "slug": "que-enchufe-se-usa-en-islandia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Islandia: Tipo C y F (230V) y Consejos de Carga en Frío",
+  "metaDescription": "Descubre que enchufe se usa en islandia: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en islandia",
+  "secondaryKeywords": [
+    "adaptador enchufe islandia",
+    "voltaje en islandia",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en islandia con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa Tipo E/F",
+    "Anker Prime 20000mAh 200W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C (Europlug) y Tipo F (Schuko)",
+    "voltage": "230V",
+    "frequency": "50Hz",
+    "adapterNeededFromSpain": "NO necesitas adaptador (clavijas idénticas a España)",
+    "adapterNeededFromLatamUS": "SÍ necesitas adaptador (excepto Uruguay/Chile Tipo C parcial)",
+    "keyAlert": "El frío extremo de Islandia drena baterías de móviles y cámaras rápido; lleva un power bank IATA <100Wh y no conectes aparatos de 110V sin transformador"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1197,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Islandia (Reikiavik y toda la Ring Road) se utilizan enchufes de Tipo C y Tipo F (Schuko) con un voltaje de 230V y frecuencia de 50Hz. Si viajas desde España no necesitas adaptador. Si viajas desde México, Colombia, Argentina, Perú o EE. UU., necesitarás un adaptador físico a Tipo C/F, además de un power bank para compensar la caída de batería por el frío.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica hacia Islandia según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Clavija local",
+      "Voltaje local",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F",
+        "230V / 50Hz",
+        "No, encaja directo",
+        "No"
+      ],
+      [
+        "México",
+        "Tipo A / B",
+        "127V / 60Hz",
+        "Sí (a Tipo C o F)",
+        "Solo en aparatos fijos de 110V-127V"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B",
+        "110V / 60Hz",
+        "Sí (a Tipo C o F)",
+        "Solo en aparatos fijos de 110V"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B",
+        "120V / 60Hz",
+        "Sí (a Tipo C o F)",
+        "Solo en aparatos fijos de 120V"
+      ],
+      [
+        "Argentina",
+        "Tipo I (y C antiguo)",
+        "220V / 50Hz",
+        "Sí (para clavijas Tipo I)",
+        "No (220V compatible con 230V)"
+      ],
+      [
+        "Chile",
+        "Tipo C / L",
+        "220V / 50Hz",
+        "No para Tipo C; sí para Tipo L (3 pines)",
+        "No"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C",
+        "220V / 60Hz",
+        "Sí para clavijas planas Tipo A/B",
+        "No (220V compatible con 230V)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa Tipo E/F",
+      "badge": "Esencial para América",
+      "bestFor": "Viajeros de Latinoamérica y EE. UU. recorriendo Islandia o en autocaravana",
+      "plugStandard": "Entrada universal / Salida Tipo E/F (Schuko)",
+      "voltage": "100V - 250V (hasta 2500W, no convierte voltaje)",
+      "powerOrCapacity": "2 tomas AC + 2 USB-A + 1 USB-C",
+      "priceRange": "15 € - 21 € / $16 - $22 USD",
+      "keySpecs": [
+        "Clavija Schuko Tipo F que encaja firme en tomas empotradas islandesas",
+        "Admite clavijas americanas Tipo A/B y argentinas Tipo I en sus tomas AC",
+        "Puertos USB integrados para cargar teléfono, GPS o linterna frontal a la vez"
+      ],
+      "pros": [
+        "Evita que el adaptador se desconecte por vibraciones en campervans o cabañas",
+        "Multiplica un único enchufe para cargar cámaras, baterías y móviles",
+        "Muy compacto y resistente para rutas por la Ring Road"
+      ],
+      "cons": [
+        "No transforma 230V a 110V en las tomas AC",
+        "Carga USB limitada a 15W-18W para dispositivos pequeños"
+      ],
+      "analysis": "En cabañas y campervans de Islandia suele haber pocas tomas libres. Este adaptador TESSAN Tipo E/F convierte un enchufe islandés en dos tomas AC universales más tres puertos USB para recargar cámaras, baterías y móviles a la vez sin hacer turnos.",
+      "queryES": "TESSAN adaptador enchufe Europa Tipo F",
+      "queryUS": "TESSAN European travel plug adapter Type E F"
+    },
+    {
+      "name": "Anker Prime 20000mAh 200W",
+      "badge": "Aliado contra el Frío",
+      "bestFor": "Excursiones a glaciares, cascadas y sesiones nocturnas de auroras boreales",
+      "plugStandard": "Carga y descarga por USB-C / USB-A",
+      "voltage": "72Wh (Apto para equipaje de mano IATA <100Wh)",
+      "powerOrCapacity": "20.000 mAh / 200W totales (2 USB-C + 1 USB-A)",
+      "priceRange": "95 € - 125 € / $105 - $135 USD",
+      "keySpecs": [
+        "Capacidad de 20.000 mAh (72Wh), 100% legal en cabina de avión",
+        "Dos puertos USB-C de hasta 100W cada uno para cargar portátil y móvil rápido",
+        "Pantalla digital con porcentaje exacto, vatios y tiempo restante de carga"
+      ],
+      "pros": [
+        "Salva tu teléfono y cámara cuando el frío islandés desploma la batería",
+        "Se recarga al 100 % en poco más de una hora con un cargador de 100W",
+        "Suficiente potencia para alimentar incluso un MacBook o dron en ruta"
+      ],
+      "cons": [
+        "Peso cercano a los 540 gramos en el bolsillo del abrigo",
+        "Precio elevado frente a baterías básicas de 10.000 mAh"
+      ],
+      "analysis": "En Islandia, el frío extremo y el viento junto a cascadas o glaciares desploman las baterías de litio incluso marcando un 30 %. El Anker Prime 20000mAh (72Wh, apto en cabina IATA) permite revivir tu móvil o cámara por USB-C en plena ruta.",
+      "queryES": "Anker Prime 20000mAh 200W power bank",
+      "queryUS": "Anker Prime 20000mAh 200W power bank"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-enchufe-islandia",
+      "heading": "Tipos de clavija en Islandia: Tipo C y Tipo F (Schuko)",
+      "paragraphs": [
+        "Islandia usa el mismo estándar que España: Tipo C (Europlug de dos clavijas redondas) y Tipo F (Schuko de 4,8 mm con tierra lateral), presentes en hoteles de Reikiavik, granjas y el aeropuerto de Keflavík.",
+        "En autocaravanas y campervans por la Ring Road, las tomas de 230V solo funcionan al conectarse a la red de un camping; en ruta dependerás de tomas de 12V o USB."
+      ],
+      "bullets": [
+        "Tipo C: compatible con cargadores de móvil, cepillos eléctricos y fuentes de portátil de doble aislamiento.",
+        "Tipo F (Schuko): necesario para electrodomésticos, secadores de pelo y regletas con toma de tierra."
+      ]
+    },
+    {
+      "id": "voltaje-frecuencia-islandia",
+      "heading": "Voltaje y frecuencia en Islandia (230V / 50Hz): qué debes vigilar",
+      "paragraphs": [
+        "Islandia suministra 230V a 50Hz. Viajeros de España, Argentina, Chile o Perú (220V-230V) no necesitan convertidor.",
+        "Desde México, Colombia o EE. UU. (110V-127V), móviles, laptops y cámaras (100-240V) funcionan solo con adaptador, pero aparatos térmicos de 110V fijos se quemarán sin transformador."
+      ],
+      "callout": {
+        "label": "Consejo para el frío extremo y la carga",
+        "text": "Nunca cargues una batería de litio (móvil, cámara o power bank) si acaba de entrar de la nieve y está helada. Espera 15-20 minutos dentro del hotel o vehículo hasta que alcance temperatura ambiente para evitar degradación química permanente."
+      }
+    },
+    {
+      "id": "compatibilidad-espana-latam",
+      "heading": "Matriz práctica según viajes desde España o Latinoamérica",
+      "paragraphs": [
+        "Desde España la compatibilidad es total: tus enchufes entran directos en cualquier toma de Islandia. Lo único recomendable es llevar un ladrón o regleta compacta con varios puertos USB-C, porque en las cabañas rurales islandesas es habitual encontrar apenas un par de enchufes disponibles para todo el grupo.",
+        "Desde México, Colombia, Perú (para clavijas planas) y Estados Unidos es obligatorio llevar adaptadores de clavija plana Tipo A/B a Tipo C/F. Si sales desde Argentina con clavijas Tipo I en V invertida también necesitas adaptador. Desde Chile, los cargadores Tipo C de dos pines encajan directamente, pero las clavijas Tipo L de tres pines en línea requieren adaptador a Schuko."
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles-islandia",
+      "heading": "Secadores, planchas Dyson/GHD, cámaras y portátiles en Islandia",
+      "paragraphs": [
+        "Tanto en hoteles de Reikiavik como en guesthouses rurales es muy común que haya secadores de pelo en el baño (y en las piscinas termales públicas es obligatorio ducharse antes de entrar, donde también disponen de secadores fijos). Si llevas una plancha GHD europea o un portátil MacBook/Windows, funcionarán sin problemas con 230V.",
+        "Si viajas desde Estados Unidos o México con un moldeador Dyson Airwrap o un secador de 120V, déjalo en casa: se quemará o se bloqueará en 230V y no es viable usar convertidores ligeros de viaje con motores de 1200W a 1600W. Por último, si viajas con dron o cámaras mirrorless, lleva un cargador GaN multipuerto de al menos 65W para recargar baterías en bloque durante la noche y un power bank de 20.000 mAh en el bolsillo interior del abrigo durante las excursiones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador para enchufar mis aparatos en Islandia desde España?",
+      "answer": "No. Islandia utiliza los mismos enchufes Tipo C y Tipo F (Schuko) a 230V y 50Hz que España. Todos tus cargadores, secadores y portátiles españoles funcionan directamente sin adaptador."
+    },
+    {
+      "question": "¿Qué adaptador necesito para Islandia desde México, Colombia o EE. UU.?",
+      "answer": "Necesitas un adaptador de clavija americana (Tipo A/B) a clavija europea redonda (Tipo C o Tipo F Schuko). Para cámaras, laptops y teléfonos basta el adaptador simple porque son multivoltaje (100-240V)."
+    },
+    {
+      "question": "¿Por qué se descarga tan rápido el móvil en Islandia?",
+      "answer": "Las temperaturas bajas y el viento húmedo reducen temporalmente la capacidad química de las baterías de litio, haciendo que el teléfono se apague de golpe incluso con un 25-30 % restante. Guarda el móvil en un bolsillo interior cerca del cuerpo y lleva un power bank de al menos 10.000 o 20.000 mAh."
+    },
+    {
+      "question": "¿Los coches de alquiler y campervans en Islandia tienen enchufes normales?",
+      "answer": "Los coches convencionales tienen toma de mechero de 12V y puertos USB básicos. Solo las autocaravanas y campervans con toma de 230V disponen de enchufes Schuko Tipo F, y habitualmente solo entregan 230V cuando están conectadas a la red eléctrica de un camping."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

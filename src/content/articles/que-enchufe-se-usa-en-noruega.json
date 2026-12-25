@@ -1,0 +1,222 @@
+{
+  "id": 70,
+  "slug": "que-enchufe-se-usa-en-noruega",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Noruega: Tipo C y F (230V) para Fiordos y Cruceros",
+  "metaDescription": "Descubre que enchufe se usa en noruega: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en noruega",
+  "secondaryKeywords": [
+    "adaptador enchufe noruega",
+    "voltaje en noruega",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en noruega con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa Tipo E/F",
+    "Anker 321 Power Strip Cube"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C y Tipo F (Schuko)",
+    "voltage": "230V",
+    "frequency": "50Hz",
+    "adapterNeededFromSpain": "No (exactamente el mismo enchufe que en España)",
+    "adapterNeededFromLatamUS": "Sí (obligatorio para México, Colombia, EE. UU., Argentina, Chile y Perú)",
+    "keyAlert": "Los enchufes Tipo F noruegos tienen hueco redondo profundo; los adaptadores planos sin cuerpo cilíndrico pueden quedar flojos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1387,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Noruega, incluidos Oslo, Bergen, Tromsø y los cruceros por los fiordos, se utilizan enchufes Tipo C (dos clavijas redondas de 4 mm) y Tipo F Schuko (dos clavijas de 4,8 mm con clips de tierra laterales). El suministro eléctrico es de 230V y 50Hz. Desde España no necesitas adaptador; desde América Latina o EE. UU. sí debes llevar adaptador.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica y de clavijas para viajar a Noruega según país de origen",
+    "headers": [
+      "País de origen",
+      "Clavijas habituales",
+      "¿Necesitas adaptador?",
+      "Voltaje y frecuencia origen vs. Noruega",
+      "Recomendación técnica"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C y F (Schuko)",
+        "No (100 % idéntico)",
+        "230V / 50Hz -> 230V / 50Hz",
+        "Compatibilidad total sin adaptadores ni transformadores"
+      ],
+      [
+        "México",
+        "Tipo A y B (planas)",
+        "Sí, obligatorio",
+        "127V / 60Hz -> 230V / 50Hz",
+        "Adaptador profundo Tipo F; revisa etiqueta 100-240V en planchas o secadores"
+      ],
+      [
+        "Colombia",
+        "Tipo A y B (planas)",
+        "Sí, obligatorio",
+        "110V / 60Hz -> 230V / 50Hz",
+        "Adaptador a Tipo F/C; evita convertidores baratos en aparatos térmicos"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A y B (planas)",
+        "Sí, obligatorio",
+        "120V / 60Hz -> 230V / 50Hz",
+        "Adaptador Schuko con tierra (Tipo F) para cargadores de laptop y cámaras"
+      ],
+      [
+        "Argentina",
+        "Tipo I (oblicuas) y C",
+        "Sí para Tipo I / No para Tipo C",
+        "220V / 50Hz -> 230V / 50Hz",
+        "Mismo voltaje y frecuencia; adapta clavijas Tipo I a Tipo F"
+      ],
+      [
+        "Chile",
+        "Tipo C y L (3 en línea)",
+        "Sí para Tipo L / No para Tipo C",
+        "220V / 50Hz -> 230V / 50Hz",
+        "Tus clavijas Tipo C sirven directo; las Tipo L necesitan adaptador a Tipo F"
+      ],
+      [
+        "Perú",
+        "Tipo A, B y C",
+        "Sí para A y B / No para C",
+        "220V / 60Hz -> 230V / 50Hz",
+        "Adaptador a Tipo F para patas planas; voltaje compatible sin riesgos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa Tipo E/F con USB-C",
+      "badge": "Recomendado para Noruega",
+      "bestFor": "Viajeros desde México, Colombia, EE. UU., Argentina o Chile en ruta por fiordos",
+      "plugStandard": "Entrada universal a salida Schuko híbrida Tipo E/F",
+      "voltage": "100V-250V (adaptador de clavija sin conversión de voltaje)",
+      "powerOrCapacity": "2500W (10A) + 1 puerto USB-C y 2 USB-A",
+      "priceRange": "15€ - 22€ / $16 - $24 USD",
+      "keySpecs": [
+        "Cuerpo cilíndrico profundo diseñado para encajar en tomas Schuko Tipo F",
+        "Incluye clips metálicos laterales para conservar la toma a tierra",
+        "Permite cargar simultáneamente un portátil en CA y tres accesorios USB"
+      ],
+      "pros": [
+        "No se suelta ni baila en los enchufes empotrados de hoteles y trenes noruegos",
+        "Sirve tanto en Noruega como en escalas en España, Alemania o Países Bajos",
+        "Tamaño contenido ideal para equipaje de mano en rutas árticas"
+      ],
+      "cons": [
+        "El puerto USB-C integrado no alcanza potencia para cargar laptops grandes",
+        "No convierte de 230V a 110V"
+      ],
+      "analysis": "En Noruega, los tomacorrientes Tipo F tienen un foso circular bastante profundo que hace que los adaptadores planos de plástico barato queden colgando o pierdan contacto. El TESSAN Tipo E/F resuelve esto con un cabezal cilíndrico homologado que encaja al milímetro en la caja Schuko y añade puertos USB para cargar baterías de cámara, móvil y power bank durante la noche.",
+      "queryES": "TESSAN adaptador enchufe europeo tipo F USB C",
+      "queryUS": "TESSAN European travel plug adapter Type F"
+    },
+    {
+      "name": "Anker 321 Power Strip Cube (Regleta de viaje)",
+      "badge": "Ideal para cabañas y cruceros",
+      "bestFor": "Fotógrafos, familias o cruceros por los fiordos con pocos enchufes disponibles",
+      "plugStandard": "Disponible en versión europea Tipo F (ES) y americana Tipo B (US)",
+      "voltage": "100V-240V (versión USB) / 230V en tomas CA europeas",
+      "powerOrCapacity": "3 tomas CA + 2 USB-A + 1 USB-C (20W)",
+      "priceRange": "22€ - 29€ / $20 - $28 USD",
+      "keySpecs": [
+        "Cable de 1,5 metros para acercar la corriente a la cama en cabañas o camarotes",
+        "Sin protección contra sobretensiones (apto para normativa estricta de cruceros)",
+        "Formato cubo compacto de 6 x 6 cm fácil de guardar en la mochila"
+      ],
+      "pros": [
+        "Multiplica un único enchufe del camarote en seis puntos de carga seguros",
+        "Cumple con las reglas de las navieras que prohíben regletas con supresor de picos",
+        "Calidad de construcción Anker con protección térmica activa"
+      ],
+      "cons": [
+        "Si compras la versión americana necesitarás un adaptador Tipo F en la punta",
+        "Los 20W del USB-C son para teléfonos y cámaras, no para estaciones de trabajo"
+      ],
+      "analysis": "Quienes viajan a Noruega en crucero por los fiordos o se alojan en cabañas de madera (hytter) se topan con un problema común: hay muy pocos enchufes y suelen estar lejos de la cama. El Anker 321 Power Strip Cube aporta un cable de 1,5 metros y seis salidas sin protector de sobretensión, requisito indispensable para que no te lo requisen al embarcar en un crucero.",
+      "queryES": "Anker 321 regleta cubo viaje USB C",
+      "queryUS": "Anker 321 Power Strip Cube cruise approved"
+    }
+  ],
+  "sections": [
+    {
+      "id": "enchufes-noruega-tipo-c-f",
+      "heading": "Qué enchufes hay en Noruega: estándar Tipo C y Tipo F (Schuko)",
+      "paragraphs": [
+        "Noruega utiliza exactamente el mismo sistema de enchufes que España, Alemania y la mayor parte de Europa continental: el Tipo C (Europlug de dos clavijas finas de 4 mm) y el Tipo F o Schuko (base circular hundida con dos orificios de 4,8 mm y dos clips metálicos de tierra arriba y abajo).",
+        "Esta uniformidad facilita mucho la logística en aeropuertos como Oslo-Gardermoen, trenes panorámicos como el de Flåm y hoteles urbanos. Si tu aparato lleva clavija Tipo C, entrará en cualquier pared; si es un equipo de mayor consumo con clavija Schuko Tipo F, también encajará con firmeza y toma a tierra activa."
+      ],
+      "bullets": [
+        "Tipo C: estándar para cargadores de móvil, cepillos eléctricos y cámaras pequeñas.",
+        "Tipo F (Schuko): presente en casi todos los tomacorrientes de pared para laptops, secadores y cafeteras.",
+        "Compatibilidad cruzada: las clavijas híbridas CEE 7/7 (comunes en Francia o Bélgica) también encajan perfectamente en Noruega."
+      ]
+    },
+    {
+      "id": "voltaje-frecuencia-noruega",
+      "heading": "Voltaje y frecuencia en Noruega: 230V a 50Hz y precauciones con 110V",
+      "paragraphs": [
+        "La red eléctrica noruega suministra 230V a una frecuencia de 50Hz. Esto significa compatibilidad eléctrica directa para viajeros de España, Argentina (220V/50Hz), Chile (220V/50Hz) y el resto de Europa, sin riesgo de daños por tensión.",
+        "Para quienes viajan desde México, Colombia, Centroamérica o Estados Unidos (110V-127V a 60Hz), la regla de oro es inspeccionar cada fuente de alimentación. Casi todos los cargadores USB-C, de portátil y de cámara admiten un rango de 100V a 240V y 50/60Hz, por lo que basta un adaptador mecánico de clavija."
+      ],
+      "callout": {
+        "label": "Precaución en invierno y rutas árticas",
+        "text": "El frío extremo en Tromsø o las islas Lofoten reduce temporalmente la autonomía de las baterías de litio. Cargar tus cámaras y power banks por la noche con un adaptador Tipo F firme evita desconexiones nocturnas."
+      }
+    },
+    {
+      "id": "cruceros-fiordos-trenes-noruega",
+      "heading": "Enchufes en cruceros por los fiordos, ferris y trenes noruegos",
+      "paragraphs": [
+        "Si visitas Noruega a bordo de un crucero por los fiordos (como Hurtigruten, Havila o grandes navieras internacionales), los camarotes suelen combinar tomas europeas Tipo F (230V) con alguna toma americana Tipo B (110V) junto al escritorio. Sin embargo, rara vez hay más de dos enchufes disponibles para toda la cabina.",
+        "En este escenario conviene recordar una norma estricta de seguridad marítima: las compañías de cruceros prohíben las regletas domésticas con protección contra sobretensiones (surge protectors) porque pueden generar fallos de tierra en la red aislada del barco. Si llevas un multiplicador, asegúrate de que sea una regleta básica sin supresor de picos."
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles-noruega",
+      "heading": "Secadores, planchas de pelo y portátiles en Noruega",
+      "paragraphs": [
+        "Los alojamientos noruegos, incluso las cabañas rurales en los fiordos, suelen incluir secador de pelo en el baño. Si viajas desde América Latina o EE. UU., evita meter en la maleta secadores o planchas de 120V fijos: al conectarlos a los 230V noruegos se quemarán de inmediato aunque uses un adaptador Tipo F.",
+        "Las planchas de pelo de gama alta bitensión (110-240V) y los portátiles de marcas como Apple, Dell, Asus o Lenovo operan sin problemas en Noruega. Solo cuida que tu adaptador a Tipo F sea de buena calidad y soporte al menos 10A para evitar calentamientos si cargas varios equipos a la vez."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirven los enchufes de España en Noruega?",
+      "answer": "Sí, al 100 %. España y Noruega comparten exactamente los mismos enchufes (Tipo C y Tipo F Schuko), el mismo voltaje (230V) y la misma frecuencia (50Hz). No necesitas llevar ningún adaptador."
+    },
+    {
+      "question": "¿Qué adaptador necesito para Noruega si viajo desde México, Colombia o EE. UU.?",
+      "answer": "Necesitas un adaptador de clavija plana (Tipo A o B) a enchufe europeo Tipo F (Schuko) con cuerpo cilíndrico profundo para que encaje firme en la pared. Además, verifica que tus aparatos indiquen '100-240V' en la etiqueta."
+    },
+    {
+      "question": "¿Qué tipo de enchufe hay en los cruceros por los fiordos noruegos?",
+      "answer": "La mayoría de barcos que navegan por los fiordos ofrecen tomas europeas Tipo F de 230V, y muchos cruceros internacionales añaden una toma americana Tipo B de 110V. Conviene llevar un adaptador europeo y una regleta básica sin protección contra sobretensiones."
+    },
+    {
+      "question": "¿Necesito adaptador en Noruega si viajo desde Argentina o Chile?",
+      "answer": "Tus dispositivos con clavija fina de dos patas (Tipo C) encajan directo sin adaptador. En cambio, para tus enchufes con toma a tierra de tres patas oblicuas (Tipo I en Argentina) o tres patas en línea (Tipo L en Chile) sí necesitarás un adaptador a Tipo F."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

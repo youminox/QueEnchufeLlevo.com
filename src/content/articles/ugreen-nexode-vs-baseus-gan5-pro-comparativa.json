@@ -1,0 +1,202 @@
+{
+  "id": 216,
+  "slug": "ugreen-nexode-vs-baseus-gan5-pro-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "cargadores-gan-viaje",
+  "title": "UGREEN Nexode vs Baseus GaN5 Pro: Duelo de Cargadores 65W y 100W de Viaje",
+  "metaDescription": "Comparativa cara a cara UGREEN Nexode vs Baseus GaN5 Pro: tabla de especificaciones, pruebas reales de viaje, pros/contras y cuál comprar según tu presupuesto.",
+  "primaryKeyword": "ugreen nexode vs baseus gan5 pro comparativa",
+  "secondaryKeywords": [
+    "ugreen nexode vs baseus gan5 pro",
+    "ugreen nexode 100w 4-port vs baseus gan5 pro 100w",
+    "cual comprar amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en ugreen nexode vs baseus gan5 pro comparativa con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "UGREEN Nexode 100W 4-Port",
+    "Baseus GaN5 Pro 100W"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "8 min de lectura",
+  "wordCount": 1597,
+  "relatedSlugs": [
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis",
+    "mejores-cargadores-gan-viaje-multipuerto-usb-c",
+    "mejores-cargadores-inalambricos-plegables-3-en-1-qi2-viaje",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ],
+  "directAnswer": "El UGREEN Nexode 100W 4-Port gana en estabilidad térmica, reparto de energía para dos portátiles a la vez (65W + 30W o 45W + 30W) y durabilidad en enchufes de hotel. El Baseus GaN5 Pro 100W es más delgado, ligero y suele incluir un cable USB-C de 100W en la caja, siendo mejor compra si priorizas ligereza y precio ajustado.",
+  "comparisonTable": {
+    "caption": "UGREEN Nexode 100W 4-Port vs Baseus GaN5 Pro 100W: especificaciones frente a frente",
+    "headers": [
+      "Característica",
+      "UGREEN Nexode 100W 4-Port",
+      "Baseus GaN5 Pro 100W"
+    ],
+    "rows": [
+      [
+        "Configuración de puertos",
+        "3x USB-C + 1x USB-A (4 puertos)",
+        "2x USB-C + 2x USB-A (versión plana) o 3C+1A"
+      ],
+      [
+        "Potencia máxima puerto C1",
+        "100W USB-C PD 3.0 + PPS",
+        "100W USB-C PD 3.0 + PPS"
+      ],
+      [
+        "Reparto con 2 portátiles",
+        "65W + 30W (o 45W + 30W + 18W)",
+        "65W + 30W (en C1 + C2)"
+      ],
+      [
+        "Diseño y peso",
+        "Bloque compacto ~235 g (clavija fija EU o plegable US)",
+        "Perfil estilizado / plano ~195-210 g"
+      ],
+      [
+        "Cable incluido",
+        "No suele incluir cable en versión estándar",
+        "Incluye cable USB-C a USB-C 100W (5A)"
+      ],
+      [
+        "Gestión térmica",
+        "Thermal Guard (disipación muy estable a 100W)",
+        "BCT Cooling (más compacto, algo más templado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "UGREEN Nexode 100W 4-Port",
+      "badge": "Ganador en estabilidad y puertos",
+      "bestFor": "Quienes cargan MacBook Pro, tablet y móvil a diario sin caídas térmicas ni reinicios",
+      "plugStandard": "Clavija fija Tipo C/EU (Amazon ES) o plegable Tipo A (Amazon US)",
+      "voltage": "100V - 240V ~ 50/60 Hz (multivoltaje global)",
+      "powerOrCapacity": "100W totales con 3 USB-C + 1 USB-A",
+      "priceRange": "45 € - 60 € / $45 - $59 USD",
+      "keySpecs": [
+        "3 puertos USB-C Power Delivery + 1 puerto USB-A de 22.5W",
+        "Soporte PPS de hasta 45W para Samsung Galaxy Ultra",
+        "Sistema de monitoreo térmico Thermal Guard",
+        "Acabado gris metalizado mate resistente a arañazos"
+      ],
+      "pros": [
+        "Tres puertos USB-C reales para reducir dependencia de cables antiguos USB-A",
+        "Sostiene cargas de 90W-100W continuos con menor estrangulamiento térmico",
+        "Excelente equilibrio de peso para no descolgarse en enchufes de tren o hotel"
+      ],
+      "cons": [
+        "No incluye cable USB-C de 100W en la caja básica",
+        "La versión europea de clavija fija ocupa algo más en bolsillos planos"
+      ],
+      "analysis": "El UGREEN Nexode 100W de cuatro puertos se ha consolidado como el estándar de facto para nómadas digitales por una razón práctica: combina tres salidas USB-C con un único USB-A de respaldo. En 2026 y 2027 casi todos los dispositivos modernos —desde portátiles hasta auriculares, relojes y power banks— usan USB-C, de modo que tener tres tomas C evita pelearse por turnos de carga en la habitación del hotel. Durante sesiones prolongadas de trabajo conectando un MacBook Pro de 14 pulgadas junto a un teléfono y una tablet, el bloque gestiona el calor sin bajar de forma brusca la potencia de salida. En Amazon Estados Unidos incorpora clavijas plegables muy cómodas, mientras que en Amazon España llega con enchufe europeo fijo reforzado que se sujeta con firmeza en regletas y tomas de pared.",
+      "queryES": "UGREEN Nexode 100W 4 puertos cargador GaN",
+      "queryUS": "UGREEN Nexode 100W 4-Port GaN charger"
+    },
+    {
+      "name": "Baseus GaN5 Pro 100W",
+      "badge": "Mejor relación tamaño-precio",
+      "bestFor": "Viajeros que buscan un cargador ultracompacto con cable de 100W incluido en la caja",
+      "plugStandard": "Clavija europea Tipo C o americana Tipo A según mercado",
+      "voltage": "100V - 240V ~ 50/60 Hz (multivoltaje global)",
+      "powerOrCapacity": "100W totales (65W+30W en doble carga USB-C)",
+      "priceRange": "38 € - 52 € / $39 - $55 USD",
+      "keySpecs": [
+        "Tecnología GaN de quinta generación en chasis reducido",
+        "Incluye cable USB-C a USB-C de 100W con chip E-Marker",
+        "Compatible con PD 3.0, QC 4+, PPS y protocolos Huawei/Xiaomi",
+        "Versión Slim disponible para tomas detrás de muebles"
+      ],
+      "pros": [
+        "Suele venir con cable de 100W certificado, ahorrando 10-15 € adicionales",
+        "Perfil más estrecho y ligero que cabe en organizadores tech pequeños",
+        "Frecuentes ofertas en Amazon España y USA por debajo de 45 €"
+      ],
+      "cons": [
+        "Algunas variantes conservan 2 USB-A y solo 2 USB-C, menos práctico a largo plazo",
+        "Se calienta ligeramente más que el UGREEN cuando trabaja cerca de los 100W"
+      ],
+      "analysis": "Baseus ha evolucionado su familia GaN hasta la quinta generación afinando dos aspectos muy valorados en mochilas de cabina: el volumen exterior y el paquete completo listo para usar. El Baseus GaN5 Pro 100W (y su hermano de 65W para viajes ultraligeros) destaca por un chasis más esbelto y por incluir en la mayoría de sus listados de Amazon un cable USB-C de 100W de buena flexibilidad. Esto lo convierte en una compra redonda para quien renueva todo su kit de viaje de golpe y no quiere gastar aparte en un cable con chip E-Marker. En reparto de energía cumple bien con 65W para el portátil y 30W para el smartphone, aunque al conectar un tercer dispositivo por USB-A notarás el clásico microcorte de renegociación energética habitual en cargadores compactos.",
+      "queryES": "Baseus GaN5 Pro 100W cargador",
+      "queryUS": "Baseus GaN5 Pro 100W GaN charger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comparativa-65w-vs-100w",
+      "heading": "Versiones de 65W frente a 100W: cuándo merece la pena dar el salto",
+      "paragraphs": [
+        "Tanto UGREEN Nexode como Baseus GaN5 Pro ofrecen variantes de 65W y 100W con estética casi idéntica. Si viajas únicamente con un ultrabook ligero (MacBook Air, Dell XPS 13, ThinkPad X1) y un móvil, la versión de 65W ahorra peso y dinero, entregando 45W al portátil y 20W al teléfono de forma simultánea.",
+        "Sin embargo, en el momento en que cargas un MacBook Pro de 14 o 16 pulgadas, una consola portátil tipo Steam Deck o dos dispositivos exigentes a la vez (laptop + iPad Pro o power bank de alta capacidad), los modelos de 100W marcan la diferencia al mantener 65W estables en el puerto principal mientras aún quedan 30W libres en el secundario."
+      ],
+      "bullets": [
+        "65W (2C+1A): ideal para equipaje mínimo de fin de semana y ultrabooks.",
+        "100W (3C+1A o 2C+2A): necesario para trabajar en ruta con varios dispositivos o cargas nocturnas rápidas."
+      ]
+    },
+    {
+      "id": "reparto-potencia-renegociacion",
+      "heading": "Reparto de energía y comportamiento al conectar varios cables",
+      "paragraphs": [
+        "Un detalle técnico que separa la experiencia real de las fichas comerciales es cómo gestiona cada cargador la entrada de un nuevo cable. Al igual que la mayoría de cargadores GaN multipuerto de su rango de precio, tanto el UGREEN Nexode como el Baseus GaN5 Pro realizan una breve pausa de medio segundo para renegociar los perfiles Power Delivery cuando enchufas un segundo o tercer equipo.",
+        "La diferencia está en la matriz de puertos: la configuración 3x USB-C + 1x USB-A de UGREEN es mucho más versátil hoy en día que los modelos de Baseus con 2x USB-C + 2x USB-A, ya que te permite conectar portátil, móvil y reloj inteligente o power bank directamente por USB-C."
+      ],
+      "callout": {
+        "label": "Nota para usuarios de Samsung y Xiaomi",
+        "text": "Ambos cargadores soportan PPS (Programmable Power Supply), pero asegúrate de usar un cable de 5A (100W) en el puerto C1 para activar la carga superrápida de 45W en Galaxy S24/S25 Ultra."
+      }
+    },
+    {
+      "id": "disipacion-termica-viajes",
+      "heading": "Temperatura en cargas nocturnas y estabilidad en enchufes de hotel",
+      "paragraphs": [
+        "Cuando dejas un portátil y una batería externa cargando toda la noche en un hotel, la gestión del calor define la vida útil del cargador. El UGREEN Nexode 100W reparte mejor el calor gracias a un encapsulado interno algo más holgado y bloques de disipación que mantienen la carcasa en temperaturas cómodas al tacto.",
+        "El Baseus GaN5 Pro 100W, al exprimir un volumen más reducido (especialmente en su versión plana), tiende a alcanzar unos grados más en la superficie tras una hora a plena carga, aunque se mantiene dentro de los márgenes seguros de certificación CE y FCC. En tomas de pared verticales muy gastadas, el diseño plano de Baseus hace menos palanca hacia abajo que un bloque cúbico."
+      ]
+    },
+    {
+      "id": "compatibilidad-internacional",
+      "heading": "Uso internacional con adaptadores de enchufe",
+      "paragraphs": [
+        "Los dos modelos admiten entrada universal de 100V a 240V en frecuencias de 50 Hz y 60 Hz. Eso significa que puedes usar el mismo cargador adquirido en España o Latinoamérica en Estados Unidos, Japón, Reino Unido o Australia añadiendo únicamente un adaptador pasivo de clavija.",
+        "Si compras la versión americana con patillas plegables Tipo A, recuerda que resulta comodísima para viajar por Norteamérica y Japón, y se acopla sin holguras a adaptadores universales como el Anker Nano o Epicka cuando cruzas el Atlántico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿UGREEN Nexode o Baseus GaN5 Pro?",
+    "paragraphs": [
+      "Elige el UGREEN Nexode 100W 4-Port si tu prioridad es contar con tres puertos USB-C reales, una gestión térmica más conservadora durante jornadas largas de teletrabajo y una construcción pensada para durar años sin fallos de contacto. Es ligeramente más pesado y suele requerir que ya tengas un cable USB-C de 100W, pero su versatilidad de puertos lo sitúa un paso por delante.",
+      "Elige el Baseus GaN5 Pro 100W si buscas ahorrar en el conjunto —porque casi siempre incluye el cable de 100W en la caja— o si necesitas un perfil más fino para guardarlo en un organizador pequeño o conectarlo detrás de cabeceros de cama estrechos.",
+      "Si ninguno de tus dispositivos supera los 45W de consumo y viajas solo con mochila de cabina, valora bajar a las versiones de 65W de cualquiera de las dos marcas: reducirás casi a la mitad el volumen y el precio manteniendo carga rápida para un portátil ligero y un teléfono."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es mejor para cargar un MacBook Pro de 16 pulgadas?",
+      "answer": "Ambos entregan 100W en un solo puerto USB-C, potencia suficiente para cargar a buena velocidad un MacBook Pro de 16 pulgadas en uso normal. No obstante, el UGREEN Nexode 100W mantiene mejor la estabilidad térmica durante cargas continuas de más de dos horas."
+    },
+    {
+      "question": "¿Necesito un transformador de voltaje para usar UGREEN o Baseus en Estados Unidos o Europa?",
+      "answer": "No. Tanto UGREEN Nexode como Baseus GaN5 Pro son cargadores multivoltaje de 100V a 240V (50/60 Hz). Solo necesitas un adaptador físico de clavija si el enchufe del país de destino no coincide con el de tu cargador."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la versión estándar y la versión plana de Baseus GaN5 Pro?",
+      "answer": "La versión plana (Slim) reduce el grosor para quedar pegada a la pared detrás de sofás o camas de hotel, aunque suele ofrecer menos puertos (normalmente 1C+1A o 2C en 65W). La versión cúbica tradicional ofrece hasta 4 puertos y 100W."
+    },
+    {
+      "question": "¿Sirven estos cargadores para cargar dos portátiles a la vez?",
+      "answer": "Sí, en las versiones de 100W. Al conectar dos laptops en los puertos C1 y C2, ambos modelos reparten la potencia en 65W + 30W, suficiente para alimentar dos ultrabooks trabajando en paralelo."
+    }
+  ]
+}

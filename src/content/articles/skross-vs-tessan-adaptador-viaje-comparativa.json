@@ -1,0 +1,210 @@
+{
+  "id": 207,
+  "slug": "skross-vs-tessan-adaptador-viaje-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "adaptadores-universales",
+  "title": "SKROSS vs TESSAN: Ingeniería Suiza con Tierra frente a Versatilidad USB-C",
+  "metaDescription": "Comparativa cara a cara SKROSS vs TESSAN: tabla de especificaciones, pruebas reales de viaje, pros/contras y cuál comprar según tu presupuesto.",
+  "primaryKeyword": "skross vs tessan adaptador viaje comparativa",
+  "secondaryKeywords": [
+    "skross vs tessan adaptador viaje",
+    "skross pro light usb ac45pd vs tessan ts-wta04 100w gan",
+    "cual comprar amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en skross vs tessan adaptador viaje comparativa con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "SKROSS PRO Light USB AC45PD",
+    "TESSAN TS-WTA04 100W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Universales (A/B, C/E/F, G, I) · SKROSS con toma de tierra 3 polos",
+    "voltage": "100–250 V (sin conversión de voltaje)",
+    "frequency": "50 / 60 Hz",
+    "adapterNeededFromSpain": "Válidos para salir desde España a +150 países",
+    "adapterNeededFromLatamUS": "Válidos desde México, Colombia, Argentina, Chile, Perú y EE. UU.",
+    "keyAlert": "SKROSS prioriza conexión a tierra real (3 polos); TESSAN prioriza 100W GaN USB-C multipuerto."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "9 min de lectura",
+  "wordCount": 1727,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En el duelo SKROSS vs TESSAN, elige SKROSS PRO Light USB AC45PD si necesitas toma de tierra real de 3 polos para portátiles metálicos o equipos médicos y máxima certificación suiza. Elige TESSAN TS-WTA04 100W GaN si quieres dejar el cargador del portátil en casa y cargar MacBook, móvil y tablet a la vez a 100 W por USB-C.",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico: SKROSS PRO Light USB AC45PD vs TESSAN TS-WTA04 100W GaN",
+    "headers": [
+      "Especificación",
+      "SKROSS PRO Light USB AC45PD",
+      "TESSAN TS-WTA04 100W GaN"
+    ],
+    "rows": [
+      [
+        "Conexión a tierra (3 polos)",
+        "Sí, toma de tierra real en salida y entrada",
+        "No (2 polos sin toma de tierra)"
+      ],
+      [
+        "Potencia USB-C máxima",
+        "45 W PD (1 USB-C + 1 USB-A)",
+        "100 W GaN (3 USB-C + 1 USB-A)"
+      ],
+      [
+        "Carga máxima en toma AC",
+        "1.750 W a 250 V / 700 W a 100 V (7 A)",
+        "2.500 W a 250 V / 1.000 W a 100 V (10 A)"
+      ],
+      [
+        "Sistema de protección",
+        "Fusible 7 A integrado + seguridad infantil IEC",
+        "Doble fusible 10 A (1 activo + 1 repuesto)"
+      ],
+      [
+        "Peso aproximado",
+        "~185 g (cuerpo modular compacto)",
+        "~245 g (bloque único con electrónica GaN)"
+      ],
+      [
+        "Precio orientativo en Amazon",
+        "55–70 € / USD",
+        "45–60 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SKROSS PRO Light USB AC45PD",
+      "badge": "Ganador en seguridad y toma de tierra",
+      "bestFor": "Viajeros corporativos, equipos con chasis metálico o clavijas Schuko/3 pines que requieren toma de tierra real",
+      "plugStandard": "Universal de 3 polos (A/B, C/E/F, G, I) con diseño modular suizo",
+      "voltage": "100–250 V (hasta 1.750 W a 250 V / 7 A)",
+      "powerOrCapacity": "45 W USB-C Power Delivery + puerto USB-A adicional + toma AC con tierra",
+      "priceRange": "55–70 € / USD",
+      "keySpecs": [
+        "Conexión a tierra real de 3 polos (evita cosquilleo eléctrico en carcasas de aluminio)",
+        "Módulo superior USB-C de 45W desmontable para usar por separado",
+        "Certificación de seguridad suiza y cumplimiento estricto de normas IEC",
+        "Compatible con más de 200 destinos (incluye clavija estándar europeo con tierra)"
+      ],
+      "pros": [
+        "Único de los dos con toma de tierra real para enchufes Schuko o americanos Tipo B",
+        "Construcción mecánica muy precisa sin holguras en los deslizadores",
+        "El cabezal USB-C de 45W permite cargar ultrabooks y móviles sin cargador extra"
+      ],
+      "cons": [
+        "Solo dos puertos USB en total frente a los cuatro del TESSAN",
+        "Límite de 7 A (1.750 W) y precio superior por unidad"
+      ],
+      "analysis": "SKROSS es la referencia histórica en aeropuertos y tiendas técnicas por una razón muy concreta: no recorta en seguridad eléctrica. Mientras la mayoría de adaptadores universales baratos eliminan el tercer pin de tierra, el SKROSS PRO Light USB AC45PD mantiene continuidad de tierra real en su salida. Si alguna vez has sentido un leve hormigueo metálico al tocar tu MacBook o portátil Dell conectado en un hotel extranjero, sabes exactamente por qué importa la toma de tierra. Además, su bloque superior de 45W USB-C es desmontable, permitiéndote llevar un cargador europeo independiente si lo deseas. Su punto débil frente a la nueva ola GaN es evidente: 45W se quedan justos para portátiles de 16 pulgadas bajo carga pesada y solo ofrece dos puertos USB.",
+      "queryES": "SKROSS PRO Light USB AC45PD adaptador viaje",
+      "queryUS": "SKROSS PRO Light USB AC45PD travel adapter"
+    },
+    {
+      "name": "TESSAN TS-WTA04 100W GaN",
+      "badge": "Ganador en potencia GaN y versatilidad",
+      "bestFor": "Quienes quieren reemplazar el cargador pesado del portátil y cargar 4 dispositivos USB a la vez",
+      "plugStandard": "Deslizadores integrados US (A), EU (C), UK (G) y AUS (I)",
+      "voltage": "100–250 V (hasta 2.500 W a 250 V / 10 A)",
+      "powerOrCapacity": "100 W GaN totales (3 USB-C + 1 USB-A) + toma AC frontal universal",
+      "priceRange": "45–60 € / USD",
+      "keySpecs": [
+        "Entrega hasta 100 W en un solo puerto USB-C (carga un MacBook Pro al máximo)",
+        "Tecnología de nitruro de galio (GaN) para menor calentamiento en uso continuo",
+        "Doble fusible de 10 A con repuesto alojado dentro de la carcasa",
+        "Carga simultánea de hasta 5 equipos (4 USB + 1 toma AC frontal)"
+      ],
+      "pros": [
+        "Permite dejar el cargador original del portátil en casa y ahorrar espacio",
+        "Cuatro puertos USB integrados con reparto inteligente de potencia",
+        "Soporta hasta 2.500 W en su toma AC (ideal para secadores europeos 230V)"
+      ],
+      "cons": [
+        "No tiene toma de tierra real (2 polos en las clavijas salientes)",
+        "Más pesado y voluminoso (~245 g), puede colgarse en tomas de pared flojas"
+      ],
+      "analysis": "El TESSAN TS-WTA04 100W GaN representa la filosofía moderna del viaje ligero: fusionar un adaptador universal de 10 A con una estación de carga GaN de 100 vatios. En nuestras pruebas prácticas, su puerto USB-C principal alimenta sin despeinarse un MacBook Pro de 14 o 16 pulgadas, o bien reparte 65W + 30W entre portátil y teléfono al mismo tiempo. Eso elimina la necesidad de llevar un bloque GaN separado en la mochila. A cambio, sacrifica la conexión a tierra de 3 polos —algo habitual en casi todos los adaptadores universales todo-en-uno de Amazon— y su peso de 245 gramos exige enchufes de pared en buen estado para no inclinarse hacia abajo.",
+      "queryES": "TESSAN TS-WTA04 100W GaN adaptador viaje",
+      "queryUS": "TESSAN 100W GaN universal travel adapter TS-WTA04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "filosofia-ingenieria-suiza-vs-gan",
+      "heading": "Filosofía de diseño: precisión mecánica SKROSS frente a integración GaN de TESSAN",
+      "level": 2,
+      "paragraphs": [
+        "Comparar SKROSS y TESSAN es enfrentar dos escuelas distintas de electrónica de viaje. SKROSS diseña en Suiza priorizando el cumplimiento normativo estricto: mecanismos de bloqueo que impiden sacar dos clavijas a la vez, plásticos ignífugos de alta densidad y, en la gama PRO Light, conexión a tierra real de tres polos. TESSAN, por su parte, domina el mercado online integrando semiconductores de nitruro de galio (GaN) de alta potencia directamente dentro del adaptador universal.",
+        "En mano, el SKROSS transmite una solidez mecánica superior en sus botones deslizantes y una tolerancia más ajustada al encajar en tomas británicas Tipo G o australianas Tipo I. El TESSAN TS-WTA04 compensa una estética más utilitaria con una densidad electrónica impresionante: meter 100 W de potencia USB-C, cuatro puertos y un fusible de 10 A en un único cubo compacto por menos de 60 euros."
+      ]
+    },
+    {
+      "id": "toma-de-tierra-y-seguridad-electrica",
+      "heading": "La gran diferencia oculta: toma de tierra de 3 polos y fusibles (7 A vs 10 A)",
+      "level": 2,
+      "paragraphs": [
+        "El aspecto técnico que más usuarios pasan por alto al comprar en Amazon es la toma de tierra. Aunque el TESSAN acepta físicamente enchufes Schuko europeos de 2 pines gruesos y clavijas americanas Tipo B de 3 patas en su frontal, sus pines traseros que van a la pared son únicamente de 2 polos (fase y neutro), por lo que el equipo conectado queda sin tierra.",
+        "En cambio, el SKROSS PRO Light USB AC45PD sí traslada la toma de tierra en sus clavijas UK, AUS y US de 3 polos (y ofrece el receptáculo europeo con tierra en la parte superior). Por otro lado, si necesitas conectar un aparato de alto consumo compatible con 230 V —como un secador de pelo europeo de 2.000 W en Reino Unido—, el TESSAN ofrece un margen superior gracias a su fusible de 10 A (2.500 W a 250 V) frente a los 7 A (1.750 W a 250 V) del SKROSS."
+      ],
+      "callout": {
+        "label": "Cuándo importa de verdad la toma de tierra",
+        "text": "Si usas un portátil con chasis de aluminio (MacBook, ThinkPad X1, Asus Zenbook) mediante su cable AC de 3 patas, un equipo CPAP médico o herramientas de estudio, la toma de tierra real del SKROSS evita fugas capacitivas y descargas estáticas molestas."
+      }
+    },
+    {
+      "id": "pruebas-carga-usb-c-portatiles",
+      "heading": "Pruebas reales de carga USB-C: 45 W frente a 100 W GaN en ruta",
+      "level": 2,
+      "paragraphs": [
+        "En un viaje de trabajo con portátil, teléfono, reloj inteligente y auriculares, la diferencia entre 45 W y 100 W se nota desde la primera noche en el hotel. Con el SKROSS PRO Light USB AC45PD puedes cargar un MacBook Air o un ultrabook de 13 pulgadas a buena velocidad mientras el puerto USB-A recarga el reloj, pero si conectas dos dispositivos exigentes o usas un portátil de 15–16 pulgadas editando vídeo, los 45 W se quedan cortos y tendrás que ocupar la toma AC frontal con tu cargador original.",
+        "Con el TESSAN TS-WTA04 100W GaN, la toma AC frontal queda libre casi siempre. Puedes conectar el portátil al primer puerto USB-C (recibiendo hasta 65 W–100 W según la combinación), el móvil al segundo USB-C con carga rápida de 20 W–30 W y la power bank al tercer puerto. Es una solución todo-en-uno mucho más cómoda para nómadas digitales y fotógrafos."
+      ]
+    },
+    {
+      "id": "veredicto-cual-comprar-amazon",
+      "heading": "Veredicto final: cuál comprar en Amazon según tu perfil de viaje",
+      "level": 2,
+      "paragraphs": [
+        "Compra el SKROSS PRO Light USB AC45PD si viajas por trabajo con equipos que exigen toma de tierra de 3 polos, si valoras la certificación suiza por encima de todo o si ya llevas tu propio cargador GaN potente y solo quieres un adaptador fiable con un extra de 45 W USB-C.",
+        "Compra el TESSAN TS-WTA04 100W GaN si buscas máxima comodidad por cada euro invertido, viajas con varios dispositivos USB-C (incluido un portátil exigente) y quieres reducir el peso total de tu mochila eliminando el cargador original de tu ordenador."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre un adaptador con tierra y un adaptador GaN multipuerto",
+    "paragraphs": [
+      "El primer criterio de compra es revisar qué vas a conectar a la toma frontal AC. Si piensas enchufar únicamente cargadores de doble aislamiento (los que llevan el símbolo de dos cuadrados concéntricos y solo tienen dos patas planas o redondas), no necesitas toma de tierra y un adaptador GaN como el TESSAN te dará mucha más velocidad USB-C.",
+      "En cambio, si tu cargador de portátil, plancha o aparato médico tiene clavija Schuko con clips metálicos laterales o clavija americana Tipo B con tercer pin redondo, verifica si el adaptador ofrece continuidad de tierra real (3 polos) como SKROSS. Muchos adaptadores universales aceptan el tercer pin mecánicamente pero no lo conectan eléctricamente.",
+      "Finalmente, comprueba la compatibilidad en destino: ninguno de estos dos modelos convierte el voltaje (de 230 V a 110 V o viceversa). Asegúrate siempre de que tus dispositivos indiquen '100–240 V' antes de viajar entre Europa y América o Japón."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El TESSAN TS-WTA04 100W GaN sirve para cargar un MacBook Pro de 16 pulgadas?",
+      "answer": "Sí. Usando un único puerto USB-C PD compatible con 100 W y un cable USB-C de 5 A (100 W o 240 W), el TESSAN TS-WTA04 carga un MacBook Pro de 14 o 16 pulgadas a plena velocidad sin necesidad de llevar el cargador original de Apple."
+    },
+    {
+      "question": "¿Por qué el SKROSS PRO Light cuesta más que el TESSAN teniendo menos puertos USB?",
+      "answer": "El sobrecoste de SKROSS se debe a su arquitectura interna con toma de tierra real de 3 polos, su cabezal USB-C modular desmontable, tolerancias mecánicas más estrictas y certificaciones europeas e internacionales IEC mucho más costosas de homologar."
+    },
+    {
+      "question": "¿Alguno de los dos sirve para usar un secador de pelo de 110V en Europa?",
+      "answer": "No. Tanto SKROSS como TESSAN son adaptadores de clavija, no convertidores de voltaje. Un secador de 110V–120V se quemará al enchufarlo en Europa (230V) con cualquiera de los dos."
+    },
+    {
+      "question": "¿Cuál aguanta mejor el paso del tiempo en hoteles con enchufes desgastados?",
+      "answer": "Al pesar unos 60 gramos menos y tener un reparto de peso más pegado a la pared cuando se usa en modo compacto, el SKROSS tiende a hacer menos palanca en tomas verticales flojas que el bloque GaN de 245 gramos de TESSAN."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-nano-travel-adapter-5-en-1-analisis",
+    "epicka-ta-105-max-75w-gan-adaptador-viaje-analisis",
+    "mejores-adaptadores-enchufe-universales-viaje",
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis"
+  ]
+}

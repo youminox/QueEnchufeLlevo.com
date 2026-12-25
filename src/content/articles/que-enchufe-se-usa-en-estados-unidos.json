@@ -1,0 +1,204 @@
+{
+  "id": 27,
+  "slug": "que-enchufe-se-usa-en-estados-unidos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Estados Unidos: Tipo A/B, 120V y Qué Adaptador Llevar",
+  "metaDescription": "Descubre que enchufe se usa en estados unidos: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en estados unidos",
+  "secondaryKeywords": [
+    "adaptador enchufe estados unidos",
+    "voltaje en estados unidos",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en estados unidos con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa a USA Tipo B",
+    "EPICKA TA-105 Universal"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo A (2 clavijas planas) y Tipo B (2 planas + tierra)",
+    "voltage": "120 V",
+    "frequency": "60 Hz",
+    "adapterNeededFromSpain": "Sí, adaptador Tipo C/F a Tipo A/B obligatorio",
+    "adapterNeededFromLatamUS": "No desde México o Colombia; sí desde Argentina y Chile",
+    "keyAlert": "120 V: secadores y planchas europeos de 230 V pierden potencia o no funcionan"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1514,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Estados Unidos se utilizan enchufes Tipo A (dos clavijas planas paralelas) y Tipo B (dos planas más una clavija cilíndrica de toma de tierra), con una red eléctrica de 120 V y 60 Hz. Si viajas desde España, Argentina o Chile necesitas adaptador físico; si sales desde México o Colombia tus clavijas encajan directamente, aunque conviene revisar el voltaje de cada aparato.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica para viajar a Estados Unidos según país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe y voltaje local",
+      "¿Necesitas adaptador físico?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España (230V, Tipo C/F)",
+        "Clavija redonda C/F a 230V / 50Hz",
+        "Sí (de C/F a Tipo A o B)",
+        "Solo en secadores, planchas o cafeteras monovoltaje (230V)"
+      ],
+      [
+        "México / Colombia / EE. UU. (110-127V, Tipo A/B)",
+        "Clavija plana A/B a 110-127V / 60Hz",
+        "No (encaje directo)",
+        "No (voltaje y frecuencia equivalentes)"
+      ],
+      [
+        "Argentina (220V, Tipo I)",
+        "Tres clavijas planas en V a 220V / 50Hz",
+        "Sí (de Tipo I a Tipo A/B)",
+        "Solo en aparatos resistivos exclusivos de 220V"
+      ],
+      [
+        "Chile (220V, Tipo C/L)",
+        "Clavija redonda C/L a 220V / 50Hz",
+        "Sí (de C/L a Tipo A/B)",
+        "Solo en equipos térmicos de 220V sin selector"
+      ],
+      [
+        "Perú (220V, Tipo A/C)",
+        "Clavija plana A o redonda C a 220V / 60Hz",
+        "No si llevas Tipo A; sí si tu cable es Tipo C",
+        "Solo en aparatos monovoltaje de 220V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa a USA Tipo B (con USB-C y USB-A)",
+      "badge": "Más vendido",
+      "bestFor": "Viajeros desde España, Chile o Argentina que buscan un adaptador compacto con puertos USB integrados",
+      "plugStandard": "Entrada universal / Tipo C/F hacia salida USA Tipo B (NEMA 5-15)",
+      "voltage": "100-250V AC (no convierte voltaje)",
+      "powerOrCapacity": "Hasta 1875W en toma AC + 15W-20W en puertos USB",
+      "priceRange": "15 € - 24 € / $16 - $26 USD",
+      "keySpecs": [
+        "Clavija Tipo B con toma de tierra para mayor firmeza en pared",
+        "1 toma AC Schuko/Europlug + 2 o 3 puertos USB integrados",
+        "Cuerpo compacto de policarbonato ignífugo",
+        "Compatible con cargadores de portátil, móvil y cámara"
+      ],
+      "pros": [
+        "Se mantiene firme en enchufes de hotel desgastados gracias al tercer pin de tierra",
+        "Permite cargar móvil y reloj mientras conectas el portátil en la toma AC",
+        "Muy ligero y fácil de guardar en cualquier bolsillo de la mochila"
+      ],
+      "cons": [
+        "No transforma el voltaje de 120V a 230V",
+        "La carga por USB-A/USB-C integrada es más lenta que un cargador GaN dedicado"
+      ],
+      "analysis": "El adaptador TESSAN Tipo B es una solución directa y muy fiable cuando tu único destino es Estados Unidos, Canadá o México. A diferencia de los cubos universales con piezas deslizantes, su clavija fija NEMA 5-15 encaja con holgura cero y soporta el peso de un cargador de laptop sin caerse de la pared. Además, incorpora puertos USB adicionales para no saturar las tomas de la mesilla del hotel. Conviene recordar que su límite de 1875 W a 125 V solo aplica a la capacidad de paso eléctrico: sigue siendo un adaptador pasivo sin transformador.",
+      "queryES": "TESSAN Adaptador Europa a USA Tipo B",
+      "queryUS": "TESSAN Europe to US Plug Adapter Type B"
+    },
+    {
+      "name": "EPICKA TA-105 Adaptador Universal de Viaje",
+      "badge": "Multidestino",
+      "bestFor": "Viajeros frecuentes que combinan Estados Unidos con Europa, Reino Unido o Asia",
+      "plugStandard": "Universal (Tipos A, C, G, I) con entrada multipaís",
+      "voltage": "100-240V AC (no convierte voltaje)",
+      "powerOrCapacity": "Fusible 8A (máx. 880W a 110V) + 4 USB-A y 1 USB-C",
+      "priceRange": "22 € - 30 € / $20 - $28 USD",
+      "keySpecs": [
+        "Cuatro clavijas retráctiles para más de 150 países",
+        "Puerto USB-C de hasta 15W-18W y 4 puertos USB-A",
+        "Fusible de repuesto incluido en el chasis",
+        "Sistema de bloqueo deslizante con obturador de seguridad"
+      ],
+      "pros": [
+        "Sirve tanto en Estados Unidos como en futuras escalas en Londres o Asia",
+        "Carga hasta cinco dispositivos USB simultáneamente sin llevar regleta",
+        "Incluye fusible reemplazable de fácil acceso"
+      ],
+      "cons": [
+        "Su límite de 880 W a 110 V impide conectar secadores o planchas de pelo",
+        "Resulta más voluminoso que un adaptador fijo específico para USA"
+      ],
+      "analysis": "El EPICKA TA-105 destaca cuando haces escalas internacionales o viajas con varios dispositivos USB al mismo tiempo. En Estados Unidos funciona con su clavija Tipo A retráctil y ofrece cinco puertos USB integrados, suficientes para teléfonos, auriculares, reloj y batería externa. Sin embargo, su fusible de 8 A limita la toma AC a unos 880 W bajo red de 110-120 V, por lo que está pensado exclusivamente para electrónica de bajo consumo como portátiles, cámaras y cargadores, nunca para electrodomésticos térmicos.",
+      "queryES": "EPICKA TA-105 Adaptador Universal",
+      "queryUS": "EPICKA Universal Travel Adapter TA-105"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-clavija-eeuu",
+      "heading": "Tipos de enchufe en Estados Unidos: Tipo A y Tipo B (NEMA)",
+      "paragraphs": [
+        "En todo Estados Unidos la instalación doméstica y hotelera utiliza el estándar norteamericano NEMA: tomas Tipo A (NEMA 1-15) de dos clavijas planas paralelas y tomas Tipo B (NEMA 5-15) que añaden un tercer pin inferior cilíndrico para la toma de tierra. En construcciones modernas prácticamente todos los enchufes murales son Tipo B, aunque aceptan sin problemas clavijas Tipo A sin tierra.",
+        "Un detalle práctico poco comentado es que muchas clavijas Tipo A estadounidenses tienen una pata ligeramente más ancha que la otra (clavija polarizada). Los adaptadores universales y de Europa a USA están diseñados para encajar en cualquier toma Tipo B estándar sin importar la polaridad de tu cargador europeo o sudamericano."
+      ],
+      "bullets": [
+        "Tipo A (NEMA 1-15): 2 clavijas planas paralelas, habitual en cargadores pequeños y lámparas.",
+        "Tipo B (NEMA 5-15): 2 clavijas planas + 1 pin redondo de tierra, obligatorio en hoteles recientes y aeropuertos.",
+        "Las tomas Tipo B de pared suelen ofrecer 15 amperios (hasta 1800 W teóricos a 120 V)."
+      ]
+    },
+    {
+      "id": "voltaje-frecuencia-riesgos",
+      "heading": "Voltaje de 120 V y frecuencia de 60 Hz: cuándo hay riesgo real",
+      "paragraphs": [
+        "La red eléctrica estadounidense opera a 120 V y 60 Hz, prácticamente la mitad de tensión que en España, Argentina, Chile o Perú (220-230 V / 50-60 Hz). Antes de enchufar cualquier equipo, revisa la etiqueta técnica impresa en el cargador o en la base del aparato: si indica 'INPUT: 100-240V ~ 50/60Hz', es multivoltaje y funcionará perfecto con un simple adaptador físico.",
+        "Todos los teléfonos móviles, portátiles, tabletas, cámaras fotográficas, drones y cargadores USB-C GaN modernos son multivoltaje. El problema aparece únicamente con aparatos diseñados para funcionar de forma exclusiva a 220-240 V: al recibir solo 120 V, un secador europeo girará muy lento y apenas calentará, mientras que algunos motores o relojes sincronizados a 50 Hz pueden sufrir fallos."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de viajar",
+        "text": "Si tu aparato indica '220-240V' sin rango '100-240V', no lo conectes a un adaptador simple en Estados Unidos. Para electrónica personal basta el adaptador; para calor intenso conviene comprar o usar el equipo del hotel."
+      }
+    },
+    {
+      "id": "matriz-espana-latam",
+      "heading": "Qué llevar según viajes desde España o Latinoamérica",
+      "paragraphs": [
+        "Quienes viajan desde España, Argentina o Chile necesitan obligatoriamente un adaptador físico hacia clavija Tipo A o Tipo B. En el caso de España y Chile (clavijas redondas C/F/L), un adaptador Schuko a Tipo B con toma de tierra evita chispazos y caídas del enchufe en tomas flojas de hotel. Desde Argentina (clavija plana en V Tipo I) también es imprescindible un adaptador hacia patas paralelas.",
+        "Por el contrario, los viajeros procedentes de México, Colombia, Ecuador o Centroamérica ya utilizan clavijas planas Tipo A/B y voltajes de 110-127 V a 60 Hz, por lo que sus cargadores y secadores encajan directamente sin adaptador ni transformador. Desde Perú, donde conviven tomas Tipo A y Tipo C a 220 V, solo necesitarás adaptador para los cables de clavija redonda y comprobar que tus aparatos de calor sean bivoltaje."
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles",
+      "heading": "Secadores, planchas Dyson/GHD y portátiles en Estados Unidos",
+      "paragraphs": [
+        "El mayor dolor de cabeza para quienes viajan desde España o el Cono Sur son los secadores de pelo y las planchas. Modelos populares como Dyson Airwrap o Dyson Supersonic comprados en Europa (230 V) NO son multivoltaje y no funcionan correctamente en Estados Unidos ni siquiera con adaptadores de viaje convencionales; tampoco conviene usar transformadores baratos por riesgo de dañar la electrónica interna del motor digital.",
+        "En cambio, muchas planchas modernas de gama alta (como varias generaciones de GHD) sí incorporan voltaje universal automático (110-240 V), aunque siempre debes verificarlo en la etiqueta del cable. Para tu portátil o MacBook, lleva un cargador USB-C GaN de 65 W o 100 W con cabezal intercambiable americano o enchúfalo mediante un adaptador Tipo B de buena calidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El enchufe de Estados Unidos es igual que el de México o Canadá?",
+      "answer": "Sí. Estados Unidos, Canadá y México comparten exactamente el mismo estándar físico de clavijas Tipo A y Tipo B (NEMA 1-15 y 5-15) y operan a 60 Hz con voltajes entre 110 V y 127 V. Un adaptador comprado para Estados Unidos te servirá sin cambios en los tres países."
+    },
+    {
+      "question": "¿Necesito convertidor de voltaje para cargar el móvil o el portátil en EE. UU.?",
+      "answer": "No. Tanto los cargadores de teléfono como las fuentes de alimentación de portátiles, cámaras y tabletas admiten un rango de entrada de 100 V a 240 V y 50/60 Hz. Solo necesitas un adaptador físico de clavija si vienes desde España, Argentina, Chile o llevas clavija redonda desde Perú."
+    },
+    {
+      "question": "¿Puedo usar mi secador de pelo o Dyson europeo en Estados Unidos?",
+      "answer": "Si tu secador o Dyson fue comprado en Europa o en un país de 220-230 V y no tiene selector bivoltaje (110/230 V), no calentará ni girará a su potencia normal en los 120 V de Estados Unidos. La opción más segura y económica es usar el secador del alojamiento o comprar uno económico de 120 V al llegar."
+    },
+    {
+      "question": "¿Puedo llevar una regleta europea con adaptador a Estados Unidos?",
+      "answer": "Sí puedes usar una regleta o multicontacto sencillo (sin supresor de picos diseñado para 230 V) conectado a un adaptador Tipo B, siempre que solo enchufes cargadores multivoltaje de móviles, cámaras o portátiles y no superes la potencia máxima del adaptador."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

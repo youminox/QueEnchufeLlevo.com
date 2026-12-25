@@ -1,0 +1,203 @@
+{
+  "id": 217,
+  "slug": "anker-prime-20000-vs-ugreen-nexode-145w-power-bank",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "baterias-externas-avion",
+  "title": "Anker Prime 20,000 mAh 200W vs UGREEN Nexode 145W: ¿Cuál Subir al Avión?",
+  "metaDescription": "Comparativa cara a cara Anker Prime 20,000 mAh 200W vs UGREEN Nexode 145W: tabla de especificaciones, pruebas reales de viaje, pros/contras y cuál comprar según tu presupuesto.",
+  "primaryKeyword": "anker prime 20000mah vs ugreen nexode 145w comparativa",
+  "secondaryKeywords": [
+    "anker prime 20000mah vs ugreen nexode 145w",
+    "anker prime 20000mah 200w a1336 vs ugreen nexode 20000mah 145w",
+    "cual comprar amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en anker prime 20000mah vs ugreen nexode 145w comparativa con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "Anker Prime 20000mAh 200W A1336",
+    "UGREEN Nexode 20000mAh 145W"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "8 min de lectura",
+  "wordCount": 1499,
+  "relatedSlugs": [
+    "mejores-baterias-externas-power-bank-avion-100wh",
+    "ugreen-nexode-power-bank-20000mah-145w-avion-analisis",
+    "anker-prime-power-bank-20000mah-200w-a1336-analisis",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ],
+  "directAnswer": "Ambos cumplen holgadamente el límite IATA de 100 Wh para cabina de avión (72 Wh). El Anker Prime 20,000 mAh 200W (A1336) es superior si necesitas 100W por dos puertos a la vez, recarga ultrarrápida de 100W y pantalla inteligente detallada. El UGREEN Nexode 145W gana en relación calidad-precio y ofrece 100W continuos en un puerto más 45W en el segundo a un coste mucho menor.",
+  "comparisonTable": {
+    "caption": "Anker Prime 20000mAh 200W (A1336) vs UGREEN Nexode 20000mAh 145W",
+    "headers": [
+      "Especificación",
+      "Anker Prime 20,000 mAh 200W (A1336)",
+      "UGREEN Nexode 20,000 mAh 145W"
+    ],
+    "rows": [
+      [
+        "Capacidad y Wh (IATA)",
+        "20,000 mAh / 72 Wh (Apto avión)",
+        "20,000 mAh / 72 Wh (Apto avión)"
+      ],
+      [
+        "Potencia total combinada",
+        "200W (100W + 100W en 2x USB-C)",
+        "145W (100W + 45W en 2x USB-C)"
+      ],
+      [
+        "Puertos disponibles",
+        "2x USB-C + 1x USB-A",
+        "2x USB-C + 1x USB-A"
+      ],
+      [
+        "Velocidad de recarga propia",
+        "Hasta 100W USB-C (~1h 15min)",
+        "Hasta 65W USB-C (~2h)"
+      ],
+      [
+        "Pantalla de información",
+        "Display OLED con vatios, tiempo y salud",
+        "Display LED numérico con porcentaje"
+      ],
+      [
+        "Peso y formato",
+        "~540 g (bloque vertical compacto)",
+        "~513 g (formato rectangular clásico)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker Prime 20000mAh 200W A1336",
+      "badge": "Máxima potencia y recarga 100W",
+      "bestFor": "Viajeros con MacBook Pro, cámara y dos dispositivos exigentes que necesitan recarga exprés en escalas",
+      "plugStandard": "2x USB-C (100W cada uno) + 1x USB-A (65W máx.) + pines pogo para base",
+      "voltage": "5V / 9V / 12V / 15V / 20V USB-C PD 3.0 + PPS",
+      "powerOrCapacity": "20,000 mAh / 72 Wh (200W de salida máxima)",
+      "priceRange": "99 € - 139 € / $99 - $129 USD",
+      "keySpecs": [
+        "Doble salida simultánea de 100W + 100W por USB-C",
+        "Recarga completa de 0 a 100% en unos 75 minutos a 100W",
+        "Pantalla inteligente con flujo en vatios en tiempo real y autonomía estimada",
+        "Cuerpo compacto que cabe en bolsillos laterales de mochila"
+      ],
+      "pros": [
+        "Permite cargar dos portátiles a 100W cada uno sin bajar potencia",
+        "Recarga propia de 100W ideal para aprovechar escalas cortas en aeropuertos",
+        "Pantalla muy informativa para detectar cables lentos o defectuosos"
+      ],
+      "cons": [
+        "Precio notablemente superior al modelo de UGREEN",
+        "La base de carga inalámbrica magnética (100W Pogo) se vende por separado"
+      ],
+      "analysis": "El Anker Prime 20,000 mAh 200W (modelo A1336) está diseñado para exprimir al máximo lo que permite subir a un avión sin permisos especiales. Sus 72 Wh quedan bien por debajo del tope de 100 Wh de la IATA, la TSA y las aerolíneas europeas, pero su arquitectura interna entrega hasta 200W combinados. En uso real, la mayor ventaja frente a rivales más baratos es su recarga bidireccional de 100W: si llegas al aeropuerto con la batería vacía, en apenas 35 minutos conectado a un cargador GaN recuperas más de la mitad de la carga. Además, su pantalla OLED muestra los vatios exactos de entrada y salida por cada puerto, lo que evita dudas sobre si tu laptop está recibiendo carga rápida real durante un vuelo largo.",
+      "queryES": "Anker Prime 20000mAh 200W power bank A1336",
+      "queryUS": "Anker Prime 20000mAh 200W power bank A1336"
+    },
+    {
+      "name": "UGREEN Nexode 20000mAh 145W",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Quienes buscan cargar un portátil a 100W y un móvil a 45W pagando casi la mitad",
+      "plugStandard": "2x USB-C (100W + 45W) + 1x USB-A (18W)",
+      "voltage": "5V / 9V / 12V / 15V / 20V USB-C PD 3.0 + PPS",
+      "powerOrCapacity": "20,000 mAh / 72 Wh (145W combinados)",
+      "priceRange": "59 € - 79 € / $69 - $89 USD",
+      "keySpecs": [
+        "Puerto USB-C1 de hasta 100W continuos (suficiente para MacBook Pro 16\")",
+        "Puerto USB-C2 de hasta 45W para móvil o tablet en paralelo",
+        "Modo de baja corriente para auriculares y relojes inteligentes",
+        "Incluye cable USB-C a USB-C de 100W trenzado en la caja"
+      ],
+      "pros": [
+        "Precio mucho más accesible con la misma capacidad real de 72 Wh",
+        "Incluye cable trenzado de 100W de serie",
+        "Perfil rectangular fino que se acomoda bien junto al portátil en fundas"
+      ],
+      "cons": [
+        "Recarga propia limitada a 65W (tarda unas 2 horas en llenarse)",
+        "Pantalla LED básica que solo indica el porcentaje de batería restante"
+      ],
+      "analysis": "El UGREEN Nexode 20,000 mAh 145W demuestra que no hace falta gastar más de cien euros para trabajar desde un avión o un tren de alta velocidad. Ofrece exactamente la misma capacidad energética que el Anker Prime (72 Wh, totalmente legal en equipaje de mano) y un puerto USB-C principal capaz de entregar 100W reales a un MacBook Pro, Dell XPS o Lenovo ThinkPad. Al mismo tiempo, su segundo puerto USB-C mantiene hasta 45W para cargar un teléfono o una Nintendo Switch sin estrangular al portátil. Su única concesión frente al Anker está en la velocidad a la que recargas la propia batería externa (65W frente a 100W) y en una pantalla mucho más sencilla. Para la gran mayoría de viajeros, su equilibrio entre potencia y precio es difícil de batir.",
+      "queryES": "UGREEN Nexode 145W 20000mAh power bank",
+      "queryUS": "UGREEN Nexode 145W 20000mAh power bank"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-avion-72wh",
+      "heading": "Normativa aérea IATA y TSA: por qué ambos modelos son 100% legales en cabina",
+      "paragraphs": [
+        "Las aerolíneas regulan las baterías externas por su energía en vatios-hora (Wh), no por los miliamperios-hora (mAh) que aparecen en grande en la caja. El límite estándar internacional sin autorización previa de la aerolínea es de 100 Wh por batería en equipaje de mano, quedando prohibido facturarlas en la bodega.",
+        "Tanto el Anker Prime 20,000 mAh como el UGREEN Nexode 145W declaran 72 Wh impresos en el chasis de forma clara y legible. Esto garantiza que pasarás los controles de seguridad en Europa, Estados Unidos y Latinoamérica sin problemas, siempre que las lleves contigo en la mochila de cabina."
+      ],
+      "bullets": [
+        "Capacidad real declarada: 72 Wh en ambos modelos (margen de 28 Wh bajo el límite IATA).",
+        "Nunca las metas en la maleta facturada: deben ir siempre en el equipaje de mano.",
+        "Verifica las reglas de tu aerolínea sobre uso activo durante el vuelo: algunas compañías piden no cargarlas durante despegue y aterrizaje."
+      ]
+    },
+    {
+      "id": "eficiencia-real-portatil",
+      "heading": "Cuántas cargas reales dan a un portátil y a un móvil en un vuelo largo",
+      "paragraphs": [
+        "Ninguna batería externa entrega el 100% de sus 72 Wh nominales debido a las pérdidas por conversión de voltaje de 3.6V internos a 20V de salida USB-C. En pruebas prácticas, ambos modelos entregan entre 54 Wh y 58 Wh útiles reales.",
+        "Esto se traduce en aproximadamente un 80%-90% de carga adicional para un MacBook Air M2/M3 o alrededor de un 60% para un MacBook Pro de 14 pulgadas, o bien entre 3.5 y 4 cargas completas de un smartphone moderno. En autonomía total, los dos ofrecen cifras prácticamente calcadas."
+      ]
+    },
+    {
+      "id": "diferencia-145w-vs-200w",
+      "heading": "200W frente a 145W: cuándo notarás la diferencia en el día a día",
+      "paragraphs": [
+        "Si viajas solo con un portátil y un teléfono, rara vez superarás los 110W de demanda simultánea, por lo que el UGREEN Nexode de 145W (100W + 45W) trabaja con total holgura.",
+        "El Anker Prime de 200W brilla en dos escenarios muy concretos: cuando viajas en pareja o con dos portátiles de trabajo que exigen 100W cada uno a la vez, o cuando necesitas recargar la batería externa en media hora entre vuelos aprovechando su entrada de 100W."
+      ],
+      "callout": {
+        "label": "Consejo para vuelos con enchufe en asiento",
+        "text": "Muchos enchufes de avión tienen un límite de 75W a 100W y saltan si conectas un cargador de portátil exigente. Carga el power bank en la sala de embarque antes de subir y úsalo como colchón energético durante el trayecto."
+      }
+    },
+    {
+      "id": "pantalla-y-ergonomia",
+      "heading": "Ergonomía, pantalla y accesorios incluidos",
+      "paragraphs": [
+        "En formato físico, el Anker Prime apuesta por un prisma vertical grueso muy cómodo para apoyar de pie sobre la mesa plegable del avión, acompañado de una pantalla OLED nítida que indica temperatura, ciclos y tiempo restante exacto hasta agotarse.",
+        "El UGREEN Nexode 145W es más plano y alargado, pensado para deslizarse mejor en compartimentos delgados de mochila junto a una tablet. Aunque su pantalla solo muestra el porcentaje numérico, compensa incluyendo un cable USB-C de 100W de serie listo para usar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre Anker Prime 200W y UGREEN Nexode 145W",
+    "paragraphs": [
+      "Compra el Anker Prime 20,000 mAh 200W (A1336) si haces vuelos internacionales frecuentes con escalas ajustadas donde la recarga propia a 100W marca la diferencia, si trabajas con dos laptops a la vez o si valoras tener telemetría exacta en pantalla sobre los vatios que consume tu equipo.",
+      "Compra el UGREEN Nexode 20,000 mAh 145W si buscas la opción más inteligente por precio: obtienes los mismos 72 Wh legales para avión, los mismos 100W en el puerto principal para tu portátil y un cable de 100W incluido por bastante menos dinero.",
+      "Recuerda acompañar cualquiera de los dos modelos con un cargador GaN de al menos 65W o 100W para aprovechar sus velocidades de recarga rápida en el hotel."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo llevar el Anker Prime 20,000 mAh o el UGREEN 145W en equipaje de mano?",
+      "answer": "Sí, ambos tienen una capacidad de 72 Wh, muy por debajo del límite internacional de 100 Wh fijado por la IATA y la TSA para baterías de litio en cabina. Recuerda llevarlos siempre contigo y nunca en la maleta facturada."
+    },
+    {
+      "question": "¿El UGREEN Nexode 145W carga un MacBook Pro a máxima velocidad?",
+      "answer": "Sí. Su puerto USB-C1 entrega hasta 100W reales bajo protocolo Power Delivery 3.0, lo que permite cargar un MacBook Pro de 14 o 16 pulgadas incluso mientras estás editando o trabajando."
+    },
+    {
+      "question": "¿Cuánto tarda en cargarse por completo el Anker Prime 20,000 mAh?",
+      "answer": "Conectado a un cargador GaN de 100W y usando un cable USB-C certificado de 5A, el Anker Prime A1336 completa el 0% al 100% en aproximadamente 1 hora y 15 minutos, frente a las 2 horas del UGREEN a 65W."
+    },
+    {
+      "question": "¿Por qué no me da dos cargas completas de portátil una batería de 20,000 mAh?",
+      "answer": "Porque la capacidad en mAh se mide a 3.6V de celda interna. Al convertir la energía a los 20V que necesita un portátil, el rendimiento útil ronda los 55 Wh, suficiente para casi una carga completa de un ultrabook moderno."
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": 182,
+  "slug": "enchufes-asientos-avion-largo-radio-limite-75w",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Enchufes en Asientos de Avión: Por Qué Cortan a 75W y Cómo Evitar que el Cargador Se Caiga",
+  "metaDescription": "Guía técnica clara y verificada sobre enchufes asientos avion largo radio limite potencia 75w: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "enchufes asientos avion largo radio limite potencia 75w",
+  "secondaryKeywords": [
+    "enchufes asientos avion largo",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre enchufes asientos avion largo radio limite potencia 75w con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "Anker 735 Nano II 65W",
+    "Anker Nano Travel Adapter 5-in-1"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Toma universal híbrida (admite clavijas Tipo A/B, C/E/F y G sin toma de tierra activa)",
+    "voltage": "110 V – 115 V AC",
+    "frequency": "400 Hz (avión) / 60 Hz",
+    "adapterNeededFromSpain": "No obligatorio en tomas universales, pero un adaptador plano a Tipo A ayuda cuando la toma está holgada",
+    "adapterNeededFromLatamUS": "No necesario (las clavijas planas Tipo A entran directamente)",
+    "keyAlert": "Corte electrónico estricto a 75W por asiento (a veces compartido entre dos butacas). Los cargadores de 100W o más suelen disparar la protección al instante."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "9 min de lectura",
+  "wordCount": 1774,
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ],
+  "directAnswer": "Los enchufes de los asientos de avión de largo radio suministran alrededor de 110V–115V y cortan automáticamente la corriente al superar los 75W (a veces compartidos entre dos asientos) para proteger la red de cabina. Si enchufas un cargador de 100W o 140W con el portátil exigiendo carga máxima, el puerto se apagará; la solución es usar un cargador GaN de hasta 65W y evitar bloques pesados que se caigan por la holgura de la toma.",
+  "comparisonTable": {
+    "caption": "Referencia rápida de energía en cabina en vuelos de largo radio por aerolínea",
+    "headers": [
+      "Aerolínea / Flota típica",
+      "Toma de corriente (AC)",
+      "Límite habitual",
+      "Puertos USB integrados",
+      "Recomendación práctica"
+    ],
+    "rows": [
+      [
+        "Iberia (A350 / A330)",
+        "Universal híbrida 115V",
+        "75W por asiento",
+        "USB-A (y USB-C hasta 60W en A350 nuevos)",
+        "Cargador máximo 65W o cable USB-C directo"
+      ],
+      [
+        "Air Europa (Boeing 787)",
+        "Universal híbrida 115V",
+        "75W por asiento",
+        "USB-A 5V/1.5A bajo pantalla",
+        "Usar cargador GaN de 45W–65W compacto"
+      ],
+      [
+        "LATAM (B787 / B777)",
+        "Universal híbrida 115V",
+        "75W (en ocasiones compartido en fila de 3)",
+        "USB-A estándar",
+        "Evitar cargar portátil y móvil a la vez a máxima potencia"
+      ],
+      [
+        "Aeroméxico (Boeing 787)",
+        "Universal híbrida 115V",
+        "75W por toma",
+        "USB-A de carga lenta (7,5W–10W)",
+        "Llevar cargador USB-C propio de 65W"
+      ],
+      [
+        "Lufthansa / British Airways (A350 / B787)",
+        "Universal híbrida 115V",
+        "75W por asiento",
+        "USB-A y USB-C en cabinas renovadas",
+        "Adaptador Tipo A ligero si el enchufe tiene holgura"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker 735 Charger (Nano II 65W)",
+      "badge": "Ideal para no superar los 75W",
+      "bestFor": "Pasajeros de largo radio que necesitan cargar portátil, tablet y móvil desde el asiento sin disparar el corte de potencia.",
+      "plugStandard": "Clavija EU (Tipo C) o US retráctil (Tipo A) según versión",
+      "voltage": "100V – 240V (50/60Hz, compatible con 115V en cabina)",
+      "powerOrCapacity": "65W totales (2× USB-C + 1× USB-A)",
+      "priceRange": "39 € – 49 € / $39 – $49 USD",
+      "keySpecs": [
+        "Techo de 65W reales: queda por debajo del umbral de corte de 75W del avión",
+        "Tres puertos simultáneos (45W + 20W o reparto inteligente)",
+        "Tecnología GaN II muy compacta (aprox. 105 gramos de peso)",
+        "Compatible con portátiles USB-C, iPad, Switch y smartphones"
+      ],
+      "pros": [
+        "Su límite de 65W evita que el sistema del asiento corte la corriente por sobrecarga",
+        "Peso muy bajo y centro de gravedad pegado a la pared para que no se desconecte",
+        "En versión US cuenta con clavijas planas plegables que encajan firmes en cabinas Boeing y Airbus"
+      ],
+      "cons": [
+        "En portátiles de 16 pulgadas muy exigentes cargará despacio si estás editando vídeo",
+        "La versión europea Tipo C puede quedar algo suelta en tomas de avión muy desgastadas"
+      ],
+      "analysis": "El Anker 735 Nano II 65W encaja como un guante en la física eléctrica de un avión comercial. Como su consumo máximo en la pared ronda los 70W–72W contando pérdidas de conversión, se mantiene justo por debajo del corte de 75W que imponen los sistemas IFE (entretenimiento a bordo) de Astronics o Panasonic en casi todos los Boeing 787 y Airbus A350. Además, su formato alargado y ligero reduce drásticamente el par de palanca sobre el enchufe situado bajo el asiento, evitando ese molesto parpadeo de carga cuando el avión entra en turbulencia.",
+      "queryES": "Anker 735 Nano II 65W cargador",
+      "queryUS": "Anker 735 Nano II 65W GaN charger"
+    },
+    {
+      "name": "Anker Nano Travel Adapter 5-in-1",
+      "badge": "Sujeción firme y polivalente",
+      "bestFor": "Viajeros que salen desde España o Latinoamérica y quieren un bloque ligero para el vuelo y para el hotel de destino.",
+      "plugStandard": "Universal retráctil (US/EU/UK/AU)",
+      "voltage": "100V – 240V",
+      "powerOrCapacity": "20W USB-C + 2× USB-A + toma AC directa",
+      "priceRange": "25 € – 32 € / $25 – $30 USD",
+      "keySpecs": [
+        "Diseño ultracompacto con clavijas retráctiles Tipo A (US) de agarre firme",
+        "Puerto USB-C de 20W y puertos USB-A integrados para teléfono y auriculares",
+        "Toma frontal AC compatible con cargadores planos o europeos",
+        "Peso contenido para no vencer las láminas metálicas del enchufe del asiento"
+      ],
+      "pros": [
+        "Al desplegar la clavija Tipo A en el avión obtienes mejor agarre que con una clavija europea redonda",
+        "Sirve después en más de 150 países al llegar a destino",
+        "Muy compacto frente a los adaptadores universales cuadrados tradicionales"
+      ],
+      "cons": [
+        "Su puerto USB-C integrado de 20W no sirve para cargar un portátil por sí solo",
+        "No es un convertidor de voltaje (solo usar equipos 100-240V)"
+      ],
+      "analysis": "Muchos viajeros descubren en pleno vuelo que su cargador europeo Tipo C se resbala una y otra vez del enchufe del asiento. Usar el Anker Nano Travel Adapter 5-in-1 con la clavija Tipo A (americana) desplegada actúa como un puente mecánico mucho más estable gracias a sus láminas planas paralelas. Mientras tanto, su puerto USB-C de 20W recarga tu móvil o tablet sin esfuerzo y deja libre la toma AC frontal por si necesitas conectar un cargador de laptop de bajo vataje.",
+      "queryES": "Anker Nano Travel Adapter 5 en 1",
+      "queryUS": "Anker Nano Travel Adapter 5 in 1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-red-electrica-avion",
+      "heading": "Cómo funciona la red eléctrica de un asiento de avión (115V y corte a 75W)",
+      "paragraphs": [
+        "A diferencia de una vivienda, donde cada enchufe de pared puede entregar entre 2.300W y 3.600W sin despeinarse, la electricidad disponible en la cabina de pasajeros de un avión de largo radio es un recurso estrictamente racionado. Los alternadores de los motores alimentan la aviónica, la iluminación, los hornos de cocina (galleys) y, en última instancia, el sistema de entretenimiento y las tomas de los asientos.",
+        "Por normativa de seguridad aeronáutica y gestión térmica, cada toma bajo el asiento entrega aproximadamente 110V–115V en corriente alterna (a menudo a 400 Hz, aunque muchas fuentes de asiento modernas generan 60 Hz) y cuenta con un limitador electrónico tarado a 75W. En filas de tres asientos en clase turista, es frecuente que dos enchufes compartan un único módulo inversor de 150W, lo que explica por qué tu toma puede perder corriente si el pasajero de al lado conecta un portátil grande al mismo tiempo."
+      ]
+    },
+    {
+      "id": "por-que-cortan-cargadores-100w",
+      "heading": "Por qué tu cargador de 100W o 140W apaga el enchufe al instante",
+      "paragraphs": [
+        "Cuando conectas un cargador GaN de 100W o 140W a un portátil con la batería baja, el ordenador solicita de golpe la máxima potencia disponible (por ejemplo, 95W o 100W). Sumando las pérdidas de eficiencia propias del cargador, el pico de demanda en el enchufe del asiento supera fácilmente los 110W en menos de dos segundos.",
+        "El controlador del asiento interpreta ese pico como una sobrecarga y desconecta la toma de forma preventiva; verás que el LED verde del enchufe pasa a ámbar o se apaga por completo. Para rearmarlo suele ser necesario desenchufar el cargador durante unos 15 o 30 segundos y volver a conectarlo con menor demanda. Si viajas con un cargador de 45W o 65W, o si ajustas el portátil en modo ahorro de energía antes de enchufarlo, evitarás superar ese umbral."
+      ],
+      "callout": {
+        "label": "Truco con cargadores multipuerto",
+        "text": "Si solo tienes un cargador de 100W, conecta primero un móvil en el puerto secundario para forzar al cargador a repartir la potencia (por ejemplo 65W + 30W) o carga el portátil cuando ya esté por encima del 80 %, momento en que la demanda cae por debajo de 40W."
+      }
+    },
+    {
+      "id": "problema-mecanico-cargador-se-cae",
+      "heading": "Por qué el cargador se cae del enchufe del avión y cómo evitarlo",
+      "paragraphs": [
+        "Incluso cuando respetas el límite de 75W, existe otro enemigo clásico en los vuelos intercontinentales: la gravedad y el desgaste mecánico. Las tomas universales de los asientos reciben miles de conexiones al año de clavijas británicas gruesas (Tipo G), europeas (Tipo C) y americanas (Tipo A). Con el tiempo, las pinzas metálicas internas ceden y pierden presión.",
+        "Las clavijas europeas Tipo C, al tener dos patas redondas finas de 4 mm sin toma de tierra lateral que las sujete, son las primeras en deslizarse hacia fuera cuando colocas un cargador pesado en vertical o horizontal bajo el asiento. Hay tres formas sencillas de solucionarlo:"
+      ],
+      "bullets": [
+        "Usa un adaptador pequeño a clavija Tipo A (americana de patas planas) o Tipo G (británica de tres patas rectangulares): sus superficies planas o su tercer pin ofrecen mucha más fricción dentro de la toma universal.",
+        "Elige cargadores en formato plano o lleva un cable alargador corto de 30–50 cm (sin protección contra sobretensiones) para que el bloque del cargador descanse en el suelo o en la bolsa del asiento en lugar de colgar del enchufe.",
+        "En vuelos con toma Tipo G muy gastada, un adaptador simple europeo-a-UK suele quedar encajado casi como un bloque sólido sin moverse."
+      ]
+    },
+    {
+      "id": "puertos-usb-pantalla-ife",
+      "heading": "Puertos USB-A y USB-C integrados en la pantalla del asiento",
+      "paragraphs": [
+        "Casi todos los aviones de largo radio modernos incorporan al menos un puerto USB-A bajo la pantalla táctil. Conviene tener expectativas realistas: en flotas con más de cinco años, ese USB-A suele entregar apenas 5V a 1A o 1,5A (entre 5W y 7,5W). Si estás viendo películas o jugando en el móvil mientras lo cargas allí, el porcentaje de batería apenas subirá o simplemente se mantendrá estable.",
+        "La buena noticia es que los Airbus A350 y Boeing 787 entregados recientemente empiezan a incluir puertos USB-C Power Delivery nativos en el reposabrazos o bajo el monitor capaces de entregar entre 45W y 60W. En esos casos, un buen cable USB-C a USB-C te permitirá prescindir por completo de la toma AC inferior y olvidarte de adaptadores que se sueltan."
+      ]
+    },
+    {
+      "id": "estrategia-vuelos-largos",
+      "heading": "Estrategia práctica para sobrevivir a vuelos de más de 8 horas con batería",
+      "paragraphs": [
+        "Para no quedarte tirado en un vuelo transatlántico o hacia Asia si el enchufe de tu asiento está averiado (algo más habitual de lo que parece), la regla de oro es combinar una power bank de hasta 100Wh (27.000 mAh) en el equipaje de mano con un cargador GaN de máximo 65W.",
+        "Nunca dependas exclusivamente de la toma del asiento para trabajar en un proyecto urgente. Carga tu portátil y tu batería externa al 100 % en la sala de embarque antes de subir, activa el modo avión y reduce el brillo de pantalla durante el trayecto; así, incluso si la toma de tu butaca corta a 75W o falla, llegarás a destino con margen de sobra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo dañar mi ordenador portátil si el enchufe del avión corta la corriente?",
+      "answer": "No. El corte a 75W lo realiza el propio controlador de la toma del asiento de forma limpia, exactamente igual que si desenchufaras el cargador de la pared. Además, los portátiles modernos funcionan con batería intermedia y no sufren daños por interrupciones en la fuente externa."
+    },
+    {
+      "question": "¿El voltaje de 115V y 400 Hz del avión daña un cargador europeo de 230V?",
+      "answer": "No, siempre que el cargador sea multivoltaje (100–240V), como ocurre con prácticamente todos los cargadores de móvil, tablet y portátil actuales. Las fuentes conmutadas rectifican la corriente alterna a continua en la entrada, por lo que trabajan sin problemas tanto a 50/60 Hz como a 400 Hz."
+    },
+    {
+      "question": "¿Por qué no funciona un adaptador universal grande en el enchufe del avión?",
+      "answer": "Muchas tomas de avión están empotradas bajo el asiento o en el lateral del reposabrazos con un marco de plástico estrecho. Los adaptadores universales cúbicos chocan contra el borde o pesan demasiado y se desconectan solos por el movimiento del avión."
+    },
+    {
+      "question": "¿Puedo cargar mi power bank en el enchufe del asiento durante el vuelo?",
+      "answer": "Aunque técnicamente la toma puede cargarla si demanda menos de 75W, varias aerolíneas prohíben por normativa interna cargar baterías externas durante el vuelo (especialmente en compartimentos cerrados o sin supervisión) por riesgo térmico. Es mucho más seguro llevarla cargada desde tierra."
+    }
+  ]
+}

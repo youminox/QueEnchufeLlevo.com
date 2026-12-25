@@ -1,0 +1,207 @@
+{
+  "id": 206,
+  "slug": "enchufes-trenes-alta-velocidad-ave-tgv-eurostar-shinkansen",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Enchufes en Trenes de Alta Velocidad (AVE, TGV, Eurostar, Shinkansen): Voltaje y Límites",
+  "metaDescription": "Guía técnica clara y verificada sobre enchufes trenes alta velocidad ave tgv eurostar shinkansen: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "enchufes trenes alta velocidad ave tgv eurostar shinkansen",
+  "secondaryKeywords": [
+    "enchufes trenes alta velocidad",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre enchufes trenes alta velocidad ave tgv eurostar shinkansen con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "Anker 735 Nano II 65W",
+    "Anker Prime 20000mAh 200W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "AVE: C/F · TGV: C/E · Eurostar: E/F y G · Shinkansen: A",
+    "voltage": "230 V (Europa) / 100 V (Japón Shinkansen)",
+    "frequency": "50 Hz (Europa) / 50–60 Hz (Japón)",
+    "adapterNeededFromSpain": "Solo en Shinkansen (Tipo A) y algunos asientos del Eurostar (Tipo G)",
+    "adapterNeededFromLatamUS": "Sí en AVE, TGV y Eurostar; en Shinkansen encaja Tipo A (100V)",
+    "keyAlert": "Potencia limitada por asiento (90W–200W máx.): los secadores o planchas disparan el disyuntor."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1547,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los trenes de alta velocidad ofrecen tomas de 230 V en Europa (AVE, TGV, Eurostar) y de 100 V en Japón (Shinkansen), pero todos limitan la potencia por asiento entre 90 W y 200 W. Sirven para cargar móviles, portátiles y cámaras, nunca para aparatos térmicos. En Eurostar conviene llevar adaptador Tipo G o E/F, y en Shinkansen clavija Tipo A.",
+  "comparisonTable": {
+    "caption": "Especificaciones eléctricas de los principales trenes de alta velocidad",
+    "headers": [
+      "Red ferroviaria",
+      "Tipo de enchufe",
+      "Voltaje y frecuencia",
+      "Límite de potencia típico",
+      "Ubicación habitual en el vagón"
+    ],
+    "rows": [
+      [
+        "AVE / Iryo / Ouigo (España)",
+        "Tipo F (Schuko) y Tipo C",
+        "230 V / 50 Hz",
+        "~100 W – 150 W por asiento",
+        "Bajo el asiento o entre respaldos; algunos con USB-C"
+      ],
+      [
+        "TGV INOUI / Ouigo (Francia)",
+        "Tipo E (francés) y Tipo C",
+        "230 V / 50 Hz",
+        "~90 W – 150 W por plaza",
+        "Entre los dos asientos o bajo la mesita de ventana"
+      ],
+      [
+        "Eurostar (Londres–París/Bruselas)",
+        "Tipo G (UK) y Tipo E/F (EU)",
+        "230 V / 50 Hz",
+        "~90 W – 150 W por pareja",
+        "Un enchufe UK y otro continental por cada dos plazas"
+      ],
+      [
+        "Shinkansen (Japón)",
+        "Tipo A (2 pines planos)",
+        "100 V / 50 Hz o 60 Hz",
+        "Máximo 2 A (~200 W)",
+        "N700S: en todos los reposabrazos · N700A: solo ventana"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker 735 Nano II 65W",
+      "badge": "Ideal para enchufes de tren",
+      "bestFor": "Cargar portátil, móvil y tablet desde una sola toma de tren sin que el cargador se caiga por peso",
+      "plugStandard": "Disponible en versión EU (Tipo C) y US (Tipo A para Shinkansen)",
+      "voltage": "100–240 V ~ 50/60 Hz",
+      "powerOrCapacity": "65 W máx. (2 USB-C + 1 USB-A con tecnología GaN II)",
+      "priceRange": "35–48 € / USD",
+      "keySpecs": [
+        "Tamaño ultracompacto que no choca con los reposabrazos estrechos",
+        "Peso ligero (~105 g) que evita que se suelte en tomas de pared desgastadas",
+        "Consumo muy por debajo del límite de 90W–150W de los vagones",
+        "Soporta carga rápida Power Delivery para MacBook Air, Dell XPS y móviles"
+      ],
+      "pros": [
+        "Encaja sin problemas en huecos estrechos bajo el asiento del AVE o TGV",
+        "Permite cargar tres dispositivos a la vez desde un único enchufe compartido",
+        "Compatible con 100V de Japón y 230V de Europa sin transformador"
+      ],
+      "cons": [
+        "No incluye cable USB-C en todas las versiones de caja",
+        "Los 65W se reparten (45W + 20W) al usar dos puertos a la vez"
+      ],
+      "analysis": "En los trenes de alta velocidad, el mayor enemigo de un cargador de portátil no es el voltaje, sino la física del espacio: las tomas suelen estar escondidas bajo el asiento delantero, encajadas entre los dos reposabrazos o en paneles verticales con poco margen. Un cargador tradicional tipo ladrillo se desenchufa con las vibraciones del tren o directamente no entra. El Anker 735 Nano II de 65W resuelve esto con un cuerpo diminuto y ligero que se mantiene firme incluso en tomas desgastadas del TGV o en el reposabrazos del Shinkansen N700S. Además, sus 65W son seguros frente al disyuntor de 90W–150W del vagón.",
+      "queryES": "Anker 735 Nano II 65W cargador GaN",
+      "queryUS": "Anker 735 Charger Nano II 65W"
+    },
+    {
+      "name": "Anker Prime 20000mAh 200W",
+      "badge": "Respaldo si no hay toma libre",
+      "bestFor": "Viajeros en Shinkansen antiguos (asiento de pasillo sin enchufe) o trayectos con tomas averiadas",
+      "plugStandard": "Batería portátil USB-C (recarga por cable sin depender del asiento)",
+      "voltage": "Entrada USB-C hasta 100 W (compatible con 100–240V)",
+      "powerOrCapacity": "20.000 mAh / 72 Wh (apta para avión y tren)",
+      "priceRange": "110–135 € / USD",
+      "keySpecs": [
+        "Capacidad de 72 Wh por debajo del límite IATA de 100 Wh",
+        "Entrega hasta 100W por un único puerto USB-C para portátiles exigentes",
+        "Pantalla OLED con lectura real de vatios y tiempo restante de carga",
+        "Recarga completa rápida a 100W en menos de 75 minutos"
+      ],
+      "pros": [
+        "Salva cualquier trayecto en trenes sin enchufe o con tomas compartidas",
+        "Potencia suficiente para alimentar un MacBook Pro mientras trabajas",
+        "Permite cargar el portátil sin tirar cables por el pasillo hacia el asiento de ventana"
+      ],
+      "cons": [
+        "Precio elevado frente a baterías básicas de 20.000 mAh",
+        "Peso cercano a 540 gramos en la mochila"
+      ],
+      "analysis": "Quien haya viajado en un Shinkansen N700A en asiento de pasillo o en un Ouigo económico sin tomas en todas las plazas sabe que depender únicamente del enchufe del vagón es arriesgado. La Anker Prime 20000mAh 200W actúa como un seguro eléctrico portátil: sus 72 Wh alimentan un ultrabook durante toda una jornada ferroviaria entre Tokio y Kioto o entre Madrid y Barcelona sin tocar la red del tren. Cuando llegas a un asiento con toma operativa, su entrada de 100W la recarga rápidamente respetando los límites eléctricos del vagón.",
+      "queryES": "Anker Prime 20000mAh 200W power bank",
+      "queryUS": "Anker Prime 20000mAh 200W portable charger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-electricidad-trenes",
+      "heading": "Cómo funciona la red eléctrica de un tren y por qué limita los vatios",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una vivienda conectada a la red urbana, los enchufes de los asientos de un tren de alta velocidad se alimentan de convertidores estáticos auxiliares que transforman la alta tensión de la catenaria (25 kV en corriente alterna o 1,5–3 kV en continua según la línea) en corriente doméstica estable para iluminación, climatización y tomas de pasajeros.",
+        "Para evitar que un solo vagón con 300 personas conectando aparatos pesados sobrecargue el convertidor auxiliar, cada línea de asientos lleva disyuntores electrónicos calibrados a baja potencia, normalmente entre 90 W y 200 W por plaza. Además, la energía puede interrumpirse unos segundos durante los cambios de fase o zonas neutras de la catenaria, algo completamente normal en trayectos largos como el AVE Madrid–Barcelona o el TGV París–Lyon."
+      ],
+      "bullets": [
+        "Carga permitida: teléfonos móviles, tablets, portátiles de hasta 100W–140W, consolas portátiles y baterías de cámara.",
+        "Carga prohibida: secadores de pelo, planchas térmicas, hervidores portátiles o regletas con múltiples portátiles de alto consumo.",
+        "Microcortes en zonas neutras: usa siempre batería en el portátil; nunca trabajes sin batería puesta si no quieres perder archivos."
+      ]
+    },
+    {
+      "id": "ave-tgv-eurostar-europa",
+      "heading": "AVE, TGV y Eurostar: diferencias reales entre enchufes europeos",
+      "level": 2,
+      "paragraphs": [
+        "En España (AVE, Avlo, Iryo y Ouigo), las tomas suelen ser de Tipo F (Schuko) compatibles con clavijas finas Tipo C. En Francia (TGV INOUI y Ouigo francés), las tomas son Tipo E, que incorporan una espiga metálica de toma de tierra sobresaliendo del centro; los enchufes españoles Schuko modernos suelen tener el orificio hembra compatible (sistema híbrido CEE 7/7), pero algunos cargadores antiguos de dos pines gruesos sin hueco central no encajan.",
+        "El caso del Eurostar bajo el Canal de la Mancha requiere especial atención: en muchos coches hay un enchufe británico (Tipo G) y un enchufe continental (Tipo E/F) compartidos por cada fila de dos asientos. Si tu compañero de asiento ya ocupó la toma europea y solo queda libre la toma Tipo G británica, un adaptador compacto UK a EU/US te salvará el trayecto."
+      ]
+    },
+    {
+      "id": "shinkansen-japon-100v",
+      "heading": "Shinkansen en Japón: tomas Tipo A de 100 V y asientos con o sin enchufe",
+      "level": 2,
+      "paragraphs": [
+        "En la red Shinkansen japonesa, todos los enchufes son Tipo A (dos ranuras planas paralelas sin toma de tierra) a 100 voltios, con una etiqueta explícita junto al conector que indica un máximo de 2 amperios (unos 200 W). Un cargador español o europeo Tipo C o F no entrará físicamente sin adaptador Tipo A, mientras que los cargadores de EE. UU., México o Colombia con clavija plana de dos patas encajan de forma directa.",
+        "Un detalle práctico fundamental al reservar billete: en los trenes más modernos N700S de la línea Tokaido (Tokio–Kioto–Osaka), todos los asientos cuentan con enchufe integrado en el extremo del reposabrazos. En cambio, en los convoyes N700A más antiguos, en clase ordinaria solo disponen de enchufe los asientos pegados a la ventana y las filas primera y última del vagón."
+      ],
+      "callout": {
+        "label": "Regla de oro para portátiles Gaming",
+        "text": "Si viajas con un portátil gaming o estación de trabajo cuya fuente supera los 200W–240W, en un TGV o AVE puede saltar la protección del asiento. Configura el equipo en modo ahorro de energía o usa un cargador USB-C GaN de 100W para mantener la batería."
+      }
+    },
+    {
+      "id": "consejos-cargar-sin-riesgos",
+      "heading": "Consejos prácticos para cargar sin dañar tus equipos en trayectos ferroviarios",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la onda sinusoidal de los trenes de alta velocidad modernos es limpia y segura para electrónica sensible, las vibraciones constantes y el poco espacio físico bajo los asientos provocan desconexiones o tirones en los cables. Llevar un cargador GaN compacto como el Anker 735 Nano II reduce la palanca sobre el enchufe de la pared y evita que el peso del transformador lo haga caer.",
+        "Por último, nunca conectes adaptadores múltiples pesados en un enchufe vertical flojo ni uses el puerto USB-A público de trenes antiguos directamente sin un cable de solo carga o un bloqueador de datos si te preocupa la seguridad de tu móvil. En su lugar, enchufa tu propio cargador GaN a la toma de corriente AC o apóyate en una power bank de respaldo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un cargador de portátil de 100W o 140W en el AVE o TGV?",
+      "answer": "Sí, la mayoría de tomas en AVE, Iryo y TGV soportan entre 90W y 150W continuos sin problema, suficiente para un portátil estándar o un MacBook Pro. Solo las fuentes gaming de más de 200W pueden disparar el limitador del asiento."
+    },
+    {
+      "question": "¿Todos los asientos del Shinkansen tienen enchufe?",
+      "answer": "No en todos los trenes. En los Shinkansen N700S hay un enchufe Tipo A en cada reposabrazos, pero en unidades N700A más antiguas en clase turista solo tienen toma los asientos de ventana y las filas extremas del coche."
+    },
+    {
+      "question": "¿Necesito adaptador para el Eurostar si viajo desde España o Latinoamérica?",
+      "answer": "Desde Latinoamérica (Tipo A/B/I) necesitas adaptador siempre. Desde España (Tipo C/F), aunque suele haber tomas continentales, a veces solo queda libre la toma británica Tipo G de tu fila, por lo que conviene llevar un adaptador UK."
+    },
+    {
+      "question": "¿Qué pasa si alguien enchufa un secador de pelo en el tren?",
+      "answer": "Un secador consume entre 1.200W y 2.000W, diez veces más de lo que permite la toma del asiento. El disyuntor cortará la corriente de esa plaza o de toda la fila de inmediato para proteger el sistema eléctrico del vagón."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

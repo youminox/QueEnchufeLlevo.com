@@ -1,0 +1,214 @@
+{
+  "id": 90,
+  "slug": "que-enchufe-se-usa-en-cuba",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Cuba: Mezcla 110V y 220V en Hoteles y Tipos A/B/C/L",
+  "metaDescription": "Descubre que enchufe se usa en cuba: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en cuba",
+  "secondaryKeywords": [
+    "adaptador enchufe cuba",
+    "voltaje en cuba",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en cuba con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN TS-WTA02 35W Universal",
+    "EPICKA TA-105 Universal"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipos A, B, C y L (predomina A/B en casas y C/L en hoteles)",
+    "voltage": "110V estándar (con tomas de 220V en hoteles modernos)",
+    "frequency": "60 Hz",
+    "adapterNeededFromSpain": "Sí, lleva adaptador a Tipo A/B (muchos hoteles tienen Tipo C, pero no todos)",
+    "adapterNeededFromLatamUS": "México/Colombia/EE. UU.: opcional (útil por si hay solo Tipo C); Argentina/Chile/Perú: sí",
+    "keyAlert": "No conectes aparatos de 220V-240V de un solo voltaje (secadores o planchas) sin comprobar la etiqueta de la toma: en 110V rendirán muy poco."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1525,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Cuba se utilizan principalmente enchufes Tipo A y Tipo B (clavijas planas estadounidenses) con voltaje estándar de 110V a 60 Hz. Sin embargo, en hoteles turísticos y resorts modernos de La Habana o Varadero es muy frecuente encontrar también tomas europeas Tipo C o Tipo L e incluso circuitos mixtos de 220V. Llevar un adaptador universal te evita sorpresas.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de enchufes y voltaje en Cuba según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Tu clavija / voltaje",
+      "¿Necesitas adaptador en Cuba?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (230V, 50Hz)",
+        "Sí (imprescindible para tomas Tipo A/B)",
+        "No para móviles/portátiles (100-240V); sí para secadores solo 230V"
+      ],
+      [
+        "México",
+        "Tipo A / B (127V, 60Hz)",
+        "No en casas; recomendado adaptador universal para hoteles con Tipo C",
+        "No"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B (110V, 60Hz)",
+        "No en tomas A/B; útil llevar adaptador si tu hotel usa Tipo C/L",
+        "No"
+      ],
+      [
+        "EE. UU. / Canadá",
+        "Tipo A / B (120V, 60Hz)",
+        "No en la mayoría de tomas; útil para hoteles europeos",
+        "No (cuidado si enchufas algo de 120V en una toma marcada 220V)"
+      ],
+      [
+        "Argentina",
+        "Tipo I (220V, 50Hz)",
+        "Sí, obligatorio (tu clavija I no entra en ningún enchufe cubano)",
+        "No en cargadores bivoltaje; sí en aparatos fijos de 220V"
+      ],
+      [
+        "Chile",
+        "Tipo C / L (220V, 50Hz)",
+        "Sí para casas particulares (Tipo A/B); entra directo en tomas C/L de hotel",
+        "No en electrónica bivoltaje; sí en electrodomésticos solo 220V"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C (220V, 60Hz)",
+        "Poco probable (tus clavijas coinciden, salvo tomas muy específicas)",
+        "No en electrónica bivoltaje; revisa el voltaje de planchas y secadores"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN TS-WTA02 35W Universal",
+      "badge": "Recomendado para Cuba",
+      "bestFor": "Viajeros que combinan hoteles y casas particulares con tomas A, B y C",
+      "plugStandard": "Universal (US Tipo A, EU Tipo C, UK Tipo G, AU Tipo I)",
+      "voltage": "100-250V ~ 50/60Hz (no convierte voltaje)",
+      "powerOrCapacity": "1 toma AC + 2× USB-C (hasta 35W PD) + 2× USB-A",
+      "priceRange": "22 € – 30 € / $23 – $29",
+      "keySpecs": [
+        "Cubre clavijas Tipo A, C, G e I con mecanismo deslizante seguro",
+        "Carga rápida USB-C de hasta 35W para móvil, tablet y power bank",
+        "Doble fusible de 10A integrado (uno de repuesto) frente a picos"
+      ],
+      "pros": [
+        "Permite cargar 5 dispositivos a la vez desde un solo enchufe de habitación",
+        "Muy útil en casas particulares donde solo hay una toma libre junto a la cama",
+        "Tamaño compacto y peso ligero para equipaje de mano"
+      ],
+      "cons": [
+        "35W se quedan cortos para cargar un portátil grande a máxima velocidad",
+        "No incluye toma de tierra real (Tipo B) en el frente para clavijas de tres patas"
+      ],
+      "analysis": "El TESSAN TS-WTA02 es una solución muy práctica para Cuba porque resuelve los dos escenarios habituales del país: las tomas planas Tipo A en casas particulares y los enchufes europeos Tipo C de muchos hoteles de Varadero o La Habana. Al integrar dos puertos USB-C y dos USB-A, te ahorras llevar varios cargadores sueltos y aprovechas al máximo las habitaciones con pocos tomacorrientes.",
+      "queryES": "TESSAN adaptador viaje universal 35W USB C",
+      "queryUS": "TESSAN universal travel adapter 35W USB C"
+    },
+    {
+      "name": "EPICKA TA-105 Universal",
+      "badge": "Alternativa económica",
+      "bestFor": "Viajeros desde España o Latam que ya llevan su propio cargador GaN potente",
+      "plugStandard": "Universal (Tipo A, C, G, I)",
+      "voltage": "100-240V ~ 50/60Hz",
+      "powerOrCapacity": "1 toma AC + 1× USB-C (15W/18W) + 4× USB-A",
+      "priceRange": "19 € – 26 € / $20 – $25",
+      "keySpecs": [
+        "Compatible con más de 150 países incluyendo Cuba",
+        "Obturadores de seguridad infantiles y fusible reemplazable de 8A/10A",
+        "5 puertos USB integrados para accesorios"
+      ],
+      "pros": [
+        "Precio muy contenido y disponibilidad constante en Amazon ES y US",
+        "Gran cantidad de puertos USB-A para cámaras, relojes y linternas",
+        "Construcción robusta con bloqueo de clavijas"
+      ],
+      "cons": [
+        "Carga USB-C básica (lenta para portátiles modernos)",
+        "Algo más voluminoso que un adaptador simple sin puertos USB"
+      ],
+      "analysis": "El EPICKA TA-105 sigue siendo un clásico fiable si viajas con tu propio cargador rápido de portátil y solo necesitas adaptar la clavija a las tomas cubanas mientras recargas móviles o baterías externas por la noche. Su fusible de repuesto resulta especialmente valioso en destinos donde la red eléctrica sufre apagones y variaciones de tensión al restablecerse el suministro.",
+      "queryES": "EPICKA TA-105 adaptador viaje universal",
+      "queryUS": "EPICKA TA-105 universal travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-clavija-cuba",
+      "heading": "Tipos de enchufes en Cuba: por qué conviven clavijas americanas y europeas",
+      "paragraphs": [
+        "A diferencia de otros países del Caribe con un único estándar fijo, en Cuba conviven cuatro tipos de enchufes: Tipo A, Tipo B, Tipo C y Tipo L. En viviendas privadas, casas particulares, cafeterías y alojamientos antiguos encontrarás casi siempre tomas Tipo A (dos patas planas paralelas) o Tipo B (las mismas dos patas planas más un pin redondo de tierra). Muchos enchufes viejos incluso carecen del tercer orificio de tierra, por lo que una clavija Tipo B puede requerir un adaptador de tres a dos patas.",
+        "Por otro lado, en hoteles construidos o renovados por cadenas europeas —muy comunes en La Habana Vieja, Miramar, Varadero y los cayos— es habitual hallar enchufes Tipo C (dos patas redondas) o tomas combinadas Tipo L (tres patas redondas en línea) capaces de aceptar clavijas españolas y chilenas sin adaptador. Esta dualidad explica por qué dos viajeros que se alojan en hoteles distintos pueden tener experiencias opuestas."
+      ],
+      "callout": {
+        "label": "Dato clave",
+        "text": "Si te alojas en casas particulares o combinas hotel con excursiones por Trinidad o Viñales, asume que necesitarás clavija Tipo A (dos patas planas)."
+      }
+    },
+    {
+      "id": "voltaje-frecuencia-riesgos",
+      "heading": "Voltaje (110V vs 220V), frecuencia de 60 Hz y cortes eléctricos",
+      "paragraphs": [
+        "La red eléctrica pública de Cuba opera oficialmente a 110 voltios y 60 hercios, igual que en Estados Unidos, Colombia o buena parte de Centroamérica. Sin embargo, muchos hoteles turísticos modernos disponen de doble circuito: enchufes de 110V junto a las camas y tomas específicas de 220V en el cuarto de baño o cerca del escritorio, pensadas para huéspedes europeos.",
+        "Antes de conectar cualquier aparato, lee con atención la etiqueta grabada junto al tomacorriente (110V o 220V) y revisa la placa de especificaciones de tu dispositivo. Si dice «INPUT: 100-240V ~ 50/60Hz», como ocurre en prácticamente todos los cargadores de teléfono, laptop, cámara y power bank, funcionará sin problema en ambos voltajes. Además, dada la frecuencia de apagones programados y fluctuaciones de tensión en la isla, es muy recomendable llevar una batería externa (power bank) cargada y usar un adaptador con fusible."
+      ]
+    },
+    {
+      "id": "matriz-espana-latam",
+      "heading": "Qué llevar según viajes desde España o Latinoamérica",
+      "paragraphs": [
+        "Si viajas desde España o cualquier país de Europa con clavijas Tipo C o Schuko (Tipo F), necesitas sí o sí un adaptador a Tipo A/B en tu maleta. Aunque en un resort de Varadero puedas enchufar tu cargador en una toma Tipo C del baño, en la habitación o en casas particulares no te servirá sin adaptador. Si viajas desde Argentina o Chile, ocurre lo mismo: el estándar argentino Tipo I es totalmente incompatible y las clavijas chilenas Tipo L de tres patas tampoco entran en tomas americanas.",
+        "En cambio, quienes viajan desde México, Colombia, Estados Unidos o Perú tienen compatibilidad física directa en la gran mayoría de enchufes Tipo A/B del país. Aun así, llevar un adaptador universal ligero evita quedarse sin puerto si la habitación del hotel solo tiene tomas europeas libres o si necesitas convertir una clavija de tres patas (Tipo B) en una de dos patas (Tipo A)."
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles",
+      "heading": "Secadores, planchas de pelo Dyson/GHD y portátiles en Cuba",
+      "paragraphs": [
+        "Los teléfonos móviles, tablets, relojes inteligentes y portátiles funcionan perfectamente en Cuba porque sus fuentes de alimentación son bivoltaje (100-240V) y toleran tanto los 50 Hz como los 60 Hz. Solo asegúrate de llevar un cargador USB-C compacto y una buena power bank de menos de 100 Wh (permitida en cabina de avión) para no depender de los cortes de luz.",
+        "El verdadero riesgo está en los secadores de pelo, rizadores y planchas térmicas como Dyson Airwrap o GHD compradas en Europa, Argentina o Chile (220V-240V). Si enchufas un secador europeo de 230V en una toma cubana de 110V, el motor girará muy lento y apenas generará calor. A la inversa, si traes una plancha de 120V de México o EE. UU. y la conectas por error a una toma de 220V en un hotel, se quemará al instante. Verifica siempre si el aparato es «Dual Voltage» o utiliza el secador que ya incluye el hotel."
+      ],
+      "bullets": [
+        "Portátiles y cargadores GaN: 100 % compatibles en 110V y 220V (solo cambia la clavija).",
+        "Planchas GHD modernas: suelen ser bivoltaje (110-240V), pero modelos antiguos o Dyson Airwrap NO lo son.",
+        "Lleva siempre una power bank de 10,000 a 20,000 mAh en el equipaje de mano por si hay cortes eléctricos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador para viajar a Cuba desde España?",
+      "answer": "Sí. Aunque algunos hoteles turísticos españoles en La Habana o Varadero tienen tomas europeas Tipo C, la inmensa mayoría de enchufes en Cuba son Tipo A y B (clavijas planas). Lleva al menos un adaptador universal o de Tipo C/F a Tipo A."
+    },
+    {
+      "question": "¿Puedo usar mi cargador de móvil o portátil de México o Colombia sin adaptador?",
+      "answer": "Sí, en la mayoría de casas particulares y hoteles las tomas son Tipo A/B a 110V y 60 Hz, exactamente compatibles con México, Colombia y EE. UU. Solo ten precaución si ves una toma marcada como 220V antes de enchufar aparatos de un solo voltaje."
+    },
+    {
+      "question": "¿Hace falta convertidor de voltaje para cargar la cámara o el celular en Cuba?",
+      "answer": "No. Todos los cargadores actuales de teléfonos, cámaras, drones y laptops soportan de 100V a 240V de forma automática. Un adaptador físico de clavijas es suficiente."
+    },
+    {
+      "question": "¿Qué pasa si enchufo mi plancha de pelo europea de 230V en un enchufe de 110V en Cuba?",
+      "answer": "Si la plancha no es bivoltaje, recibirá la mitad de tensión y no alcanzará la temperatura de trabajo, además de poder dañar su termostato. Solo las planchas etiquetadas como 100-240V funcionarán con normalidad."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

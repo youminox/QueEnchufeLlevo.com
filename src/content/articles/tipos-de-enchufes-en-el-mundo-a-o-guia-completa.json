@@ -1,0 +1,280 @@
+{
+  "id": 39,
+  "slug": "tipos-de-enchufes-en-el-mundo-a-o-guia-completa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Los 15 Tipos de Enchufes del Mundo (Tipo A al Tipo O): Guía Visual IEC",
+  "metaDescription": "Guía técnica clara y verificada sobre tipos de enchufes en el mundo guia completa: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "tipos de enchufes en el mundo guia completa",
+  "secondaryKeywords": [
+    "tipos de enchufes en",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre tipos de enchufes en el mundo guia completa con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "TESSAN TS-WTA04 100W GaN",
+    "SKROSS PRO Light USB AC45PD"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "15 estándares oficiales IEC (del Tipo A al Tipo O)",
+    "voltage": "100V a 240V según el país",
+    "frequency": "50Hz o 60Hz según la región",
+    "adapterNeededFromSpain": "España usa Tipo F y C; necesitarás adaptador fuera de Europa continental (América, Reino Unido, Asia, Oceanía).",
+    "adapterNeededFromLatamUS": "América usa A, B, C, I, L o N según el país; necesitarás adaptador al cruzar a Europa, Reino Unido o Asia.",
+    "keyAlert": "Un adaptador universal cubre los tipos A, B, C, E/F, G e I (más del 85% de destinos), pero NO cubre el Tipo M de Sudáfrica ni siempre encaja en el Tipo N de Brasil."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1570,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Comisión Electrotécnica Internacional (IEC) clasifica los enchufes del mundo en 15 tipos oficiales, nombrados de la letra A a la O. Se diferencian por el número de clavijas (2 o 3), su forma (planas, redondas o rectangulares), la presencia de toma de tierra y la tensión local (100V-240V a 50Hz o 60Hz). Conocer cada estándar evita daños eléctricos al viajar.",
+  "comparisonTable": {
+    "caption": "Tabla completa de los 15 tipos de enchufes del mundo (Tipo A al Tipo O) según estándar IEC",
+    "headers": [
+      "Tipo IEC",
+      "Pines y forma",
+      "Toma de tierra",
+      "Voltaje habitual",
+      "Países principales"
+    ],
+    "rows": [
+      [
+        "Tipo A",
+        "2 patas planas paralelas",
+        "No",
+        "100V - 127V",
+        "EE. UU., México, Canadá, Japón, Colombia, Perú"
+      ],
+      [
+        "Tipo B",
+        "2 patas planas + 1 pin redondo",
+        "Sí",
+        "100V - 127V",
+        "EE. UU., México, Canadá, Colombia, Centroamérica"
+      ],
+      [
+        "Tipo C",
+        "2 pines redondos finos (4 mm)",
+        "No",
+        "220V - 240V",
+        "España, Europa continental, Chile, Perú, Uruguay"
+      ],
+      [
+        "Tipo D",
+        "3 pines redondos gruesos en triángulo",
+        "Sí",
+        "230V",
+        "India, Nepal, Sri Lanka"
+      ],
+      [
+        "Tipo E",
+        "2 pines redondos + hueco para pin de pared",
+        "Sí",
+        "230V",
+        "Francia, Bélgica, Polonia, Eslovaquia, Marruecos"
+      ],
+      [
+        "Tipo F",
+        "2 pines redondos gruesos + clips laterales",
+        "Sí",
+        "230V",
+        "España, Alemania, Portugal, Países Bajos, Corea del Sur"
+      ],
+      [
+        "Tipo G",
+        "3 patas rectangulares en triángulo",
+        "Sí",
+        "230V",
+        "Reino Unido, Irlanda, Dubái (EAU), Singapur, Hong Kong"
+      ],
+      [
+        "Tipo H",
+        "3 pines redondos en triángulo (antes planos en Y)",
+        "Sí",
+        "230V",
+        "Israel, Palestina"
+      ],
+      [
+        "Tipo I",
+        "2 patas planas oblicuas (+ tierra vertical)",
+        "Sí / Opcional",
+        "220V - 240V",
+        "Argentina, Australia, Nueva Zelanda, China"
+      ],
+      [
+        "Tipo J",
+        "3 pines redondos (central ligeramente desplazado)",
+        "Sí",
+        "230V",
+        "Suiza, Liechtenstein"
+      ],
+      [
+        "Tipo K",
+        "2 pines redondos + 1 pin plano/semicircular",
+        "Sí",
+        "230V",
+        "Dinamarca, Groenlandia"
+      ],
+      [
+        "Tipo L",
+        "3 pines redondos en línea recta",
+        "Sí",
+        "220V - 230V",
+        "Italia, Chile, Uruguay"
+      ],
+      [
+        "Tipo M",
+        "3 pines redondos gigantes en triángulo",
+        "Sí",
+        "230V",
+        "Sudáfrica, Namibia, Botsuana, Esuatini"
+      ],
+      [
+        "Tipo N",
+        "3 pines redondos (tierra desplazada en pozo hexagonal)",
+        "Sí",
+        "127V / 220V",
+        "Brasil, Sudáfrica (instalaciones recientes)"
+      ],
+      [
+        "Tipo O",
+        "3 pines redondos en triángulo (norma TIS 166-2549)",
+        "Sí",
+        "220V",
+        "Tailandia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN TS-WTA04 100W GaN Adaptador Universal de Viaje",
+      "badge": "Más potente para viajeros frecuentes",
+      "bestFor": "Viajeros internacionales que quieren cargar portátil, tablet y móvil sin llevar cargadores separados",
+      "plugStandard": "Deslizadores retráctiles Tipo A, C, G e I + toma frontal multipaís",
+      "voltage": "100V-250V (no convierte voltaje)",
+      "powerOrCapacity": "100W GaN USB-C PD + 2500W en toma CA",
+      "priceRange": "42 € - 56 €",
+      "keySpecs": [
+        "Cubre más de 150 países con enchufes Tipo A/B, C/E/F, G e I",
+        "Tres puertos USB-C (hasta 100W en un puerto) y un USB-A",
+        "Doble fusible de 10A integrado para proteger equipos ante picos",
+        "Bloqueo mecánico de clavijas para que no se hundan al enchufar en la pared"
+      ],
+      "pros": [
+        "Carga un MacBook Pro o laptop exigente a máxima velocidad sin adaptador adicional",
+        "Ahorra mucho espacio en viajes con múltiples escalas internacionales",
+        "Excelente disipación térmica gracias a la arquitectura GaN"
+      ],
+      "cons": [
+        "No sirve para enchufes Tipo M de Sudáfrica ni entra bien en tomas Tipo N hondas de Brasil",
+        "No convierte el voltaje entre 110V y 230V"
+      ],
+      "analysis": "El TESSAN TS-WTA04 100W GaN es la herramienta más práctica cuando tu ruta combina varios continentes en un mismo viaje, por ejemplo saliendo de España o México hacia Estados Unidos, Reino Unido y Japón. Al integrar 100W por USB-C directamente en el adaptador universal, sustituye al bloque de alimentación de tu portátil y mantiene libre la toma frontal CA para una cámara o una regleta.",
+      "queryES": "TESSAN TS-WTA04 100W GaN adaptador universal",
+      "queryUS": "TESSAN 100W GaN universal travel adapter"
+    },
+    {
+      "name": "SKROSS PRO Light USB AC45PD",
+      "badge": "Estándar suizo certificado",
+      "bestFor": "Quienes buscan máxima seguridad eléctrica y toma de tierra real en Europa, América, Reino Unido y Australia",
+      "plugStandard": "Sistema modular compatible con Tipo A, B, C, E, F, G, I, J, L y N",
+      "voltage": "100V-250V / 7A",
+      "powerOrCapacity": "45W USB-C Power Delivery + 1750W en toma CA",
+      "priceRange": "48 € - 65 €",
+      "keySpecs": [
+        "Permite conectar enchufes de 3 polos con toma de tierra real (Tipo B, E/F, G, I)",
+        "Cargador USB-C de 45W integrado válido para ultrabooks y tablets",
+        "Certificación estricta bajo normativas IEC de seguridad",
+        "Mecanismo deslizante suave con bloqueo de seguridad"
+      ],
+      "pros": [
+        "Muy superior en seguridad eléctrica frente a cubos universales sin toma de tierra",
+        "Construcción sólida resistente a caídas y uso intensivo",
+        "Cubre más de 200 destinos combinando su cabezal modular"
+      ],
+      "cons": [
+        "Potencia CA limitada a 7A (no apto para secadores de pelo)",
+        "Precio más elevado que las marcas económicas"
+      ],
+      "analysis": "La mayoría de los adaptadores universales económicos eliminan la toma de tierra en la clavija de salida para ahorrar tamaño. El SKROSS PRO Light USB AC45PD destaca precisamente por conservar la conexión a tierra en sus salidas de 3 polos y añadir un puerto USB-C de 45W. Es la opción recomendada si viajas con equipos sensibles, portátiles metálicos o trabajas desde hoteles en distintos continentes.",
+      "queryES": "SKROSS PRO Light USB AC45PD adaptador",
+      "queryUS": "SKROSS PRO Light USB AC45PD travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "clasificacion-iec-a-o",
+      "heading": "Cómo funciona la clasificación oficial de los 15 tipos de enchufes (A–O)",
+      "paragraphs": [
+        "A lo largo del siglo XX, cada país desarrolló su infraestructura eléctrica de forma independiente, lo que dio lugar a quince estándares distintos catalogados actualmente por la Comisión Electrotécnica Internacional (IEC) desde la letra A hasta la O. Aunque puedan parecer demasiados, en realidad casi el 85% del planeta se reparte entre apenas cuatro grandes familias: los planos americanos (A y B), los redondos europeos (C, E y F), el rectangular británico (G) y el oblicuo de Oceanía y Cono Sur (I).",
+        "Los restantes estándares —como el Tipo H en Israel, el Tipo J en Suiza, el Tipo K en Dinamarca, el Tipo L en Italia y Chile, el Tipo M en Sudáfrica, el Tipo N en Brasil y el Tipo O en Tailandia— nacieron por normativas nacionales específicas de seguridad o amperaje. Conocer la letra exacta de tu destino te evita comprar un adaptador equivocado antes de embarcar."
+      ]
+    },
+    {
+      "id": "compatibilidades-cruzadas-frecuentes",
+      "heading": "Compatibilidades cruzadas: qué enchufes encajan entre sí sin adaptador",
+      "paragraphs": [
+        "Aunque existen 15 letras distintas, muchas tomas modernas admiten clavijas de otros estándares cercanos. El caso más universal es el Tipo C (Europlug de dos pines redondos finos de 4 mm): encaja físicamente sin adaptador en tomas Tipo C, E, F, H, J, K, L, N y O, siempre que el voltaje del país sea compatible (220V-240V).",
+        "Del mismo modo, las clavijas de dos patas planas Tipo A de México, Colombia o Estados Unidos entran sin problema en las tomas Tipo B de tres agujeros y en muchas tomas híbridas de Perú, Filipinas o Tailandia (Tipo O). En cambio, nunca debes forzar una clavija Tipo F (Schuko gruesa de 4,8 mm) en tomas finas de Suiza (Tipo J), Italia de 10A (Tipo L) o Brasil (Tipo N), porque los pines son demasiado anchos o la carcasa choca con el hueco."
+      ],
+      "bullets": [
+        "Tipo E y Tipo F: prácticamente intercambiables gracias a las clavijas híbridas modernas (CEE 7/7).",
+        "Tipo A en Tipo B: siempre compatible (solo pierdes la toma de tierra); Tipo B en Tipo A requiere adaptador.",
+        "Tipo I de Australia y Argentina: físicamente iguales, pero con fase y neutro invertidos."
+      ]
+    },
+    {
+      "id": "voltaje-y-frecuencia-no-son-clavijas",
+      "heading": "Por qué la forma de la clavija no garantiza que el voltaje sea compatible",
+      "paragraphs": [
+        "Uno de los errores más peligrosos al viajar es asociar una clavija con un único voltaje. Por ejemplo, el enchufe Tipo A/B se usa en Estados Unidos y México a 120V-127V, pero también aparece en Perú o Filipinas a 220V. De igual modo, el enchufe Tipo N de Brasil opera a 127V en Río de Janeiro y a 220V en Brasilia.",
+        "Un adaptador de enchufe es una pieza pasiva de plástico y metal: solo cambia la geometría de las patas para que entren en la pared, pero deja pasar exactamente el voltaje de la red local. Antes de conectar cualquier aparato, verifica que su etiqueta indique 100-240V ~ 50/60Hz. Si indica un único voltaje (como 110V o 120V), necesitarás un convertidor o transformador activo al viajar a países de 220V-240V."
+      ],
+      "callout": {
+        "label": "Excepción importante",
+        "text": "Los adaptadores universales estándar cubren A, C, G e I, pero casi nunca incluyen el Tipo M de Sudáfrica ni entran cómodamente en el hueco hexagonal del Tipo N de Brasil."
+      }
+    },
+    {
+      "id": "elegir-adaptador-segun-ruta",
+      "heading": "Cómo elegir entre un adaptador dedicado por país o uno universal GaN",
+      "paragraphs": [
+        "Si vas a visitar un único país con un estándar muy particular —como Sudáfrica (Tipo M), Brasil (Tipo N) o Suiza (Tipo J)—, la mejor inversión es un adaptador dedicado de esa letra específica. Son más pequeños, pesan menos, encajan con firmeza sin caerse de la pared y cuestan entre 12 y 20 euros.",
+        "En cambio, si haces viajes frecuentes por Europa, América, Reino Unido y Asia, un adaptador universal con tecnología GaN de 45W a 100W te permite cubrir más de 150 países con un solo bloque, reduciendo además el número de cargadores en la mochila gracias a sus puertos USB-C Power Delivery integrados."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos tipos de enchufes existen oficialmente en el mundo?",
+      "answer": "Existen 15 tipos de enchufes estandarizados internacionalmente por la IEC, identificados desde la letra A hasta la letra O. Cada uno define el grosor, forma y disposición de los pines, aunque varios comparten compatibilidad parcial como el Europlug Tipo C dentro de Europa y parte de Sudamérica."
+    },
+    {
+      "question": "¿Qué países usan el enchufe más difícil de adaptar?",
+      "answer": "Sudáfrica con su Tipo M de tres patas redondas gigantes y Brasil con su Tipo N en pozo hexagonal son los dos destinos donde más fallan los adaptadores universales genéricos. Para ambos países conviene llevar un adaptador dedicado específico."
+    },
+    {
+      "question": "¿Un adaptador universal sirve también como convertidor de voltaje?",
+      "answer": "No. Un adaptador universal solo adapta la forma física de las patas para encajar en distintos países. Si conectas un aparato de 110V-120V fijo (como muchos secadores americanos) a una red de 230V con un adaptador universal, el aparato se quemará."
+    },
+    {
+      "question": "¿Qué adaptador conviene llevar si hago un viaje por Europa, Reino Unido y Asia?",
+      "answer": "Un adaptador universal retráctil que incluya clavijas Tipo A, Tipo C/F, Tipo G e I cubrirá prácticamente todo el itinerario: EE. UU., Japón, Europa continental, Reino Unido, Dubái, Singapur, Tailandia y Australia en un único dispositivo."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

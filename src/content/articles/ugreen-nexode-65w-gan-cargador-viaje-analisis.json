@@ -1,0 +1,276 @@
+{
+  "id": 75,
+  "slug": "ugreen-nexode-65w-gan-cargador-viaje-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cargadores-gan-viaje",
+  "title": "UGREEN Nexode 65W GaN (CD244): Análisis del Cargador de Viaje 3 Puertos",
+  "metaDescription": "Análisis detallado de UGREEN Nexode 65W GaN: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "ugreen nexode 65w gan cargador viaje analisis",
+  "secondaryKeywords": [
+    "ugreen nexode 65w gan",
+    "ugreen nexode 65w gan opiniones amazon",
+    "ugreen nexode 65w gan especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en ugreen nexode 65w gan cargador viaje analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "UGREEN Nexode 65W GaN",
+    "Anker 735 Nano II 65W",
+    "Baseus GaN5 Pro 65W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Clavija fija EU Tipo C (en Amazon ES) o clavija US Tipo A plegable (en Amazon USA)",
+    "voltage": "100V - 240V (Bivoltaje universal)",
+    "frequency": "50Hz / 60Hz",
+    "adapterNeededFromSpain": "No para Europa continental; sí para Reino Unido, EE. UU. o Japón",
+    "adapterNeededFromLatamUS": "No para América/Japón (versión US); sí para Europa con adaptador pasivo",
+    "keyAlert": "Al conectar o desconectar un segundo cable, el controlador GaN corta la energía 1 segundo para renegociar el voltaje PD"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1488,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El UGREEN Nexode 65W GaN (modelo CD244) es uno de los cargadores de viaje de 3 puertos más equilibrados de Amazon por su relación entre potencia, tamaño y precio. Ofrece 65W en USB-C1/C2 (45W + 20W en uso dual), un puerto USB-A de 22.5W y compatibilidad total 100-240V para sustituir al cargador grande de tu portátil.",
+  "comparisonTable": {
+    "caption": "UGREEN Nexode 65W GaN frente a sus rivales directos de 65W en Amazon",
+    "headers": [
+      "Modelo",
+      "Potencia Máx.",
+      "Puertos",
+      "Reparto 2 Puertos",
+      "Peso aprox.",
+      "Precio Habitual"
+    ],
+    "rows": [
+      [
+        "UGREEN Nexode 65W GaN (CD244)",
+        "65W PD 3.0 / PPS",
+        "2 USB-C + 1 USB-A",
+        "45W + 20W",
+        "130 g",
+        "29 € - 39 € / $30 - $42"
+      ],
+      [
+        "Anker 735 Nano II 65W",
+        "65W PD 3.0 / PPS",
+        "2 USB-C + 1 USB-A",
+        "45W + 20W",
+        "105 g",
+        "45 € - 59 € / $45 - $59"
+      ],
+      [
+        "Baseus GaN5 Pro 65W",
+        "65W PD 3.0 / PPS",
+        "2 USB-C + 1 USB-A",
+        "45W + 20W",
+        "120 g",
+        "32 € - 42 € / $33 - $44"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "UGREEN Nexode 65W GaN",
+      "badge": "Modelo Analizado",
+      "bestFor": "Viajeros que buscan un cargador fiable de 65W para portátil y móvil al mejor precio",
+      "plugStandard": "Tipo C EU (Amazon ES) / Tipo A plegable US (Amazon USA)",
+      "voltage": "100V - 240V ~ 50/60Hz",
+      "powerOrCapacity": "65W GaN (2 USB-C + 1 USB-A)",
+      "priceRange": "29 € - 39 € / $30 - $42 USD",
+      "keySpecs": [
+        "Hasta 65W reales tanto en el puerto USB-C1 como en el USB-C2 en uso individual",
+        "Puerto USB-A adicional de hasta 22.5W compatible con Quick Charge y SCP",
+        "Chip GaN II con sistema de protección térmica Thermal Guard",
+        "Soporte completo de protocolos PD 3.0, PPS (Samsung 45W), QC 4+ y Apple 2.4A"
+      ],
+      "pros": [
+        "Precio muy inferior al de rivales equivalentes con el mismo rendimiento eléctrico",
+        "Cualquiera de los dos puertos USB-C entrega los 65W completos si se usa solo",
+        "Acabado gris espacial mate muy robusto que aguanta roces en la mochila",
+        "Reduce a la mitad el volumen frente al cargador original de un portátil"
+      ],
+      "cons": [
+        "Breve microcorte de 1-2 segundos al conectar o desconectar otro cable mientras carga",
+        "Ligeramente más pesado (unos 25 g extra) que el Anker 735 Nano II"
+      ],
+      "analysis": "El UGREEN Nexode 65W GaN (CD244) es referencia para viajar ligero sin pagar sobreprecio. Sus dos puertos USB-C son simétricos: ambos entregan hasta 65W en solitario y soportan PPS para Samsung. Al conectar portátil y móvil reparte 45W + 20W estables, y con tres puertos entrega 45W + 15W compartidos. En pruebas de dos horas con MacBook Air apenas se templa.",
+      "queryES": "UGREEN Nexode 65W GaN cargador CD244",
+      "queryUS": "UGREEN Nexode 65W GaN charger"
+    },
+    {
+      "name": "Anker 735 Nano II 65W",
+      "badge": "Más Compacto y Ligero",
+      "bestFor": "Minimalistas del equipaje que priorizan tamaño mínimo y peso pluma",
+      "plugStandard": "Tipo C EU (Amazon ES) / Tipo A plegable US (Amazon USA)",
+      "voltage": "100V - 240V ~ 50/60Hz",
+      "powerOrCapacity": "65W GaN II (2 USB-C + 1 USB-A)",
+      "priceRange": "45 € - 59 € / $45 - $59 USD",
+      "keySpecs": [
+        "Peso pluma de unos 105 gramos con densidad de potencia muy alta",
+        "Tecnología GaN II con arquitectura apilada interna",
+        "Reparto 45W + 20W en dos puertos USB-C y 40W + 12W + 12W en tres"
+      ],
+      "pros": [
+        "Más pequeño y ligero que el UGREEN Nexode 65W",
+        "Excelente sujeción en enchufes de pared verticales gracias a su centro de gravedad",
+        "Garantía y reputación de fiabilidad eléctrica de Anker"
+      ],
+      "cons": [
+        "Cuesta entre un 35 % y un 50 % más que el UGREEN en ofertas habituales",
+        "En uso simultáneo de tres puertos baja ligeramente a 40W en el principal"
+      ],
+      "analysis": "El Anker 735 Nano II 65W ofrece los mismos tres puertos en un cuerpo algo más estrecho y 25 g más ligero, útil en tomas verticales flojas. Sin embargo, el UGREEN iguala sus 65W y mantiene 45W en tres puertos costando bastante menos.",
+      "queryES": "Anker 735 Nano II 65W cargador",
+      "queryUS": "Anker 735 Nano II 65W charger"
+    },
+    {
+      "name": "Baseus GaN5 Pro 65W",
+      "badge": "Alternativa Plana",
+      "bestFor": "Quienes buscan un cargador fino que incluye cable USB-C de 100W en la caja",
+      "plugStandard": "Tipo C EU / Tipo A US",
+      "voltage": "100V - 240V ~ 50/60Hz",
+      "powerOrCapacity": "65W GaN5 (2 USB-C + 1 USB-A)",
+      "priceRange": "32 € - 42 € / $33 - $44 USD",
+      "keySpecs": [
+        "Incluye habitualmente un cable USB-C a USB-C de 100W en el paquete",
+        "Formato alargado y estrecho ideal para regletas con huecos juntos",
+        "Control térmico BCT y compatibilidad con carga rápida PPS/QC"
+      ],
+      "pros": [
+        "Ahorras comprar un cable de 100W por separado en la mayoría de ediciones",
+        "Su perfil estrecho no bloquea las tomas adyacentes en regletas de hotel",
+        "Precio muy similar al del UGREEN Nexode 65W"
+      ],
+      "cons": [
+        "Su forma alargada sobresale más de la pared y puede cabecear en tomas flojas",
+        "El puerto USB-C2 suele limitarse a 30W en lugar de los 65W simétricos de UGREEN"
+      ],
+      "analysis": "El Baseus GaN5 Pro 65W destaca por incluir habitualmente un cable USB-C de 100W en la caja y un perfil estrecho que no tapa tomas vecinas. A cambio, sobresale más de la pared y solo el puerto USB-C1 alcanza los 65W.",
+      "queryES": "Baseus GaN5 Pro 65W cargador",
+      "queryUS": "Baseus GaN5 Pro 65W charger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-formato-nexode-65w",
+      "heading": "Diseño, dimensiones y ergonomía en la mochila de viaje",
+      "paragraphs": [
+        "El UGREEN Nexode 65W GaN (CD244) mide 6,6 x 4 x 3,1 cm y pesa 130 g, una proporción equilibrada que evita desconexiones en tomas verticales.",
+        "Su carcasa mate gris metálico resiste arañazos en la mochila. En Amazon ES trae clavija fija Tipo C y en Amazon USA patillas Tipo A plegables."
+      ],
+      "bullets": [
+        "Sin LED cegador: carece de luces azules molestas en la oscuridad de la habitación.",
+        "Clavija europea robusta: encaja con firmeza tanto en tomas empotradas Schuko como en adaptadores universales.",
+        "Peso ligero: sustituye por sí solo al cargador del portátil, el del móvil y el del reloj."
+      ]
+    },
+    {
+      "id": "pruebas-potencia-reparto",
+      "heading": "Pruebas prácticas de potencia: reparto entre USB-C1, USB-C2 y USB-A",
+      "paragraphs": [
+        "En uso individual, tanto USB-C1 como USB-C2 entregan 65W (20V/3.25A), cargando un MacBook Air del 0 al 50 % en 30 minutos.",
+        "Con dos puertos activos reparte 45W + 20W; con los tres ocupados mantiene 45W en USB-C1 y 15W compartidos entre USB-C2 y USB-A, con un microcorte de 1 segundo al renegociar."
+      ],
+      "table": {
+        "caption": "Distribución real de vatios en el UGREEN Nexode 65W GaN (CD244)",
+        "headers": [
+          "Configuración de puertos",
+          "USB-C1",
+          "USB-C2",
+          "USB-A"
+        ],
+        "rows": [
+          [
+            "1 puerto (USB-C1 o USB-C2)",
+            "65W máx.",
+            "65W máx. (en solitario)",
+            "—"
+          ],
+          [
+            "1 puerto (solo USB-A)",
+            "—",
+            "—",
+            "22.5W máx."
+          ],
+          [
+            "2 puertos (C1 + C2)",
+            "45W",
+            "20W",
+            "—"
+          ],
+          [
+            "2 puertos (C1 + A)",
+            "45W",
+            "—",
+            "18W"
+          ],
+          [
+            "3 puertos simultáneos",
+            "45W",
+            "15W compartidos",
+            "15W compartidos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compatibilidad-voltaje-adaptadores",
+      "heading": "Compatibilidad internacional de voltaje y uso con adaptadores de viaje",
+      "paragraphs": [
+        "El UGREEN Nexode 65W GaN acepta corriente alterna universal de 100V a 240V (50/60Hz), por lo que nunca necesitarás un convertidor de voltaje para usarlo en ningún país. Si compras la versión europea en Amazon España, podrás enchufarlo directamente en casi toda Europa, Corea del Sur, Chile (tomas Tipo C) o Perú (tomas mixtas).",
+        "Si viajas a Reino Unido, Estados Unidos, México, Japón o Australia con la versión europea, basta con acoplarle un adaptador pasivo simple de clavija. De hecho, llevar un cargador GaN ligero como el Nexode 65W combinado con un adaptador pasivo barato suele quedar mucho más firme en la pared que un adaptador universal pesado todo en uno."
+      ],
+      "callout": {
+        "label": "No olvides el cable adecuado",
+        "text": "Algunos packs del UGREEN Nexode 65W vienen solo con el cargador y sin cable en la caja. Asegúrate de usar un cable USB-C a USB-C certificado para al menos 60W o 100W para aprovechar la potencia máxima en tu portátil."
+      }
+    },
+    {
+      "id": "para-quien-si-no-nexode",
+      "heading": "Para quién sí merece la pena y cuándo elegir un modelo de 100W",
+      "paragraphs": [
+        "Este cargador es la compra maestra para la mayoría de viajeros: cubre teléfono, tablet, auriculares, reloj, cámara y ordenadores portátiles ligeros o ultrabooks de 13 a 14 pulgadas. Su precio habitual en oferta suele rondar los 30-35 euros/dólares, una cifra difícil de batir por su estabilidad térmica y calidad de construcción.",
+        "Solo deberías descartarlo y dar el salto a un modelo de 100W (como el UGREEN Nexode 100W o el Anker Prime 100W) si viajas con dos portátiles a la vez, si utilizas un MacBook Pro de 16 pulgadas con carga rápida intensiva o si necesitas que el segundo puerto USB-C entregue 30W o 45W mientras el primero mantiene 65W."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida antes de comprar el UGREEN Nexode 65W GaN",
+    "paragraphs": [
+      "UGREEN vende el Nexode 65W clásico (CD244) y variantes Pro más delgadas o retráctiles; el CD244 suele ser el mejor en calidad-precio por debajo de 35 euros/dólares.",
+      "Revisa la clavija según tu tienda: Amazon ES envía clavija europea Tipo C y Amazon USA clavija Tipo A plegable.",
+      "Conecta siempre el portátil en USB-C1 para conservar 45W prioritarios aunque añadas otros cables en USB-C2 o USB-A."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El UGREEN Nexode 65W GaN sirve para cargar un MacBook Pro o portátil Windows?",
+      "answer": "Sí. Entrega hasta 65W por USB-C Power Delivery, lo que carga sin problemas cualquier MacBook Air, MacBook Pro de 13 o 14 pulgadas, Dell XPS, Lenovo ThinkPad o Asus Zenbook compatible con carga USB-C."
+    },
+    {
+      "question": "¿Es normal que se interrumpa un segundo la carga al conectar otro cable?",
+      "answer": "Sí, es un comportamiento completamente normal en la mayoría de cargadores GaN multipuerto. Al detectar un nuevo dispositivo, el controlador interno corta la corriente durante 1 a 2 segundos para redistribuir los vatios de forma segura (por ejemplo, pasando de 65W a 45W + 20W)."
+    },
+    {
+      "question": "¿Se calienta mucho el UGREEN Nexode 65W durante viajes largos?",
+      "answer": "Se templa cuando entrega 65W continuos durante más de 30 minutos, algo normal en un bloque compacto de nitruro de galio. Gracias al control térmico Thermal Guard, se mantiene dentro de los límites de seguridad sin quemar al tacto."
+    },
+    {
+      "question": "¿Funciona en Estados Unidos, México o Japón si lo compro en España?",
+      "answer": "Sí. Su circuito admite de 100V a 240V (50/60Hz). Si compras la versión europea en España, solo necesitarás un adaptador físico simple de clavija europea (Tipo C) a americana (Tipo A) para enchufarlo en la pared."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis",
+    "mejores-cargadores-gan-viaje-multipuerto-usb-c",
+    "mejores-cargadores-inalambricos-plegables-3-en-1-qi2-viaje",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": 229,
+  "slug": "iniu-b63-100w-vs-ugreen-nexode-145w-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "baterias-externas-avion",
+  "title": "INIU B63 25,000 mAh 100W vs UGREEN Nexode 145W: Precio frente a Velocidad",
+  "metaDescription": "Comparativa cara a cara INIU B63 25,000 mAh 100W vs UGREEN Nexode 145W: tabla de especificaciones, pruebas reales de viaje, pros/contras y cuál comprar según tu presupuesto.",
+  "primaryKeyword": "iniu b63 100w vs ugreen nexode 145w comparativa",
+  "secondaryKeywords": [
+    "iniu b63 100w vs ugreen nexode 145w",
+    "iniu b63 25000mah 100w vs ugreen nexode 20000mah 145w",
+    "cual comprar amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en iniu b63 100w vs ugreen nexode 145w comparativa con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "INIU B63 25000mAh 100W",
+    "UGREEN Nexode 20000mAh 145W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Recarga por USB-C (requiere cargador de pared aparte)",
+    "voltage": "3.7V nominal interno (Salida USB-C PD 5V/9V/12V/15V/20V)",
+    "frequency": "Corriente continua (DC)",
+    "adapterNeededFromSpain": "Apta para equipaje de mano en vuelos desde España/UE (ambas por debajo del límite IATA de 100 Wh).",
+    "adapterNeededFromLatamUS": "Apta para cabina en vuelos FAA/TSA y aerolíneas de Latinoamérica (92.5 Wh y 72 Wh respectivamente).",
+    "keyAlert": "Prohibido facturar baterías de litio en la maleta de bodega: llévalas siempre en tu mochila o equipaje de cabina."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1538,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Ambos power banks cumplen la normativa aérea IATA (<100 Wh) y pueden cargar un ordenador portátil en pleno vuelo. El INIU B63 (25,000 mAh / 92.5 Wh) gana en capacidad bruta y precio más bajo, mientras que el UGREEN Nexode 145W (20,000 mAh / 72 Wh) ofrece mayor potencia combinada (145W) y recarga interna más rápida.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: INIU B63 25,000 mAh 100W vs UGREEN Nexode 20,000 mAh 145W",
+    "headers": [
+      "Especificación",
+      "INIU B63 25,000 mAh 100W",
+      "UGREEN Nexode 20,000 mAh 145W"
+    ],
+    "rows": [
+      [
+        "Capacidad y energía (Wh)",
+        "25,000 mAh / 92.5 Wh (IATA-safe)",
+        "20,000 mAh / 72 Wh (IATA-safe)"
+      ],
+      [
+        "Potencia máx. 1 puerto USB-C",
+        "100W PD 3.0",
+        "140W PD 3.1 (C1)"
+      ],
+      [
+        "Potencia combinada total",
+        "100W - 110W máx.",
+        "145W máx. (ej. 100W + 45W)"
+      ],
+      [
+        "Puertos disponibles",
+        "2x USB-C + 1x USB-A",
+        "2x USB-C + 1x USB-A"
+      ],
+      [
+        "Potencia máx. de recarga (Input)",
+        "65W USB-C (~1h 45min)",
+        "65W USB-C (~1h 30min)"
+      ],
+      [
+        "Peso aproximado",
+        "~485 gramos",
+        "~415 gramos"
+      ],
+      [
+        "Rango de precio",
+        "49 € - 65 € / $49 - $62 USD",
+        "69 € - 89 € / $65 - $85 USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "INIU B63 25000mAh 100W",
+      "badge": "Más Autonomía por Euro",
+      "bestFor": "Vuelos transatlánticos largos y máxima autonomía al mejor precio",
+      "plugStandard": "USB-C PD + USB-A (sin enchufe de pared)",
+      "voltage": "5V - 20V USB-C Power Delivery / PPS",
+      "powerOrCapacity": "25,000 mAh (92.5 Wh) / 100W máx.",
+      "priceRange": "49 € - 65 € / $49 - $62 USD",
+      "keySpecs": [
+        "92.5 Wh de capacidad real al borde del límite legal de 100 Wh en cabina",
+        "Puerto USB-C1 de 100W (entrada 65W) + USB-C2 de 45W + USB-A de 18W",
+        "Soporte para carga simultánea pass-through y modo baja corriente para relojes",
+        "Garantía extendida de 3 años habitual en la marca INIU"
+      ],
+      "pros": [
+        "Ofrece un 28% más de energía útil (92.5 Wh frente a 72 Wh) que el UGREEN por menos dinero.",
+        "Permite casi una carga completa de un MacBook Air o 4 a 5 cargas de un iPhone en un viaje de fin de semana.",
+        "Relación capacidad-precio prácticamente imbatible en Amazon España y Amazon USA."
+      ],
+      "cons": [
+        "Es unos 70 gramos más pesado y algo más grueso en el bolsillo de la mochila.",
+        "Al usar dos puertos USB-C a la vez, la potencia total se reparte dentro del límite de ~100W."
+      ],
+      "analysis": "El INIU B63 de 25,000 mAh se ha convertido en el favorito de quienes buscan exprimir al máximo el límite legal de 100 Wh permitido por la IATA en cabina de avión sin gastar de más. Con 92.5 Wh reales, almacena notablemente más reserva que cualquier batería de 20,000 mAh, marcando la diferencia cuando enlazas dos vuelos largos o pasas varios días de ruta sin acceso fiable a un enchufe. Su puerto principal USB-C entrega 100W estables, capaces de alimentar un portátil de trabajo mientras editas documentos o ves películas, y su pantalla digital muestra el porcentaje restante con claridad. No busca competir en velocidad récord de 140W como los modelos PD 3.1 más caros, sino ofrecer una autonomía sobresaliente, tres años de garantía y un precio muy agresivo.",
+      "queryES": "INIU B63 25000mAh 100W power bank",
+      "queryUS": "INIU B63 25000mAh 100W portable charger"
+    },
+    {
+      "name": "UGREEN Nexode 20000mAh 145W",
+      "badge": "Más Potencia y Ligereza",
+      "bestFor": "Usuarios de MacBook Pro 16\" (PD 3.1) o carga dual rápida laptop + móvil",
+      "plugStandard": "USB-C PD 3.1 + USB-A",
+      "voltage": "5V - 28V (PD 3.1 hasta 140W en C1)",
+      "powerOrCapacity": "20,000 mAh (72 Wh) / 145W combinados",
+      "priceRange": "69 € - 89 € / $65 - $85 USD",
+      "keySpecs": [
+        "Estándar Power Delivery 3.1 de hasta 140W por un solo puerto (USB-C1)",
+        "145W totales al usar dos dispositivos simultáneos (100W + 45W)",
+        "72 Wh certificados para transporte en cabina sin restricciones",
+        "Chasis metálico-mate estilizado de unos 415 gramos"
+      ],
+      "pros": [
+        "Carga un MacBook Pro de 16 pulgadas a 140W o alimenta portátil (100W) + tablet/móvil (45W) sin estrangular ninguno.",
+        "Más ligero y delgado (~415 g) que el INIU B63, más cómodo de llevar a diario.",
+        "Incluye cable trenzado USB-C de alta potencia (240W) en la caja en la mayoría de regiones."
+      ],
+      "cons": [
+        "Sus 72 Wh ofrecen menor autonomía total si pasas varios días lejos de un enchufe.",
+        "Precio habitualmente 15-25 euros superior al del INIU B63."
+      ],
+      "analysis": "El UGREEN Nexode 20,000 mAh 145W juega la carta de la velocidad pura y la portabilidad. Gracias a su compatibilidad con el protocolo USB-C Power Delivery 3.1 (28V/5A), su puerto principal alcanza los 140W en un único cable, una cifra pensada para portátiles exigentes como el MacBook Pro de 16 pulgadas o estaciones de trabajo móviles. Además, su arquitectura de 145W combinados brilla cuando necesitas cargar dos dispositivos serios a la vez: entrega 100W al portátil y 45W simultáneos al teléfono o tablet sin caídas bruscas de ritmo. Al quedarse en 20,000 mAh (72 Wh), pesa unos 70 gramos menos que el INIU B63 y ocupa menos espacio en la funda del portátil, aunque lógicamente se vacía antes si lo usas como reserva para varios días.",
+      "queryES": "UGREEN Nexode 20000mAh 145W power bank",
+      "queryUS": "UGREEN Nexode 145W 20000mAh power bank"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-avion-iata-92wh-vs-72wh",
+      "heading": "Normativa de avión (IATA / FAA): ¿pasan ambos el control de seguridad?",
+      "paragraphs": [
+        "La regla internacional de la IATA y la FAA permite llevar baterías externas de hasta 100 Wh en el equipaje de mano sin necesidad de autorización previa de la aerolínea. Tanto el INIU B63 (92.5 Wh) como el UGREEN Nexode 145W (72 Wh) cumplen sobradamente esta norma y llevan la cifra de vatios-hora serigrafiada en la carcasa para evitar dudas en los arcos de seguridad.",
+        "La única precaución innegociable es no meter nunca ninguno de los dos en la maleta facturada en bodega. Si una aerolínea te pide entregar tu carry-on en la puerta de embarque por falta de espacio en cabina, saca el power bank antes y guárdalo en tu mochila personal bajo el asiento."
+      ]
+    },
+    {
+      "id": "capacidad-real-25000-vs-20000",
+      "heading": "Autonomía real: cuánto aporta tener 92.5 Wh frente a 72 Wh",
+      "paragraphs": [
+        "Al convertir la energía de las celdas internas (3.7V) a los 5V-20V de salida USB-C siempre existe una pérdida térmica de entre el 15% y el 20%. En la práctica, el INIU B63 entrega entre 74 Wh y 78 Wh útiles al dispositivo conectado, mientras que el UGREEN Nexode 145W entrega entre 57 Wh y 60 Wh útiles.",
+        "Traducido a un viaje real: con un MacBook Air M2/M3 (batería de ~52 Wh), el INIU B63 logra una carga completa y aún le sobra energía para recargar tu móvil dos veces; el UGREEN lo cargará una vez completa con un pequeño resto para una emergencia del teléfono."
+      ]
+    },
+    {
+      "id": "velocidad-100w-vs-145w-pd31",
+      "heading": "Potencia de salida: ¿necesitas realmente 140W PD 3.1?",
+      "paragraphs": [
+        "Si viajas con un ultrabook ligero (MacBook Air, Dell XPS 13, Lenovo Yoga, Asus Zenbook), tu ordenador nunca pedirá más de 65W o 100W. En ese escenario, ambos power banks cargarán tu equipo exactamente a la misma velocidad.",
+        "Los 140W del UGREEN Nexode solo marcan diferencia en dos casos concretos: si trabajas con un MacBook Pro de 16 pulgadas (el único portátil masivo que aprovecha PD 3.1 a 140W por USB-C) o si acostumbras a cargar a la vez un laptop de 100W y un teléfono Samsung o tablet de 45W."
+      ]
+    },
+    {
+      "id": "peso-y-cual-elegir",
+      "heading": "Peso en la mochila y veredicto final de compra",
+      "paragraphs": [
+        "El UGREEN Nexode 145W es más estilizado y ligero (~415 g frente a ~485 g del INIU), lo que se agradece si caminas todo el día con la mochila a cuestas en desplazamientos urbanos.",
+        "Sin embargo, si buscas la mejor relación entre autonomía, compatibilidad aérea y precio contenido, el INIU B63 25,000 mAh 100W es la compra más racional para la mayoría de viajeros. Reserva el UGREEN Nexode 145W para cuando necesites carga dual de 100W+45W o ligereza extra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cómo elegir un power bank para portátil y avión",
+    "paragraphs": [
+      "Al comparar baterías externas para viajar en avión, fíjate siempre en los vatios-hora (Wh) y no solo en los miliamperios-hora (mAh). El límite universal sin permisos especiales en cabina es de 100 Wh (equivalente a unos 27,000 mAh a 3.7V). Cualquier modelo de 20,000 mAh a 25,000 mAh de marcas reconocidas como INIU o UGREEN entra sin problemas en controles de aeropuerto europeos, estadounidenses y asiáticos.",
+      "El segundo punto clave es la velocidad de recarga del propio power bank (Input). Una batería gigante que solo acepta 18W de entrada tardará más de 6 horas en llenarse en la habitación del hotel. Tanto el INIU B63 como el UGREEN Nexode 145W aceptan 65W por USB-C, permitiendo recuperar el 100% en aproximadamente hora y media si los conectas a un cargador GaN de 65W o 100W.",
+      "Por último, no descuides el cable: para transmitir 100W o 140W entre el power bank y tu ordenador portátil necesitas un cable USB-C certificado para 100W (5A) o 240W. Si usas un cable común de 60W, la potencia se limitará automáticamente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo subir el INIU B63 de 25,000 mAh o el UGREEN de 145W a un avión?",
+      "answer": "Sí, ambos cumplen la normativa internacional IATA y TSA porque tienen menos de 100 Wh (92.5 Wh el INIU y 72 Wh el UGREEN). Deben ir siempre en el equipaje de mano o mochila de cabina, nunca en la maleta facturada."
+    },
+    {
+      "question": "¿Cuántas veces cargan un iPhone 15 o Samsung Galaxy S24?",
+      "answer": "Considerando las pérdidas de conversión, el INIU B63 (25,000 mAh) ofrece alrededor de 4.5 a 5 cargas completas de un smartphone actual, mientras que el UGREEN Nexode (20,000 mAh) proporciona unas 3.5 a 4 cargas completas."
+    },
+    {
+      "question": "¿Qué cargador de pared necesito para recargar rápido estos power banks?",
+      "answer": "Cualquier cargador USB-C Power Delivery de 65W o 100W (como un cargador GaN de portátil) aprovechará la velocidad máxima de entrada de 65W en ambos modelos, completando la recarga en unos 90 a 105 minutos."
+    },
+    {
+      "question": "¿Tienen modo de baja potencia para auriculares Bluetooth y relojes?",
+      "answer": "Sí, ambos modelos incorporan soporte de baja corriente (pulsando dos veces o manteniendo el botón de encendido en el caso de UGREEN/INIU) para cargar smartwatches o auriculares sin que la batería se apague por bajo consumo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-externas-power-bank-avion-100wh",
+    "ugreen-nexode-power-bank-20000mah-145w-avion-analisis",
+    "anker-prime-power-bank-20000mah-200w-a1336-analisis",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

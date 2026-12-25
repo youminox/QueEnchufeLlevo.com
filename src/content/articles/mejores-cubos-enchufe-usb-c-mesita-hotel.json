@@ -1,0 +1,262 @@
+{
+  "id": 91,
+  "slug": "mejores-cubos-enchufe-usb-c-mesita-hotel",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "regletas-cables-accesorios-viaje",
+  "title": "Mejores Cubos de Enchufe con USB-C para Mesita de Hotel y Escritorio",
+  "metaDescription": "Comparativa técnica de mejores cubos de enchufe con usb-c para mesita de hotel y escritorio con modelos reales verificados en Amazon España y Amazon USA/Latam, pros, contras y guía de compra.",
+  "primaryKeyword": "mejores cubos de enchufe con usb c para viaje y hotel",
+  "secondaryKeywords": [
+    "cubos de enchufe con usb c para viaje y hotel",
+    "anker 321 power strip cube a9135 amazon",
+    "comparativa viaje calidad precio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en mejores cubos de enchufe con usb c para viaje y hotel con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "Anker 321 Power Strip Cube A9135",
+    "TESSAN Cubo Regleta 65W USB-C",
+    "Baseus PowerCombo 65W Cube",
+    "LENCENT Cubo Enchufe Viaje"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Según versión comprada: Tipo F Schuko (Amazon ES) o Tipo B (Amazon US/Latam)",
+    "voltage": "100-240V en puertos USB; tomas AC según red local (125V US / 250V EU)",
+    "frequency": "50/60 Hz",
+    "adapterNeededFromSpain": "Ninguno en Europa; requiere adaptador de clavija fuera de UE (ojo con el voltaje en tomas AC)",
+    "adapterNeededFromLatamUS": "Ninguno en EE. UU./México/Colombia; adaptador si viajas a Europa o Cono Sur",
+    "keyAlert": "Si compras una regleta con tomas AC de 125V (versión US), no la conectes a 230V en Europa salvo que indique explícitamente 100-250V."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "9 min de lectura",
+  "wordCount": 1884,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores cubos de enchufe con USB-C para mesita de hotel y escritorio son el TESSAN Cubo Regleta 65W GaN (mejor equilibrio para cargar portátil y móvil a la vez), el Anker 321 Power Strip Cube A9135 (el más compacto para mesitas pequeñas y cruceros) y el Baseus PowerCombo 65W (ideal para teletrabajo con pantalla y protección digital).",
+  "comparisonTable": {
+    "caption": "Comparativa de cubos regleta con USB-C para hoteles y escritorio de viaje",
+    "headers": [
+      "Modelo",
+      "Tomas AC",
+      "Potencia USB-C",
+      "Cable",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Anker 321 Power Strip Cube A9135",
+        "3 tomas AC",
+        "20W PD (1× USB-C + 2× USB-A)",
+        "1.5 m plano",
+        "Mesita de noche y cruceros"
+      ],
+      [
+        "TESSAN Cubo Regleta 65W USB-C",
+        "3 tomas AC",
+        "65W GaN (2× USB-C + 1× USB-A)",
+        "1.5 m",
+        "Viajeros con portátil y 2 móviles"
+      ],
+      [
+        "Baseus PowerCombo 65W Cube",
+        "3 tomas AC",
+        "65W GaN (2× USB-C + 2× USB-A)",
+        "1.5 m trenzado",
+        "Escritorio de teletrabajo en hotel"
+      ],
+      [
+        "LENCENT Cubo Enchufe Viaje",
+        "3–4 tomas AC",
+        "15W–20W (USB-C + USB-A)",
+        "1.5 m o enchufe directo",
+        "Presupuesto ajustado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Cubo Regleta 65W USB-C",
+      "badge": "Mejor compra global",
+      "bestFor": "Viajeros que quieren cargar un portátil USB-C, móvil y reloj desde un solo enchufe",
+      "plugStandard": "Disponible en versión Schuko (EU) y Tipo B (US)",
+      "voltage": "100-250V (USB GaN) / AC según versión regional",
+      "powerOrCapacity": "3 tomas AC + 2× USB-C (65W máx.) + 1× USB-A",
+      "priceRange": "34 € – 45 € / $36 – $48",
+      "keySpecs": [
+        "Carga rápida GaN de hasta 65W por USB-C1 para ultrabooks y MacBook Air",
+        "3 tomas de corriente orientadas en caras distintas para evitar bloqueos",
+        "Interruptor físico general y cable de 1.5 metros"
+      ],
+      "pros": [
+        "Elimina la necesidad de llevar un cargador GaN aparte para el portátil",
+        "Diseño en cubo que aprovecha las cuatro caras sin que choquen los transformadores",
+        "Disponible tanto en Amazon España (Schuko) como en Amazon US (Tipo B)"
+      ],
+      "cons": [
+        "Algo más pesado (~380 g) que una regleta pasiva sin módulo GaN de 65W",
+        "El cable fijo no es desmontable para ahorrar espacio"
+      ],
+      "analysis": "El cubo regleta TESSAN de 65W GaN resuelve de un plumazo el clásico problema de las habitaciones de hotel: un único tomacorriente libre detrás de la mesita de noche o debajo del escritorio. Al integrar tecnología GaN de 65W directamente en el cubo, puedes alimentar un MacBook Air o ThinkPad por USB-C mientras dejas las tres tomas de corriente libres para la cámara, la maquinilla o la lámpara. Sus caras independientes evitan que un adaptador voluminoso tape las tomas vecinas.",
+      "queryES": "TESSAN cubo regleta 65W USB C",
+      "queryUS": "TESSAN 65W GaN power strip cube USB C"
+    },
+    {
+      "name": "Anker 321 Power Strip Cube A9135",
+      "badge": "Más compacto y fiable",
+      "bestFor": "Mesitas de hotel estrechas, carga nocturna y equipaje de mano ligero",
+      "plugStandard": "Tipo B (US) / versiones EU equivalentes de Anker",
+      "voltage": "125V AC (US) / 100-240V en puertos USB",
+      "powerOrCapacity": "3 tomas AC + 1× USB-C (20W) + 2× USB-A",
+      "priceRange": "22 € – 32 € / $19 – $26",
+      "keySpecs": [
+        "Cubo ultracompacto de ~6 × 6 cm con cable plano de 1.5 metros",
+        "Puerto USB-C de 20W Power Delivery para carga rápida de iPhone o Android",
+        "Sistema de seguridad ActiveShield y sin supresor de picos (apto para cruceros en versión US)"
+      ],
+      "pros": [
+        "Tamaño diminuto que cabe en cualquier bolsillo lateral de la mochila",
+        "Clavija plana en ángulo de 45° para enchufar detrás de cabeceros pegados a la pared",
+        "Excelente calidad de acabados y durabilidad de la marca Anker"
+      ],
+      "cons": [
+        "Los 20W por USB-C son lentos para un portátil (pensado para móvil y tablet)",
+        "La versión A9135 estándar está diseñada para mercado americano (125V AC)"
+      ],
+      "analysis": "El Anker 321 Power Strip Cube A9135 es el rey de la mesita de noche cuando no necesitas cargar un portátil de alta potencia desde el puerto USB integrado. Mide apenas seis centímetros de lado, pesa muy poco y su cable fino con enchufe plano permite aprovechar tomas escondidas detrás de camas o sofás. Además, al carecer de varistores de protección contra sobretensiones en su versión de viaje, cumple las normas de muchas navieras de cruceros.",
+      "queryES": "Anker cubo enchufe regleta USB C",
+      "queryUS": "Anker 321 Power Strip Cube A9135"
+    },
+    {
+      "name": "Baseus PowerCombo 65W Cube",
+      "badge": "Mejor para teletrabajo",
+      "bestFor": "Escritorios de hotel y apartamentos donde trabajas con portátil y monitor",
+      "plugStandard": "Tipo F (EU) o Tipo B (US) según variante",
+      "voltage": "100-250V en puertos USB / AC regional",
+      "powerOrCapacity": "3 tomas AC + 2× USB-C (65W) + 2× USB-A",
+      "priceRange": "38 € – 52 € / $39 – $55",
+      "keySpecs": [
+        "Potencia GaN de 65W con reparto inteligente 45W + 20W en doble USB-C",
+        "Control digital de sobrecarga con corte automático instantáneo",
+        "Cable grueso trenzado de 1.5 m resistente a dobleces"
+      ],
+      "pros": [
+        "Cuatro puertos USB además de tres tomas de corriente en un solo bloque",
+        "Gestión térmica muy estable incluso tras horas de videollamadas con el portátil conectado",
+        "Base antideslizante que no se mueve sobre mesas de cristal o madera"
+      ],
+      "cons": [
+        "Algo más alto y pesado que el Anker 321",
+        "Precio ligeramente superior a las opciones básicas"
+      ],
+      "analysis": "El Baseus PowerCombo 65W Cube está pensado para convertir cualquier mesa improvisada de hotel o Airbnb en un puesto de trabajo ordenado. Su reparto 45W + 20W permite mantener operativo un portátil ligero mientras cargas rápido el teléfono móvil, sin cables colgando por el suelo gracias a su base firme y estable. El circuito de protección digital corta la corriente ante cortocircuitos en milisegundos.",
+      "queryES": "Baseus PowerCombo 65W cubo regleta USB C",
+      "queryUS": "Baseus PowerCombo 65W power strip cube"
+    },
+    {
+      "name": "LENCENT Cubo Enchufe Viaje",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Viajeros ocasionales que buscan multiplicar enchufes gastando lo mínimo",
+      "plugStandard": "Tipo F Schuko (EU) o Tipo B (US)",
+      "voltage": "250V máx. (EU) / 125V (US)",
+      "powerOrCapacity": "3 o 4 tomas AC + 1× USB-C + 2–3× USB-A (15W-20W)",
+      "priceRange": "15 € – 23 € / $16 – $24",
+      "keySpecs": [
+        "Disponible con cable de 1.5 m o en formato de enchufe directo a pared sin cable",
+        "Obturadores de seguridad en todas las tomas de corriente",
+        "Botón de encendido/apagado para cortar el consumo nocturno"
+      ],
+      "pros": [
+        "Precio muy económico para llevar en la maleta de vacaciones",
+        "Mucha variedad de configuraciones con 3 o 4 tomas AC",
+        "Luz LED tenue que no molesta al dormir en habitaciones oscuras"
+      ],
+      "cons": [
+        "Carga USB básica (15W-20W compartidos), insuficiente para laptops",
+        "Plásticos y acabados más sencillos que Anker o Baseus"
+      ],
+      "analysis": "Si ya viajas con tu propio cargador rápido de portátil y solo necesitas multiplicar el enchufe de la pared sin gastar mucho, el cubo regleta de LENCENT cumple con nota. Su versión con cable de 1.5 metros resulta práctica en habitaciones antiguas, mientras que la variante sin cable encaja directamente en la pared para ahorrar espacio en la mochila.",
+      "queryES": "LENCENT cubo enchufe regleta USB C",
+      "queryUS": "LENCENT travel power strip cube USB C"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cubo-en-hotel",
+      "heading": "Por qué un cubo de enchufe supera a una regleta alargada en viajes",
+      "paragraphs": [
+        "Cualquiera que haya dormido en hoteles urbanos o apartamentos turísticos conoce el problema: solo hay un tomacorriente libre junto a la cama o detrás de la mesa, y necesitas cargar a la vez el teléfono móvil, el reloj inteligente, los auriculares, la batería externa y el portátil. Una regleta tradicional alargada ocupa demasiado espacio en la maleta y, cuando conectas un cargador grueso en una toma, suele tapar el hueco contiguo.",
+        "El formato en cubo resuelve ambos inconvenientes. Al distribuir las tomas AC y los puertos USB-C en distintas caras del bloque, ningún adaptador estorba al de al lado. Además, su huella cuadrada de apenas seis o siete centímetros cabe en la esquina de cualquier mesita de noche sin caerse al suelo por el peso de los cables."
+      ],
+      "callout": {
+        "label": "Tip práctico",
+        "text": "Si viajas con frecuencia a hoteles antiguos, elige un cubo con cable de 1.5 metros y clavija plana; así podrás sacar la corriente desde detrás del cabecero de la cama hasta tu mesita."
+      }
+    },
+    {
+      "id": "potencia-usb-c-20w-vs-65w",
+      "heading": "Carga USB-C de 20W frente a 65W GaN: cuál elegir según tus dispositivos",
+      "paragraphs": [
+        "No todos los cubos con puerto USB-C ofrecen la misma potencia real. Modelos compactos como el Anker 321 A9135 o los LENCENT económicos entregan entre 15W y 20W en su puerto USB-C. Esa cifra basta para cargar un iPhone, un Samsung Galaxy, un Kindle o unos auriculares durante la noche, pero no puede alimentar un portátil moderno mientras trabajas.",
+        "En cambio, los cubos con tecnología GaN integrada de 65W —como el TESSAN 65W o el Baseus PowerCombo 65W— funcionan como un auténtico cargador de laptop incorporado. Con ellos puedes dejar el transformador original de tu ordenador en casa y conectar el portátil directamente al cubo con un cable USB-C de 100W."
+      ],
+      "bullets": [
+        "Elige 20W si solo cargas móvil, reloj y power bank por la noche y quieres el mínimo peso.",
+        "Elige 65W GaN si trabajas con MacBook Air, ultrabook Windows o tablet Pro desde el hotel.",
+        "Verifica siempre si los 65W se mantienen en un puerto o se reparten (ej. 45W + 20W) al conectar dos cables."
+      ]
+    },
+    {
+      "id": "voltaje-y-regletas-viaje-internacional",
+      "heading": "Cuidado con el voltaje de las tomas AC si viajas al extranjero",
+      "paragraphs": [
+        "Este es el error más peligroso al comprar un cubo regleta para viajar: confundir el rango bivoltaje de los puertos USB (casi siempre 100-240V) con la tolerancia eléctrica de las tomas de corriente AC. Una regleta comprada en Amazon Estados Unidos con tomas Tipo B suele estar certificada para 125V y 10A/15A. Si la llevas a España o Argentina (220V-240V) con un simple adaptador de clavija, sus componentes internos —especialmente si lleva varistores de protección contra sobretensiones— pueden sobrecalentarse o dispararse.",
+        "Para viajes intercontinentales frecuentes entre Europa (230V) y América (110V-120V), es mucho más seguro utilizar un adaptador universal específico con puertos GaN o llevar un cubo regleta que coincida con el voltaje de tu destino. Si viajas en crucero, recuerda también que las navieras prohíben regletas con protección contra picos (surge protection)."
+      ]
+    },
+    {
+      "id": "ergonomia-clavija-cable",
+      "heading": "Longitud del cable, clavija plana y luces LED nocturnas",
+      "paragraphs": [
+        "En una habitación de hotel, un cable de 1.5 metros (5 pies) es el punto dulce: llega sin problemas desde el enchufe detrás de la mesa hasta la superficie donde apoyas el móvil, sin añadir un rollo pesado a tu equipaje. Busca clavijas en ángulo plano de 45 grados si sueles enchufar detrás de muebles pegados a la pared.",
+        "Otro detalle infravalorado es el indicador luminoso. Algunos cubos económicos montan un LED azul muy brillante que ilumina toda la habitación a oscuras; modelos como Anker o Baseus utilizan indicadores discretos o permiten apagar el bloque desde un botón superior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar tu cubo de enchufe con USB-C",
+    "paragraphs": [
+      "Lo primero que debes definir es si necesitas el cubo como estación de carga nocturna (móvil, reloj, auriculares) o como sustituto del cargador de tu portátil. Para el primer caso, un modelo compacto de 20W como el Anker 321 te ahorrará peso y dinero; para el segundo, invierte en un cubo GaN de 65W como el TESSAN o el Baseus PowerCombo, asegurándote de que al menos un puerto USB-C entregue los 65W completos cuando se usa en solitario.",
+      "En segundo lugar, revisa el estándar de enchufe del país donde vas a usarlo más a menudo: Tipo F Schuko si viajas por España y Europa, o Tipo B si te mueves por Estados Unidos, México y Colombia. Comprueba también que las tomas AC estén repartidas en al menos tres caras distintas y que el cable tenga entre 1.2 y 1.5 metros para llegar con comodidad desde enchufes bajos hasta la mesita de noche."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo llevar un cubo regleta con USB-C en un crucero?",
+      "answer": "Depende de si tiene protección contra sobretensiones (surge protector). La mayoría de navieras prohíben regletas con supresor de picos porque interfieren con la red eléctrica del barco. Modelos sin supresor como el Anker 321 A9135 suelen estar permitidos, aunque siempre conviene revisar la política de tu naviera."
+    },
+    {
+      "question": "¿Un cubo de 65W carga un MacBook Pro o portátil gaming?",
+      "answer": "Puede cargar un MacBook Air o portátil de oficina de 13-14 pulgadas a velocidad normal, y mantener o cargar lentamente un MacBook Pro en reposo. Si usas un portátil exigente de 100W-140W bajo carga intensa, es mejor llevar un cargador GaN dedicado de 100W o 140W."
+    },
+    {
+      "question": "¿Puedo usar un cubo enchufe de España (230V) en Estados Unidos o México (110V)?",
+      "answer": "Los puertos USB integrados suelen funcionar sin problema porque admiten 100-240V, pero las tomas AC del cubo solo aceptarán aparatos bivoltaje y necesitarás un adaptador de clavija Tipo F a Tipo B en la pared. Evita conectar cubos con supresor de picos en voltajes distintos al de su etiqueta."
+    },
+    {
+      "question": "¿Es mejor un cubo con cable de 1.5 m o uno que se enchufa directo a la pared?",
+      "answer": "Para hoteles, el cubo con cable de 1.5 m es mucho más práctico porque los enchufes suelen estar detrás de camas o escritorios pesados, o demasiado desgastados para sostener el peso de un cubo directo con varios cargadores colgados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cables-usb-c-carga-rapida-240w-viaje",
+    "mejores-organizadores-cables-accesorios-viaje",
+    "mejores-regletas-viaje-cruceros-sin-sobretension",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

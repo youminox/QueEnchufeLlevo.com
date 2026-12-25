@@ -1,0 +1,207 @@
+{
+  "id": 98,
+  "slug": "que-enchufe-se-usa-en-panama",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Panamá: Tipo A y B (110V–120V 60Hz)",
+  "metaDescription": "Descubre que enchufe se usa en panama: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en panama",
+  "secondaryKeywords": [
+    "adaptador enchufe panama",
+    "voltaje en panama",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en panama con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa a USA Tipo B",
+    "EPICKA TA-105 Universal"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo A (2 patas planas) y Tipo B (2 patas planas + tierra)",
+    "voltage": "110 V - 120 V",
+    "frequency": "60 Hz",
+    "adapterNeededFromSpain": "Sí, adaptador obligatorio (Tipo C/F a Tipo A/B)",
+    "adapterNeededFromLatamUS": "No desde EE. UU., México o Colombia; sí desde Argentina, Chile o Perú (parcial)",
+    "keyAlert": "Mismo estándar que Estados Unidos (110-120V/60Hz). En el aeropuerto de Tocumen las tomas son Tipo A/B; ten el adaptador en el equipaje de mano."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1301,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Panamá se utilizan enchufes Tipo A y Tipo B (patas planas paralelas), con un voltaje de 110 V a 120 V y frecuencia de 60 Hz. Si viajas desde España, Argentina o Chile necesitarás un adaptador físico obligatorio; si llegas desde Estados Unidos, México o Colombia, tus cargadores encajan directamente sin adaptador ni transformador.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Panamá según país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe habitual",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (230V 50Hz)",
+        "Sí, adaptador a Tipo A o B obligatorio",
+        "Solo en aparatos térmicos de 230V (secadores, planchas)"
+      ],
+      [
+        "México",
+        "Tipo A / B (127V 60Hz)",
+        "No, compatibilidad física directa",
+        "No, el voltaje es totalmente compatible"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B (110V 60Hz)",
+        "No, encaja directo en el tomacorriente",
+        "No, mismo voltaje y frecuencia"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C (220V 50Hz)",
+        "Sí, adaptador a Tipo A/B obligatorio",
+        "Solo en electrodomésticos antiguos monovoltaje 220V"
+      ],
+      [
+        "Chile",
+        "Tipo C / L (220V 50Hz)",
+        "Sí, adaptador a Tipo A/B obligatorio",
+        "Solo en secadores o planchas exclusivos de 220V"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C (220V 60Hz)",
+        "Solo si tu cargador es de clavija redonda Tipo C",
+        "Sí en aparatos de resistencia de 220V; no en electrónica USB"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B (120V 60Hz)",
+        "No, es el mismo estándar",
+        "No, misma tensión y frecuencia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa a USA Tipo B",
+      "badge": "Más Recomendado desde España",
+      "bestFor": "Viajeros de España, Argentina y Chile que visitan Ciudad de Panamá, Bocas del Toro o Boquete",
+      "plugStandard": "Tipo B (con toma de tierra americana)",
+      "voltage": "100V - 250V (adaptador pasivo)",
+      "powerOrCapacity": "1 toma AC europea + 2 USB-A + 1 USB-C (15W)",
+      "priceRange": "15 € - 22 €",
+      "keySpecs": [
+        "Acepta clavijas redondas Tipo C, E y F sin holguras",
+        "3 puertos USB integrados para móvil, reloj y batería externa",
+        "Tamaño reducido de 110 gramos ideal para equipaje de mano",
+        "Tercera clavija de tierra que garantiza sujeción en la pared"
+      ],
+      "pros": [
+        "Listo para usar nada más aterrizar en el aeropuerto de Tocumen",
+        "Permite cargar portátil y tres dispositivos USB en un solo enchufe",
+        "No bloquea la segunda toma del tomacorriente doble"
+      ],
+      "cons": [
+        "No sirve en tomas muy antiguas que solo tengan dos ranuras Tipo A sin tierra",
+        "El puerto USB-C no ofrece carga rápida para laptops"
+      ],
+      "analysis": "Para quienes vuelan desde España o el Cono Sur a Panamá —ya sea por turismo o en escala larga en el Hub de las Américas—, el TESSAN Tipo B es el compañero más práctico. Su toma frontal europea sujeta firmemente el cargador de tu portátil, mientras que los puertos USB laterales mantienen cargado el teléfono y los auriculares durante la noche. Es tan ligero que puedes llevarlo en la mochila de cabina para aprovechar las zonas de carga del aeropuerto de Tocumen antes de embarcar hacia tu destino final.",
+      "queryES": "TESSAN Adaptador Europa a USA Tipo B",
+      "queryUS": "TESSAN European Travel Plug Adapter Type B"
+    },
+    {
+      "name": "EPICKA TA-105 Universal",
+      "badge": "Mejor si Haces Escalas Múltiples",
+      "bestFor": "Viajeros que combinan Panamá con destinos de Europa, Reino Unido o Sudamérica",
+      "plugStandard": "Universal deslizante (A/B, C, G, I)",
+      "voltage": "100V - 240V (hasta 1840W en 230V / 880W en 110V)",
+      "powerOrCapacity": "1 toma AC universal + 4 USB-A + 1 USB-C (15W)",
+      "priceRange": "20 € - 26 €",
+      "keySpecs": [
+        "Clavijas retráctiles para más de 150 países",
+        "Fusible de 8A integrado más un fusible de repuesto",
+        "Cierre de seguridad infantil en las ranuras",
+        "Funda semirrígida de transporte incluida"
+      ],
+      "pros": [
+        "Un solo accesorio para todo el itinerario si continúas viaje hacia otros continentes",
+        "Cinco puertos USB integrados para familias o parejas",
+        "Incluye fusible de recambio en el propio cuerpo"
+      ],
+      "cons": [
+        "Más voluminoso que un adaptador fijo dedicado a Tipo B",
+        "En tomas de pared verticales flojas puede inclinarse ligeramente por su peso"
+      ],
+      "analysis": "Si Panamá es una parada dentro de una ruta más amplia por Centroamérica, Norteamérica o Europa, el EPICKA TA-105 Universal evita que tengas que cargar con varios adaptadores sueltos. Despliega sus patas planas Tipo A con un deslizador lateral y permite conectar hasta cinco dispositivos por USB además de tu cargador principal en la toma frontal. Solo recuerda que, al igual que cualquier adaptador universal estándar, no transforma voltaje y está limitado por su fusible de 8 amperios (unos 880W a 110V), por lo que nunca debes enchufarle secadores ni planchas de ropa.",
+      "queryES": "EPICKA Adaptador Universal TA-105",
+      "queryUS": "EPICKA Universal Travel Adapter TA-105"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tipos de enchufe en Panamá: clavijas Tipo A y Tipo B en detalle",
+      "paragraphs": [
+        "La infraestructura eléctrica de Panamá sigue el modelo norteamericano. En todo el país —desde los rascacielos de Ciudad de Panamá y el aeropuerto internacional de Tocumen hasta alojamientos en Bocas del Toro, San Blas o Boquete— encontrarás tomacorrientes Tipo A y Tipo B.",
+        "El Tipo A cuenta con dos ranuras planas paralelas sin conexión a tierra, habitual en lámparas de mesilla y construcciones con algunos años. El Tipo B añade debajo un tercer orificio redondo para la toma de tierra, siendo el estándar en hoteles modernos, oficinas, cafeterías y centros comerciales. Si traes un adaptador de 3 patas Tipo B desde Europa, encajará en las tomas Tipo B, pero no en las Tipo A de dos ranuras; llevar un adaptador plano Tipo A de repuesto en la mochila te saca de cualquier apuro."
+      ]
+    },
+    {
+      "heading": "Voltaje (110V–120V) y frecuencia (60Hz): qué aparatos funcionan sin riesgo",
+      "paragraphs": [
+        "Panamá opera con una tensión nominal de 110V a 120V y una frecuencia de 60Hz. Aunque la red eléctrica en la capital es bastante estable, en islas como Bocas del Toro o zonas rurales pueden producirse caídas breves de tensión o picos puntuales.",
+        "Cualquier dispositivo electrónico portátil moderno cuya fuente indique '100-240V ~ 50/60Hz' —como teléfonos móviles, ordenadores portátiles, tabletas, consolas portátiles y cargadores de cámara— es plenamente compatible y no requiere transformador de voltaje."
+      ],
+      "callout": {
+        "label": "Consejo para escalas en el Aeropuerto de Tocumen",
+        "text": "Si vuelas desde España, Argentina o Chile y haces escala en Panamá con Copa Airlines u otra aerolínea, guarda tu adaptador Tipo A/B en la mochila de mano. Las zonas de carga de las Terminales 1 y 2 tienen tomas americanas Tipo B y algunos puertos USB-A lentos."
+      }
+    },
+    {
+      "heading": "Diferencias para viajeros desde España vs Latinoamérica y EE. UU.",
+      "paragraphs": [
+        "Quienes viajan desde Estados Unidos, México, Colombia, Costa Rica o Ecuador disfrutan de compatibilidad directa en Panamá: sus clavijas planas entran en la pared sin adaptadores y sus aparatos trabajan en el mismo rango de voltaje y 60Hz.",
+        "En contraste, los viajeros procedentes de España (Tipo C/F a 230V), Argentina (Tipo I/C a 220V) y Chile (Tipo C/L a 220V) necesitan obligatoriamente un adaptador físico de clavija. En el caso de Perú (220V y 60Hz), los enchufes peruanos de patas planas encajan directo, mientras que los de patas redondas Tipo C requieren adaptador físico."
+      ]
+    },
+    {
+      "heading": "Secadores de pelo, planchas Dyson/GHD y ordenadores portátiles",
+      "paragraphs": [
+        "Los secadores de pelo y rizadores monovoltaje comprados en España, Argentina o Chile (220–240V) no funcionarán correctamente en Panamá: a 110V–120V perderán alrededor del 75% de su potencia calorífica, echando aire casi frío. Lo mismo sucede con los secadores Dyson Supersonic o moldeadores Dyson Airwrap adquiridos en Europa, que están calibrados exclusivamente para 220–240V y no arrancarán.",
+        "Por el contrario, planchas de cabello modernas con voltaje dual automático (como GHD Gold o GHD Platinum+, certificadas para 110–240V) y todos los cargadores de portátiles actuales (MacBook, HP, Dell, Lenovo) funcionan al 100% de su rendimiento usando únicamente un adaptador de clavija."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué tipo de enchufe necesito si viajo de España a Panamá?",
+      "answer": "Necesitas un adaptador de enchufe europeo (Tipo C o F) a enchufe americano Tipo A o Tipo B (dos patas planas). No necesitas convertidor de voltaje para móviles, cámaras ni portátiles multivoltaje."
+    },
+    {
+      "question": "¿En Panamá sirven los cargadores de Colombia o México?",
+      "answer": "Sí, funcionan directamente sin adaptador ni transformador. Colombia, México y Panamá utilizan el mismo tipo de clavija plana (Tipo A y B) y operan en el rango de 110V–127V a 60Hz."
+    },
+    {
+      "question": "¿Puedo usar un secador de pelo europeo en un hotel de Panamá?",
+      "answer": "Únicamente si el secador tiene un selector de voltaje 110V/220V o indica '100-240V' en su etiqueta. Si es un secador fijo de 230V, no calentará bien; todos los hoteles de categoría media y alta en Panamá disponen de secador en la habitación."
+    },
+    {
+      "question": "¿Hay enchufes europeos en los hoteles de Ciudad de Panamá?",
+      "answer": "Salvo en contados hoteles boutique o enchufes universales instalados en escritorios ejecutivos de cadenas internacionales, la norma en todo Panamá es el tomacorriente Tipo A/B americano."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

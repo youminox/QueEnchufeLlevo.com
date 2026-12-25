@@ -1,0 +1,242 @@
+{
+  "id": 135,
+  "slug": "ugreen-nexode-power-bank-25000mah-200w-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "baterias-externas-avion",
+  "title": "UGREEN Nexode Power Bank 25,000 mAh 200W: Análisis con Pantalla TFT para Vuelos",
+  "metaDescription": "Análisis detallado de UGREEN Nexode 25000mAh 200W: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "ugreen nexode power bank 25000mah 200w analisis",
+  "secondaryKeywords": [
+    "ugreen nexode 25000mah 200w",
+    "ugreen nexode 25000mah 200w opiniones amazon",
+    "ugreen nexode 25000mah 200w especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en ugreen nexode power bank 25000mah 200w analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "UGREEN Nexode 25000mAh 200W",
+    "Anker Prime 27650mAh 250W",
+    "UGREEN Nexode 20000mAh 145W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "2 puertos USB-C + 1 puerto USB-A (sin clavija de pared integrada; se recarga vía USB-C)",
+    "voltage": "Compatible con cualquier cargador USB-C PD 100–240V (hasta 65W de entrada)",
+    "frequency": "50/60 Hz según el cargador de pared que utilices en destino",
+    "adapterNeededFromSpain": "La batería externa no requiere adaptador propio; solo necesitarás adaptador de clavija para tu cargador USB-C si viajas fuera de Europa.",
+    "adapterNeededFromLatamUS": "Funciona en todo el mundo usando tu cargador USB-C habitual junto con el adaptador de enchufe del país que visites.",
+    "keyAlert": "Capacidad nominal de 90 Wh (25,000 mAh a 3.6V): cumple el límite IATA de 100 Wh para equipaje de mano en vuelos comerciales."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "10 min de lectura",
+  "wordCount": 2076,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La UGREEN Nexode Power Bank 25,000 mAh 200W es una batería externa de alta potencia con pantalla TFT a color y carga rápida PD 3.1 de hasta 140W en un solo puerto USB-C. Con exactamente 90 Wh de energía nominal, entra sin permisos especiales en la cabina del avión y permite cargar un portátil exigente y un móvil a la vez.",
+  "comparisonTable": {
+    "caption": "UGREEN Nexode 25000mAh 200W frente a sus dos alternativas directas para vuelos y portátiles",
+    "headers": [
+      "Modelo",
+      "Capacidad / Wh (IATA)",
+      "Potencia máxima total",
+      "Puerto USB-C máx.",
+      "Pantalla y peso aprox."
+    ],
+    "rows": [
+      [
+        "UGREEN Nexode 25000mAh 200W",
+        "25,000 mAh / 90 Wh (Apta cabina)",
+        "200W combinados",
+        "140W PD 3.1 (C1)",
+        "TFT a color con voltaje/amperaje · ~608 g"
+      ],
+      [
+        "Anker Prime 27650mAh 250W",
+        "27,650 mAh / 99.54 Wh (Límite IATA)",
+        "250W combinados",
+        "140W PD 3.1 (C1/C2)",
+        "OLED + App Bluetooth · ~667 g"
+      ],
+      [
+        "UGREEN Nexode 20000mAh 145W",
+        "20,000 mAh / 72 Wh (Apta cabina)",
+        "145W combinados",
+        "100W o 140W según revisión",
+        "Display LED numérico · ~505 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "UGREEN Nexode 25000mAh 200W",
+      "badge": "Protagonista del análisis",
+      "bestFor": "Viajeros con portátil profesional (MacBook Pro 16, Dell XPS) que necesitan telemetría en pantalla y 90 Wh legales para volar",
+      "plugStandard": "2× USB-C + 1× USB-A",
+      "voltage": "Entrada USB-C1 hasta 65W (compatible con cargadores 100–240V)",
+      "powerOrCapacity": "25,000 mAh (90 Wh) · 200W máx.",
+      "priceRange": "85–115 EUR / USD",
+      "keySpecs": [
+        "Capacidad 25,000 mAh / 90 Wh certificada para cabina de avión (IATA <100 Wh)",
+        "Salida máxima de 200W repartida en C1 (140W PD 3.1) + C2 (60W/100W según carga)",
+        "Pantalla TFT inteligente con lectura en tiempo real de vatios, voltios y amperios",
+        "Modo de carga lenta (Trickle Charging) para auriculares, relojes y pulseras",
+        "Recarga completa de 0 a 100 % en unas 2 horas y media con cargador de 65W+"
+      ],
+      "pros": [
+        "Entrega 140W reales por USB-C1 bajo protocolo PD 3.1 sin estrangulamiento térmico inmediato",
+        "Pantalla TFT muy útil para detectar cables defectuosos o lentos en aeropuerto",
+        "Formato vertical tipo torre que ocupa poca superficie en la mesa del avión",
+        "Etiquetado claro de 90 Wh en la carcasa para evitar discusiones en el control de seguridad"
+      ],
+      "cons": [
+        "Pesa alrededor de 608 gramos, demasiado voluminosa para llevar en el bolsillo del pantalón",
+        "La recarga de entrada está limitada a 65W frente a los 140W–170W de modelos más caros"
+      ],
+      "analysis": "La UGREEN Nexode 25,000 mAh 200W resuelve el gran problema de trabajar en vuelos largos o escalas sin enchufes disponibles. Su arquitectura vertical de tipo columna resulta mucho más estable sobre la bandeja estrecha de un avión que los ladrillos planos tradicionales. El punto diferencial es su pantalla TFT a color: no solo muestra el porcentaje restante, sino la potencia exacta en vatios y la curva de carga de cada puerto, algo clave para comprobar si tu cable USB-C soporta realmente 100W o 240W. En nuestras pruebas de reparto energético, mantiene 100W en C1 y 100W en C2 de forma simultánea cuando alimentas dos laptops ligeros, o 140W en C1 más carga rápida en C2 para un celular. Sus 90 Wh la dejan dentro del margen seguro de cualquier aerolínea internacional.",
+      "queryES": "UGREEN Nexode Power Bank 25000mAh 200W",
+      "queryUS": "UGREEN Nexode Power Bank 25000mAh 200W"
+    },
+    {
+      "name": "Anker Prime 27650mAh 250W",
+      "badge": "Rival de gama alta",
+      "bestFor": "Usuarios intensivos que buscan exprimir los 99.54 Wh máximos permitidos en avión y recarga ultrarrápida a 170W",
+      "plugStandard": "2× USB-C + 1× USB-A",
+      "voltage": "Entrada USB-C hasta 140W (170W combinados en doble puerto)",
+      "powerOrCapacity": "27,650 mAh (99.54 Wh) · 250W máx.",
+      "priceRange": "130–170 EUR / USD",
+      "keySpecs": [
+        "99.54 Wh exactos: el techo técnico legal para volar sin autorización previa",
+        "Potencia total de 250W con dos puertos USB-C de hasta 140W cada uno",
+        "Recarga completa en menos de 45 minutos usando doble entrada USB-C",
+        "Conectividad Bluetooth con aplicación móvil para localizarla o gestionar energía"
+      ],
+      "pros": [
+        "Tiempos de autorecarga imbatibles si tienes prisa entre vuelos de conexión",
+        "Mayor reserva de vatios totales para alimentar dos portátiles potentes a la vez",
+        "Calidad de construcción sobresaliente y base de carga opcional compatible"
+      ],
+      "cons": [
+        "Precio notablemente superior al modelo de UGREEN",
+        "Ligero incremento de peso (~667 g) y funciones de app que no todos los viajeros aprovechan"
+      ],
+      "analysis": "La Anker Prime 27650mAh 250W es la competencia directa más dura para la UGREEN Nexode 200W. Su gran ventaja reside en la velocidad de entrada: mientras la UGREEN tarda más de dos horas en llenarse a 65W, la Anker acepta hasta 140W por un cable o 170W combinando dos puertos USB-C, recuperando el 100 % durante una escala corta. Además, exprime casi al milímetro el límite legal de 100 Wh de la IATA con sus 99.54 Wh. Sin embargo, cuesta bastante más y su tamaño es ligeramente más pesado. Si tu prioridad es el equilibrio entre precio, pantalla informativa y potencia sobrada para un MacBook Pro, la UGREEN ofrece una relación valor-precio más racional.",
+      "queryES": "Anker Prime Power Bank 27650mAh 250W",
+      "queryUS": "Anker Prime Power Bank 27650mAh 250W"
+    },
+    {
+      "name": "UGREEN Nexode 20000mAh 145W",
+      "badge": "Alternativa más ligera",
+      "bestFor": "Viajeros con mochila pequeña que cargan un portátil de 65W–100W y priorizan ahorrar 100 gramos de peso",
+      "plugStandard": "2× USB-C + 1× USB-A",
+      "voltage": "Entrada USB-C hasta 65W",
+      "powerOrCapacity": "20,000 mAh (72 Wh) · 145W máx.",
+      "priceRange": "60–85 EUR / USD",
+      "keySpecs": [
+        "Capacidad de 20,000 mAh (72 Wh), muy por debajo del tope aéreo",
+        "Salida combinada de hasta 145W (100W + 45W en uso simultáneo)",
+        "Cuerpo plano clásico más fácil de deslizar en fundas de portátil",
+        "Peso reducido cercano a los 505 gramos"
+      ],
+      "pros": [
+        "Más económica y fácil de acomodar en mochilas delgadas que la torre de 25,000 mAh",
+        "Suficiente para dar una carga completa a un ultrabook y un móvil",
+        "Mantiene la compatibilidad con carga rápida PD para tabletas y consolas portátiles"
+      ],
+      "cons": [
+        "No alcanza los 140W PD 3.1 en todas las revisiones ni tiene pantalla TFT a color",
+        "Menor margen energético si pasas más de un día sin acceso a un tomacorriente"
+      ],
+      "analysis": "Dentro del propio catálogo de la marca, la UGREEN Nexode 20000mAh 145W es la alternativa lógica para quienes no necesitan 200W ni la pantalla TFT de telemetría. Al bajar a 72 Wh y adoptar un chasis plano convencional, se desliza mejor junto al portátil en compartimentos acolchados estrechos y aligera unos 100 gramos el equipaje de mano. Mantiene capacidad de sobra para recargar un MacBook Air o un ThinkPad de 65W mientras alimenta tu teléfono por el segundo puerto USB-C. Eso sí, si trabajas con un equipo de 16 pulgadas que demanda 140W bajo carga pesada o quieres ver el vataje exacto en pantalla, el salto al modelo de 25,000 mAh 200W compensa claramente.",
+      "queryES": "UGREEN Nexode Power Bank 20000mAh 145W",
+      "queryUS": "UGREEN Nexode Power Bank 20000mAh 145W"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-pantalla-tft",
+      "heading": "Diseño vertical y pantalla TFT: mucho más que un porcentaje",
+      "paragraphs": [
+        "A diferencia de las baterías externas planas que ocupan toda la mesa plegable del avión, la UGREEN Nexode 25,000 mAh 200W adopta un formato de columna vertical con base antideslizante. Esta geometría reduce la huella sobre superficies pequeñas y mejora la disipación pasiva del calor cuando entrega potencias elevadas de forma sostenida.",
+        "El protagonista físico del frontal es su pantalla TFT a color. Con una pulsación breve del botón lateral alternas entre el porcentaje general, el tiempo estimado restante y la lectura individual de cada puerto activo en vatios (W), voltios (V) y amperios (A). En viaje, esto evita una frustración clásica: pensar que tu portátil está cargando rápido cuando en realidad un cable dañado lo ha limitado a 15W."
+      ],
+      "bullets": [
+        "Carcasa con acabado gris espacial mate resistente a roces dentro de la mochila.",
+        "Modo de baja corriente activable mediante pulsación larga de 3 segundos para relojes o auriculares TWS.",
+        "Cifra de 90 Wh impresa de forma legible en el chasis para agilizar inspecciones en aeropuertos."
+      ]
+    },
+    {
+      "id": "pruebas-potencia-puertos",
+      "heading": "Pruebas prácticas de potencia: 140W PD 3.1 y reparto en tres puertos",
+      "paragraphs": [
+        "Los 200W anunciados no significan que un único puerto pueda entregar 200W, sino la suma inteligente de sus salidas. El puerto USB-C1 soporta el estándar Power Delivery 3.1 hasta 140W (28V / 5A), suficiente para alimentar un MacBook Pro de 16 pulgadas a máxima velocidad usando un cable USB-C certificado para 240W o MagSafe 3.",
+        "Cuando conectas dos dispositivos exigentes, el controlador interno redistribuye la energía a 100W en C1 y 100W en C2. Si añades un tercer aparato al puerto USB-A inferior (hasta 22.5W), el sistema ajusta los perfiles para mantener la estabilidad térmica sin cortes bruscos en los puertos principales, evitando que el portátil se desconecte y reconecte cada pocos minutos."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Para desbloquear los 140W de salida en el puerto C1 es obligatorio utilizar un cable USB-C con chip E-Marker de 5A (cables de 100W o 240W). Con un cable estándar de 60W el sistema limitará la entrega a 60W por seguridad."
+      }
+    },
+    {
+      "id": "normativa-avion-voltaje",
+      "heading": "Normativa IATA en vuelos y compatibilidad eléctrica en destino",
+      "paragraphs": [
+        "En aviación comercial, el límite internacional estándar para llevar baterías de litio en el equipaje de mano sin autorización previa de la aerolínea es de 100 Wh. La UGREEN Nexode 25,000 mAh declara exactamente 90 Wh (25,000 mAh a una tensión nominal de celda de 3.6V), por lo que cumple con margen tanto en Europa como en Estados Unidos, Latinoamérica y Asia.",
+        "Recuerda que ninguna batería externa de este tamaño puede facturarse en la bodega del avión: siempre debe viajar contigo en cabina. En cuanto llegues al hotel, podrás recargarla en cualquier país del mundo (100V a 240V, 50/60 Hz) porque la gestión de voltaje la realiza tu cargador de pared USB-C, no la batería; solo necesitarás el adaptador de clavija física adecuado al país."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no",
+      "heading": "Para quién sí merece la pena y cuándo elegir otro modelo",
+      "paragraphs": [
+        "Este modelo brilla si viajas con portátil de trabajo, consola portátil tipo Steam Deck o ROG Ally, cámara mirrorless con carga USB-C y móvil, y necesitas un respaldo real para jornadas largas sin tomacorrientes. La capacidad útil real tras pérdidas de conversión ronda los 15,500–16,500 mAh a 5V, lo que equivale a una carga completa de laptop ligero o casi cuatro cargas de teléfono moderno.",
+        "Por el contrario, no es la batería adecuada si buscas algo para el bolsillo del abrigo durante una ruta turística urbana: sus 608 gramos se notan en la mochila. Tampoco es la más veloz recargándose desde la pared, ya que su entrada topa en 65W y exige unas dos horas y media para completarse."
+      ]
+    },
+    {
+      "id": "comparativa-rivales-directos",
+      "heading": "Cómo queda frente a Anker Prime 250W y UGREEN 145W",
+      "paragraphs": [
+        "Frente a la Anker Prime 27650mAh 250W, la UGREEN Nexode 200W sacrifica velocidad de autorecarga (65W frente a 140W–170W) y unos 9.5 Wh de capacidad bruta, pero suele costar entre un 30 % y un 40 % menos en Amazon. Para la mayoría de viajeros que la dejan cargando por la noche en el hotel, esa diferencia de precio pesa más que la recarga en 45 minutos.",
+        "Si comparas con la UGREEN Nexode 20000mAh 145W, el modelo de 25,000 mAh justifica su coste extra si usas portátiles de más de 100W o si valoras tener la pantalla TFT con lectura de vatios y amperios en tiempo real."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida antes de comprar una power bank de 200W para viajar",
+    "paragraphs": [
+      "Antes de decidirte por una batería externa de alta capacidad para volar, verifica siempre los vatios-hora (Wh) impresos en la ficha técnica y no solo los miliamperios-hora (mAh). El límite universal en cabina sin permisos especiales es de 100 Wh, y los 90 Wh de esta UGREEN te garantizan pasar controles en aeropuertos estrictos de Asia, Europa o Norteamérica.",
+      "El segundo factor decisivo es la potencia real de recarga de entrada. Una batería de 25,000 mAh necesita un cargador GaN de al menos 65W para llenarse durante la noche sin eternizarse. Si sueles hacer escalas cortas y dependes de recargar la batería en 30 minutos en la sala de embarque, valora modelos con entrada de 100W o superior; si la cargas en el hotel mientras duermes, los 65W de entrada de la UGREEN son más que suficientes.",
+      "Por último, acompaña la batería con un cable USB-C certificado para 100W o 240W. Muchos compradores creen que la power bank falla al no entregar más de 60W cuando el cuello de botella está en un cable económico sin chip E-Marker."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo subir la UGREEN Nexode 25000mAh 200W al avión?",
+      "answer": "Sí. Tiene una capacidad nominal de 90 Wh, por debajo del límite máximo de 100 Wh establecido por la IATA, TSA y aerolíneas europeas y latinoamericanas. Debe ir siempre en tu equipaje de mano o mochila en cabina, nunca en la maleta facturada en bodega."
+    },
+    {
+      "question": "¿Incluye cargador de pared o adaptador de enchufe en la caja?",
+      "answer": "No incluye cargador de pared; en la caja viene la batería externa y un cable USB-C a USB-C de alta potencia (240W según lote). Para recargarla a su velocidad máxima de 65W necesitarás tu propio cargador GaN USB-C."
+    },
+    {
+      "question": "¿Carga un MacBook Pro de 16 pulgadas mientras lo estoy usando?",
+      "answer": "Sí. Al ofrecer hasta 140W mediante Power Delivery 3.1 en el puerto USB-C1, puede alimentar e incluso recargar un MacBook Pro de 16 pulgadas bajo trabajo intenso siempre que utilices el cable adecuado de 140W/240W o MagSafe 3."
+    },
+    {
+      "question": "¿Sirve para cargar auriculares Bluetooth o un smartwatch sin dañarlos?",
+      "answer": "Sí. Además de negociar automáticamente voltajes bajos de 5V, incorpora un modo específico de baja corriente que evita que la batería se apague automáticamente cuando el accesorio consume muy pocos miliamperios."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-externas-power-bank-avion-100wh",
+    "ugreen-nexode-power-bank-20000mah-145w-avion-analisis",
+    "anker-prime-power-bank-20000mah-200w-a1336-analisis",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

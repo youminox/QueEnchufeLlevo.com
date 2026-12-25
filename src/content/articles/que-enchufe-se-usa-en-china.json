@@ -1,0 +1,220 @@
+{
+  "id": 118,
+  "slug": "que-enchufe-se-usa-en-china",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en China: Tipo A, C e I (220V 50Hz) y Normativa Power Banks",
+  "metaDescription": "Descubre que enchufe se usa en china: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en china",
+  "secondaryKeywords": [
+    "adaptador enchufe china",
+    "voltaje en china",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en china con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Tipo I Australia/China",
+    "TESSAN TS-WTA04 100W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo A (dos patas planas paralelas), Tipo C (dos clavijas redondas) y Tipo I (tres patas planas en V invertida)",
+    "voltage": "220V AC",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "Frecuentemente compatible en tomas combinadas para clavija fina Tipo C, pero necesitas adaptador Tipo I/A para enchufes Tipo F gruesos o tomas dedicadas",
+    "adapterNeededFromLatamUS": "Compatible directo en muchas regletas combinadas para Tipo A (2 patas), pero requiere adaptador si tu equipo tiene 3 patas (Tipo B) o toma Tipo I; además exige revisar multivoltaje 100-240V",
+    "keyAlert": "En aeropuertos de China los controles de seguridad confiscan power banks sin capacidad en mAh/Wh impresa de forma legible o superiores a 100Wh/160Wh."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1571,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En China continental se utilizan enchufes Tipo A (dos patas planas), Tipo C (dos clavijas redondas) y Tipo I (tres patas planas en ángulo). La red eléctrica funciona a 220V y 50 Hz. La mayoría de hoteles modernos instalan tomas combinadas que aceptan Tipo A y Tipo C fino, pero conviene llevar un adaptador con salida Tipo I y revisar la etiqueta 100-240V si viajas desde países de 110V-120V.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de enchufes en China según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe habitual",
+      "Voltaje origen",
+      "¿Necesitas adaptador en China?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / Tipo F (Schuko)",
+        "230V / 50Hz",
+        "Recomendado (para Tipo F grueso y tomas Tipo I)",
+        "No (mismo rango de voltaje 220-230V)"
+      ],
+      [
+        "México",
+        "Tipo A / Tipo B",
+        "127V / 60Hz",
+        "Sí para Tipo B (3 patas) y tomas Tipo I",
+        "No en cargadores 100-240V; sí en secadores/planchas de 120V"
+      ],
+      [
+        "Colombia",
+        "Tipo A / Tipo B",
+        "110V / 60Hz",
+        "Sí para Tipo B (3 patas) y tomas Tipo I",
+        "No en electrónica 100-240V; sí en aparatos de calor 110V"
+      ],
+      [
+        "Argentina",
+        "Tipo I / Tipo C",
+        "220V / 50Hz",
+        "No en tomas Tipo I ni Tipo C fino (muy compatible)",
+        "No (idéntico voltaje y frecuencia)"
+      ],
+      [
+        "Chile",
+        "Tipo C / Tipo L",
+        "220V / 50Hz",
+        "Solo para clavija Tipo L de 3 pines o Schuko grueso",
+        "No (mismo voltaje 220V)"
+      ],
+      [
+        "Perú",
+        "Tipo A / Tipo B / Tipo C",
+        "220V / 60Hz",
+        "Recomendado para Tipo B (3 patas) y tomas dedicadas Tipo I",
+        "No en equipos 220V o 100-240V"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / Tipo B",
+        "120V / 60Hz",
+        "Sí para clavija Tipo B con tierra y tomas Tipo I",
+        "No en electrónica 100-240V; sí en aparatos solo 120V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Tipo I Australia/China",
+      "badge": "Opción compacta y económica",
+      "bestFor": "Viajeros desde España o América que quieren enchufar varios cables sin ocupar espacio",
+      "plugStandard": "Entrada universal / Salida Tipo I (3 patas planas en V)",
+      "voltage": "100-250V máx. 2500W (no convierte voltaje)",
+      "powerOrCapacity": "1 toma AC + puertos USB-A / USB-C integrados",
+      "priceRange": "15 € - 22 € / $16 - $24 USD",
+      "keySpecs": [
+        "Clavija Tipo I estándar para China, Australia y Nueva Zelanda",
+        "Toma frontal compatible con enchufes europeos Tipo C/F y americanos Tipo A/B",
+        "Puertos USB integrados para móvil y power bank",
+        "Diseño compacto que no bloquea la toma superior combinada"
+      ],
+      "pros": [
+        "Encaja firme en la mitad inferior de las tomas chinas (Tipo I)",
+        "Evita llevar múltiples adaptadores sueltos gracias a sus puertos USB",
+        "Muy ligero para llevar en la mochila diaria"
+      ],
+      "cons": [
+        "No convierte voltaje de 220V a 110V",
+        "Solo sirve para países con clavija Tipo I si viajas fuera de China"
+      ],
+      "analysis": "El adaptador TESSAN Tipo I resuelve el problema más habitual al llegar a China: encontrar tomas donde la parte superior combinada está floja por el uso o no admite clavijas europeas Tipo F (Schuko) con toma de tierra lateral. Al conectarse en la ranura inferior de tres patas planas en V invertida (Tipo I), ofrece una sujeción mecánica muy superior y te permite enchufar tanto un cargador europeo como uno americano, sumando además puertos USB directos para dejar el teléfono cargando durante la noche.",
+      "queryES": "TESSAN adaptador enchufe China Tipo I",
+      "queryUS": "TESSAN China travel plug adapter Type I"
+    },
+    {
+      "name": "TESSAN TS-WTA04 100W GaN",
+      "badge": "Todo en uno para ruta por Asia",
+      "bestFor": "Quienes combinan China con Hong Kong, Japón, Corea del Sur o Tailandia",
+      "plugStandard": "Universal retráctil (Tipo A/C/G/I)",
+      "voltage": "100-240V ~ 50/60Hz",
+      "powerOrCapacity": "100W GaN (USB-C + USB-A) + toma AC universal",
+      "priceRange": "45 € - 58 € / $45 - $59 USD",
+      "keySpecs": [
+        "Clavijas deslizantes para China (Tipo I/A), Hong Kong (Tipo G) y Corea (Tipo C)",
+        "Salida USB-C GaN hasta 100W capaz de alimentar un portátil",
+        "Doble fusible de 10A de seguridad contra sobrecargas",
+        "Sustituye al cargador del laptop y al adaptador en un solo bloque"
+      ],
+      "pros": [
+        "Cubre todo un itinerario asiático sin cambiar de adaptador",
+        "Carga rápida real de 100W para portátiles y cámaras",
+        "Ahorra llevar un ladrillo cargador adicional en el equipaje"
+      ],
+      "cons": [
+        "Más voluminoso que un adaptador pasivo sencillo",
+        "Precio superior si solo vas a visitar una ciudad china"
+      ],
+      "analysis": "Si tu viaje incluye Pekín o Shanghái pero continúa hacia Hong Kong (donde cambia al enchufe británico Tipo G), Japón (Tipo A) o Corea del Sur (Tipo F), el TESSAN TS-WTA04 100W GaN simplifica por completo el neceser tecnológico. Integra las cuatro clavijas internacionales principales junto a electrónica GaN de 100W para alimentar directamente un portátil, tablet y teléfono desde la misma toma de pared del hotel o del tren bala.",
+      "queryES": "TESSAN TS-WTA04 100W GaN adaptador universal",
+      "queryUS": "TESSAN universal travel adapter 100W GaN"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-de-clavija-china",
+      "heading": "Tipos de enchufe exactos que encontrarás en China: A, C e I",
+      "paragraphs": [
+        "El estándar eléctrico doméstico en China continental combina tres tipos de clavija en la mayoría de sus paredes. El bloque superior de los enchufes modernos suele ser una toma universal híbrida que acepta clavijas Tipo A (dos patas planas paralelas, idénticas a las de Estados Unidos o México) y Tipo C (dos clavijas redondas finas sin toma de tierra, habituales en cargadores de móvil europeos).",
+        "Justo debajo de esa toma superior aparece casi siempre la clavija Tipo I de tres patas planas dispuestas en forma de V invertida (muy similar a la de Australia y Argentina). Esta toma inferior es obligatoria para electrodomésticos con toma de tierra, adaptadores de portátil con tres pines o clavijas robustas. Por el contrario, los enchufes europeos Tipo F (Schuko) de patas gruesas de 4,8 mm y los conectores americanos Tipo B con tercer pin redondo de tierra no entran de forma nativa sin un adaptador."
+      ],
+      "callout": {
+        "label": "Ojo con los trenes de alta velocidad y hoteles antiguos",
+        "text": "En trenes bala (CRH / Fuxing) las tomas combinadas bajo el asiento suelen tener mucha holgura por el uso diario. Un adaptador Tipo I queda mucho más firme que una clavija europea fina Tipo C."
+      }
+    },
+    {
+      "id": "voltaje-frecuencia-riesgos",
+      "heading": "Voltaje, frecuencia y normativa estricta de power banks en aeropuertos",
+      "paragraphs": [
+        "China opera a 220 voltios y 50 hercios en todo el territorio continental. Si viajas desde España, Argentina, Chile o Perú, tu red doméstica ya trabaja a 220V–230V, por lo que no existe riesgo de quemar ningún aparato por diferencia de tensión. En cambio, si llegas desde México, Colombia o Estados Unidos (110V–127V), debes revisar la etiqueta de cada dispositivo: casi todos los cargadores de móvil, cámaras y portátiles indican 'INPUT: 100-240V ~ 50/60Hz' y funcionan sin transformador.",
+        "Un aspecto crítico exclusivo de China es la inspección aeroportuaria de baterías externas (power banks). La Administración de Aviación Civil de China (CAAC) aplica controles muy estrictos en equipaje de mano: toda batería debe ir obligatoriamente en cabina (nunca facturada), no puede superar los 100 Wh (unos 27.000 mAh a 3,7V) sin permiso previo de la aerolínea y, sobre todo, debe tener la capacidad en mAh y Wh impresa de fábrica de forma nítida y legible. Si el texto está borrado por el roce o falta el dato de Wh, los agentes la confiscan en el arco de seguridad."
+      ],
+      "bullets": [
+        "Capacidad permitida sin autorización: hasta 100 Wh (20.000 mAh = ~74 Wh, totalmente segura).",
+        "Entre 100 Wh y 160 Wh: requiere aprobación expresa de la aerolínea antes de embarcar.",
+        "Más de 160 Wh o etiquetas desgastadas/ilegibles: prohibidas y retenidas en el control."
+      ]
+    },
+    {
+      "id": "matriz-espana-vs-latam",
+      "heading": "Qué llevar según viajes desde España o Latinoamérica",
+      "paragraphs": [
+        "Si sales desde España, tus cargadores USB pequeños de dos clavijas finas (Tipo C) entrarán en casi cualquier habitación de hotel china. Sin embargo, en cuanto lleves un cargador de portátil con enchufe Schuko grueso (Tipo F), una regleta española o un cable con toma de tierra, te quedarás sin poder conectarlo. Llevar al menos un adaptador de salida Tipo I evita cualquier bloqueo al llegar al alojamiento.",
+        "Para viajeros de México, Colombia y Estados Unidos, los cargadores planos de dos patas (Tipo A) encajan directo en la parte superior de la pared china. El problema surge con los cables de ordenador de tres patas (Tipo B) que tienen el pin redondo de tierra: no entran sin adaptador. Y recuerda que cualquier aparato de peluquería o pequeño electrodoméstico diseñado solo para 120V se quemará al conectarlo a los 220V de China."
+      ]
+    },
+    {
+      "id": "secadores-planchas-y-portatiles",
+      "heading": "Secadores de pelo, planchas Dyson/GHD y portátiles en China",
+      "paragraphs": [
+        "Las planchas de pelo GHD modernas suelen ser multivoltaje (110-240V) y funcionarán en China usando solo un adaptador de clavija física. Por el contrario, los secadores Dyson Supersonic y moldeadores Dyson Airwrap no son multivoltaje: están fabricados para la tensión exacta de su país de venta. Un Dyson comprado en España (220-240V) funcionará correctamente en China con adaptador físico, pero un Dyson comprado en Estados Unidos, México o Colombia (120V) se dañará o activará protección térmica inmediata en los 220V chinos, y un convertidor de viaje convencional no soporta sus 1.600W.",
+        "En cuanto a portátiles, consolas y cámaras de fotos, prácticamente el 100 % de sus fuentes de alimentación actuales aceptan 100-240V en 50/60 Hz. Solo necesitas asegurar la conexión física con un adaptador Tipo I firme que soporte la toma de tierra o usar un cargador GaN USB-C de 65W o 100W."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirven los enchufes de España en China sin adaptador?",
+      "answer": "Las clavijas finas de dos patas redondas (Tipo C) suelen encajar en las tomas combinadas de hoteles modernos en China. Sin embargo, los enchufes gruesos Tipo F (Schuko) habituales en portátiles y regletas españolas no entran, por lo que es muy recomendable llevar un adaptador Tipo I."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el enchufe de China continental y el de Hong Kong?",
+      "answer": "Son sistemas distintos. En China continental predominan los tipos A, C e I (220V), mientras que en Hong Kong y Macao se usa el enchufe británico Tipo G de tres patas rectangulares gruesas. Si visitas ambos lugares necesitarás un adaptador universal."
+    },
+    {
+      "question": "¿Me pueden quitar el power bank en el aeropuerto de China?",
+      "answer": "Sí, si supera los 100 Wh (aproximadamente 27.000 mAh), si lo metes en la maleta facturada o si la carcasa tiene borrada la inscripción de capacidad en mAh/Wh. Asegúrate de llevar siempre baterías de marcas reconocidas con serigrafía clara en el equipaje de mano."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

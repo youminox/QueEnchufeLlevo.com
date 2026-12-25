@@ -1,0 +1,234 @@
+{
+  "id": 87,
+  "slug": "skross-pro-world-usb-3-polos-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "adaptadores-universales",
+  "title": "SKROSS PRO World & USB: Análisis del Adaptador con Toma de Tierra de 7A",
+  "metaDescription": "Análisis detallado de SKROSS PRO World & USB: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "skross pro world usb 3 polos analisis",
+  "secondaryKeywords": [
+    "skross pro world & usb",
+    "skross pro world & usb opiniones amazon",
+    "skross pro world & usb especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en skross pro world usb 3 polos analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "SKROSS PRO World & USB",
+    "SKROSS PRO Light USB AC45PD",
+    "Ceptics Grounded World Kit"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Entrada universal 2 y 3 polos / Salida Tipo A, B, C, E/F (con adaptador superior), G, I, J, L, N",
+    "voltage": "100-250V AC (NO convierte voltaje)",
+    "frequency": "50/60 Hz",
+    "adapterNeededFromSpain": "Incluye módulo superior Schuko (Tipo E/F) y cubre América, Reino Unido, Australia, Suiza e Italia.",
+    "adapterNeededFromLatamUS": "Admite clavijas de 3 polos Tipo B (EE. UU./México/Colombia), Tipo I (Argentina) y Tipo L (Chile).",
+    "keyAlert": "Soporta hasta 7A (1610W a 230V / 770W a 110V). Aunque tiene toma de tierra real de 3 polos, su límite de 7A lo hace inadecuado para secadores de pelo potentes de 2000W."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "9 min de lectura",
+  "wordCount": 1759,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El SKROSS PRO World & USB destaca frente a casi todos los adaptadores universales del mercado porque ofrece conexión real de 3 polos con toma de tierra para portátiles metálicos (MacBook, ThinkPad, Dell). Soporta hasta 7A (1610W a 230V), incluye un módulo desmontable Schuko y añade puertos USB en su cabezal superior, aunque su carga USB es básica frente a modelos GaN modernos.",
+  "comparisonTable": {
+    "caption": "Comparativa de adaptadores universales con toma de tierra frente a alternativas",
+    "headers": [
+      "Modelo",
+      "Toma de tierra (3 polos)",
+      "Carga máx. (Amperios)",
+      "Puertos USB",
+      "Sistema clavijas",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "SKROSS PRO World & USB",
+        "Sí (entrada y salida 3 polos)",
+        "7A (1610W a 230V)",
+        "2x USB-A (12W total) o versión USB-C",
+        "Deslizadores + cabezal Schuko",
+        "39-49 € / $45-55"
+      ],
+      [
+        "SKROSS PRO Light USB AC45PD",
+        "No (2 polos sin tierra)",
+        "7A (1575W a 230V)",
+        "1x USB-C PD 45W + 1x USB-A",
+        "Deslizadores integrados",
+        "49-59 € / $55-65"
+      ],
+      [
+        "Ceptics Grounded World Kit",
+        "Sí (cabezales con tierra)",
+        "10A-13A según cabezal",
+        "2x USB-A + QC/PD según versión",
+        "Cabezales intercambiables",
+        "29-39 € / $30-40"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SKROSS PRO World & USB (3 Polos con Toma de Tierra)",
+      "badge": "Análisis Principal",
+      "bestFor": "Profesionales con portátiles de carcasa metálica que exigen toma de tierra real en más de 200 países",
+      "plugStandard": "Universal de 3 polos: Tipo A/B, G, I, J, L, N + cabezal Tipo E/F Schuko",
+      "voltage": "100-250V (adaptador pasivo, no convierte voltaje)",
+      "powerOrCapacity": "7A máx. (770W a 110V / 1610W a 230V) + módulo USB superior",
+      "priceRange": "39-49 € / $45-55 USD",
+      "keySpecs": [
+        "Diseño modular en dos piezas: base universal multipaís + cabezal superior Schuko con USB",
+        "Soporte real de toma de tierra (3 polos) en entradas y salidas",
+        "Fusible reemplazable integrado de 7A (T7A)",
+        "Mecanismo suizo con botón de bloqueo de seguridad"
+      ],
+      "pros": [
+        "Elimina el molesto cosquilleo eléctrico en portátiles de aluminio gracias a su toma de tierra real",
+        "Cubre enchufes raros como Suiza (Tipo J), Italia (Tipo L) y Brasil (Tipo N) además de USA, UK y Australia",
+        "Construcción suiza robusta con plásticos ignífugos y obturador infantil en la toma"
+      ],
+      "cons": [
+        "El módulo USB incluido en la versión clásica es lento (USB-A de 2.4A / 12W)",
+        "El límite de 7A (770W en países de 110V) impide usarlo con secadores o hervidores potentes",
+        "Es más voluminoso cuando llevas el cabezal Schuko acoplado"
+      ],
+      "analysis": "La gran mayoría de adaptadores universales deslizantes que se venden en Amazon son de 2 polos: aunque admitan una clavija de 3 patas en la entrada, dejan el pin de tierra desconectado en el aire. El SKROSS PRO World & USB resuelve precisamente ese problema técnico mediante una arquitectura de 3 polos con conexión a tierra continua. Si trabajas con un MacBook Pro, una estación móvil Dell o equipos médicos/audiovisuales que sufren derivación estática al tocar el chasis metálico, este adaptador elimina el problema de raíz. Su diseño en dos piezas permite separar el cabezal europeo Schuko cuando viajas fuera de Europa, manteniendo un cuerpo compacto con clavijas retráctiles para Reino Unido, EE. UU., Suiza, Italia, Brasil y Australia. Su único punto desfasado en el modelo clásico es la carga USB lenta, pensada para accesorios pequeños mientras usas tu propio cargador rápido en la toma AC.",
+      "queryES": "SKROSS PRO World USB adaptador 3 polos",
+      "queryUS": "SKROSS PRO World USB grounded travel adapter"
+    },
+    {
+      "name": "SKROSS PRO Light USB AC45PD",
+      "badge": "Alternativa con Carga Rápida 45W",
+      "bestFor": "Quienes prefieren carga rápida USB-C de 45W integrada y no necesitan toma de tierra",
+      "plugStandard": "Deslizador 2 polos (Europa Tipo C, UK Tipo G, USA Tipo A, AUS Tipo I)",
+      "voltage": "100-250V (no convierte voltaje)",
+      "powerOrCapacity": "7A máx. (1575W a 230V) + 1x USB-C PD 45W + 1x USB-A 18W",
+      "priceRange": "49-59 € / $55-65 USD",
+      "keySpecs": [
+        "Puerto USB-C Power Delivery de 45W capaz de cargar ultrabooks y tablets",
+        "Diseño todo en uno sin piezas desmontables que puedan perderse",
+        "Fusible de 7A integrado"
+      ],
+      "pros": [
+        "Permite dejar en casa el cargador de un MacBook Air o tablet usando solo un cable USB-C",
+        "Más ligero y compacto que el PRO World de 3 polos",
+        "Misma calidad mecánica suiza en los deslizadores"
+      ],
+      "cons": [
+        "No tiene toma de tierra (solo 2 polos)",
+        "No cubre Suiza (Tipo J), Italia (Tipo L) ni Brasil (Tipo N) de forma nativa"
+      ],
+      "analysis": "Dentro del propio catálogo de la marca suiza, el SKROSS PRO Light USB AC45PD es la alternativa moderna para quien viaja ligero y no utiliza aparatos con toma de tierra obligatoria. A cambio de renunciar al tercer polo y a la compatibilidad con Suiza o Italia de 3 patas, ganas un cargador USB-C de 45W integrado capaz de alimentar un portátil ligero directamente sin ocupar la toma de corriente alterna. Si tu ordenador ya se carga por USB-C con un adaptador de 2 patas, esta opción resulta más práctica y rápida.",
+      "queryES": "SKROSS PRO Light USB AC45PD",
+      "queryUS": "SKROSS PRO Light USB AC45PD adapter"
+    },
+    {
+      "name": "Ceptics Grounded World Travel Adapter Kit",
+      "badge": "Rival con Cabezales Intercambiables",
+      "bestFor": "Viajeros que buscan un adaptador con toma de tierra más económico y cable de extensión",
+      "plugStandard": "6 cabezales intercambiables con toma de tierra (Tipo B, C, E/F, G, I, L/N)",
+      "voltage": "100-250V (sin conversión de voltaje)",
+      "powerOrCapacity": "Hasta 10A-13A en cabezales dedicados + puertos USB",
+      "priceRange": "29-39 € / $30-40 USD",
+      "keySpecs": [
+        "Cabezales independientes con conexión a tierra física",
+        "Incluye indicador LED de voltaje (110V vs 220V) en algunos modelos",
+        "Cable corto o cuerpo compacto con varias salidas"
+      ],
+      "pros": [
+        "Mayor capacidad de amperaje al usar cabezales fijos en lugar de deslizadores internos",
+        "Suele ser más barato que el SKROSS PRO World",
+        "Encaja muy firme en enchufes de pared desgastados porque solo lleva un cabezal puesto"
+      ],
+      "cons": [
+        "Obliga a guardar los cabezales sueltos en una bolsita para no perderlos",
+        "Ocupa más espacio en el equipaje que un cubo deslizante"
+      ],
+      "analysis": "El kit de Ceptics ataca el mismo nicho de usuarios que buscan toma de tierra real, pero con una filosofía distinta: en lugar de un mecanismo deslizante complejo, utiliza un bloque central al que acoplas el cabezal del país que visitas. Eso le permite soportar hasta 10A con menos resistencia interna y quedar más pegado a la pared. Su desventaja evidente frente al SKROSS es tener que cargar con cinco o seis piezas sueltas dentro del neceser de cables.",
+      "queryES": "Ceptics adaptador viaje universal toma tierra",
+      "queryUS": "Ceptics grounded world travel adapter kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "importancia-toma-de-tierra-3-polos",
+      "heading": "Por qué importan los 3 polos y la toma de tierra en un adaptador",
+      "paragraphs": [
+        "Cuando conectas un portátil con chasis metálico, un monitor portátil o una regleta mediante un adaptador barato de 2 polos (sin tierra), es habitual notar un leve hormigueo o vibración eléctrica al pasar los dedos por la carcasa de aluminio. No es peligroso en equipos certificados, pero indica una fuga capacitiva sin retorno a tierra que además puede generar zumbidos en micrófonos o interfaces de audio.",
+        "El SKROSS PRO World & USB integra láminas conductoras internas para los 3 polos en toda la trayectoria, desde las clavijas retráctiles hasta el receptáculo frontal. Así, si conectas un enchufe Tipo F español, un Tipo B americano o un Tipo I argentino de tres patas, la protección de tierra sigue activa en el país de destino."
+      ]
+    },
+    {
+      "id": "sistema-modular-y-compatibilidad",
+      "heading": "Cómo funciona su diseño en dos piezas y qué países cubre",
+      "paragraphs": [
+        "La base principal del SKROSS PRO World integra cuatro deslizadores independientes con bloqueo de seguridad para Estados Unidos/Japón (Tipo A/B), Reino Unido/Singapur (Tipo G), Australia/China/Argentina (Tipo I) y el estándar multipaís de 3 polos compatible con Suiza (Tipo J), Italia (Tipo L) y Brasil (Tipo N).",
+        "Al acoplar el módulo superior desmontable, el conjunto se transforma en un adaptador hacia Europa continental Tipo E/F (Schuko) con toma de tierra lateral, al tiempo que añade los puertos USB. Si viajas desde Europa hacia América o Asia, puedes dejar el módulo Schuko en casa si no lo necesitas, o llevarlo como adaptador europeo independiente para otros viajeros."
+      ],
+      "bullets": [
+        "Cobertura real en más de 205 países y territorios",
+        "Incluye clavijas específicas poco comunes como Suiza (Tipo J) e Italia (Tipo L)",
+        "El cabezal superior Schuko puede usarse por separado en España, Alemania o Francia"
+      ]
+    },
+    {
+      "id": "pruebas-limite-7a-y-carga-usb",
+      "heading": "El límite de 7 amperios y el rendimiento de los puertos USB",
+      "paragraphs": [
+        "Aunque el cuerpo es muy robusto, el fusible interno del SKROSS PRO World & USB está tarado a 7 amperios (7A). En Europa o Asia (230V) eso equivale a 1610W de potencia máxima; sin embargo, en países de 110V como Estados Unidos, Canadá o Japón, 7A equivalen únicamente a 770W.",
+        "En la práctica, 770W sobran para cualquier ordenador portátil, cámara, dron o consola (que raramente superan los 150-200W), pero impedirán conectar un secador de pelo o una plancha de viaje de 1500W en Nueva York o Tokio, ya que fundirás el fusible inmediatamente. Respecto al módulo USB, las versiones clásicas entregan 2.4A (12W) compartidos: suficientes para cargar un reloj o un teléfono durante la noche, pero lejos de la carga rápida actual."
+      ],
+      "callout": {
+        "label": "Consejo de mantenimiento",
+        "text": "El SKROSS PRO World utiliza fusibles cilíndricos estándar de 7A (6.3 x 25.4 mm). Si viajas con equipos exigentes, lleva un par de fusibles de repuesto en la funda para no quedarte sin adaptador si hay un pico de tensión."
+      }
+    },
+    {
+      "id": "para-quien-es-y-comparativa",
+      "heading": "¿Para quién merece la pena frente a adaptadores GaN modernos?",
+      "paragraphs": [
+        "Si viajas únicamente con teléfono, tablet y un portátil que carga por USB-C con cargador de dos patas, un adaptador GaN moderno como el Anker Nano o el EPICKA con puertos de 45W-75W te resultará más rápido y te ahorrará llevar un ladrillo aparte.",
+        "Por el contrario, el SKROSS PRO World & USB sigue siendo imbatible para fotógrafos, técnicos de sonido, viajeros con portátiles workstation de 3 patas y quienes visitan destinos con clavijas particulares como Suiza, Italia o Brasil y exigen seguridad eléctrica certificada bajo normativa IEC."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar el SKROSS PRO World & USB en Amazon",
+    "paragraphs": [
+      "Dentro de Amazon existen varias variantes con nombres casi idénticos dentro de la gama SKROSS, por lo que conviene leer con atención la ficha técnica antes de pulsar el botón de compra. La versión 'PRO World & USB' es la única de la serie clásica que incluye el cabezal Schuko de 3 polos con toma de tierra; la versión 'PRO' a secas viene sin el módulo USB superior, mientras que la familia 'PRO Light' prescinde del tercer polo de tierra y de la compatibilidad con Suiza e Italia.",
+      "Verifica también si el vendedor incluye el módulo USB en formato USB-A dual (12W) o la revisión más reciente con puerto USB-C, ya que la diferencia de precio suele ser mínima. Por último, recuerda que ningún adaptador SKROSS convierte el voltaje de 110V a 230V: todos los aparatos que enchufes en su toma frontal deben indicar '100-240V' en su etiqueta de alimentación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El SKROSS PRO World & USB convierte el voltaje de 220V a 110V?",
+      "answer": "No. Es un adaptador pasivo de clavijas con fusible de protección, no un transformador de voltaje. Los equipos que conectes deben soportar 100-240V de fábrica."
+    },
+    {
+      "question": "¿Sirve para enchufar un secador de pelo en Estados Unidos o Europa?",
+      "answer": "En Europa (230V) soporta hasta 1610W, justo para secadores pequeños. En Estados Unidos (110V) su límite de 7A baja a 770W, por lo que un secador estándar fundirá el fusible de inmediato."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre SKROSS PRO World y SKROSS PRO Light?",
+      "answer": "El PRO World es de 3 polos (con toma de tierra real) y cubre enchufes de Suiza, Italia y Brasil. El PRO Light es de 2 polos (sin toma de tierra) y resulta más compacto para cargadores simples."
+    },
+    {
+      "question": "¿Se puede cambiar el fusible si se quema durante un viaje?",
+      "answer": "Sí, en la parte inferior o lateral del bloque cuenta con una tapa roscada o extraíble que permite reemplazar el fusible de 7A fácilmente sin herramientas complejas."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-nano-travel-adapter-5-en-1-analisis",
+    "epicka-ta-105-max-75w-gan-adaptador-viaje-analisis",
+    "mejores-adaptadores-enchufe-universales-viaje",
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis"
+  ]
+}

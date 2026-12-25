@@ -1,0 +1,201 @@
+{
+  "id": 46,
+  "slug": "que-es-tecnologia-gan-cargadores-viaje-reparto-vatios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Tecnología GaN en Cargadores de Viaje: Cómo Reparte los Vatios y Por Qué Se Reinicia",
+  "metaDescription": "Guía técnica clara y verificada sobre que es tecnologia gan cargadores viaje reparto potencia: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "que es tecnologia gan cargadores viaje reparto potencia",
+  "secondaryKeywords": [
+    "que es tecnologia gan",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre que es tecnologia gan cargadores viaje reparto potencia con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "Anker Prime 100W GaN A2688",
+    "UGREEN Nexode 100W 4-Port"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Clavijas Tipo A/C/G según versión + adaptador pasivo si viajas",
+    "voltage": "100–240V ~ 50/60Hz (Dual Voltage universal en todos los GaN)",
+    "frequency": "50/60 Hz compatible",
+    "adapterNeededFromSpain": "Solo adaptador mecánico fuera de Europa si usas versión clavija EU",
+    "adapterNeededFromLatamUS": "Solo adaptador mecánico fuera de América si usas versión clavija US",
+    "keyAlert": "El breve corte de 1 segundo al enchufar otro cable en un cargador GaN NO es un fallo: es la renegociación obligatoria del protocolo USB-C Power Delivery."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1402,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tecnología GaN (nitruro de galio) sustituye al silicio tradicional en los cargadores de viaje, permitiendo conmutar la corriente con mucha menos pérdida de calor y reduciendo el tamaño hasta en un 50%. Sus varios puertos USB-C comparten un presupuesto total de vatios (por ejemplo, 100W); al conectar un segundo dispositivo, el cargador se reinicia un segundo para renegociar el voltaje y repartir la potencia de forma segura.",
+  "comparisonTable": {
+    "caption": "Ejemplo real de reparto dinámico de potencia en un cargador GaN de 100W (3–4 puertos)",
+    "headers": [
+      "Puertos conectados",
+      "USB-C 1 (Principal)",
+      "USB-C 2",
+      "USB-C 3 / USB-A",
+      "Potencia total"
+    ],
+    "rows": [
+      [
+        "1 dispositivo (Portátil)",
+        "100W (20V 5A)",
+        "—",
+        "—",
+        "100W"
+      ],
+      [
+        "2 dispositivos (Portátil + Móvil)",
+        "65W (20V 3.25A)",
+        "35W / 30W PD",
+        "—",
+        "95W – 100W"
+      ],
+      [
+        "3 dispositivos (Laptop + Tablet + Móvil)",
+        "45W (20V 2.25A)",
+        "30W PD",
+        "18W – 22.5W",
+        "93W – 97.5W"
+      ],
+      [
+        "4 dispositivos a la vez",
+        "45W",
+        "30W",
+        "15W compartidos (5V 3A)",
+        "90W máx."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker Prime 100W GaN A2688",
+      "badge": "Mejor GaN compacto 100W",
+      "bestFor": "Viajeros con MacBook Pro/Air + móvil que buscan el mínimo volumen posible",
+      "plugStandard": "Clavija plegable US o fija EU según versión",
+      "voltage": "100–240V ~ 50/60Hz",
+      "powerOrCapacity": "100W totales (2 USB-C + 1 USB-A)",
+      "priceRange": "55 € – 75 € / $60 – $80 USD",
+      "keySpecs": [
+        "Arquitectura GaNPrime con tamaño equivalente a unos AirPods Pro",
+        "2 puertos USB-C capaces de entregar 100W cada uno en uso individual",
+        "Monitorización térmica ActiveShield 2.0 (3 millones de mediciones al día)"
+      ],
+      "pros": [
+        "Mantiene 65W + 35W al conectar portátil y teléfono simultáneamente",
+        "Pesa apenas 170 gramos y cabe en el bolsillo del pantalón",
+        "Excelente estabilidad en enchufes de trenes y aviones con poco agarre"
+      ],
+      "cons": [
+        "Solo incluye 3 puertos (2 USB-C y 1 USB-A)",
+        "Alcanza temperaturas cálidas (50–55 °C) bajo carga sostenida de 100W"
+      ],
+      "analysis": "El Anker Prime 100W GaN A2688 ejemplifica la madurez del nitruro de galio aplicado al equipaje ligero. Su gran ventaja práctica al viajar reside en la simetría de sus dos puertos USB-C: cualquiera de los dos entrega 100W completos si conectas un solo equipo, y al enchufar el móvil en el segundo puerto renegocia en apenas un segundo a 65W + 35W. Gracias a su centro de gravedad pegado a la pared, no se cae de los tomacorrientes gastados de hoteles o cafeterías, sustituyendo con creces a tres cargadores convencionales.",
+      "queryES": "Anker Prime 100W GaN A2688",
+      "queryUS": "Anker Prime 100W GaN charger"
+    },
+    {
+      "name": "UGREEN Nexode 100W 4-Port",
+      "badge": "Mejor 4 puertos para hotel",
+      "bestFor": "Cargar portátil, tablet, móvil y reloj/auriculares desde un único enchufe",
+      "plugStandard": "Clavija fija EU (Tipo C/F) o plegable US (Tipo A)",
+      "voltage": "100–240V ~ 50/60Hz",
+      "powerOrCapacity": "100W totales (3 USB-C + 1 USB-A)",
+      "priceRange": "42 € – 58 € / $45 – $62 USD",
+      "keySpecs": [
+        "3 puertos USB-C (C1/C2 hasta 100W, C3 hasta 22.5W) + 1 USB-A (22.5W)",
+        "Chip GaN de alta eficiencia con soporte PD 3.0, PPS 45W y QC 4+",
+        "Carcasa gris metalizada con buena disipación pasiva de calor"
+      ],
+      "pros": [
+        "Cuatro salidas reales que cubren todo el ecosistema de viaje",
+        "Reparto inteligente 45W + 30W + 20W al cargar tres equipos a la vez",
+        "Precio muy competitivo frente a cargadores originales de portátiles"
+      ],
+      "cons": [
+        "Más pesado (~235 g) y largo que el Anker Prime 100W",
+        "En tomas de pared verticales muy flojas puede cabecear ligeramente"
+      ],
+      "analysis": "Si sueles viajar con cuatro dispositivos diarios (laptop, teléfono, tablet y reloj inteligente o cámara), el UGREEN Nexode 100W de 4 puertos ofrece una versatilidad difícil de superar. Permite asignar 100W íntegros a un ordenador exigente cuando trabajas, o dividir la energía por la noche en 45W + 30W + 10.5W + 10.5W para que todo amanezca al 100% usando un único tomacorriente del hotel. Al ser multivoltaje 100–240V, basta acoplarle un adaptador mecánico simple en destinos con otro tipo de clavija.",
+      "queryES": "UGREEN Nexode 100W 4 puertos GaN",
+      "queryUS": "UGREEN Nexode 100W 4-Port GaN charger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-nitruro-de-galio-gan",
+      "heading": "Qué es el nitruro de galio (GaN) y por qué encoge tanto los cargadores",
+      "paragraphs": [
+        "Durante décadas, todos los cargadores de portátiles y teléfonos se fabricaron con transistores de silicio (Si). El silicio tiene una limitación física conocida como banda prohibida (bandgap) de 1.1 eV: cuando conmuta corriente a altas frecuencias genera bastante calor, lo que obliga a espaciar los componentes internos y rodearlos de disipadores pesados para que no se derritan.",
+        "El nitruro de galio (GaN) es un material semiconductor cristalino con una banda prohibida de 3.4 eV (más del triple que el silicio). Esto permite que los electrones circulen con mucha menor resistencia y que el cargador conmute la corriente mucho más rápido. Como resultado, el transformador interno puede ser diminuto y se desperdicia mucha menos energía en forma de calor, logrando meter 100W en un cubo que antes apenas daba 30W."
+      ]
+    },
+    {
+      "id": "por-que-se-reinicia-al-conectar-segundo-cable",
+      "heading": "Por qué se desconecta 1 segundo al enchufar otro cable (y por qué es normal)",
+      "paragraphs": [
+        "Una de las dudas más repetidas entre quienes estrenan un cargador GaN multipuerto es notar que, cuando están cargando su portátil y conectan el móvil al segundo puerto, la pantalla del ordenador avisa de que dejó de cargar durante un segundo y luego vuelve a cargar con normalidad.",
+        "No se trata de un defecto de fábrica ni de un mal contacto. El estándar USB-C Power Delivery (PD) prohíbe entregar voltajes distintos sin una negociación digital previa. Si el cargador estaba entregando 100W (20V × 5A) por el puerto 1 y detecta un nuevo cable en el puerto 2, el microcontrolador interno corta temporalmente la línea VBUS de 20V, recalcula el reparto (por ejemplo, 65W en el puerto 1 y 35W en el puerto 2) y vuelve a activar la corriente para no quemar un dispositivo nuevo enviándole 20V por error."
+      ],
+      "callout": {
+        "label": "Cuándo evitar el reinicio",
+        "text": "Si conectas un aparato sin batería propia (como una consola retro o una Raspberry Pi alimentada directo por USB-C), ese corte de 1 segundo al enchufar otro móvil la apagará de golpe. Para equipos sin batería usa un puerto dedicado o enchufa todo antes de encenderlo."
+      }
+    },
+    {
+      "id": "regla-cable-100w-emarker",
+      "heading": "El cuello de botella oculto: necesitas cables con chip E-Marker para pasar de 60W",
+      "paragraphs": [
+        "De nada sirve comprar un cargador GaN de 100W o 140W si luego utilizas un cable USB-C económico de 3 amperios. Por especificación técnica del USB-IF, cualquier cable USB-C estándar sin chip identificador interno queda bloqueado a un máximo de 60W (20V × 3A).",
+        "Para desbloquear los 100W (20V × 5A) o los 140W/240W del estándar PD 3.1, el cable debe incorporar un pequeño microchip llamado E-Marker en la cabeza del conector que le confirma al cargador GaN que el grosor de sus hilos de cobre soporta 5 amperios sin recalentarse."
+      ],
+      "bullets": [
+        "Cables de móvil estándar: limitados a 60W (20V 3A) aunque tu cargador sea de 100W.",
+        "Cables certificados 100W / 240W: llevan chip E-Marker obligatorio para pasar de 3A a 5A.",
+        "Comprueba que el cable indique '100W', '5A' o '240W PD 3.1' en la ficha técnica."
+      ]
+    },
+    {
+      "id": "cuantos-vatios-necesitas-segun-tu-viaje",
+      "heading": "Cuántos vatios GaN elegir según tu equipaje: 35W, 65W, 100W o 140W",
+      "paragraphs": [
+        "Elegir la potencia adecuada ahorra dinero y peso en la mochila. Si solo viajas con smartphone, auriculares y reloj inteligente, un cargador GaN compacto de 30W–45W con dos puertos USB-C es más que suficiente. Si añades un MacBook Air o un portátil de oficina estándar (13–14 pulgadas), el punto dulce universal está en los 65W.",
+        "En cambio, si trabajas con un MacBook Pro de 14 o 16 pulgadas, un portátil gaming ligero o necesitas cargar a la vez un laptop de 65W y una tablet o móvil a carga rápida durante una escala corta de aeropuerto, dar el salto a un GaN de 100W o 140W marca la diferencia práctica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los cargadores GaN son compatibles con cualquier voltaje del mundo?",
+      "answer": "Sí. Prácticamente todos los cargadores GaN de marcas reconocidas (Anker, UGREEN, Baseus, Satechi, Belkin) están diseñados con fuentes conmutadas de 100–240V y 50/60Hz. Funcionan igual en Japón (100V), Estados Unidos y México (120V) o Europa y Argentina (230V) usando solo un adaptador de clavija física."
+    },
+    {
+      "question": "¿Es normal que un cargador GaN se caliente bastante al cargar a 100W?",
+      "answer": "Sí, es normal que esté tibio o caliente al tacto (entre 45 °C y 60 °C en la carcasa) cuando entrega 100W continuos, porque concentra mucha potencia en un volumen muy pequeño. Las marcas serias incluyen sensores térmicos que reducen la potencia si se acerca al límite seguro."
+    },
+    {
+      "question": "¿Un cargador GaN de 100W puede dañar la batería de mi móvil o auriculares?",
+      "answer": "No. El cargador no 'empuja' 100W a la fuerza; es el teléfono o el auricular quien solicita exactamente los voltios y amperios que admite (por ejemplo, 5W para unos AirPods o 27W para un iPhone). El protocolo USB-C PD garantiza una entrega segura."
+    },
+    {
+      "question": "¿Por qué algunos cargadores GaN dicen '100W' pero no cargan dos portátiles a 100W a la vez?",
+      "answer": "Porque 100W es el presupuesto total máximo compartido entre todos los puertos, no la suma de cada puerto a la vez. Si conectas dos portátiles a un GaN de 100W, el cargador repartirá la energía (habitualmente 65W + 30W o 45W + 45W) para no superar el límite de 100W."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

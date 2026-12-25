@@ -1,0 +1,228 @@
+{
+  "id": 152,
+  "slug": "que-enchufe-se-usa-en-sri-lanka",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Sri Lanka: Tipo D, G y M (230V 50Hz)",
+  "metaDescription": "Descubre que enchufe se usa en sri lanka: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en sri lanka",
+  "secondaryKeywords": [
+    "adaptador enchufe sri lanka",
+    "voltaje en sri lanka",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en sri lanka con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Ceptics India Type D Grounded",
+    "TESSAN Adaptador Tipo G UK"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo D, Tipo G y Tipo M",
+    "voltage": "230V",
+    "frequency": "50Hz",
+    "adapterNeededFromSpain": "Sí (recomendado Tipo D y Tipo G)",
+    "adapterNeededFromLatamUS": "Sí (Tipo D/G obligatorio; convertidor solo en 110V)",
+    "keyAlert": "Desde agosto de 2017 el estándar oficial para nuevas tomas es el Tipo G británico, pero hoteles antiguos y casas de huéspedes mantienen Tipo D y Tipo M."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1573,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Sri Lanka se utilizan enchufes de Tipo D (tres clavijas redondas en triángulo), Tipo G (tres clavijas rectangulares estilo británico) y Tipo M (similar al D pero más grande) con un voltaje estándar de 230V y frecuencia de 50Hz. Necesitarás adaptador si viajas desde España o cualquier país de Latinoamérica y EE. UU.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica para viajar a Sri Lanka (230V / 50Hz) según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Clavija local",
+      "Voltaje local",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?",
+      "Recomendación práctica"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (Schuko)",
+        "230V / 50Hz",
+        "Sí (Tipo D y G)",
+        "No",
+        "Lleva adaptador Tipo D y Tipo G; el voltaje coincide."
+      ],
+      [
+        "México",
+        "Tipo A / B",
+        "127V / 60Hz",
+        "Sí (Tipo D y G)",
+        "Solo si tu aparato es 110-127V fijo",
+        "Revisa etiquetas 100-240V en portátil, móvil y cámara."
+      ],
+      [
+        "Colombia",
+        "Tipo A / B",
+        "110V / 60Hz",
+        "Sí (Tipo D y G)",
+        "Solo si tu aparato es 110V fijo",
+        "Evita llevar secadores o planchas de 110V sin convertidor."
+      ],
+      [
+        "Argentina",
+        "Tipo I / C",
+        "220V / 50Hz",
+        "Sí (Tipo D y G)",
+        "No",
+        "Voltaje compatible; usa adaptador con toma de tierra."
+      ],
+      [
+        "Chile",
+        "Tipo C / L",
+        "220V / 50Hz",
+        "Sí (Tipo D y G)",
+        "No",
+        "El voltaje es seguro; las clavijas chilenas no encajan en G ni D."
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C",
+        "220V / 60Hz",
+        "Sí (Tipo D y G)",
+        "No (salvo motores sensibles a 50Hz)",
+        "Electrónica moderna funciona sin problema con adaptador."
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B",
+        "120V / 60Hz",
+        "Sí (Tipo D y G)",
+        "Solo si tu aparato es 120V fijo",
+        "Cargadores USB-C y laptops son multivoltaje; solo adapta clavija."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ceptics India Type D Grounded",
+      "badge": "Especial para Tipo D",
+      "bestFor": "Alojamientos tradicionales, guesthouses y trenes en Sri Lanka",
+      "plugStandard": "Entrada universal / Salida Tipo D (con tierra)",
+      "voltage": "100-250V (solo adaptador, no convierte voltaje)",
+      "powerOrCapacity": "Hasta 10A / 2500W",
+      "priceRange": "10 € - 16 € / $11 - $18 USD",
+      "keySpecs": [
+        "Clavija Tipo D de tres pines redondos con toma de tierra",
+        "Entrada frontal compatible con Tipo A, B, C, E, F e I",
+        "Diseño ultracompacto con indicador LED de corriente",
+        "Construcción robusta para tomas de pared desgastadas"
+      ],
+      "pros": [
+        "Ajuste firme en enchufes antiguos donde los adaptadores universales se caen",
+        "Permite conectar cargadores de portátil con toma de tierra",
+        "Peso mínimo en la mochila y sin piezas móviles frágiles"
+      ],
+      "cons": [
+        "No incluye puertos USB integrados",
+        "No sirve para tomas modernas Tipo G sin un segundo adaptador"
+      ],
+      "analysis": "El Ceptics Tipo D con toma de tierra resuelve el punto más frustrante de viajar por Sri Lanka: las tomas de pared antiguas de tres agujeros redondos en hoteles rurales de Ella, Kandy o Sigiriya. Al ser un bloque sólido sin mecanismos deslizantes, no cede por el peso de un cargador de laptop o una regleta pequeña. Como la entrada frontal acepta tanto clavijas planas americanas como europeas Tipo C/F, resulta útil tanto para viajeros de España como de México o Colombia.",
+      "queryES": "Ceptics adaptador Tipo D India Sri Lanka",
+      "queryUS": "Ceptics India Type D Grounded Adapter"
+    },
+    {
+      "name": "TESSAN Adaptador Tipo G UK",
+      "badge": "Para hoteles modernos",
+      "bestFor": "Hoteles nuevos en Colombo, Galle y resorts costeros",
+      "plugStandard": "Entrada europea/universal / Salida Tipo G (Reino Unido)",
+      "voltage": "100-250V (solo adaptador)",
+      "powerOrCapacity": "Hasta 13A / 3250W + 2x USB-A y 1x USB-C",
+      "priceRange": "15 € - 22 € / $16 - $24 USD",
+      "keySpecs": [
+        "Clavija Tipo G de tres pines rectangulares con fusible integrado",
+        "Toma frontal AC + puertos USB integrados para móvil y reloj",
+        "Protección contra sobrecargas en hoteles con red inestable",
+        "Cuerpo compacto que no bloquea el interruptor de la pared"
+      ],
+      "pros": [
+        "Cubierto el nuevo estándar oficial de Sri Lanka en hoteles recientes",
+        "Permite cargar el móvil por USB sin ocupar el enchufe principal",
+        "Fusible reemplazable para mayor seguridad ante picos de tensión"
+      ],
+      "cons": [
+        "No encaja en las tomas antiguas Tipo D ni Tipo M",
+        "La potencia USB es básica para cargar un portátil moderno"
+      ],
+      "analysis": "Desde la transición normativa hacia el estándar británico en Sri Lanka, casi todos los hoteles reformados en Colombo, Negombo y la costa sur instalan tomas Tipo G con interruptor lateral. El adaptador TESSAN Tipo G destaca porque deja libre la toma de corriente principal mientras aporta salidas USB directas para el celular, los auriculares o la cámara de acción. Llevar este modelo junto a un adaptador Tipo D compacto garantiza cobertura total en todo el país.",
+      "queryES": "TESSAN adaptador enchufe Tipo G UK USB",
+      "queryUS": "TESSAN UK Type G Travel Plug Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tipos de clavija exactos en Sri Lanka: D, G y M",
+      "paragraphs": [
+        "Si te preguntas qué enchufe se usa en Sri Lanka, la respuesta tiene tres nombres propios: Tipo D, Tipo G y Tipo M. Durante décadas, la isla heredó el sistema colonial británico antiguo basado en clavijas redondas de tres pines en triángulo: el Tipo D (5 amperios, pines medianos) para iluminación y dispositivos pequeños, y el Tipo M (15 amperios, pines más gruesos y separados) para aires acondicionados, calentadores o electrodomésticos potentes.",
+        "En agosto de 2017, la Autoridad de Servicios Públicos de Sri Lanka aprobó una reforma para unificar todas las instalaciones nuevas bajo el estándar Tipo G, idéntico al del Reino Unido, con tres clavijas rectangulares dispuestas en triángulo y fusible interno. En la práctica, esto significa que en un mismo viaje te encontrarás tomas Tipo G en el aeropuerto de Bandaranaike y hoteles modernos, pero seguirás viendo tomas Tipo D en alojamientos familiares y trenes."
+      ],
+      "bullets": [
+        "Tipo D: tres clavijas redondas dispuestas en triángulo; muy común en casas de huéspedes y hoteles de montaña.",
+        "Tipo G: tres clavijas rectangulares gruesas; obligatorio en construcciones nuevas y hoteles internacionales.",
+        "Tipo M: tres clavijas redondas mucho más grandes que el Tipo D; reservado para tomas de alta potencia."
+      ],
+      "callout": {
+        "label": "Truco de viajero en Sri Lanka",
+        "text": "Muchos enchufes Tipo G en Sri Lanka incorporan un pequeño interruptor basculante justo al lado de la toma. Si conectas tu cargador y no recibe corriente, revisa que el interruptor esté bajado en posición ON."
+      }
+    },
+    {
+      "heading": "Voltaje, frecuencia y riesgos reales en la red eléctrica",
+      "paragraphs": [
+        "La red eléctrica de Sri Lanka opera a 230V y 50Hz. Para quien viaja desde España, Argentina o Chile, el voltaje es prácticamente idéntico al doméstico, por lo que el riesgo de quemar un aparato por diferencia de tensión es nulo. El problema en Sri Lanka no suele ser el voltaje nominal, sino la estabilidad de la línea en zonas rurales o durante tormentas monzónicas.",
+        "Durante las épocas de lluvias intensas o cortes programados, algunos hoteles activan generadores diésel que provocan microcortes o ligeras fluctuaciones al conmutar la red. Por eso conviene evitar conectar un portátil directamente sin protección y, si vas a pasar varias semanas recorriendo la isla, añadir un cargador GaN de buena calidad o una regleta pequeña con protección básica frente a picos."
+      ]
+    },
+    {
+      "heading": "Diferencias prácticas si viajas desde España frente a Latinoamérica y EE. UU.",
+      "paragraphs": [
+        "Quienes vuelan desde España llevan clavijas europeas Tipo C (dos pines finos) o Tipo F Schuko (dos pines gruesos con tierra lateral). Aunque algunas personas intentan forzar un enchufe Tipo C fino en una toma Tipo D usando un bolígrafo para abrir el obturador de tierra en una toma Tipo G, es una práctica insegura que provoca chispazos y falso contacto. Lo correcto es llevar siempre adaptador dedicado Tipo D y Tipo G.",
+        "Para viajeros de México, Colombia, Ecuador o Estados Unidos (110V–127V y 60Hz), el punto crítico es doble: además del adaptador físico, deben comprobar que cada dispositivo indique INPUT: 100-240V ~ 50/60Hz en su etiqueta. Los cargadores de móvil, cámaras y laptops cumplen esa norma, pero un aparato de 110V fijo se quemará al instante en los 230V de Sri Lanka. En Perú (220V/60Hz), el voltaje sí es compatible, aunque las clavijas Tipo A y B siguen exigiendo adaptador."
+      ]
+    },
+    {
+      "heading": "Qué pasa con secadores de pelo, planchas Dyson/GHD y portátiles",
+      "paragraphs": [
+        "Los ordenadores portátiles y cargadores USB-C actuales funcionan entre 100V y 240V, así que en Sri Lanka solo requieren un adaptador físico que soporte bien su peso sin salirse de la pared. Si viajas con varios dispositivos (cámara, dron, reloj y teléfono), lo más cómodo es conectar una regleta de viaje compacta o un cargador multipuerto GaN al adaptador de pared.",
+        "Con secadores de pelo y planchas de cabello de gama alta como Dyson Airwrap, Dyson Supersonic o GHD hay que extremar la precaución. Estos aparatos NO suelen ser multivoltaje: una plancha o secador comprado en España o Argentina (220-240V) funcionará sin problemas con un adaptador Tipo D o G adecuado en amperaje. En cambio, si tu Dyson o secador fue comprado en México, Colombia o EE. UU. (110-120V), no funcionará ni con un simple adaptador ni con un convertidor de viaje ligero, ya que superan los 1600W y se dañarán o dispararán los plomos del hotel."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve un adaptador universal cualquiera en Sri Lanka?",
+      "answer": "La mayoría de adaptadores universales cubren el Tipo G (UK), pero muchos no incluyen el Tipo D de tres clavijas redondas. Si vas a alojarte fuera de los grandes resorts de Colombo o Galle, conviene llevar un adaptador específico Tipo D además del universal para no quedarte sin carga en casas rurales."
+    },
+    {
+      "question": "¿Es cierto que las clavijas europeas Tipo C entran en los enchufes de Sri Lanka?",
+      "answer": "En algunas tomas Tipo D desgastadas pueden entrar de forma precaria, pero quedan flojas y con riesgo de arco eléctrico. En las tomas Tipo G modernas no entran porque los orificios rectangulares están bloqueados por seguridad hasta que entra la clavija superior de tierra."
+    },
+    {
+      "question": "¿Puedo usar mi secador o plancha GHD de España en Sri Lanka?",
+      "answer": "Sí, siempre que sea un modelo europeo de 220-240V y uses un adaptador Tipo G o Tipo D que soporte al menos 10A-13A. Evita adaptadores baratos sin fusible o de plástico fino para aparatos térmicos de más de 1500W."
+    },
+    {
+      "question": "¿Necesito convertidor de voltaje si viajo desde México o Colombia?",
+      "answer": "No lo necesitas para tu móvil, tablet, cámara o laptop porque casi todos son multivoltaje (100-240V). Solo requerirías convertidor para aparatos de 110V exclusivos, aunque en resistencias térmicas como secadores es más seguro usar el del hotel."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

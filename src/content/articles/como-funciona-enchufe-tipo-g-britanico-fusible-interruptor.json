@@ -1,0 +1,197 @@
+{
+  "id": 138,
+  "slug": "como-funciona-enchufe-tipo-g-britanico-fusible-interruptor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Enchufe Tipo G Británico: Por Qué Lleva Fusible Interno (3A/13A) e Interruptor en Pared",
+  "metaDescription": "Guía técnica clara y verificada sobre como funciona enchufe tipo g britanico fusible: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "como funciona enchufe tipo g britanico fusible",
+  "secondaryKeywords": [
+    "como funciona enchufe tipo",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre como funciona enchufe tipo g britanico fusible con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Tipo G UK",
+    "SKROSS Country Adapter UK"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo G (estándar británico BS 1363 de 3 clavijas rectangulares en triángulo)",
+    "voltage": "230V (tolerancia 230V +10% / -6%)",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "Sí, necesitas adaptador físico de Tipo C/F a Tipo G. El voltaje y la frecuencia coinciden con España.",
+    "adapterNeededFromLatamUS": "Sí, necesitas adaptador a Tipo G desde toda América. Además, revisa que tus aparatos sean 100–240V si vienes de países de 110–127V.",
+    "keyAlert": "La clavija de tierra superior (más larga) desbloquea mecánicamente los obturadores de seguridad; nunca fuerces un enchufe europeo de 2 patas sin adaptador."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1471,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El enchufe Tipo G británico (norma BS 1363) es considerado el más seguro del mundo porque integra un fusible reemplazable (habitualmente de 3A o 13A) dentro de cada clavija para proteger el cable del aparato, obturadores internos que solo se abren con el pin largo de tierra y un interruptor en la toma de pared.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de seguridad: Tipo G británico frente a Tipo F (Europa) y Tipo B (América)",
+    "headers": [
+      "Elemento de seguridad",
+      "Tipo G (BS 1363 · UK/Singapur)",
+      "Tipo F Schuko (España/Europa)",
+      "Tipo B NEMA (EE. UU./Latam)"
+    ],
+    "rows": [
+      [
+        "Fusible dentro de la clavija",
+        "Sí, obligatorio (BS 1362 de 3A, 5A o 13A)",
+        "No (protección solo en cuadro eléctrico)",
+        "No (salvo luces navideñas o cables especiales)"
+      ],
+      [
+        "Obturadores infantiles",
+        "Sí, activados por el pin superior de tierra",
+        "En tomas modernas (no en todas las antiguas)",
+        "Solo en tomas Tamper-Resistant recientes"
+      ],
+      [
+        "Interruptor en toma de pared",
+        "Estándar casi universal en cada enchufe",
+        "Muy raro en instalaciones domésticas",
+        "Raro (salvo tomas controladas por pared)"
+      ],
+      [
+        "Pines aislados parcialmente",
+        "Sí, funda plástica en base de fase y neutro",
+        "Solo en Tipo C Europlug",
+        "No (metal expuesto en toda la pata)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Tipo G UK",
+      "badge": "Recomendado con USB",
+      "bestFor": "Viajeros que visitan Reino Unido, Irlanda, Singapur, Dubái o Hong Kong y quieren toma AC más puertos USB seguros",
+      "plugStandard": "Salida Tipo G con fusible integrado y obturadores",
+      "voltage": "100–250V (hasta 2,500W–3,250W)",
+      "powerOrCapacity": "10A–13A AC + USB-A / USB-C integrados",
+      "priceRange": "15–24 EUR / USD",
+      "keySpecs": [
+        "Clavija Tipo G sólida con pin superior de tierra para abrir obturadores sin forzar",
+        "Fusible interno reemplazable de protección contra sobrecargas",
+        "Pines de fase y neutro con aislamiento parcial conforme a BS 1363",
+        "Puertos USB adicionales para cargar móvil y auriculares"
+      ],
+      "pros": [
+        "Evita los peligrosos trucos de empujar el obturador con objetos metálicos o plásticos",
+        "Sujeción firme en tomas de pared británicas y singapurenses",
+        "Multifunción práctica en hoteles con un solo enchufe libre"
+      ],
+      "cons": [
+        "Uso exclusivo en países con estándar Tipo G",
+        "No modifica el voltaje de entrada"
+      ],
+      "analysis": "El TESSAN Adaptador Tipo G UK resuelve de forma limpia las exigencias mecánicas y eléctricas del sistema británico BS 1363. Su clavija superior cumple con la longitud exacta para accionar los obturadores de la pared sin atascos, y su cuerpo incluye fusible de seguridad integrado. Resulta mucho más estable que los adaptadores universales con pestañas deslizantes cuando conectas cargadores de portátil pesados, y además suma puertos USB para no depender de un único tomacorriente en el hotel.",
+      "queryES": "TESSAN Adaptador UK Tipo G USB",
+      "queryUS": "TESSAN UK Travel Plug Adapter Type G"
+    },
+    {
+      "name": "SKROSS Country Adapter UK",
+      "badge": "Certificación de 13A real",
+      "bestFor": "Quienes conectan aparatos con toma de tierra o alto consumo europeo (230V) como secadores o estaciones de trabajo",
+      "plugStandard": "Salida Tipo G con toma de tierra real y fusible BS 1362",
+      "voltage": "100–250V (hasta 13A)",
+      "powerOrCapacity": "Hasta 2,990W a 230V",
+      "priceRange": "18–28 EUR / USD",
+      "keySpecs": [
+        "Fusible británico reemplazable certificado de 13 amperios",
+        "Conexión de tierra continua para clavijas Schuko y NEMA Tipo B",
+        "Base parcialmente aislada en fase y neutro para evitar descargas al desenchufar",
+        "Carcasa ignífuga de ingeniería suiza"
+      ],
+      "pros": [
+        "Soporta cargas exigentes de forma continua sin sobrecalentarse",
+        "Cumple estrictamente la normativa de seguridad de Reino Unido y la Commonwealth",
+        "Tamaño muy compacto para llevar siempre en la mochila"
+      ],
+      "cons": [
+        "No incorpora puertos USB en la versión estándar",
+        "Precio superior al de adaptadores genéricos"
+      ],
+      "analysis": "Si viajas con equipos que exigen toma de tierra real o que superan los 1,500W en destino de 230V, el SKROSS Country Adapter UK es una referencia en fiabilidad. Mientras muchos adaptadores económicos de bazar carecen de fusible o dejan expuestas las puntas metálicas sin aislamiento, este modelo respeta cada milímetro de la norma BS 1363 e incorpora un fusible intercambiable de 13A accesible.",
+      "queryES": "SKROSS Country Adapter UK Tipo G",
+      "queryUS": "SKROSS Country Adapter UK Type G"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-bs-1363",
+      "heading": "Anatomía del Tipo G: por qué el pin de tierra es más largo",
+      "paragraphs": [
+        "Cuando miras un enchufe británico Tipo G (regulado por la norma BS 1363 desde 1947), llama la atención el tamaño de sus tres patas rectangulares y, sobre todo, que la clavija superior de tierra sea varios milímetros más larga que las dos inferiores. No es un capricho estético: al introducir el enchufe en la pared, esa pata larga entra primero y empuja una palanca interna que abre las compuertas de plástico (obturadores) que cubren los orificios de fase y neutro.",
+        "Gracias a este mecanismo, si un niño intenta meter un clip o un destornillador en los agujeros de corriente, las compuertas permanecen bloqueadas. Además, al desenchufar, las patas de corriente pierden contacto antes de que se desconecte la tierra, y la base de dichas patas viene recubierta de plástico negro aislante para que tus dedos nunca toquen metal vivo si la clavija queda medio sacada."
+      ],
+      "bullets": [
+        "Países donde encontrarás el Tipo G: Reino Unido, Irlanda, Singapur, Emiratos Árabes Unidos (Dubái), Hong Kong, Malasia, Malta y Chipre.",
+        "Los enchufes Tipo G antiguos de dos patas para afeitadoras (en baños) son una excepción de baja potencia que acepta clavijas europeas Tipo C, pero nunca sirven para secadores ni portátiles."
+      ]
+    },
+    {
+      "id": "por-que-lleva-fusible",
+      "heading": "El misterio del fusible interno (3A vs 13A) y el circuito en anillo",
+      "paragraphs": [
+        "La razón por la que cada clavija Tipo G es tan voluminosa reside en su interior: aloja un fusible cerámico reemplazable (norma BS 1362). Su existencia se explica por la historia de la posguerra británica. Para ahorrar cobre al reconstruir las viviendas en los años cuarenta, Reino Unido adoptó el cableado en anillo (ring circuit), donde un único circuito robusto de 30A o 32A alimenta todos los enchufes de una planta.",
+        "Si conectaras una lámpara de mesa con un cable fino a una línea protegida solo por un disyuntor de 32A en el cuadro eléctrico, un cortocircuito en la lámpara derretiría el cable antes de que saltara el automático de la pared. Colocando un fusible de 3A dentro del enchufe de la lámpara (para aparatos de hasta ~700W) o un fusible de 13A en el enchufe de un hervidor o secador (hasta ~3,000W), el propio enchufe corta la corriente al instante."
+      ],
+      "callout": {
+        "label": "Regla práctica con el fusible",
+        "text": "Muchos adaptadores de viaje universales llevan un fusible de 8A o 10A (con otro de repuesto oculto en el lateral). Si conectas un secador de 2,200W a 230V (9.5A), un adaptador de 8A fundirá su fusible en minutos; verifica siempre el amperaje máximo antes de enchufar aparatos de calor."
+      }
+    },
+    {
+      "id": "interruptor-en-pared",
+      "heading": "Por qué casi todas las tomas Tipo G llevan interruptor individual",
+      "paragraphs": [
+        "Otra sorpresa habitual al viajar a Londres, Dublín, Singapur o Dubái es conectar el teléfono por la noche y descubrir a la mañana siguiente que no ha cargado nada. La gran mayoría de bases Tipo G en pared incorporan un interruptor basculante al lado de la toma.",
+        "Este interruptor permite cortar físicamente la fase antes de extraer o insertar un enchufe de alto consumo sin producir arcos eléctricos ni chispazos, y facilita apagar electrodomésticos en espera sin desenchufarlos. En muchos hoteles, el interruptor hacia abajo indica encendido (suele verse una pequeña marca roja o naranja) y hacia arriba indica apagado."
+      ]
+    },
+    {
+      "id": "errores-viajeros-adaptadores",
+      "heading": "Errores peligrosos que cometen los viajeros con el enchufe Tipo G",
+      "paragraphs": [
+        "El error más extendido y peligroso consiste en introducir la punta de un bolígrafo, una llave o el extremo plástico de un cepillo en el orificio superior de tierra para abrir los obturadores y encajar a la fuerza un enchufe europeo de dos patas redondas (Tipo C). Aunque mecánicamente pueda parecer que entra, las patas redondas hacen mal contacto con los bornes planos británicos, generan chispas por sobrecalentamiento y anulan el fusible de protección.",
+        "El segundo fallo frecuente es comprar adaptadores turísticos sin fusible ni obturadores o con pines totalmente metálicos sin funda aislante. Invertir en un adaptador Tipo G certificado con fusible BS 1362 o en un adaptador universal de marca reconocida cuesta menos de 20 euros y protege tanto tus dispositivos como la instalación del alojamiento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi cargador no funciona en un enchufe Tipo G si el adaptador está bien puesto?",
+      "answer": "En el 90 % de los casos el motivo es el interruptor lateral de la toma de pared, que está apagado. El segundo motivo habitual es que se haya fundido el fusible interno del adaptador de viaje tras conectar un aparato que superaba su límite de amperaje."
+    },
+    {
+      "question": "¿Qué diferencia hay entre un fusible Tipo G de 3A y uno de 13A?",
+      "answer": "El fusible de 3A (habitualmente rojo) protege aparatos de bajo consumo de hasta unos 700W a 230V, como cargadores, televisores o lámparas. El de 13A (habitualmente marrón) se usa en electrodomésticos potentes de hasta 3,000W como hervidores, planchas o secadores."
+    },
+    {
+      "question": "¿Puedo usar un adaptador Tipo G sin toma de tierra para cargar mi móvil o portátil?",
+      "answer": "Los cargadores de móvil de dos patas (Tipo C o Tipo A) no usan tierra, pero el adaptador físico Tipo G sí necesita tener una tercera pata superior (aunque sea de plástico en adaptadores de clase II) para poder abrir los obturadores internos de la toma de pared."
+    },
+    {
+      "question": "¿El enchufe Tipo G sirve en toda Europa o solo en Reino Unido e Irlanda?",
+      "answer": "En Europa continental (España, Francia, Alemania, Italia) no se usa el Tipo G, sino principalmente el Tipo F (Schuko) y el Tipo C/L. El Tipo G se limita en Europa a Reino Unido, Irlanda, Malta, Chipre y Gibraltar, además de antiguos territorios británicos como Singapur o Dubái."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

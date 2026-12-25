@@ -1,0 +1,191 @@
+{
+  "id": 190,
+  "slug": "chip-e-marker-cables-usb-c-100w-240w-explicado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Qué Es el Chip E-Marker en Cables USB-C de 100W y 240W (y Por Qué tu Portátil Carga Lento)",
+  "metaDescription": "Guía técnica clara y verificada sobre chip e-marker cables usb c 100w 240w explicado: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "chip e-marker cables usb c 100w 240w explicado",
+  "secondaryKeywords": [
+    "chip e-marker cables usb",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre chip e-marker cables usb c 100w 240w explicado con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "Anker 543 Bio-Braided 240W",
+    "Belkin BoostCharge 240W CAB015"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "USB-C a USB-C (USB Power Delivery 3.0 / 3.1)",
+    "voltage": "20V (hasta 100W) | 28V–48V EPR (hasta 240W)",
+    "frequency": "Corriente Continua (CC)",
+    "adapterNeededFromSpain": "No aplica (cable universal; depende de tu cargador GaN)",
+    "adapterNeededFromLatamUS": "No aplica (cable universal; depende de tu cargador GaN)",
+    "keyAlert": "Sin chip E-Marker, cualquier cargador USB-C de 100W o 140W limita la potencia a 60W (20V 3A) por seguridad."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1100,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El chip E-Marker (Electronically Marked Cable) es un circuito integrado en el conector de los cables USB-C que informa al cargador cuánta corriente y voltaje soporta el cable con seguridad. Sin E-Marker, el estándar USB Power Delivery bloquea la carga en un máximo de 60W (3A), aunque uses un cargador de 100W o 140W.",
+  "comparisonTable": {
+    "caption": "Niveles USB Power Delivery y requisitos de chip E-Marker",
+    "headers": [
+      "Estándar USB-PD",
+      "Voltaje x Amperaje",
+      "Potencia máx.",
+      "¿Requiere E-Marker?",
+      "Qué pasa si falta el chip"
+    ],
+    "rows": [
+      [
+        "USB-PD Estándar",
+        "Hasta 20V x 3A",
+        "60 W",
+        "No",
+        "Límite seguro por defecto de todo cable básico"
+      ],
+      [
+        "USB-PD 3.0 (5A)",
+        "20V x 5A",
+        "100 W",
+        "Sí (5A)",
+        "El cargador cae automáticamente a 60W"
+      ],
+      [
+        "USB-PD 3.1 EPR 140W",
+        "28V x 5A",
+        "140 W",
+        "Sí (EPR 50V/5A)",
+        "Se limita a 60W o 100W según cable"
+      ],
+      [
+        "USB-PD 3.1 EPR 240W",
+        "48V x 5A",
+        "240 W",
+        "Sí (EPR 50V/5A)",
+        "No negocia más de 20V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker 543 Bio-Braided 240W",
+      "badge": "Más fiable para 100W–240W",
+      "bestFor": "Viajeros con MacBook Pro, portátiles USB-C o cargadores de 100W–140W sin cuellos de botella",
+      "plugStandard": "USB-C a USB-C",
+      "voltage": "Hasta 48V DC (USB-PD 3.1 EPR)",
+      "powerOrCapacity": "Hasta 240W (48V / 5A) con E-Marker",
+      "priceRange": "16€ – 22€ / $17 – $23 USD",
+      "keySpecs": [
+        "Certificación USB-IF para 240W EPR",
+        "Chip E-Marker integrado para 5A y 48V",
+        "Trenzado bio-nylon resistente",
+        "Longitudes de 0.9 m y 1.8 m"
+      ],
+      "pros": [
+        "Retrocompatible con cargadores de 20W, 45W, 65W, 100W y 140W",
+        "Muy flexible pese a soportar 5 amperios continuos",
+        "Evita caídas de carga en portátiles exigentes"
+      ],
+      "cons": [
+        "Datos limitados a USB 2.0 (480 Mbps), no transmite vídeo",
+        "Precio superior al de un cable genérico de 60W"
+      ],
+      "analysis": "El Anker 543 de 240W evita llevar cables equivocados en la maleta. Su chip E-Marker compatible con USB Power Delivery 3.1 EPR garantiza la entrega máxima tanto en cargadores actuales de 100W como en adaptadores de 140W, con un trenzado exterior pensado para resistir dobleces repetidos en viaje.",
+      "queryES": "Anker 543 cable USB C 240W",
+      "queryUS": "Anker 543 USB C cable 240W"
+    },
+    {
+      "name": "Belkin BoostCharge 240W CAB015",
+      "badge": "Certificación USB-IF oficial",
+      "bestFor": "Quienes buscan un cable certificado por USB-IF con garantía sólida",
+      "plugStandard": "USB-C a USB-C",
+      "voltage": "Hasta 48V DC (PD 3.1 EPR)",
+      "powerOrCapacity": "240W máximos (5A) con doble E-Marker",
+      "priceRange": "18€ – 25€ / $19 – $26 USD",
+      "keySpecs": [
+        "Doble chip E-Marker con control térmico",
+        "Certificación oficial USB-IF",
+        "Cubierta de nylon trenzado o silicona",
+        "Longitudes de 1 m y 2 m"
+      ],
+      "pros": [
+        "Control estricto de impedancia y temperatura en conectores",
+        "Versión de 2 metros cómoda para enchufes lejanos en hoteles",
+        "Compatible con MacBook Pro, iPad Pro y power banks de 100W+"
+      ],
+      "cons": [
+        "Solo datos USB 2.0",
+        "Cabezal algo más largo que cables finos de 60W"
+      ],
+      "analysis": "El Belkin BoostCharge de 240W integra doble chip E-Marker para verificar la integridad térmica antes de abrir paso a voltajes superiores a 20V. Es una inversión pequeña que protege los puertos USB-C de tu portátil frente a cables sin regulación.",
+      "queryES": "Belkin BoostCharge 240W cable USB C",
+      "queryUS": "Belkin BoostCharge 240W USB C cable"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-negocia-el-chip-e-marker",
+      "heading": "Cómo negocian el cargador, el cable y el portátil",
+      "paragraphs": [
+        "Al conectar un cargador USB-C Power Delivery, todo arranca a 5V seguros y el cargador consulta al portátil por el pin CC qué voltaje necesita. Antes de superar los 3 amperios o 20 voltios, interroga también al cable.",
+        "Si el cable tiene chip E-Marker, este comunica su amperaje y voltaje máximos (5A, 20V o 50V EPR). Si carece de él —como los cables incluidos con móviles—, el cargador capa la entrega a 60W (20V x 3A) para evitar sobrecalentamientos."
+      ],
+      "bullets": [
+        "El chip E-Marker va encapsulado dentro del conector USB-C.",
+        "Funciona de forma pasiva durante la negociación USB-PD.",
+        "Cables de 100W antiguos (20V/5A) no sirven para 140W o 240W (requieren EPR)."
+      ]
+    },
+    {
+      "id": "por-que-tu-portatil-carga-lento-con-cargador-100w",
+      "heading": "Por qué tu portátil carga lento incluso con un cargador de 100W",
+      "paragraphs": [
+        "Un error típico al viajar es comprar un cargador GaN o power bank de 100W y reutilizar el cable USB-C de un móvil o tablet. Al conectar un portátil de 90W o 100W, ves que tarda el doble o pierde batería mientras trabajas.",
+        "El cuello de botella es el techo de 60W impuesto por la falta de chip E-Marker. En portátiles de 14 a 16 pulgadas bajo carga, 60W apenas cubren el consumo del procesador."
+      ],
+      "callout": {
+        "label": "Cómo identificarlo",
+        "text": "Si el cable no indica «100W», «240W» o «5A» en el conector o ficha, asume que es de 60W (3A). Marca tus cables de 100W/240W en el estuche."
+      }
+    },
+    {
+      "id": "diferencia-100w-vs-240w-epr",
+      "heading": "Cables de 100W frente a 240W (PD 3.1 EPR): cuál conviene comprar",
+      "paragraphs": [
+        "Con el estándar USB-PD 3.1 Extended Power Range (EPR), los cargadores modernos suben a 28V, 36V y 48V manteniendo 5 amperios para entregar 140W y 240W.",
+        "Comprar hoy un cable de 240W con E-Marker EPR cuesta apenas unos euros más que uno de 100W, es retrocompatible con equipos de 20W a 100W y te servirá durante años."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un cable USB-C de 240W puede dañar mi móvil si solo carga a 20W?",
+      "answer": "No. El cable solo informa su capacidad máxima; el móvil y el cargador negocian el voltaje exacto (por ejemplo 9V 2.22A para 20W) de forma segura."
+    },
+    {
+      "question": "¿Los cables con E-Marker sirven también para vídeo 4K o SSD rápidos?",
+      "answer": "No necesariamente. Muchos cables de 100W y 240W solo llevan datos USB 2.0 (480 Mbps). Para vídeo o discos rápidos necesitas un cable USB4, Thunderbolt o USB 3.2 además de los 100W/240W."
+    },
+    {
+      "question": "¿Por qué los cables de 100W y 240W son más gruesos?",
+      "answer": "Para transportar 5 amperios continuos sin caídas de tensión ni calentamiento, los hilos internos de cobre tienen mayor sección que los de un cable de 3A."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

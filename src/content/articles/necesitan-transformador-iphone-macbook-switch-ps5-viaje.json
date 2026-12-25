@@ -1,0 +1,202 @@
+{
+  "id": 170,
+  "slug": "necesitan-transformador-iphone-macbook-switch-ps5-viaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "¿Necesitan Transformador el iPhone, MacBook, Nintendo Switch, Steam Deck o PS5?",
+  "metaDescription": "Guía técnica clara y verificada sobre necesitan transformador iphone macbook nintendo switch ps5 viaje: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "necesitan transformador iphone macbook nintendo switch ps5 viaje",
+  "secondaryKeywords": [
+    "necesitan transformador iphone macbook",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre necesitan transformador iphone macbook nintendo switch ps5 viaje con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "Anker Prime 100W GaN A2688",
+    "TESSAN TS-WTA04 100W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Según destino (Tipos A, B, C, E, F, G, I, etc.)",
+    "voltage": "100V–240V (Equipos multivoltaje)",
+    "frequency": "50Hz / 60Hz automáticos",
+    "adapterNeededFromSpain": "Solo adaptador de clavija física (no transformador)",
+    "adapterNeededFromLatamUS": "Solo adaptador de clavija física (no transformador)",
+    "keyAlert": "La PS5 y los cargadores Apple, Switch y Steam Deck son multivoltaje 100–240V; nunca uses convertidores baratos de resistencia con ellos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "8 min de lectura",
+  "wordCount": 1535,
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ],
+  "directAnswer": "No, ninguno de estos cinco dispositivos necesita transformador ni convertidor de voltaje para viajar por el mundo. Tanto los cargadores del iPhone y MacBook como los adaptadores de Nintendo Switch, Steam Deck y la fuente interna de la PlayStation 5 son multivoltaje (100–240 V, 50/60 Hz). Solo necesitarás un adaptador físico de clavija o un cable de corriente local.",
+  "comparisonTable": {
+    "caption": "Especificaciones eléctricas oficiales de viaje: iPhone, MacBook, Switch, Steam Deck y PS5",
+    "headers": [
+      "Dispositivo",
+      "Rango de voltaje (Input)",
+      "Frecuencia",
+      "¿Necesita transformador?",
+      "Qué llevar en la maleta"
+    ],
+    "rows": [
+      [
+        "iPhone (cargador USB-C Apple o GaN)",
+        "100–240 V~",
+        "50/60 Hz",
+        "No",
+        "Adaptador de clavija simple o cargador GaN"
+      ],
+      [
+        "MacBook Air / Pro (adaptador MagSafe / USB-C)",
+        "100–240 V~",
+        "50/60 Hz",
+        "No",
+        "Adaptador de clavija o cabezal Duckhead Apple"
+      ],
+      [
+        "Nintendo Switch (adaptador HAC-002)",
+        "100–240 V~",
+        "50/60 Hz",
+        "No",
+        "Adaptador de clavija (soporta modo TV en Dock)"
+      ],
+      [
+        "Valve Steam Deck / OLED (cargador 45W)",
+        "100–240 V~",
+        "50/60 Hz",
+        "No",
+        "Adaptador de clavija simple (o cargador PD 45W+)"
+      ],
+      [
+        "PlayStation 5 (Standard / Slim / Pro)",
+        "100–240 V~",
+        "50/60 Hz",
+        "No",
+        "Adaptador con toma de 10 A o cable IEC C7 local"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker Prime 100W GaN A2688",
+      "badge": "Cargador todo en uno para portátil y consola",
+      "bestFor": "Sustituir los cargadores de iPhone, MacBook, Switch y Steam Deck en un solo bloque",
+      "plugStandard": "Clavija plegable USA/Latam o versión EU (multivoltaje)",
+      "voltage": "100–240 V (50/60 Hz)",
+      "powerOrCapacity": "100 W totales (2x USB-C + 1x USB-A)",
+      "priceRange": "59 € – 79 € / $59 – $79 USD",
+      "keySpecs": [
+        "100 W reales repartidos en tres puertos de carga rápida",
+        "Tecnología GaN compacta con control térmico ActiveShield 2.0",
+        "Compatible con carga rápida de MacBook Pro, iPhone, Switch y Steam Deck",
+        "Entrada universal 100–240 V lista para cualquier país"
+      ],
+      "pros": [
+        "Reduce drásticamente el peso del equipaje al unificar cuatro cargadores",
+        "Entrega 45 W estables para Steam Deck y Switch sin caídas",
+        "Excelente sujeción en enchufes de pared frente a modelos más pesados"
+      ],
+      "cons": [
+        "Requiere un pequeño adaptador de clavija si viajas a Reino Unido o Europa desde América",
+        "No alimenta una PlayStation 5 (que usa corriente alterna directa)"
+      ],
+      "analysis": "El Anker Prime 100W GaN A2688 es la solución más práctica para quienes viajan con MacBook, iPhone y una consola portátil como Nintendo Switch o Steam Deck. Al trabajar de serie entre 100 V y 240 V, basta con acoplarle un adaptador mecánico de clavija en el destino —o comprar la versión con enchufe europeo o americano según tu origen— para cargar tres dispositivos simultáneamente. En la práctica permite alimentar un MacBook Air o Pro a 65 W mientras recarga un iPhone a máxima velocidad, o bien dar los 45 W completos que exige la Steam Deck durante una sesión de juego exigente.",
+      "queryES": "Anker Prime 100W GaN cargador",
+      "queryUS": "Anker Prime 100W GaN Charger A2688"
+    },
+    {
+      "name": "TESSAN TS-WTA04 100W GaN",
+      "badge": "Adaptador universal todo en uno",
+      "bestFor": "Viajeros multicontinente que necesitan clavijas integradas + carga rápida 100W",
+      "plugStandard": "Clavijas retráctiles Tipo A/B, C, G, I + toma AC universal",
+      "voltage": "100–240 V (hasta 2500 W en toma AC)",
+      "powerOrCapacity": "100 W USB-C GaN + toma AC directa",
+      "priceRange": "45 € – 60 € / $45 – $59 USD",
+      "keySpecs": [
+        "Cubre más de 150 países con clavijas deslizantes integradas",
+        "Puertos USB-C de hasta 100 W con tecnología GaN",
+        "Toma frontal AC para conectar un cable de PS5 o cargador propio",
+        "Doble fusible de 10 A reemplazable incluido"
+      ],
+      "pros": [
+        "Evita llevar adaptadores de clavija sueltos en viajes con varias escalas",
+        "Soporta el consumo de una PlayStation 5 sin calentarse gracias al fusible de 10 A",
+        "Permite cargar laptop, celular y consola portátil a la vez"
+      ],
+      "cons": [
+        "Es un bloque más voluminoso que un cargador GaN dedicado",
+        "No convierte voltaje (solo adapta la forma del enchufe)"
+      ],
+      "analysis": "El TESSAN TS-WTA04 de 100 W combina en un solo cuerpo un adaptador universal de clavijas y un cargador GaN de alta potencia. Esto lo convierte en una opción muy cómoda si viajas con equipos mixtos: por un lado, sus puertos USB-C pueden alimentar directamente el iPhone, el MacBook y la Steam Deck; por otro, su toma de corriente alterna frontal admite hasta 10 amperios (1100 W a 110 V y 2300 W a 230 V), suficiente para enchufar una PS5 o el cargador oficial de Nintendo Switch sin riesgo de fundir el fusible. Como todo adaptador universal, no modifica el voltaje de la red, algo que estos cinco dispositivos tampoco necesitan.",
+      "queryES": "TESSAN adaptador universal 100W GaN",
+      "queryUS": "TESSAN 100W GaN Universal Travel Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué estos cinco dispositivos funcionan entre 100V y 240V",
+      "paragraphs": [
+        "Existe el mito muy extendido de que pasar de los 110–120 V de Estados Unidos, México o Colombia a los 220–240 V de España, Europa, Argentina o Japón quema inmediatamente la electrónica moderna. Eso ocurría con aparatos antiguos dotados de transformadores lineales de cobre o motores de resistencia pura, pero no con fuentes conmutadas modernas (SMPS).",
+        "Tanto los cargadores de Apple (iPhone, iPad, MacBook) como las fuentes de alimentación de Nintendo Switch, Valve Steam Deck y Sony PlayStation 5 están diseñados desde fábrica con fuentes conmutadas universales. Su circuito rectificador de entrada lee la tensión de la pared —ya sean 100 V en Tokio, 120 V en Nueva York o 230 V en Madrid— y la ajusta internamente de forma automática a los voltios continuos que necesita el procesador o la batería."
+      ]
+    },
+    {
+      "heading": "Caso por caso: iPhone, MacBook, Switch, Steam Deck y PS5",
+      "paragraphs": [
+        "En el iPhone y el MacBook, la etiqueta grabada en el propio cargador indica claramente 'Input: 100-240V~ 50/60Hz'. Si viajas con un MacBook, incluso puedes deslizar el cabezal de clavija (el llamado Duckhead de Apple) para poner el del país de destino, o usar un simple adaptador mecánico de 5 euros sin electrónica.",
+        "La Nintendo Switch (modelo original, Lite y OLED) utiliza el adaptador HAC-002 de 39 W, que también es 100–240 V. Eso sí, si planeas usar el Dock conectado al televisor en el extranjero, utiliza siempre el cargador oficial de Nintendo o un cargador USB-C PD certificado de al menos 45 W que soporte el perfil de 15 V / 2,6 A para evitar problemas de vídeo. Lo mismo aplica a la Steam Deck, cuyo cargador de 45 W (15 V / 3 A) acepta cualquier red mundial.",
+        "La PlayStation 5 genera más dudas porque su fuente de alimentación está integrada dentro de la consola y no lleva transformador externo en el cable. Aunque la pegatina trasera de algunas unidades americanas mencione solo 120 V o la europea 220–240 V por motivos de homologación regional, las placas de fuente interna de PS5 (Standard, Slim y Pro) son multivoltaje 100–240 V verificadas en desmontajes técnicos."
+      ],
+      "callout": {
+        "label": "Truco práctico para la PS5",
+        "text": "La PlayStation 5 utiliza un cable estándar IEC C7 (el clásico conector en forma de ocho sin toma de tierra). En lugar de usar un adaptador de viaje pesado que pueda aflojarse, puedes comprar por menos de 5 euros/dólares un cable IEC C7 con la clavija nativa del país que visitas."
+      }
+    },
+    {
+      "heading": "El peligro oculto de usar un transformador barato con electrónica",
+      "paragraphs": [
+        "Muchos viajeros compran por precaución un pequeño 'convertidor de voltaje de viaje' de 220 V a 110 V pensando que así protegen su MacBook o su consola. En realidad, están creando un riesgo grave. Los convertidores ligeros y económicos de 1000 W o 2000 W diseñados para secadores de pelo funcionan mediante un tiristor que recorta la onda sinusoidal eléctrica.",
+        "Esa onda modificada o deformada puede recalentar y dañar las fuentes conmutadas de precisión de un MacBook, una Steam Deck o una PS5. Si un equipo ya indica 100–240 V en su etiqueta, conectarlo directo a la pared mediante un adaptador pasivo de clavijas (o un cable adecuado) es siempre la opción más segura, limpia y eficiente."
+      ]
+    },
+    {
+      "heading": "Qué adaptador necesitas realmente según tu ruta de viaje",
+      "paragraphs": [
+        "Al no requerir conversión de voltaje, tu única preocupación es que las patillas metálicas del cargador encajen en el tomacorriente del hotel. Si viajas desde España o Latinoamérica (países con clavija Tipo C/F o Tipo A/B) hacia Reino Unido, necesitarás un adaptador Tipo G; si vas a Estados Unidos o Japón desde Europa, un adaptador Tipo A/B; y si vuelas desde América hacia Europa continental, un adaptador Tipo C o F (Schuko).",
+        "Para consolas de sobremesa como la PS5, que consumen entre 180 W y 220 W jugando a títulos exigentes, asegúrate de que el adaptador de clavija esté certificado para al menos 6 A o 10 A y encaje firme en la pared para evitar chispazos por mal contacto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo enchufar una PS5 comprada en Estados Unidos directamente en España (230V)?",
+      "answer": "Sí. Aunque la carcasa de la PS5 americana indique 120 V por normativa FCC, su fuente interna es multivoltaje 100–240 V 50/60 Hz. Solo necesitas un adaptador de clavija americana a europea o, mejor aún, sustituir el cable de alimentación por un cable europeo IEC C7."
+    },
+    {
+      "question": "¿Se carga más lento el iPhone o el MacBook en un país de 110V frente a 230V?",
+      "answer": "No. La velocidad de carga depende de los vatios (W) que entregue el cargador por el puerto USB-C, no del voltaje de la pared. Un cargador de 65 W entregará exactamente 65 W tanto en México (127 V) como en España (230 V)."
+    },
+    {
+      "question": "¿Sirve un cargador de móvil USB-C para cargar la Nintendo Switch o la Steam Deck en viaje?",
+      "answer": "Sí, siempre que sea un cargador USB-C Power Delivery (PD). Para cargar la Nintendo Switch en modo portátil basta con 18 W–30 W, pero para el Dock o la Steam Deck jugando necesitas al menos 45 W con perfil de 15 V / 3 A."
+    },
+    {
+      "question": "¿Qué pasa con la frecuencia de 50 Hz frente a 60 Hz en consolas y portátiles?",
+      "answer": "Nada en absoluto. Las fuentes conmutadas de iPhone, MacBook, Switch, Steam Deck y PS5 rectifican la corriente alterna a corriente continua nada más entrar, por lo que trabajan de forma idéntica a 50 Hz (Europa/Argentina) y a 60 Hz (EE. UU./México/Colombia)."
+    }
+  ]
+}

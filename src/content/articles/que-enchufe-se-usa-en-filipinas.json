@@ -1,0 +1,216 @@
+{
+  "id": 132,
+  "slug": "que-enchufe-se-usa-en-filipinas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Filipinas: Tipo A, B y C a 220V (Alerta 110V)",
+  "metaDescription": "Descubre que enchufe se usa en filipinas: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en filipinas",
+  "secondaryKeywords": [
+    "adaptador enchufe filipinas",
+    "voltaje en filipinas",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en filipinas con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN TS-WTA02 35W Universal",
+    "BESTEK 300W Convertidor 220V a 110V"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo A (predominante), Tipo B y tomas mixtas Tipo C",
+    "voltage": "220 V",
+    "frequency": "60 Hz",
+    "adapterNeededFromSpain": "Sí (necesitas adaptador de Tipo C/F a Tipo A/B en la mayoría de hoteles)",
+    "adapterNeededFromLatamUS": "No para México/Colombia/EE. UU. en clavija Tipo A/B, pero ¡ALERTA! Filipinas va a 220V",
+    "keyAlert": "Filipinas usa la clavija plana americana Tipo A/B pero con 220V de voltaje. Cualquier secador o plancha de 110V de México, Colombia o EE. UU. se quemará al instante sin convertidor."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "7 min de lectura",
+  "wordCount": 1395,
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ],
+  "directAnswer": "En Filipinas se utilizan principalmente enchufes Tipo A y Tipo B (clavijas planas estadounidenses) junto con tomas combinadas que aceptan Tipo C, pero la red eléctrica funciona a 220V y 60Hz. Los viajeros de España necesitan adaptador físico de pines planos, mientras que quienes viajan desde México, Colombia, Perú o EE. UU. deben vigilar que sus aparatos soporten 220V.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Filipinas según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe habitual",
+      "Voltaje origen",
+      "¿Necesitas adaptador físico?",
+      "¿Riesgo con 220V de Filipinas?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / Tipo F (Schuko)",
+        "230V / 50Hz",
+        "Sí (muy recomendable llevar adaptador a Tipo A/B)",
+        "No (230V y 220V son compatibles)"
+      ],
+      [
+        "México",
+        "Tipo A / Tipo B",
+        "127V / 60Hz",
+        "No en tomas estándar A/B (lleva universal por si acaso)",
+        "ALTO en aparatos de calor o motores no dual-voltage (100-240V)"
+      ],
+      [
+        "Colombia",
+        "Tipo A / Tipo B",
+        "110V / 60Hz",
+        "No en la mayoría de hoteles",
+        "ALTO si conectas secadores, planchas o cafeteras solo 110V"
+      ],
+      [
+        "Argentina",
+        "Tipo I (y Tipo C antiguo)",
+        "220V / 50Hz",
+        "Sí (de Tipo I a Tipo A)",
+        "No en voltaje (220V), salvo aparatos sensibles a 60Hz"
+      ],
+      [
+        "Chile",
+        "Tipo C / Tipo L",
+        "220V / 50Hz",
+        "Sí (de Tipo L/C a Tipo A)",
+        "No (el voltaje es equivalente)"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C",
+        "220V / 60Hz",
+        "Solo si tu equipo usa clavija Tipo C en pared Tipo A pura",
+        "No (Perú también usa 220V y 60Hz)"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / Tipo B",
+        "120V / 60Hz",
+        "No en clavijas planas",
+        "ALTO en aparatos monovoltaje de 120V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN TS-WTA02 35W Universal",
+      "badge": "Recomendado para Filipinas",
+      "bestFor": "Viajeros desde España, Argentina o Chile que visitan Manila, El Nido o Siargao",
+      "plugStandard": "Salidas Tipo A, G, C, I + toma universal",
+      "voltage": "100V - 250V (sin conversión)",
+      "powerOrCapacity": "Hasta 2500W AC + 35W USB-C/USB-A",
+      "priceRange": "20 - 28 EUR / USD",
+      "keySpecs": [
+        "Clavija Tipo A plana retráctil compatible con el 100% de Filipinas",
+        "Puertos USB-C y USB-A integrados para cargar móvil, GoPro y power bank",
+        "Toma frontal compatible con enchufes Schuko de España y Tipo I de Argentina",
+        "Doble fusible de 10A ideal frente a cortes o picos eléctricos en islas"
+      ],
+      "pros": [
+        "Encaja firme en tomas Tipo A puras de resorts y ferris",
+        "Permite cargar hasta 4 dispositivos a la vez en habitaciones con un solo enchufe",
+        "Compacto y ligero para mochilas de viaje por el sudeste asiático"
+      ],
+      "cons": [
+        "No convierte voltaje de 220V a 110V",
+        "Sus 35W USB no cargan a máxima velocidad un portátil grande bajo uso intenso"
+      ],
+      "analysis": "En destinos de isla en isla como Palawan, Coron o Siargao es muy habitual encontrarse habitaciones con un único enchufe Tipo A junto a la cama y sin tomas híbridas para clavijas europeas. El TESSAN TS-WTA02 35W resuelve dos problemas a la vez: adapta cualquier enchufe de España, Chile o Argentina a la clavija plana filipina y añade puertos USB-C y USB-A para no depender de múltiples cargadores. Además, en Filipinas los cortes de luz breves y las fluctuaciones al arrancar generadores diésel en islas remotas son frecuentes; contar con un adaptador con fusible reemplazable aporta una capa extra de tranquilidad.",
+      "queryES": "TESSAN Adaptador Enchufe Universal 35W",
+      "queryUS": "TESSAN Universal Travel Adapter 35W"
+    },
+    {
+      "name": "BESTEK 300W Convertidor 220V a 110V",
+      "badge": "Para Equipos de 110V",
+      "bestFor": "Viajeros de México, Colombia o EE. UU. con aparatos monovoltaje",
+      "plugStandard": "Entrada universal / Salidas NEMA 110V + USB",
+      "voltage": "Entrada 220-240V / Salida 110V real",
+      "powerOrCapacity": "300W continuos (solo baja potencia)",
+      "priceRange": "45 - 60 EUR / USD",
+      "keySpecs": [
+        "Transformador reductor real de 220V a 110V con onda sinusoidal",
+        "Cable desmontable con adaptadores incluidos para Tipo A/B/C/G/I",
+        "Ventilador silencioso y protección contra sobrecarga térmica",
+        "Puertos USB adicionales para teléfono y tablet"
+      ],
+      "pros": [
+        "Protege maquinillas de afeitar, cepillos o rizadores de 110V",
+        "Evita la peligrosa trampa de enchufar un aparato americano en 220V filipinos",
+        "Sirve también para futuros viajes a Europa, Asia o Sudamérica sur"
+      ],
+      "cons": [
+        "Demasiado pesado (~500g) para equipaje ultraligero",
+        "No soporta secadores de pelo ni planchas de más de 300W"
+      ],
+      "analysis": "Este producto solo es necesario si viajas desde México, Colombia o Estados Unidos con un dispositivo antiguo que indique exclusivamente '110V' o '120V' en su etiqueta (por ejemplo, una cortapelos, un monitor bebé o una plancha de pelo de baja potencia). Como en Filipinas la clavija física es idéntica a la norteamericana, el cerebro tiende a enchufar el aparato sin pensar, provocando un cortocircuito inmediato al recibir 220V. El convertidor BESTEK de 300W reduce de forma segura esos 220V a 110V reales. Eso sí, recuerda que ningún convertidor compacto de 300W puede alimentar un secador de 1800W: para eso conviene usar el secador del hotel o comprar un modelo multivoltaje.",
+      "queryES": "BESTEK Convertidor Voltaje 220V a 110V",
+      "queryUS": "BESTEK 300W Voltage Converter 220V to 110V"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-enchufe-filipinas",
+      "heading": "Qué tipos de enchufe encontrarás realmente en hoteles y aeropuertos de Filipinas",
+      "paragraphs": [
+        "El estándar oficial en Filipinas se basa en los enchufes Tipo A (dos clavijas planas paralelas) y Tipo B (dos clavijas planas más un pin redondo de toma de tierra), heredados históricamente de la presencia estadounidense. En prácticamente cualquier casa, restaurante o alojamiento económico verás tomas Tipo A.",
+        "En hoteles modernos de Manila, Cebú o resorts turísticos de Borácay y El Nido es muy común encontrar tomas universales combinadas que aceptan tanto clavijas planas (Tipo A/B) como redondas europeas (Tipo C). Sin embargo, depender de que todos los alojamientos tengan tomas mixtas es arriesgado: en ferris, cafeterías y cabañas de playa las tomas suelen ser estrictamente Tipo A, y las clavijas europeas redondas no entran."
+      ]
+    },
+    {
+      "id": "trampa-220v-latam-usa",
+      "heading": "La trampa del voltaje en Filipinas: clavija de EE. UU. pero a 220V",
+      "paragraphs": [
+        "Filipinas es uno de los destinos que más sustos eléctricos provoca a viajeros procedentes de México, Colombia, Venezuela, Centroamérica y Estados Unidos. El motivo es engañoso: al ver el enchufe plano Tipo A en la pared del hotel, el viajero conecta su aparato directamente sin adaptador, asumiendo que la corriente también es de 110V o 120V.",
+        "En realidad, la red filipina suministra 220 voltios a 60 Hz. Si conectas un cargador de móvil o un portátil modernos (que casi siempre indican 'INPUT: 100-240V' en letra pequeña), funcionarán perfectamente. Pero si enchufas un dispositivo fabricado exclusivamente para 110V-120V, recibirá el doble de tensión y se quemará en cuestión de segundos."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de enchufar",
+        "text": "Si viajas desde un país de 110V-127V hacia Filipinas, revisa siempre la etiqueta del cargador o aparato. Solo es seguro conectarlo directo si pone '100-240V' o '110-220V'."
+      }
+    },
+    {
+      "id": "secadores-planchas-portatiles",
+      "heading": "Secadores de pelo, planchas GHD/Dyson y ordenadores portátiles en Filipinas",
+      "paragraphs": [
+        "Los ordenadores portátiles (MacBook, Dell, Lenovo, HP), teléfonos móviles, cámaras de fotos y baterías externas actuales son multivoltaje (100-240V, 50/60Hz). Si vienes de España, Argentina o Chile, solo necesitas un adaptador mecánico barato hacia Tipo A/B; si vienes de México, Colombia o Perú, ni siquiera necesitas adaptador en la mayoría de tomas.",
+        "Con el cuidado del cabello hay que extremar precauciones. Los secadores y planchas Dyson Airwrap o GHD comprados en España o Argentina funcionan a 220-240V, por lo que son eléctricamente compatibles con los 220V de Filipinas usando un adaptador que soporte al menos 10A-16A (evita adaptadores baratos sin marca para secadores). En cambio, una plancha o secador comprado en Estados Unidos o México suele ser monovoltaje de 120V y NO funcionará en Filipinas sin un transformador pesado, por lo que es mucho mejor dejarlo en casa."
+      ],
+      "bullets": [
+        "Portátiles y móviles: 100% compatibles con 220V/60Hz en Filipinas.",
+        "Dyson / GHD de España o Sudamérica (220V): compatibles con adaptador de alta potencia (10A+).",
+        "Dyson / GHD de EE. UU. o México (120V): incompatibles sin transformador de 1500W-2000W."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador si viajo desde España a Filipinas?",
+      "answer": "Sí, es muy recomendable llevar al menos un adaptador de clavija europea (Tipo C/F) a clavija plana americana (Tipo A). Aunque algunos hoteles modernos tienen tomas mixtas, la mayoría de enchufes en islas, aeropuertos y alojamientos locales solo aceptan pines planos."
+    },
+    {
+      "question": "¿Necesito convertidor de voltaje si viajo desde México o Colombia a Filipinas?",
+      "answer": "Para cargadores de móvil, laptop o cámara no necesitas convertidor porque son multivoltaje (100-240V). Sin embargo, sí necesitarías un convertidor de 220V a 110V para cualquier aparato antiguo o de calor (como secadores, planchas o maquinillas) que solo indique 110V-120V en su etiqueta."
+    },
+    {
+      "question": "¿Es estable la electricidad en islas como El Nido, Coron o Siargao?",
+      "answer": "En Manila y Cebú la red es bastante estable, pero en islas turísticas más remotas son habituales los microcortes o el uso temporal de generadores. Conviene viajar con un adaptador que incluya fusible de protección o llevar una power bank de 10,000 a 20,000 mAh cargada."
+    },
+    {
+      "question": "¿Afecta la frecuencia de 60 Hz de Filipinas a los aparatos de España o Argentina (50 Hz)?",
+      "answer": "No afecta a cargadores USB, portátiles, televisores ni cámaras, ya que convierten la corriente alterna en continua. Solo motores sencillos de relojes eléctricos o algunos electrodomésticos antiguos sin electrónica pueden girar ligeramente más rápido, sin riesgo para equipos de viaje habituales."
+    }
+  ]
+}

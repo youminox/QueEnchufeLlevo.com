@@ -1,0 +1,226 @@
+{
+  "id": 156,
+  "slug": "que-enchufe-se-usa-en-nepal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Nepal: Tipo C, D y M (230V) y Power Banks para Trekking",
+  "metaDescription": "Descubre que enchufe se usa en nepal: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en nepal",
+  "secondaryKeywords": [
+    "adaptador enchufe nepal",
+    "voltaje en nepal",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en nepal con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Ceptics India Type D Grounded",
+    "Anker Prime 20000mAh 200W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C, Tipo D y Tipo M",
+    "voltage": "230V",
+    "frequency": "50Hz",
+    "adapterNeededFromSpain": "Recomendado llevar Tipo D (Tipo C entra en muchas tomas, pero no en todas)",
+    "adapterNeededFromLatamUS": "Sí (Tipo C y Tipo D obligatorios; convertidor solo en aparatos 110V fijos)",
+    "keyAlert": "En Katmandú abundan las tomas híbridas, pero en refugios de trekking (Annapurna/Everest) la carga se cobra por hora o aparato y los cortes de luz son frecuentes: lleva un power bank de 20.000 mAh."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1334,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Nepal se utilizan enchufes de Tipo C (dos clavijas redondas), Tipo D (tres clavijas redondas en triángulo) y Tipo M (pines redondos gruesos) con un voltaje de 230V y frecuencia de 50Hz. Si viajas desde España muchas tomas aceptan Tipo C, pero es muy recomendable llevar adaptador Tipo D; desde América es imprescindible.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica para viajar a Nepal (230V / 50Hz) según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Clavija local",
+      "Voltaje local",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?",
+      "Recomendación práctica"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (Schuko)",
+        "230V / 50Hz",
+        "Recomendado (Tipo D)",
+        "No",
+        "Tipo C encaja en tomas híbridas, pero Schuko Tipo F a veces falla."
+      ],
+      [
+        "México",
+        "Tipo A / B",
+        "127V / 60Hz",
+        "Sí (Tipo C o D)",
+        "Solo si tu aparato es 110-127V fijo",
+        "Cargadores 100-240V funcionan bien; cuidado con aparatos térmicos."
+      ],
+      [
+        "Colombia",
+        "Tipo A / B",
+        "110V / 60Hz",
+        "Sí (Tipo C o D)",
+        "Solo si tu aparato es 110V fijo",
+        "Revisa etiquetas 100-240V antes de enchufar cualquier equipo."
+      ],
+      [
+        "Argentina",
+        "Tipo I / C",
+        "220V / 50Hz",
+        "Sí (Tipo D / C)",
+        "No",
+        "Voltaje compatible; lleva adaptador para clavijas Tipo I."
+      ],
+      [
+        "Chile",
+        "Tipo C / L",
+        "220V / 50Hz",
+        "Recomendado (Tipo D)",
+        "No",
+        "Tipo C suele entrar, pero Tipo L de 3 pines requiere adaptador."
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C",
+        "220V / 60Hz",
+        "Sí (Tipo C o D)",
+        "No (salvo motores sensibles a 50Hz)",
+        "Las tomas híbridas aceptan Tipo C; lleva adaptador Tipo D por seguridad."
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B",
+        "120V / 60Hz",
+        "Sí (Tipo C o D)",
+        "Solo si tu aparato es 120V fijo",
+        "Imprescindible adaptador; nunca conectes planchas de 120V."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ceptics India Type D Grounded",
+      "badge": "Ajuste firme en Tipo D",
+      "bestFor": "Alojamientos locales en Katmandú, Pokhara y lodges de montaña",
+      "plugStandard": "Entrada universal / Salida Tipo D (3 pines redondos)",
+      "voltage": "100-250V (solo adaptador pasivo)",
+      "powerOrCapacity": "Hasta 10A / 2500W",
+      "priceRange": "10 € - 16 € / $11 - $18 USD",
+      "keySpecs": [
+        "Clavija Tipo D sólida para enchufes antiguos o flojos",
+        "Entrada frontal compatible con clavijas europeas y americanas",
+        "Diseño ligero con LED indicador de corriente"
+      ],
+      "pros": [
+        "No se cae de las tomas de pared desgastadas de los teahouses",
+        "Apto para viajeros tanto de España como de Latinoamérica",
+        "Ocupa poquísimo espacio en la mochila de trekking"
+      ],
+      "cons": [
+        "No incluye puertos USB directos",
+        "No protege contra picos eléctricos fuertes"
+      ],
+      "analysis": "Aunque en Katmandú muchos hoteles modernos montan regletas universales donde entran clavijas europeas o americanas, en cuanto sales hacia Pokhara, Chitwan o los valles del Himalaya vuelven a aparecer tomas Tipo D antiguas y muy desgastadas. El adaptador Ceptics Tipo D encaja con firmeza gracias a sus tres pines redondos y permite conectar encima tu cargador GaN multipuerto o un ladrón compacto sin perder contacto a mitad de la noche.",
+      "queryES": "Ceptics adaptador Tipo D India Nepal",
+      "queryUS": "Ceptics India Type D Grounded Adapter"
+    },
+    {
+      "name": "Anker Prime 20000mAh 200W",
+      "badge": "Imprescindible en trekking",
+      "bestFor": "Rutas por el Annapurna, Everest Base Camp o Langtang con carga de pago",
+      "plugStandard": "2x USB-C + 1x USB-A (carga rápida hasta 100W por puerto)",
+      "voltage": "5V-20V USB-C PD",
+      "powerOrCapacity": "20.000 mAh (72Wh) / 200W totales",
+      "priceRange": "99 € - 139 € / $99 - $129 USD",
+      "keySpecs": [
+        "72Wh válidos para volar en cabina hacia Katmandú y Lukla",
+        "Recarga ultrarrápida a 100W para aprovechar ventanas cortas de luz",
+        "Pantalla digital con vatios reales y porcentaje restante"
+      ],
+      "pros": [
+        "Te permite pagar una sola recarga en el refugio y luego cargar móvil, reloj y cámara",
+        "Autorrecarga muy rápida cuando hay electricidad disponible",
+        "Excelente rendimiento en climas fríos si se guarda dentro del saco de dormir"
+      ],
+      "cons": [
+        "Peso de unos 540 gramos a considerar en rutas de alta montaña",
+        "Precio elevado frente a baterías básicas de 18W"
+      ],
+      "analysis": "En cualquier trekking por Nepal, un buen power bank es casi tan importante como el adaptador de enchufe. A partir de cierta altitud, los teahouses generan electricidad con placas solares pequeñas y cobran entre 200 y 600 rupias por dispositivo o por hora. Con el Anker Prime 20000mAh 200W puedes recargar la batería completa en una sola toma de corriente rápida y alimentar después tu teléfono, frontal, GPS y cámara durante varios días sin depender de enchufes en la habitación.",
+      "queryES": "Anker Prime 20000mAh 200W",
+      "queryUS": "Anker Prime 20000mAh Power Bank 200W"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tipos de enchufes en Nepal: C, D, M y tomas universales en Katmandú",
+      "paragraphs": [
+        "En Nepal conviven tres estándares oficiales: Tipo C (dos clavijas redondas finas estilo europeo), Tipo D (tres clavijas redondas en triángulo heredadas de la India) y Tipo M (similar al D pero con pines mucho más gruesos para aparatos de alto consumo). Además, en los hoteles turísticos de Thamel (Katmandú) y Lakeside (Pokhara) es habitual encontrar tomas universales híbridas pensadas para recibir tanto clavijas planas americanas como redondas europeas.",
+        "El problema surge fuera de las zonas turísticas principales o cuando llevas un cargador grueso Tipo F Schuko de España: la toma de pared Tipo D es más estrecha que el hueco Schuko y no tiene contactos laterales, mientras que muchas tomas universales están tan dadas de sí que las clavijas planas Tipo A se salen solas. Por eso llevar un adaptador Tipo D dedicado marca la diferencia."
+      ],
+      "bullets": [
+        "Tipo C: frecuente en hoteles urbanos y cargadores de móvil básicos.",
+        "Tipo D: el estándar más extendido en casas locales, alojamientos rurales y refugios.",
+        "Tipo M: reservado para calefactores o electrodomésticos de gran potencia."
+      ],
+      "callout": {
+        "label": "Consejo para alta montaña",
+        "text": "En los trekkings del Everest o Annapurna casi nunca hay enchufes dentro de la habitación: la carga se realiza en una regleta comunitaria en el comedor. Lleva un cargador multipuerto compacto para cargar varios equipos en una sola toma."
+      }
+    },
+    {
+      "heading": "Voltaje, frecuencia y cortes eléctricos en Nepal",
+      "paragraphs": [
+        "La red eléctrica nepalí funciona a 230V y 50Hz. Aunque la estabilidad en Katmandú ha mejorado mucho en los últimos años respecto a la época de apagones programados, en zonas rurales y durante el monzón siguen produciéndose caídas de tensión, cortes breves y picos al volver el suministro.",
+        "Si viajas desde España, Argentina o Chile, el voltaje es prácticamente igual al de tu país. Si viajas desde México, Colombia, Ecuador o Estados Unidos (110V–127V), debes asegurarte de que todos tus aparatos admitan 100-240V antes de conectarlos, ya que 230V quemarán al instante cualquier dispositivo de voltaje único."
+      ]
+    },
+    {
+      "heading": "Cómo gestionar la batería en trekking y vuelos internos a Lukla",
+      "paragraphs": [
+        "Si tu viaje incluye rutas de montaña, el frío intenso reduce drásticamente el rendimiento químico de las baterías de litio. Un teléfono o cámara expuesto a temperaturas bajo cero puede caer del 40% al 0% en cuestión de minutos. La regla básica en el Himalaya es dormir con el power bank, las baterías de la cámara y el móvil dentro del saco de dormir.",
+        "Recuerda también que en los vuelos domésticos en avioneta hacia Lukla o Pokhara las baterías externas deben viajar obligatoriamente en la mochila de mano (en cabina), nunca en el petate o maleta que va en bodega, y deben situarse por debajo del límite de 100Wh."
+      ]
+    },
+    {
+      "heading": "Secadores, planchas de pelo y portátiles en hoteles nepalíes",
+      "paragraphs": [
+        "Los ordenadores portátiles, drones y cámaras fotográficas actuales son multivoltaje (100-240V) y se cargan sin dificultad con un adaptador Tipo C o D. En cambio, en los refugios de montaña suele estar prohibido enchufar secadores de pelo, hervidores o mantas eléctricas porque la instalación solar o microhidráulica salta de inmediato.",
+        "En hoteles urbanos de Katmandú y Pokhara sí puedes usar secadores o planchas GHD/Dyson comprados en España o Argentina (220-240V), pero evita conectar aparatos térmicos de 110V traídos de México, Colombia o EE. UU. porque no son compatibles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el enchufe español en Nepal sin adaptador?",
+      "answer": "Las clavijas finas Tipo C (cargador de móvil) entran en muchas tomas híbridas y Tipo D de Katmandú, pero los enchufes gruesos Schuko Tipo F de portátil suelen quedar flojos o no caber. Conviene llevar un adaptador Tipo D."
+    },
+    {
+      "question": "¿Es seguro cargar mi portátil en Katmandú o Pokhara?",
+      "answer": "Sí, la red es de 230V y 50Hz y los portátiles modernos soportan 100-240V. Por precaución ante microcortes o fluctuaciones rurales, usa siempre el cargador original o un cargador GaN certificado."
+    },
+    {
+      "question": "¿Qué capacidad de power bank conviene llevar a Nepal?",
+      "answer": "Para ciudad basta con 10.000 mAh, pero para trekking por el Annapurna o Everest lo ideal es un modelo de 20.000 mAh (unos 72-74Wh, válido para volar) que permita varias cargas sin pagar cada noche en el refugio."
+    },
+    {
+      "question": "¿Necesito convertidor de voltaje si viajo desde México o Colombia?",
+      "answer": "No para móviles, laptops, cámaras o cargadores USB-C, porque casi todos indican 100-240V. Solo necesitarías convertidor si llevas algún aparato eléctrico antiguo diseñado únicamente para 110V."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

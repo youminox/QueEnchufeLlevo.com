@@ -1,0 +1,216 @@
+{
+  "id": 192,
+  "slug": "que-enchufe-se-usa-en-mauricio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Isla Mauricio: Tipo C y G (230V 50Hz)",
+  "metaDescription": "Descubre que enchufe se usa en mauricio: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en mauricio",
+  "secondaryKeywords": [
+    "adaptador enchufe mauricio",
+    "voltaje en mauricio",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en mauricio con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN TS-WTA02 35W Universal",
+    "TESSAN Adaptador Tipo G UK"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C (Europlug) y Tipo G (Británico)",
+    "voltage": "230 V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "Recomendado (Tipo G en la mayoría de hoteles; Tipo C compatible en tomas europeas)",
+    "adapterNeededFromLatamUS": "Obligatorio (Tipo G/C + verificar doble voltaje 100-240V)",
+    "keyAlert": "La red eléctrica es de 230V: los secadores o planchas de 110V-120V de México, Colombia, Perú o EE. UU. se quemarán sin convertidor."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1431,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Isla Mauricio se utilizan principalmente los enchufes Tipo G (tres clavijas rectangulares de estándar británico) y Tipo C (dos clavijas redondas europeas), con una red eléctrica de 230V y 50Hz. Si viajas desde España o Argentina, tus cargadores soportan el voltaje, pero conviene llevar un adaptador Tipo G. Desde México, Colombia, Perú o EE. UU. necesitas adaptador físico y revisar que tus equipos sean multivoltaje.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de enchufes y voltaje hacia Isla Mauricio según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe de origen",
+      "Voltaje / Hz origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / Tipo F",
+        "230V / 50Hz",
+        "Sí (Tipo G recomendado para resorts)",
+        "No"
+      ],
+      [
+        "México",
+        "Tipo A / Tipo B",
+        "127V / 60Hz",
+        "Sí (Tipo G y Tipo C)",
+        "Solo en aparatos de 120V fijos (secadores)"
+      ],
+      [
+        "Colombia",
+        "Tipo A / Tipo B",
+        "110V / 60Hz",
+        "Sí (Tipo G y Tipo C)",
+        "Solo en aparatos de 110V fijos"
+      ],
+      [
+        "Argentina",
+        "Tipo I / Tipo C",
+        "220V / 50Hz",
+        "Sí (Tipo G; Tipo C encaja en tomas C)",
+        "No"
+      ],
+      [
+        "Chile",
+        "Tipo C / Tipo L",
+        "220V / 50Hz",
+        "Sí (Tipo G para la mayoría de tomas)",
+        "No"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C",
+        "220V / 60Hz",
+        "Sí (Tipo G recomendado)",
+        "No (salvo motores sensibles a 50Hz)"
+      ],
+      [
+        "EE. UU.",
+        "Tipo A / Tipo B",
+        "120V / 60Hz",
+        "Sí (Tipo G y Tipo C)",
+        "Solo en aparatos de 120V fijos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN TS-WTA02 35W Universal",
+      "badge": "Más versátil",
+      "bestFor": "Viajeros desde España y Latinoamérica que combinan hoteles modernos y alojamientos locales",
+      "plugStandard": "Universal (incluye Tipo G, C, A, I)",
+      "voltage": "100-250V (hasta 2500W)",
+      "powerOrCapacity": "35W USB-C PD + 2 USB-A + 1 USB-C extra",
+      "priceRange": "22 € – 28 € / $23 – $29 USD",
+      "keySpecs": [
+        "Clavija retráctil Tipo G para Mauricio y Reino Unido",
+        "Puerto USB-C PD de 35W válido para tablets y móviles",
+        "Doble fusible de 10A (uno instalado y uno de repuesto)",
+        "Toma AC frontal compatible con enchufes A, B, C, F, I"
+      ],
+      "pros": [
+        "Cubre tanto las tomas Tipo G como las Tipo C sin llevar dos piezas",
+        "Carga rápida de 35W sin necesidad de usar el cargador original del teléfono",
+        "Incluye fusible de repuesto integrado en la carcasa"
+      ],
+      "cons": [
+        "No convierte voltaje de 230V a 110V",
+        "Algo voluminoso en enchufes de pared situados detrás de mesitas de noche"
+      ],
+      "analysis": "El TESSAN TS-WTA02 35W resuelve de golpe la dualidad eléctrica de Mauricio. Aunque muchos hoteles de lujo en Grand Baie o Belle Mare ofrecen tomas universales o Tipo C en el escritorio, el estándar dominante en el país sigue siendo el tomacorriente británico Tipo G con interruptor de pared. Llevar este adaptador te permite enchufar cualquier portátil o laptop con clavija americana o europea y además liberar espacio gracias a sus puertos USB integrados de 35W. Su fusible de 10A protege frente a picos de corriente habituales en islas con red eléctrica húmeda, aunque conviene recordar que no es un transformador de voltaje.",
+      "queryES": "TESSAN TS-WTA02 35W adaptador universal",
+      "queryUS": "TESSAN universal travel adapter 35W"
+    },
+    {
+      "name": "TESSAN Adaptador Tipo G UK",
+      "badge": "Compacto y económico",
+      "bestFor": "Viajeros desde España, Chile o Argentina que ya usan cargadores GaN propios",
+      "plugStandard": "Entrada universal a salida Tipo G (BS 1363)",
+      "voltage": "100-250V (hasta 3250W / 13A)",
+      "powerOrCapacity": "1 toma AC + 2 USB-A + 1 USB-C (15W-20W según versión)",
+      "priceRange": "13 € – 17 € / $14 – $18 USD",
+      "keySpecs": [
+        "Clavija fija Tipo G de tres pines rectangulares",
+        "Soporte hasta 13A (3250W a 250V) con fusible certificado",
+        "Diseño ultracompacto con LED indicador suave",
+        "Entrada compatible con clavijas Tipo A, B, C, E y F"
+      ],
+      "pros": [
+        "Encaje firme en tomas de pared británicas sin holgura ni caída por peso",
+        "Soporta mayor amperaje (13A) que la mayoría de adaptadores universales deslizantes",
+        "Muy ligero para equipaje de mano"
+      ],
+      "cons": [
+        "Solo sirve para tomas Tipo G (no entra en enchufes Tipo C estrechos)",
+        "Los puertos USB integrados son de carga básica, no aptos para laptops"
+      ],
+      "analysis": "Si tu ruta se centra exclusivamente en Isla Mauricio y ya viajas con un buen cargador USB-C GaN para tu portátil, un adaptador dedicado Tipo G como el de TESSAN es más robusto y estable que un cubo universal retráctil. Al tener pines fijos de estándar británico, soporta hasta 13 amperios sin calentamientos y no se desconecta cuando conectas un bloque pesado. Es la opción más práctica y económica para quienes vuelan desde Europa o el Cono Sur y no necesitan convertidor de tensión.",
+      "queryES": "TESSAN adaptador enchufe tipo G Reino Unido",
+      "queryUS": "TESSAN UK travel plug adapter Type G"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tipos de enchufes en Isla Mauricio: por qué conviven el Tipo G y el Tipo C",
+      "paragraphs": [
+        "La red eléctrica de Isla Mauricio refleja su historia colonial británica y francesa. Por normativa oficial, el estándar principal en viviendas, oficinas, centros comerciales y la mayoría de resorts es el enchufe Tipo G (tres clavijas rectangulares dispuestas en triángulo con interruptor individual en la pared). Sin embargo, en alojamientos renovados, casas de huéspedes y baños es muy frecuente encontrar tomas Tipo C (dos orificios redondos europeos de 4,0 mm).",
+        "Si viajas desde España, una clavija fina Tipo C (como la de un cargador de móvil estándar) encajará en las tomas Tipo C locales, pero una clavija gruesa Tipo F (Schuko, habitual en portátiles o regletas europeas) NO entrará en un tomacorriente Tipo C estrecho ni en una toma Tipo G sin adaptador. Por eso, incluso saliendo desde Europa, viajar sin adaptador Tipo G suele dejarte sin poder cargar el portátil en la habitación."
+      ],
+      "bullets": [
+        "Tipo G (BS 1363): tres pines rectangulares, el más común en hoteles y apartamentos de Mauricio.",
+        "Tipo C (Europlug): dos pines redondos finos sin toma de tierra, frecuente en cabeceros de cama o hoteles boutique.",
+        "Tomas mixtas o universales: presentes en algunos resorts de 4 y 5 estrellas, aunque no debes darlas por garantizadas."
+      ]
+    },
+    {
+      "heading": "Voltaje y frecuencia en Mauricio: qué pasa si vienes de España o América",
+      "paragraphs": [
+        "El suministro eléctrico en toda la isla funciona a 230 voltios y 50 hercios (230V / 50Hz), exactamente los mismos parámetros que en España y prácticamente idénticos a los de Argentina y Chile (220V / 50Hz). Si vienes de estos países, no necesitas convertidor ni transformador de voltaje para ningún aparato.",
+        "En cambio, quienes viajan desde México (127V / 60Hz), Colombia (110V / 60Hz) o Estados Unidos (120V / 60Hz) deben revisar la etiqueta de cada dispositivo antes de enchufarlo. La electrónica moderna —teléfonos móviles, cámaras, tabletas, consolas portátiles y cargadores de laptop— suele ser multivoltaje (Input: 100-240V ~ 50/60Hz) y solo requiere un adaptador de clavija física."
+      ],
+      "callout": {
+        "label": "Alerta de voltaje",
+        "text": "Nunca conectes un secador de pelo, plancha de cabello, rizador o cafetera portátil comprada en México, Colombia o EE. UU. (110V-120V fijos) directamente a un enchufe de Mauricio. Los 230V quemarán la resistencia en segundos y harán saltar el fusible de la habitación."
+      }
+    },
+    {
+      "heading": "Secadores, planchas Dyson o GHD y ordenadores portátiles en Mauricio",
+      "paragraphs": [
+        "Si viajas con una plancha de pelo GHD o un moldeador Dyson Airwrap adquirido en España, Argentina o Chile (220V-240V), funcionará con normalidad en Mauricio utilizando un adaptador Tipo G que soporte al menos 10A o 13A. Evita los adaptadores baratos sin toma de tierra o de 2,5A para aparatos de calor, ya que pueden sobrecalentarse.",
+        "Por el contrario, un Dyson Airwrap o secador comprado en Norteamérica o Colombia está calibrado únicamente para 110V-127V y no es compatible con un convertidor de viaje ligero de resistencia. En ese caso, la opción más segura es usar el secador que facilitan los hoteles en Mauricio o comprar un modelo multivoltaje específico."
+      ]
+    },
+    {
+      "heading": "Consejos prácticos para cargar varios dispositivos en tu alojamiento",
+      "paragraphs": [
+        "Muchos hoteles en Mauricio tienen pocos enchufes libres cerca de la cama, o bien el interruptor junto a la toma Tipo G corta la corriente si sacas la tarjeta magnética de la habitación al salir. Llevar una pequeña regleta o multicontacto europeo o americano conectada a un único adaptador Tipo G de 13A te permitirá cargar móvil, reloj, cámara y batería externa al mismo tiempo.",
+        "Recuerda que las aerolíneas que vuelan al Aeropuerto Internacional Sir Seewoosagur Ramgoolam aplican la normativa IATA para baterías de litio: las power banks de hasta 100Wh deben ir siempre en el equipaje de mano y nunca en la maleta facturada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador de enchufe para viajar a Mauricio desde España?",
+      "answer": "Sí, es muy recomendable llevar al menos un adaptador Tipo G. Aunque algunos hoteles tienen tomas Tipo C compatibles con cargadores finos españoles, las clavijas gruesas Tipo F (Schuko) de portátiles y regletas no encajan en ellas y la mayoría de los enchufes del país son británicos Tipo G."
+    },
+    {
+      "question": "¿El voltaje de Isla Mauricio quema aparatos de México o Colombia?",
+      "answer": "Solo si son aparatos de un solo voltaje (110V-127V), como secadores de pelo, planchas de ropa o cafeteras. Los cargadores de móviles, cámaras y portátiles modernos indican 100-240V en su etiqueta y funcionan perfectamente en Mauricio usando solo un adaptador físico."
+    },
+    {
+      "question": "¿Qué adaptador conviene más: uno universal o uno fijo Tipo G?",
+      "answer": "Si solo visitas Mauricio o haces escala en Dubái o Reino Unido (que también usan Tipo G), un adaptador fijo Tipo G de 13A ofrece mejor sujeción y aguanta mayor potencia. Si combinas varios destinos en un mismo viaje, un adaptador universal con USB-C GaN resulta más práctico."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

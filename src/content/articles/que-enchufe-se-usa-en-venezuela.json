@@ -1,0 +1,224 @@
+{
+  "id": 116,
+  "slug": "que-enchufe-se-usa-en-venezuela",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Venezuela: Tipo A y B (120V 60Hz) y Protección",
+  "metaDescription": "Descubre que enchufe se usa en venezuela: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en venezuela",
+  "secondaryKeywords": [
+    "adaptador enchufe venezuela",
+    "voltaje en venezuela",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en venezuela con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa a USA Tipo B",
+    "Anker Prime 20000mAh 200W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo A (2 clavijas planas) y Tipo B (2 planas + tierra redonda)",
+    "voltage": "120 V",
+    "frequency": "60 Hz",
+    "adapterNeededFromSpain": "Sí, obligatorio (las clavijas Tipo C/F de España no entran)",
+    "adapterNeededFromLatamUS": "No desde México, Colombia, Perú (si es Tipo A/B) o EE. UU. / Sí desde Argentina y Chile",
+    "keyAlert": "Red de 120V 60Hz con fluctuaciones y cortes frecuentes: es muy recomendable viajar con power bank y protector de voltaje o regleta con supresor."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1322,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Venezuela se usan enchufes Tipo A (dos clavijas planas paralelas) y Tipo B (dos planas más pin de tierra redondo), con un voltaje de 120V y frecuencia de 60Hz. Si viajas desde España, Argentina o Chile necesitarás un adaptador físico obligatorio; desde México, Colombia, Perú (Tipo A/B) o EE. UU. entra directo, pero conviene llevar protección eléctrica y batería externa.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de enchufes y voltaje para viajar a Venezuela según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Clavija de origen",
+      "Voltaje y frecuencia",
+      "¿Necesitas adaptador físico?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (Schuko)",
+        "230V / 50Hz",
+        "Sí, obligatorio a Tipo A/B",
+        "Solo para secadores o planchas de 230V"
+      ],
+      [
+        "México",
+        "Tipo A / B",
+        "127V / 60Hz",
+        "No, encaja directo",
+        "No"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B",
+        "110V / 60Hz",
+        "No, encaja directo",
+        "No"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C",
+        "220V / 50Hz",
+        "Sí, obligatorio a Tipo A/B",
+        "Solo en aparatos de resistencia de 220V"
+      ],
+      [
+        "Chile",
+        "Tipo C / L",
+        "220V / 50Hz",
+        "Sí, obligatorio a Tipo A/B",
+        "Solo en aparatos de resistencia de 220V"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C",
+        "220V / 60Hz",
+        "No si es Tipo A/B; sí si es Tipo C",
+        "Solo en aparatos exclusivos de 220V"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B",
+        "120V / 60Hz",
+        "No, estándar idéntico",
+        "No"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa a USA Tipo B",
+      "badge": "Adaptador fiable para España y Cono Sur",
+      "bestFor": "Viajeros desde España, Argentina o Chile que necesitan pasar de clavija redonda/angulada a Tipo B",
+      "plugStandard": "Entrada Europea (Tipo C/E/F) a Salida Tipo B (NEMA 5-15)",
+      "voltage": "100V – 250V (no convierte voltaje)",
+      "powerOrCapacity": "Hasta 1,875W (15A / 125V) + 2 USB-A y 1 USB-C",
+      "priceRange": "15€ - 22€ / $16 - $24 USD",
+      "keySpecs": [
+        "Toma frontal compatible con enchufe español Schuko y Europlug",
+        "3 puertos USB integrados para móvil, reloj o batería externa",
+        "Tercer pin de tierra que aporta agarre firme en la pared",
+        "Diseño compacto sin partes móviles que se aflojen"
+      ],
+      "pros": [
+        "No se suelta con facilidad en tomacorrientes antiguos",
+        "Permite cargar varios dispositivos desde una sola toma de habitación",
+        "Soporta cargadores de portátiles de alto consumo sin calentarse"
+      ],
+      "cons": [
+        "Requiere adaptador previo si tu cable es Tipo I de Argentina",
+        "Los puertos USB integrados no entregan carga rápida de portátil"
+      ],
+      "analysis": "Si vuelas a Venezuela desde España o llevas electrónica con clavija europea Tipo C o F, este adaptador TESSAN Tipo B ofrece una conexión física muy superior a la de los bloques universales económicos. Al ser una pieza rígida con tercer pin de tierra, evita el clásico problema de los enchufes desgastados donde el peso del cargador acaba desconectándolo a mitad de la noche. Sus tres puertos USB adicionales resultan muy prácticos para mantener cargados el teléfono y una power bank de respaldo.",
+      "queryES": "TESSAN adaptador enchufe americano tipo B",
+      "queryUS": "TESSAN European to US plug adapter Type B"
+    },
+    {
+      "name": "Anker Prime 20000mAh 200W",
+      "badge": "Imprescindible ante cortes eléctricos",
+      "bestFor": "Viajeros que trabajan en remoto o necesitan autonomía garantizada para móvil y portátil en Venezuela",
+      "plugStandard": "Batería externa USB-C / USB-A (72Wh, apta para cabina de avión)",
+      "voltage": "Salida USB-C PD hasta 20V / 5A (100W por puerto)",
+      "powerOrCapacity": "20,000 mAh (72Wh) / 200W totales de salida",
+      "priceRange": "110€ - 140€ / $115 - $139 USD",
+      "keySpecs": [
+        "Capacidad de 72Wh por debajo del límite IATA de 100Wh para equipaje de mano",
+        "2 puertos USB-C de hasta 100W cada uno + 1 puerto USB-A de 65W",
+        "Pantalla digital con porcentaje exacto, vatios y tiempo restante",
+        "Recarga ultrarrápida a 100W en poco más de una hora"
+      ],
+      "pros": [
+        "Mantiene encendido un MacBook o portátil Windows durante apagones prolongados",
+        "Se recarga al 100% muy rápido en cuanto vuelve la electricidad",
+        "Cumple normativa aérea internacional para viajar en cabina"
+      ],
+      "cons": [
+        "Precio elevado frente a baterías básicas de 10,000 mAh",
+        "Peso aproximado de 540 gramos en la mochila"
+      ],
+      "analysis": "Más allá del tipo de clavija, la planificación eléctrica para viajar a Venezuela exige contar con autonomía propia ante eventuales bajones o cortes de luz. La Anker Prime 20000mAh 200W es una de las baterías externas más capaces del mercado dentro del límite legal de 100Wh para subir al avión. Sus dos puertos USB-C de 100W permiten cargar un portátil profesional y un teléfono a máxima velocidad sin depender de la toma de pared, y cuando regresa la electricidad se recarga por completo en poco más de 70 minutos.",
+      "queryES": "Anker Prime 20000mAh 200W power bank",
+      "queryUS": "Anker Prime 20000mAh 200W power bank"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-de-clavija-venezuela",
+      "heading": "Tipos de enchufe en Venezuela: estándar Tipo A y Tipo B",
+      "paragraphs": [
+        "Venezuela utiliza el sistema norteamericano de clavijas planas: el enchufe Tipo A (dos patas planas paralelas) y el enchufe Tipo B (dos patas planas más una tercera clavija cilíndrica de toma de tierra). En Caracas, Valencia, Maracaibo y hoteles modernos predominan las tomas Tipo B, que aceptan ambos tipos de clavija.",
+        "En viviendas antiguas o zonas rurales todavía es habitual encontrarse con tomas Tipo A de dos ranuras sin orificio de tierra. Conviene tenerlo en cuenta si tu adaptador o regleta tiene tres patas: llevar un pequeño adaptador de tres a dos clavijas (o un cable Tipo A simple) te evitará sorpresas."
+      ],
+      "bullets": [
+        "Tipo A (NEMA 1-15): dos ranuras planas paralelas sin tierra.",
+        "Tipo B (NEMA 5-15): tres orificios (dos planos + tierra redonda).",
+        "En algunos locales comerciales con equipos industriales o aires acondicionados existen tomas de 220V NEMA 6-15, pero no son para uso doméstico de viajeros."
+      ]
+    },
+    {
+      "id": "voltaje-120v-y-proteccion",
+      "heading": "Voltaje de 120V 60Hz y cómo proteger tus equipos frente a fluctuaciones",
+      "paragraphs": [
+        "La red eléctrica doméstica de Venezuela opera a 120 voltios y 60 hercios, idéntica a la de Estados Unidos o Colombia. Todos los cargadores modernos de teléfonos, cámaras y ordenadores portátiles admiten entrada universal de 100V a 240V, por lo que no requieren convertidor de voltaje.",
+        "Sin embargo, el factor diferencial en Venezuela es la estabilidad del suministro. Fuera de hoteles con planta eléctrica propia, son relativamente frecuentes las bajadas de tensión (brownouts), los cortes imprevistos y los picos de retorno cuando vuelve la corriente. Proteger tu portátil con una regleta compacta con supresor de picos (surge protector) y apoyar tu jornada con una buena power bank es una decisión muy recomendable."
+      ],
+      "callout": {
+        "label": "Recomendación de seguridad",
+        "text": "Si se va la luz en tu alojamiento, desenchufa el portátil y el cargador de la pared hasta que el suministro lleve unos minutos estable tras el retorno; así evitas los picos de arranque iniciales."
+      }
+    },
+    {
+      "id": "espana-vs-america-venezuela",
+      "heading": "Compatibilidad según tu origen: España frente a América",
+      "paragraphs": [
+        "Si viajas desde México, Colombia, Ecuador o Estados Unidos, tus enchufes Tipo A y B encajarán directamente en los tomacorrientes venezolanos y trabajarán en el mismo rango de voltaje. Desde Perú, solo entrarás directo si tus cargadores llevan patas planas; si usan clavija redonda Tipo C necesitarás adaptador.",
+        "Para quienes vuelan desde España, Argentina o Chile, el adaptador físico es obligatorio en el 100% de los dispositivos. Ninguna clavija europea Tipo C/F, argentina Tipo I o chilena Tipo L puede introducirse en una toma plana venezolana."
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles-venezuela",
+      "heading": "Secadores de pelo, planchas Dyson/GHD y portátiles en Venezuela",
+      "paragraphs": [
+        "Un secador de pelo o plancha Dyson/GHD comprado en España, Argentina o Chile está fabricado para 220V–240V. Al conectarlo en los 120V de Venezuela con un adaptador simple, no se estropeará por sobretensión, pero recibirá la mitad del voltaje necesario: el aire saldrá tibio, el motor irá muy lento o el sistema electrónico se apagará por protección.",
+        "Solo funcionarán a pleno rendimiento las herramientas térmicas etiquetadas como 'Dual Voltage 100-240V'. Por el contrario, los ordenadores portátiles (MacBook, ThinkPad, Asus, HP) cargan exactamente a la misma velocidad a 120V que a 230V."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador de enchufe si viajo a Venezuela desde España?",
+      "answer": "Sí, es obligatorio. En España se usan clavijas redondas Tipo C y F (Schuko), mientras que en Venezuela todas las tomas domésticas son planas Tipo A y Tipo B. Necesitas un adaptador físico de europeo a americano."
+    },
+    {
+      "question": "¿Puedo usar un cargador de móvil o portátil de España en los 120V de Venezuela?",
+      "answer": "Sí, sin convertidor de voltaje. Revisa la etiqueta del cargador para confirmar que indica '100-240V ~ 50/60Hz', algo estándar en prácticamente todos los móviles, tablets y portátiles actuales."
+    },
+    {
+      "question": "¿Por qué recomiendan llevar una power bank potente a Venezuela?",
+      "answer": "Porque fuera de hoteles con generador eléctrico propio pueden producirse cortes de luz o bajadas de tensión. Una batería externa de 20,000 mAh con salida USB-C de 65W-100W (menor a 100Wh para cabina de avión) te permite seguir cargando móvil y portátil sin depender de la red."
+    },
+    {
+      "question": "¿Sirven los enchufes de Colombia o México en Venezuela?",
+      "answer": "Sí, son totalmente compatibles tanto en forma física (Tipo A y Tipo B) como en voltaje (110V-127V a 60Hz), por lo que puedes conectar tus equipos directamente sin adaptadores ni transformadores."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

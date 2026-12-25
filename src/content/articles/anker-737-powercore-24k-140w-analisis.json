@@ -1,0 +1,230 @@
+{
+  "id": 155,
+  "slug": "anker-737-powercore-24k-140w-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "baterias-externas-avion",
+  "title": "Anker 737 PowerCore 24K 140W: Análisis de la Batería Externa PD 3.1",
+  "metaDescription": "Análisis detallado de Anker 737 PowerCore 24K 140W: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "anker 737 powercore 24k 140w analisis",
+  "secondaryKeywords": [
+    "anker 737 powercore 24k 140w",
+    "anker 737 powercore 24k 140w opiniones amazon",
+    "anker 737 powercore 24k 140w especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en anker 737 powercore 24k 140w analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "Anker 737 PowerCore 24K 140W",
+    "Baseus Blade HD 20000mAh 100W",
+    "UGREEN Nexode 20000mAh 145W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Carga por USB-C (requiere cargador de pared o adaptador del país)",
+    "voltage": "5V / 9V / 15V / 20V / 28V USB-C PD 3.1",
+    "frequency": "N/A (Batería de iones de litio 86.4Wh)",
+    "adapterNeededFromSpain": "Apta en cabina de avión (<100Wh IATA); usa tu cargador GaN para recargarla",
+    "adapterNeededFromLatamUS": "Apta en cabina de avión (<100Wh FAA/TSA); sin restricciones de voltaje",
+    "keyAlert": "Capacidad de 86.4Wh (24.000 mAh): cumple el límite legal de <100Wh para volar en cabina sin permisos especiales."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1645,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Anker 737 PowerCore 24K (A1289) es un power bank de 24.000 mAh (86.4Wh, apto para avión) con carga bidireccional USB-C PD 3.1 de 140W y pantalla TFT informativa. Recarga un MacBook Pro 16 a máxima velocidad y se autorrecarga de 0 a 100% en menos de 55 minutos con un cargador compatible.",
+  "comparisonTable": {
+    "caption": "Anker 737 PowerCore 24K 140W frente a sus alternativas directas para viajar con portátil",
+    "headers": [
+      "Modelo",
+      "Capacidad / Energía",
+      "Potencia máx. 1 puerto",
+      "Recarga propia máx.",
+      "Peso aprox.",
+      "Apto avión (<100Wh)"
+    ],
+    "rows": [
+      [
+        "Anker 737 PowerCore 24K (A1289)",
+        "24.000 mAh / 86.4Wh",
+        "140W (PD 3.1)",
+        "140W (~52 min)",
+        "630 g",
+        "Sí (86.4Wh)"
+      ],
+      [
+        "Baseus Blade HD 20000mAh 100W",
+        "20.000 mAh / 74Wh",
+        "100W (PD 3.0)",
+        "65W (~90 min)",
+        "445 g",
+        "Sí (74Wh)"
+      ],
+      [
+        "UGREEN Nexode 20000mAh 145W",
+        "20.000 mAh / 72Wh",
+        "100W (145W combinados)",
+        "65W (~110 min)",
+        "505 g",
+        "Sí (72Wh)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker 737 PowerCore 24K 140W",
+      "badge": "Modelo Analizado",
+      "bestFor": "Nómadas digitales y viajeros con MacBook Pro, portátiles exigentes o equipo fotográfico",
+      "plugStandard": "2x USB-C (PD 3.1) + 1x USB-A",
+      "voltage": "Entrada/Salida 5V-28V USB-C PD 3.1",
+      "powerOrCapacity": "24.000 mAh (86.4Wh) / 140W máx.",
+      "priceRange": "95 € - 135 € / $99 - $149 USD",
+      "keySpecs": [
+        "USB-C1 bidireccional de hasta 140W (28V/5A) bajo protocolo PD 3.1",
+        "Pantalla inteligente a color con vatios en tiempo real y temperatura",
+        "86.4Wh homologados para equipaje de mano en cualquier aerolínea",
+        "Incluye cable USB-C a USB-C de 140W en la caja"
+      ],
+      "pros": [
+        "Velocidad de autorrecarga impresionante: casi 50% en 20 minutos a 140W",
+        "Pantalla muy útil para verificar qué vatios reales pide cada portátil",
+        "Mayor capacidad neta (86.4Wh) que los modelos de 20.000 mAh",
+        "Estabilidad térmica ejemplar con monitoreo ActiveShield 2.0"
+      ],
+      "cons": [
+        "Peso de 630 gramos y formato prisma grueso poco cómodo para bolsillo",
+        "Para aprovechar los 140W de recarga necesitas un cargador GaN de 140W aparte"
+      ],
+      "analysis": "El Anker 737 PowerCore 24K sigue siendo una referencia absoluta para quien trabaja en aeropuertos, trenes o cafeterías sin enchufe libre. Su punto fuerte no es solo entregar 140W reales a un MacBook Pro de 16 pulgadas, sino también aceptarlos de vuelta al recargarse: en una escala corta de 35 minutos puedes recuperar energía suficiente para toda la jornada siguiente. La pantalla frontal no es un mero adorno; muestra al instante los vatios de entrada y salida, el tiempo estimado de carga y los ciclos de batería acumulados, algo muy práctico para detectar cables defectuosos en viaje.",
+      "queryES": "Anker 737 PowerCore 24K 140W",
+      "queryUS": "Anker 737 Power Bank PowerCore 24K 140W"
+    },
+    {
+      "name": "Baseus Blade HD 20000mAh 100W",
+      "badge": "El más fino para mochila",
+      "bestFor": "Viajeros que priorizan grosor ultrafino en el compartimento del portátil",
+      "plugStandard": "2x USB-C + 2x USB-A",
+      "voltage": "5V-20V USB-C PD 3.0",
+      "powerOrCapacity": "20.000 mAh (74Wh) / 100W máx.",
+      "priceRange": "58 € - 79 € / $65 - $85 USD",
+      "keySpecs": [
+        "Grosor de apenas 18 mm en formato plano tipo cuaderno",
+        "2 puertos USB-C de hasta 100W + 2 puertos USB-A",
+        "Pantalla digital con porcentaje, potencia y tiempo restante"
+      ],
+      "pros": [
+        "Se desliza sin abultar dentro de fundas de portátil y mochilas finas",
+        "Casi 200 gramos más ligero que el Anker 737",
+        "Cuatro puertos disponibles y precio habitual más contenido"
+      ],
+      "cons": [
+        "No llega a 140W (máximo 100W) y recarga propia limitada a 65W",
+        "Menor capacidad real útil frente a los 86.4Wh de Anker"
+      ],
+      "analysis": "Si el formato ladrillo del Anker 737 no encaja bien en tu mochila diaria, el Baseus Blade HD 20000mAh 100W es el rival más inteligente. Al repartir las celdas en una carcasa plana de menos de dos centímetros de grosor, desaparece junto al portátil sin deformar el equipaje. Pierde el soporte PD 3.1 de 140W y tarda más en recargarse en el hotel (65W frente a 140W), pero para ultrabooks de 65W a 100W ofrece una ergonomía superior y un ahorro notable.",
+      "queryES": "Baseus Blade HD 20000mAh 100W",
+      "queryUS": "Baseus Blade HD Laptop Power Bank 100W"
+    },
+    {
+      "name": "UGREEN Nexode 20000mAh 145W",
+      "badge": "Alternativa económica",
+      "bestFor": "Quienes buscan alta potencia combinada a menor precio",
+      "plugStandard": "2x USB-C + 1x USB-A",
+      "voltage": "5V-20V USB-C PD 3.0",
+      "powerOrCapacity": "20.000 mAh (72Wh) / 145W combinados (100W máx. en un puerto)",
+      "priceRange": "65 € - 89 € / $69 - $95 USD",
+      "keySpecs": [
+        "Hasta 100W en USB-C1 + 45W simultáneos en USB-C2",
+        "Capacidad de 72Wh apta para cabina de avión",
+        "Modo de baja corriente para auriculares y relojes"
+      ],
+      "pros": [
+        "Precio habitualmente inferior al del Anker 737",
+        "Excelente reparto de 100W + 45W al cargar portátil y tablet a la vez",
+        "Más ligero y compacto que el bloque de Anker"
+      ],
+      "cons": [
+        "No soporta 140W en un único puerto (tope de 100W)",
+        "Pantalla numérica mucho más básica que el panel TFT del Anker 737"
+      ],
+      "analysis": "El UGREEN Nexode 20000mAh 145W suele generar confusión por su etiqueta: los 145W son la suma de dos puertos (100W + 45W), mientras que en un solo puerto su techo es 100W. Aun así, es una opción muy competitiva si tu portátil carga a 65W o 100W y quieres ahorrar dinero y 125 gramos de peso respecto al Anker 737. Eso sí, en capacidad neta (72Wh frente a 86.4Wh) y velocidad de autorrecarga (65W frente a 140W), el Anker sigue un peldaño por encima.",
+      "queryES": "UGREEN Nexode Power Bank 20000mAh 145W",
+      "queryUS": "UGREEN 145W Power Bank 20000mAh"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diseño en formato columna, pantalla TFT y qué trae la caja",
+      "paragraphs": [
+        "A diferencia de los power banks planos pensados para deslizarse junto al móvil, el Anker 737 PowerCore 24K adopta un diseño de prisma vertical robusto (aprox. 15,6 × 5,5 × 4,9 cm) con 630 gramos de peso. Su carcasa combina aluminio oscuro y plástico texturizado con base plana para apoyarlo de pie sobre la mesa del tren o la bandeja del avión ocupando muy poco espacio horizontal.",
+        "Uno de sus mayores aciertos es la pantalla TFT integrada en el frontal. Al pulsar el botón lateral o conectar un cable, muestra en color el porcentaje exacto, la potencia en vatios de cada puerto, el tiempo estimado hasta vaciarse o llenarse y una segunda página con la temperatura interna y salud de la batería. Además, Anker incluye de serie un cable USB-C a USB-C trenzado certificado para 140W, evitando que tengas que comprarlo aparte."
+      ],
+      "bullets": [
+        "Dimensiones compactas en huella de mesa, aunque voluminosas para el bolsillo del pantalón.",
+        "Pantalla giratoria automática según la orientación vertical u horizontal.",
+        "Incluye bolsa de tela de viaje y cable USB-C de 140W (60 cm)."
+      ]
+    },
+    {
+      "heading": "Pruebas reales de potencia PD 3.1 (140W), eficiencia y autorrecarga",
+      "paragraphs": [
+        "El puerto superior USB-C1 admite el estándar USB Power Delivery 3.1 (28V/5A = 140W), tanto en salida como en entrada. En un MacBook Pro 16, un portátil workstation o una cámara de cine que acepte PD 3.1, entrega los 140W sostenidos sin estrangulamiento térmico prematuro. Cuando conectas un segundo dispositivo en el puerto USB-C2, el sistema reparte hasta 140W combinados (por ejemplo 100W + 40W o 65W + 65W según demanda).",
+        "Por eficiencia de conversión energética (habitual entre el 78% y el 83% en cargas rápidas de portátil), de sus 86.4Wh nominales obtendrás aproximadamente entre 68Wh y 71Wh útiles reales. En la práctica, esto equivale a una carga completa de un MacBook Air M2/M3, alrededor del 75-80% de un MacBook Pro 14 o unas cuatro cargas completas de un smartphone moderno. Y si tienes un cargador GaN de 140W, recargar el propio power bank del 0% al 100% toma apenas 52 a 55 minutos."
+      ],
+      "callout": {
+        "label": "Modo de baja corriente",
+        "text": "Si pulsas dos veces el botón lateral aparece un pequeño icono azul en pantalla que activa el modo Trickle Charging para auriculares inalámbricos, pulseras deportivas o relojes que de otro modo cortarían la carga."
+      }
+    },
+    {
+      "heading": "Normativa aérea IATA/FAA: por qué 86.4Wh es clave para volar",
+      "paragraphs": [
+        "Las aerolíneas internacionales regulan las baterías externas por su energía en vatios-hora (Wh), no por los miliamperios-hora (mAh). El límite universal sin autorización previa de la aerolínea es de 100Wh por batería en equipaje de mano (nunca facturado en bodega). El Anker 737 declara exactamente 24.000 mAh / 86.4Wh impresos en su base.",
+        "Gracias a esa cifra, pasa sin problemas los controles de seguridad de Europa (EASA), Estados Unidos (TSA/FAA) y Latinoamérica. Si viajas a países con inspecciones estrictas como China o Tailandia, lleva siempre la batería en cabina y asegúrate de que la serigrafía inferior con los 86.4Wh sea legible."
+      ]
+    },
+    {
+      "heading": "Para quién sí merece la pena y cuándo elegir otro power bank",
+      "paragraphs": [
+        "El Anker 737 PowerCore 24K es la compra indicada si viajas con un portátil potente, trabajas en movilidad muchas horas lejos de un enchufe o necesitas recargar tu batería externa en escalas cortas de aeropuerto gracias a su entrada de 140W. También es excelente si grabas vídeo con cámaras mirrorless alimentadas por USB-C.",
+        "En cambio, si solo buscas cargar el móvil en escapadas urbanas de fin de semana, sus 630 gramos resultan excesivos. Y si llevas un ultrabook fino de 65W en mochila pequeña, el Baseus Blade HD o un modelo de 20.000 mAh más ligero puede resultarte más cómodo de transportar cada día."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar el Anker 737 PowerCore 24K en Amazon",
+    "paragraphs": [
+      "El primer punto a verificar es tu cargador de pared. Aunque el Anker 737 se puede recargar con cualquier cargador USB-C de 30W o 65W, tardará entre dos y tres horas en llenarse; para lograr la recarga relámpago de menos de una hora necesitas un cargador GaN de 100W o 140W junto con el cable incluido.",
+      "También conviene distinguir entre el Anker 737 PowerCore 24K (modelo A1289, de 140W y 86.4Wh) y el más reciente Anker Prime 27.650mAh (250W, 99.5Wh, bastante más caro). Para la inmensa mayoría de viajeros con portátil, el 737 ofrece mejor relación entre precio, capacidad legal para volar y potencia de sobra, especialmente cuando baja de los 100 € o $100 USD en campañas de ofertas en Amazon."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo subir el Anker 737 PowerCore 24K al avión sin permiso especial?",
+      "answer": "Sí. Tiene 86.4Wh de energía nominal, por debajo del límite internacional de 100Wh establecido por IATA, FAA y EASA. Debe ir siempre en el equipaje de mano en cabina y nunca en la maleta facturada."
+    },
+    {
+      "question": "¿Cuántas veces carga un iPhone o un MacBook Air?",
+      "answer": "Permite cargar entre 4 y 4,5 veces un iPhone moderno o un smartphone Android de batería estándar, y aporta aproximadamente una carga completa (de 0% a 100%) a un MacBook Air de 13 pulgadas."
+    },
+    {
+      "question": "¿Tiene carga pasante (pass-through) para cargar portátil y batería a la vez?",
+      "answer": "Sí, admite carga pasante: puedes enchufar el Anker 737 a la pared por un puerto USB-C mientras alimenta otro dispositivo por el segundo puerto, priorizando la salida de los equipos conectados."
+    },
+    {
+      "question": "¿Sirve para un MacBook Pro de 16 pulgadas con carga rápida MagSafe 3?",
+      "answer": "Sí. Usando el cable USB-C a MagSafe 3 de Apple conectado al puerto USB-C1 de 140W del Anker 737, el MacBook Pro 16 alcanza la carga rápida completa PD 3.1."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baterias-externas-power-bank-avion-100wh",
+    "ugreen-nexode-power-bank-20000mah-145w-avion-analisis",
+    "anker-prime-power-bank-20000mah-200w-a1336-analisis",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "id": 102,
+  "slug": "que-enchufe-se-usa-en-peru",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Perú: Tomas Mixtas Tipo A y C a 220V (Alerta 110V)",
+  "metaDescription": "Descubre que enchufe se usa en peru: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en peru",
+  "secondaryKeywords": [
+    "adaptador enchufe peru",
+    "voltaje en peru",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en peru con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN TS-WTA02 35W Universal",
+    "BESTEK 300W Convertidor 220V a 110V"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo A, Tipo B y Tipo C (muchas tomas mixtas A/C)",
+    "voltage": "220V",
+    "frequency": "60 Hz",
+    "adapterNeededFromSpain": "En la mayoría de hoteles no (tomas mixtas para Tipo C); recomendado adaptador si tu equipo es Schuko Tipo F grueso",
+    "adapterNeededFromLatamUS": "No físico para Tipo A; SÍ convertidor si el aparato es solo 110V",
+    "keyAlert": "¡PELIGRO 110V! Perú tiene enchufes Tipo A (como EE. UU., México y Colombia) pero entrega 220V. Si enchufas un secador o plancha de 110V directo a la pared, se quemará."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1640,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Perú se utilizan enchufes Tipo A (dos clavijas planas), Tipo B y Tipo C (dos clavijas redondas), muy a menudo combinados en un mismo tomacorriente mixto universal. El voltaje oficial es de 220V a 60 Hz. Mucho cuidado si viajas desde EE. UU., México o Colombia: aunque tu clavija plana entre sin adaptador, un aparato exclusivo de 110V se quemará.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Perú según país de origen",
+    "headers": [
+      "País de origen",
+      "Clavija de tu equipo",
+      "Voltaje de origen",
+      "¿Necesitas adaptador físico?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (Schuko)",
+        "230V / 50Hz",
+        "No para Tipo C fino; Sí recomendado para Schuko Tipo F grueso",
+        "No, voltaje compatible (220V vs 230V)"
+      ],
+      [
+        "México",
+        "Tipo A / B",
+        "127V / 60Hz",
+        "No para Tipo A; a veces para Tipo B (tierra)",
+        "No en cargadores (100-240V); SÍ obligatorio en aparatos de 110-127V fijos"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B",
+        "110V / 60Hz",
+        "No para Tipo A; a veces para Tipo B",
+        "No en cargadores (100-240V); SÍ obligatorio en secadores/planchas de 110V"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C",
+        "220V / 50Hz",
+        "Sí para Tipo I (patas en V); No para Tipo C",
+        "No, mismo voltaje (220V)"
+      ],
+      [
+        "Chile",
+        "Tipo C / L",
+        "220V / 50Hz",
+        "No para Tipo C; Sí para Tipo L de 3 pines en línea",
+        "No, mismo voltaje (220V)"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C",
+        "220V / 60Hz",
+        "No (red local)",
+        "No (red local)"
+      ],
+      [
+        "EE. UU.",
+        "Tipo A / B",
+        "120V / 60Hz",
+        "No para Tipo A; a veces para Tipo B",
+        "No en electrónica multivoltaje; SÍ obligatorio en equipos de 120V exclusivos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN TS-WTA02 35W Adaptador Universal GaN",
+      "badge": "Solución todo en uno para Perú",
+      "bestFor": "Viajeros desde España, Argentina, Chile o Norteamérica que quieren asegurar encaje perfecto en cualquier hotel de Lima o Cusco",
+      "plugStandard": "Clavijas retráctiles Tipo A/B, C, G, I + toma frontal universal (acepta Schuko, Tipo I, Tipo L y Tipo B)",
+      "voltage": "100V - 250V (no convierte voltaje)",
+      "powerOrCapacity": "35W USB-C PD + 2 USB-C + 2 USB-A + 1 toma AC",
+      "priceRange": "28€ - 36€ / $29 - $38 USD",
+      "keySpecs": [
+        "Resuelve el problema de las tomas Tipo A antiguas donde no entra el Schuko grueso español",
+        "Acepta clavijas de tierra Tipo B estadounidenses y Tipo I argentinas",
+        "Puerto USB-C de 35W para cargar móvil y tablet rápido",
+        "Doble fusible de 10A contra sobrecargas"
+      ],
+      "pros": [
+        "Te permite usar la clavija Tipo A o Tipo C según el enchufe que tenga tu habitación",
+        "Carga hasta 5 dispositivos USB sin ocupar la toma AC frontal",
+        "Compacto y con bloqueo de seguridad para evitar que las patas se retraigan"
+      ],
+      "cons": [
+        "No reduce el voltaje de 220V a 110V para planchas norteamericanas",
+        "En tomas de pared muy sueltas de Cusco conviene usar el conector más firme"
+      ],
+      "analysis": "Aunque Perú tiene la fama de aceptar casi cualquier enchufe gracias a sus tomas mixtas, en la práctica los alojamientos rurales del Valle Sagrado, Puno o Arequipa pueden tener solo tomas Tipo A planas o tomas Tipo C estrechas donde una clavija Schuko gruesa o un conector Tipo B con tierra no entran. El TESSAN TS-WTA02 elimina esa incertidumbre: sacas la clavija Tipo A o la Tipo C según lo que veas en la pared y aprovechas sus 35W por USB-C para cargar el móvil y las baterías de la cámara mientras duermes.",
+      "queryES": "TESSAN TS-WTA02 35W Adaptador Universal",
+      "queryUS": "TESSAN TS-WTA02 35W Universal Travel Adapter"
+    },
+    {
+      "name": "BESTEK 300W Convertidor de Voltaje 220V a 110V con 4 USB",
+      "badge": "Solo si llevas aparatos de 110V fijos",
+      "bestFor": "Viajeros de EE. UU., México o Colombia con máquinas CPAP, consolas o herramientas de 110V exclusivos",
+      "plugStandard": "Cable de entrada intercambiable (incluye adaptadores Tipo C/F, G, I) y 3 salidas US 110V",
+      "voltage": "Entrada 100-240V AC -> Salida convertida 110V AC (hasta 300W)",
+      "powerOrCapacity": "300W AC continuos + 4 puertos USB-A (6A total)",
+      "priceRange": "42€ - 55€ / $45 - $58 USD",
+      "keySpecs": [
+        "Transformación real de 220V (Perú) a 110V (EE. UU./México/Colombia)",
+        "Incluye cable con clavija europea y adaptadores de viaje",
+        "Ventilador interno silencioso y protección contra cortocircuitos",
+        "3 tomas americanas de 110V + 4 puertos USB"
+      ],
+      "pros": [
+        "Evita quemar equipos médicos, afeitadoras o electrónica antigua de 110V en Perú",
+        "Funciona como regleta múltiple en la mesita de noche del hotel",
+        "Estable y seguro para cargas electrónicas de hasta 250W-300W"
+      ],
+      "cons": [
+        "No soporta secadores de pelo ni planchas de cabello de 1,200W-1,800W",
+        "Ocupa espacio y pesa alrededor de 500 gramos con su cable"
+      ],
+      "analysis": "La trampa eléctrica más común en Perú la sufren quienes viajan desde Estados Unidos, México o Colombia: ven una toma plana Tipo A en el aeropuerto Jorge Chávez de Lima, enchufan su aparato de 110V sin pensar, y en segundos sale humo. Este convertidor BESTEK de 300W reduce los 220V peruanos a 110V reales de forma segura para dispositivos delicados de potencia baja o media (máquinas CPAP, cepillos eléctricos sin multivoltaje, radios o cargadores antiguos). Eso sí, recuerda que ningún convertidor compacto de 300W puede con un secador de pelo de 1,500W.",
+      "queryES": "BESTEK 300W Convertidor Voltaje 220V a 110V",
+      "queryUS": "BESTEK 300W Power Converter 220V to 110V"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tomas-mixtas-peru",
+      "heading": "El sistema de tomas mixtas en Perú: Tipo A, Tipo B y Tipo C",
+      "paragraphs": [
+        "Perú tiene uno de los estándares de tomacorrientes más particulares de Sudamérica. En la gran mayoría de hoteles de Lima, Cusco, Arequipa y Trujillo encontrarás tomas híbridas o mixtas (conocidas coloquialmente como enchufes universales de tres en línea o combinados): tienen dos orificios que aceptan tanto clavijas planas paralelas (Tipo A) como clavijas redondas finas (Tipo C europeas).",
+        "Sin embargo, esa comodidad tiene matices según la antigüedad del edificio. En hostales antiguos o casas tradicionales aún hay tomas únicamente Tipo A (dos ranuras planas) o únicamente Tipo C sin hueco para la clavija Schuko gruesa de 4.8 mm típica de los portátiles y regletas españolas. Por otro lado, si traes un enchufe Tipo B estadounidense de tres patas (con pin redondo de tierra), en muchas tomas mixtas de dos orificios no tendrás dónde meter la tercera pata."
+      ],
+      "bullets": [
+        "Tipo A: dos clavijas planas paralelas (el mismo formato físico que EE. UU., México y Colombia).",
+        "Tipo B: dos clavijas planas + pin de tierra redondo (presente en hoteles modernos y edificios nuevos).",
+        "Tipo C (Europlug): dos pines redondos finos de 4.0 mm (cargadores de móvil europeos, chilenos o argentinos)."
+      ]
+    },
+    {
+      "id": "alerta-220v-clavija-a",
+      "heading": "La trampa de los 220V en clavija Tipo A: por qué se queman aparatos de 110V",
+      "paragraphs": [
+        "Este es el punto más importante de toda la guía: en Perú la red eléctrica funciona a 220 voltios y 60 Hz, aunque la forma física del enchufe sea plana Tipo A idéntica a la de Estados Unidos o México (donde hay 110V–120V).",
+        "Cuando un viajero norteamericano, mexicano o colombiano llega a Perú y ve que su clavija entra directo en la pared, asume erróneamente que el voltaje también es el mismo. Si conecta un cargador moderno de móvil o portátil (100–240V), no pasa nada porque se adapta solo. Pero si conecta una plancha de pelo, un rizador, una cafetera portátil o una afeitadora diseñada solo para 110V–120V, recibirá el doble de voltaje de golpe y se quemará o disparará el diferencial de la habitación."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de enchufar en Perú",
+        "text": "Si viajas desde EE. UU., Canadá, México, Colombia o Centroamérica, lee la etiqueta de cada aparato. Solo puedes enchufar directo a la pared de Perú si pone 'INPUT: 100-240V' o '110/220V'. Si pone únicamente '120V ~ 60Hz', NO lo conectes sin transformador reductor."
+      }
+    },
+    {
+      "id": "compatibilidad-espana-vs-latam",
+      "heading": "Qué necesitas llevar según viajes desde España o desde Latinoamérica",
+      "paragraphs": [
+        "Si viajas desde España, juegas con ventaja en el voltaje: 220V a 60 Hz es totalmente compatible con tus aparatos de 230V a 50 Hz (salvo motores síncronos muy raros o relojes antiguos que dependen de los 50 Hz). Tus cargadores de móvil Tipo C finos entrarán en el 90% de los enchufes de Perú. Aun así, mete en la maleta un adaptador compacto de Tipo F (Schuko) a Tipo A/C por si tu cargador de portátil tiene clavija gruesa con toma de tierra y te toca una toma plana antigua.",
+        "Si viajas desde Argentina o Chile, el voltaje de 220V también coincide. Los argentinos que lleven clavijas Tipo I (patas planas en V) necesitarán adaptador a Tipo A o C, y los chilenos con clavijas Tipo L de tres pines en línea también requerirán adaptador en tomas que no tengan el tercer orificio central. Desde México, Colombia y EE. UU., la prioridad no es el adaptador de forma sino verificar que ningún equipo sea de 110V exclusivo."
+      ]
+    },
+    {
+      "id": "secadores-planchas-y-camaras",
+      "heading": "Secadores, planchas Dyson/GHD, portátiles y carga en ruta a Machu Picchu",
+      "paragraphs": [
+        "Los ordenadores portátiles, cámaras mirrorless, drones y power banks funcionan sin inconvenientes en Perú. Si vas a hacer el Camino Inca o subir a Machu Picchu desde Aguas Calientes, ten en cuenta que en los trenes de PeruRail o Inca Rail suele haber tomas limitadas y en algunos albergues de montaña la corriente proviene de generadores o paneles solares con ligeras fluctuaciones; llevar una power bank de 10,000 o 20,000 mAh cargada desde Cusco es la mejor garantía.",
+        "Respecto a secadores y planchas de pelo: los modelos comprados en España, Argentina o Chile (220–240V) funcionan normalmente en Perú. En cambio, una Dyson Airwrap o plancha GHD comprada en Estados Unidos (120V fijo) no es compatible con la red peruana de 220V y no debe usarse ni siquiera con convertidores baratos de viaje, ya que dañan la electrónica de control térmico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador para viajar a Perú desde España?",
+      "answer": "Para cargadores de móvil de dos pines finos (Tipo C) normalmente no hace falta en hoteles modernos porque las tomas son mixtas. Sin embargo, es muy recomendable llevar un adaptador pequeño a Tipo A por si encuentras enchufes planos antiguos o llevas una clavija Schuko gruesa."
+    },
+    {
+      "question": "¿Puedo usar un secador de pelo de México o Estados Unidos en Perú?",
+      "answer": "No, a menos que el secador tenga un selector manual de doble voltaje (110V/220V) y lo cambies a 220V antes de enchufarlo. Aunque la clavija plana entre directo en la pared peruana, la red es de 220V y quemará un secador de 110V."
+    },
+    {
+      "question": "¿La frecuencia de 60 Hz de Perú afecta a los aparatos españoles de 50 Hz?",
+      "answer": "No afecta a cargadores de móvil, portátiles, cámaras, ni a la mayoría de secadores o planchas actuales. Solo algunos motores síncronos muy antiguos o relojes despertadores conectados a red podrían variar su velocidad."
+    },
+    {
+      "question": "¿Los enchufes de Perú tienen toma de tierra?",
+      "answer": "Muchos hoteles nuevos tienen tomas Tipo B de tres pines o tomas mixtas con tierra, pero en alojamientos económicos y edificios antiguos es frecuente encontrar tomas Tipo A o C de solo dos orificios sin tierra."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

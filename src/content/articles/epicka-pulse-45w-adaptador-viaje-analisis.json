@@ -1,0 +1,235 @@
+{
+  "id": 73,
+  "slug": "epicka-pulse-45w-adaptador-viaje-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "adaptadores-universales",
+  "title": "EPICKA Pulse 45W: Análisis del Adaptador Universal con Carga Rápida PD",
+  "metaDescription": "Análisis detallado de EPICKA Pulse 45W: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "epicka pulse 45w adaptador viaje analisis",
+  "secondaryKeywords": [
+    "epicka pulse 45w",
+    "epicka pulse 45w opiniones amazon",
+    "epicka pulse 45w especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en epicka pulse 45w adaptador viaje analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "EPICKA Pulse 45W",
+    "TESSAN TS-WTA02 35W",
+    "EPICKA TA-105 Max 75W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Universal: Tipo A (US/JP), Tipo C (EU), Tipo G (UK), Tipo I (AU/AR)",
+    "voltage": "100V - 240V AC (hasta 2400W a 240V en toma AC)",
+    "frequency": "50Hz / 60Hz",
+    "adapterNeededFromSpain": "Funciona como adaptador universal hacia más de 150 países",
+    "adapterNeededFromLatamUS": "Funciona como adaptador universal hacia Europa, Asia, UK y Oceanía",
+    "keyAlert": "Adapta la forma de la clavija pero NO convierte el voltaje (no usar con secadores de 110V en países de 230V)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1528,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El EPICKA Pulse 45W es un adaptador universal de viaje con tecnología GaN que destaca por ofrecer carga rápida USB-C PD de 45W en un formato más compacto que los modelos de 75W o 100W. Incluye clavijas deslizantes para más de 150 países, 4 puertos USB y toma AC frontal, siendo ideal para ultrabooks ligeros, tablets y móviles.",
+  "comparisonTable": {
+    "caption": "EPICKA Pulse 45W frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Potencia USB-C Máx.",
+      "Puertos USB",
+      "Peso aprox.",
+      "Fusible",
+      "Mejor Uso"
+    ],
+    "rows": [
+      [
+        "EPICKA Pulse 45W",
+        "45W PD 3.0",
+        "2 USB-C + 2 USB-A",
+        "178 g",
+        "10A reemplazable + repuesto",
+        "Ultrabooks, tablets y viaje ligero"
+      ],
+      [
+        "TESSAN TS-WTA02 35W",
+        "35W PD",
+        "3 USB-C + 2 USB-A",
+        "165 g",
+        "10A doble fusible",
+        "Móviles y accesorios con presupuesto ajustado"
+      ],
+      [
+        "EPICKA TA-105 Max 75W",
+        "75W GaN PD",
+        "3 USB-C + 2 USB-A",
+        "235 g",
+        "10A reemplazable + repuesto",
+        "Portátiles exigentes y carga simultánea"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "EPICKA Pulse 45W",
+      "badge": "Modelo Analizado",
+      "bestFor": "Viajeros ligeros con MacBook Air, iPad, Switch y smartphone",
+      "plugStandard": "Universal (Tipos A, C, G, I)",
+      "voltage": "100V - 240V (hasta 1100W a 110V / 2400W a 240V)",
+      "powerOrCapacity": "45W USB-C PD + PPS",
+      "priceRange": "32 € - 42 € / $34 - $44 USD",
+      "keySpecs": [
+        "Puerto USB-C1 de hasta 45W PD 3.0 (suficiente para MacBook Air y Steam Deck)",
+        "4 puertos USB totales (2 USB-C + 2 USB-A) más 1 toma de corriente AC universal",
+        "Clavijas deslizantes con botón de bloqueo independiente para cada región",
+        "Fusible de 10A de fácil acceso con unidad de repuesto integrada en el chasis"
+      ],
+      "pros": [
+        "Equilibrio sobresaliente entre potencia de 45W y tamaño compacto en el neceser",
+        "Permite cargar un portátil ligero prescindiendo de su cargador original",
+        "Incluye fusible de repuesto dentro de una bandeja extraíble para emergencias",
+        "Compatible con carga superrápida Samsung PPS y carga rápida iPhone/iPad"
+      ],
+      "cons": [
+        "Al usar otros puertos USB a la vez, el USB-C1 baja de 45W a 30W",
+        "No tiene toma de tierra en la clavija europea (Tipo C sin patilla Schuko)"
+      ],
+      "analysis": "El EPICKA Pulse 45W ocupa el punto dulce en adaptadores universales: sus 45W alimentan un MacBook Air, iPad Pro o Switch sin llevar el cargador original. Construido en policarbonato mate, incluye deslizadores con bloqueo firme para EE. UU., Europa, Reino Unido y Australia. En solitario entrega 45W estables por USB-C1; al usar varios puertos a la vez reparte 30W + 15W de forma segura.",
+      "queryES": "EPICKA Pulse 45W adaptador viaje universal",
+      "queryUS": "EPICKA Pulse 45W universal travel adapter"
+    },
+    {
+      "name": "TESSAN TS-WTA02 35W",
+      "badge": "Alternativa Económica",
+      "bestFor": "Quienes solo cargan móviles, cámaras y tablets y buscan gastar menos",
+      "plugStandard": "Universal (Tipos A, C, G, I)",
+      "voltage": "100V - 250V (hasta 2500W en toma AC)",
+      "powerOrCapacity": "35W USB-C PD",
+      "priceRange": "24 € - 31 € / $25 - $33 USD",
+      "keySpecs": [
+        "Puerto USB-C principal de 35W con soporte PD y PPS",
+        "5 puertos USB totales (3 USB-C + 2 USB-A) + toma frontal AC",
+        "Doble fusible de 10A para protección ante picos de corriente"
+      ],
+      "pros": [
+        "Más económico que el EPICKA Pulse 45W y ofrece un puerto USB-C extra",
+        "Peso muy contenido para mochilas de cabina",
+        "Excelente relación cantidad de puertos por euro invertido"
+      ],
+      "cons": [
+        "35W se quedan cortos si trabajas con un portátil mientras cargas",
+        "Plástico ligeramente más brillante y propenso a marcas de uso"
+      ],
+      "analysis": "El TESSAN TS-WTA02 35W es el rival económico del EPICKA Pulse 45W. Reduce a 35W el puerto principal a cambio de sumar un tercer USB-C y bajar el precio. Para móviles, cámaras y tablets es suficiente, pero si cargas un portátil con frecuencia, los 45W del EPICKA marcan la diferencia.",
+      "queryES": "TESSAN 35W adaptador viaje universal",
+      "queryUS": "TESSAN 35W universal travel adapter"
+    },
+    {
+      "name": "EPICKA TA-105 Max 75W",
+      "badge": "Hermano Mayor",
+      "bestFor": "Nómadas digitales con portátiles de 14-16 pulgadas y varios gadgets",
+      "plugStandard": "Universal (Tipos A, C, G, I)",
+      "voltage": "100V - 240V",
+      "powerOrCapacity": "75W GaN PD 3.0",
+      "priceRange": "46 € - 58 € / $49 - $62 USD",
+      "keySpecs": [
+        "Puerto USB-C1 de hasta 75W (o 45W + 30W al usar dos USB-C)",
+        "5 puertos USB (3 USB-C + 2 USB-A) y toma frontal AC universal",
+        "Arquitectura GaN de alta eficiencia con fusible de repuesto"
+      ],
+      "pros": [
+        "Capaz de cargar un MacBook Pro 14 o laptop Windows exigente a máxima velocidad",
+        "Mantiene 45W para el portátil incluso cuando estás cargando un móvil en el segundo USB-C",
+        "Mayor margen térmico cuando se conectan 4 o 5 dispositivos"
+      ],
+      "cons": [
+        "Notable aumento de tamaño y peso (235 g) frente al Pulse 45W",
+        "En enchufes verticales flojos tiende a cabecear por el peso"
+      ],
+      "analysis": "El EPICKA TA-105 Max 75W es el paso lógico si el Pulse 45W se queda corto. Su ventaja es conservar 45W en USB-C1 mientras entrega 30W en USB-C2 para portátil y móvil rápido a la vez, aunque pesa 235 g y abulta más en la mochila.",
+      "queryES": "EPICKA TA-105 Max 75W adaptador viaje",
+      "queryUS": "EPICKA TA-105 Max 75W universal travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-construccion-epicka-pulse",
+      "heading": "Diseño, construcción y calidad del mecanismo deslizante",
+      "paragraphs": [
+        "El EPICKA Pulse 45W pesa unos 178 gramos y presenta un acabado mate robusto. En el lateral agrupa los deslizadores con bloqueo independiente para EE. UU./Australia, Europa y Reino Unido.",
+        "En la base incorpora una bandeja con fusible de 10A reemplazable y una unidad de repuesto integrada para solucionar cualquier pico de tensión durante el viaje."
+      ],
+      "bullets": [
+        "Obturadores de seguridad en la toma frontal AC que impiden introducir objetos en un solo polo.",
+        "Indicador LED sutil de funcionamiento que no ilumina toda la habitación por la noche.",
+        "Clavijas US/AU giratorias que pasan de posición paralela (Tipo A) a inclinada en V (Tipo I)."
+      ]
+    },
+    {
+      "id": "pruebas-potencia-puertos",
+      "heading": "Pruebas prácticas de potencia: así rinden sus 45W y puertos USB",
+      "paragraphs": [
+        "Cuando conectas un único dispositivo al puerto USB-C1, el EPICKA Pulse 45W negocia perfiles de 5V/3A, 9V/3A, 12V/3A, 15V/3A y 20V/2.25A (45W exactos), además de rango PPS para teléfonos Samsung y Google. Con un MacBook Air M2/M3 o un Dell XPS, esto permite trabajar con brillo medio y múltiples pestañas mientras la batería sube de forma constante.",
+        "Al utilizar varios puertos a la vez, la electrónica interna aplica un reparto inteligente: el USB-C1 baja a 30W y los puertos restantes (USB-C2 y los dos USB-A) comparten un bloque de 15W (5V/3A). No es un repartidor de alta potencia para cargar dos portátiles, pero funciona con total fiabilidad para dejar cargando durante la noche un portátil ligero, un teléfono, unos auriculares y un reloj inteligente."
+      ],
+      "callout": {
+        "label": "Dato importante sobre la toma AC",
+        "text": "La toma de corriente frontal admite hasta 1100W en países de 110V y 2400W en países de 240V. Si conectas un portátil con su cargador original en esa toma AC, no consume potencia del circuito de 45W USB-C, por lo que puedes sumar ambos."
+      }
+    },
+    {
+      "id": "compatibilidad-clavijas-voltaje",
+      "heading": "Compatibilidad de clavijas y advertencia clave sobre el voltaje",
+      "paragraphs": [
+        "El EPICKA Pulse 45W cubre los cuatro estándares mayoritarios del planeta: Tipo A (Estados Unidos, Canadá, México, Colombia, Japón), Tipo C (Europa continental, gran parte de Sudamérica), Tipo G (Reino Unido, Irlanda, Singapur, Dubái) y Tipo I (Australia, Nueva Zelanda, Argentina, China). Conviene saber que no cubre el enchufe de tres clavijas redondas gruesas de Sudáfrica (Tipo M) ni la clavija suiza/italiana de tres pines en línea en tomas específicas, aunque su clavija Tipo C de dos pines entra en la inmensa mayoría de tomas europeas, italianas y suizas.",
+        "Como todo adaptador universal pasivo en su toma AC, el Pulse 45W NO convierte el voltaje. Los puertos USB sí aceptan cualquier red de 100V a 240V, pero lo que conectes a la toma AC frontal recibirá el mismo voltaje de la pared. Nunca enchufes un secador o plancha de 110V en Europa usando este adaptador."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no",
+      "heading": "Para quién merece la pena (y quién debería elegir otro modelo)",
+      "paragraphs": [
+        "El EPICKA Pulse 45W merece mucho la pena para viajeros de placer, estudiantes de intercambio y profesionales ligeros que viajan con smartphone, tablet, cámara y un ultrabook de hasta 45W-65W. Reduce drásticamente el volumen del neceser tecnológico y cuesta bastante menos que los adaptadores de 75W o 100W.",
+        "Por el contrario, no es la opción adecuada si viajas con un MacBook Pro de 16 pulgadas, un portátil gaming o si necesitas cargar un portátil y una tablet rápida al mismo tiempo sin que el puerto principal caiga a 30W. En ese perfil de uso intensivo, el EPICKA TA-105 Max 75W o un cargador GaN dedicado de 100W como el Anker Prime ofrecen mucho más margen."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar el EPICKA Pulse 45W en Amazon",
+    "paragraphs": [
+      "Verifica siempre en Amazon que el modelo indique explícitamente '45W PD', ya que EPICKA vende también el TA-105 estándar de 15W-18W y el TA-105 Max de 75W.",
+      "Para aprovechar los 45W completos en USB-C1 usa un cable USB-C a USB-C certificado para al menos 60W; los cables USB-A antiguos limitan la carga a 12W-18W.",
+      "Si sueles enchufar en tomas verticales muy flojas de aviones o trenes, el menor peso del Pulse 45W frente a adaptadores de 75W ayuda a mantener mejor la sujeción."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El EPICKA Pulse 45W sirve para cargar un MacBook Air o portátil?",
+      "answer": "Sí. Su puerto USB-C1 entrega 45W reales con protocolo Power Delivery, suficientes para cargar un MacBook Air, un iPad Pro o la mayoría de ultrabooks Windows. Para portátiles de 16 pulgadas o alto consumo es mejor optar por un modelo de 75W o 100W."
+    },
+    {
+      "question": "¿El EPICKA Pulse 45W convierte la corriente de 220V a 110V?",
+      "answer": "No. Es un adaptador de clavija con cargador USB multivoltaje integrado, pero no es un transformador de voltaje. La toma AC frontal entrega exactamente el mismo voltaje que haya en la pared del país donde te encuentres."
+    },
+    {
+      "question": "¿Funciona en enchufes de España, Europa y Reino Unido?",
+      "answer": "Sí. Incluye clavija Tipo C compatible con casi toda Europa continental (incluida España, Francia, Italia y Alemania para aparatos de dos polos) y clavija Tipo G específica para Reino Unido, Irlanda, Dubái y Singapur."
+    },
+    {
+      "question": "¿Qué ocurre si se quema el fusible del adaptador durante el viaje?",
+      "answer": "El EPICKA Pulse 45W incorpora un fusible de 10A reemplazable y trae un segundo fusible de repuesto guardado en el propio cuerpo del adaptador. Si se funde por conectar un aparato de demasiada potencia, puedes cambiarlo en un minuto sin herramientas."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-nano-travel-adapter-5-en-1-analisis",
+    "epicka-ta-105-max-75w-gan-adaptador-viaje-analisis",
+    "mejores-adaptadores-enchufe-universales-viaje",
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis"
+  ]
+}

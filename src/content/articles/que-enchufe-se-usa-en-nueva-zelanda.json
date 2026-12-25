@@ -1,0 +1,220 @@
+{
+  "id": 200,
+  "slug": "que-enchufe-se-usa-en-nueva-zelanda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Nueva Zelanda: Tipo I (230V 50Hz) y Consejos Camper",
+  "metaDescription": "Descubre que enchufe se usa en nueva zelanda: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en nueva zelanda",
+  "secondaryKeywords": [
+    "adaptador enchufe nueva zelanda",
+    "voltaje en nueva zelanda",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en nueva zelanda con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Tipo I Australia/NZ",
+    "SKROSS Country Adapter Australia"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo I (3 clavijas planas en V invertida)",
+    "voltage": "230V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "Sí, necesitas adaptador de Tipo C/F a Tipo I (no necesitas convertidor de voltaje)",
+    "adapterNeededFromLatamUS": "Sí desde México, Colombia, Perú y EE. UU. (y revisar voltaje 110V); desde Argentina (Tipo I) es físicamente compatible",
+    "keyAlert": "En autocaravanas (campervans) de alquiler, las tomas de 230V solo funcionan cuando conectas la furgoneta a un camping (shore power); en ruta solo tendrás 12V USB/mechero."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1428,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Nueva Zelanda se utiliza exclusivamente el enchufe Tipo I, formado por dos clavijas planas inclinadas en forma de V invertida y una tercera clavija vertical de toma de tierra. La red eléctrica opera a 230V y 50 Hz. Si viajas desde España, México, Colombia, Chile, Perú o EE. UU. necesitarás un adaptador físico a Tipo I; si sales desde Argentina, tus clavijas ya encajan directamente.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Nueva Zelanda según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe origen",
+      "Voltaje origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipos C y F (230V / 50Hz)",
+        "230V",
+        "Sí (de C/F a Tipo I)",
+        "No (mismo voltaje)"
+      ],
+      [
+        "México",
+        "Tipos A y B (127V / 60Hz)",
+        "127V",
+        "Sí (de A/B a Tipo I)",
+        "Solo si tu aparato es 110-127V fijo"
+      ],
+      [
+        "Colombia",
+        "Tipos A y B (110V / 60Hz)",
+        "110V",
+        "Sí (de A/B a Tipo I)",
+        "Solo si tu aparato es 110V fijo"
+      ],
+      [
+        "Argentina",
+        "Tipo I (220V / 50Hz)",
+        "220V",
+        "No (clavija Tipo I idéntica)",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Chile",
+        "Tipos C y L (220V / 50Hz)",
+        "220V",
+        "Sí (de C/L a Tipo I)",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Perú",
+        "Tipos A, B y C (220V / 60Hz)",
+        "220V",
+        "Sí (a Tipo I)",
+        "No (salvo aparatos de 110V)"
+      ],
+      [
+        "Estados Unidos",
+        "Tipos A y B (120V / 60Hz)",
+        "120V",
+        "Sí (de A/B a Tipo I)",
+        "Solo si tu aparato es 120V fijo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Tipo I Australia/NZ",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Viajeros que buscan un adaptador compacto con varios puertos USB y toma europea",
+      "plugStandard": "Salida Tipo I (Australia, Nueva Zelanda, China, Argentina)",
+      "voltage": "100-250V AC (hasta 2500W)",
+      "powerOrCapacity": "1 toma AC + 2 USB-A + 1 USB-C (15W)",
+      "priceRange": "15 - 20 EUR / 14 - 19 USD",
+      "keySpecs": [
+        "Clavija Tipo I con pines aislados parcialmente según normativa AS/NZS 3112",
+        "1 toma frontal compatible con enchufes europeos Tipo C/F",
+        "3 puertos USB integrados para cargar móviles y cámaras",
+        "Tamaño compacto y sujeción firme sin holguras"
+      ],
+      "pros": [
+        "Permite conectar un portátil con clavija Schuko y tres dispositivos USB a la vez",
+        "Excelente fijación mecánica gracias a las láminas inclinadas del Tipo I",
+        "Precio muy económico para viajes de turismo o ruta en camper"
+      ],
+      "cons": [
+        "La versión europea no acepta clavijas planas americanas con toma de tierra",
+        "El puerto USB-C entrega carga estándar (15W), no carga rápida PD para portátiles"
+      ],
+      "analysis": "El adaptador TESSAN Tipo I es la solución más práctica para aterrizar en Auckland o Christchurch con todo listo. Su principal ventaja frente a los adaptadores universales deslizantes es que al ser específico para Nueva Zelanda y Australia, encaja con total firmeza en los enchufes de pared que llevan interruptor individual. La toma frontal acepta tanto el Europlug fino como la clavija gruesa Schuko de España o Chile, mientras que sus puertos USB laterales evitan que tengas que llevar múltiples cabezales adicionales.",
+      "queryES": "TESSAN adaptador enchufe Australia Nueva Zelanda Tipo I",
+      "queryUS": "TESSAN Australia New Zealand Travel Plug Adapter Type I"
+    },
+    {
+      "name": "SKROSS Country Adapter Australia",
+      "badge": "Máxima seguridad suiza",
+      "bestFor": "Aparatos de alto consumo con toma de tierra real hasta 2500W",
+      "plugStandard": "Salida Tipo I con toma de tierra",
+      "voltage": "100-250V AC (10A máx.)",
+      "powerOrCapacity": "Hasta 2500W (según versión con o sin USB)",
+      "priceRange": "22 - 30 EUR / 24 - 32 USD",
+      "keySpecs": [
+        "Certificación suiza y cumplimiento estricto de la norma AS/NZS 3112",
+        "Acepta enchufes con toma de tierra de 3 polos de varios estándares",
+        "Carcasa ignífuga de alta resistencia mecánica",
+        "Opcional con módulo USB integrado según versión"
+      ],
+      "pros": [
+        "Mantiene la conexión de tierra real para portátiles de aluminio y secadores",
+        "Soporta hasta 2500W reales sin calentamientos en la clavija",
+        "Construcción muy duradera para viajes largos o Working Holiday"
+      ],
+      "cons": [
+        "Más caro que las alternativas genéricas de Amazon",
+        "El modelo básico no incluye puertos USB"
+      ],
+      "analysis": "Si vas a pasar varias semanas en Nueva Zelanda trabajando en remoto o vas a conectar equipos exigentes con clavija Schuko con toma de tierra, el SKROSS Country Adapter Australia/NZ ofrece un nivel de seguridad eléctrica superior. Cumple al milímetro con el recubrimiento aislante en la base de los pines exigido por la normativa neozelandesa, evitando contactos accidentales al enchufar o desenchufar en los interruptores de pared.",
+      "queryES": "SKROSS adaptador Australia Nueva Zelanda",
+      "queryUS": "SKROSS Country Adapter World to Australia"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tipo de enchufe exacto en Nueva Zelanda: así funciona el Tipo I",
+      "paragraphs": [
+        "Nueva Zelanda comparte el estándar eléctrico AS/NZS 3112 con Australia, Fiyi y Papúa Nueva Guinea. Este estándar utiliza la clavija Tipo I, reconocible al instante por sus dos pines planos inclinados en ángulo de 30 grados formando una V invertida, más un tercer pin plano vertical en la parte inferior destinado a la toma de tierra.",
+        "Un detalle curioso que sorprende a muchos viajeros al llegar es que casi todos los tomacorrientes de pared en hoteles, cafeterías y viviendas de Nueva Zelanda incorporan un pequeño interruptor individual junto a cada boca. Si enchufas tu cargador y no recibe corriente, comprueba primero que el interruptor esté pulsado hacia abajo mostrando la marca roja."
+      ],
+      "callout": {
+        "label": "Dato útil sobre Argentina",
+        "text": "Aunque Argentina también usa el enchufe Tipo I, la polaridad (posición de fase y neutro) está invertida respecto a Nueva Zelanda. Para cargadores modernos y aparatos sin polaridad crítica funciona igual, pero es un detalle técnico a tener en cuenta."
+      }
+    },
+    {
+      "heading": "Voltaje y frecuencia: qué pasa si viajas desde España o Latinoamérica",
+      "paragraphs": [
+        "La red eléctrica neozelandesa suministra 230 voltios con una frecuencia de 50 Hz, prácticamente idéntica a la de España (230V / 50Hz), Chile (220V / 50Hz) y Argentina (220V / 50Hz). Por lo tanto, los viajeros procedentes de estos países nunca necesitan un transformador de voltaje: cualquier electrodoméstico o cargador funcionará con un simple adaptador físico de clavija.",
+        "La situación cambia si viajas desde Estados Unidos, México, Colombia o zonas de Perú y Centroamérica donde la red doméstica es de 110V-127V a 60 Hz. En ese caso, debes revisar la etiqueta de cada dispositivo antes de meterlo en la maleta. Si indica 'INPUT: 100-240V ~ 50/60Hz', es multivoltaje y solo requiere adaptador; si marca únicamente '110V' o '120V', se quemará al enchufarlo en Nueva Zelanda."
+      ]
+    },
+    {
+      "heading": "Secadores de pelo, planchas Dyson/GHD y portátiles en Nueva Zelanda",
+      "paragraphs": [
+        "Los ordenadores portátiles, tabletas, móviles y cámaras modernas tienen fuentes de alimentación universales (100-240V), así que cargarán sin problemas desde cualquier país de origen. En cambio, las herramientas térmicas para el cabello son la principal causa de averías eléctricas en viaje.",
+        "Una plancha GHD o un secador comprado en España o Chile funcionará a pleno rendimiento en Nueva Zelanda gracias a los 230V compartidos, siempre que uses un adaptador capaz de soportar al menos 10A (2300W). Sin embargo, un secador o rizador Dyson Airwrap comprado en Estados Unidos o México (120V) NO funciona en Nueva Zelanda ni con adaptadores ni con convertidores ligeros; llevarlo supone arriesgarse a fundir la resistencia o disparar los fusibles del alojamiento."
+      ]
+    },
+    {
+      "heading": "Consejos clave si recorres Nueva Zelanda en campervan o autocaravana",
+      "paragraphs": [
+        "Recorrer las islas Norte y Sur en campervan es la forma más popular de viajar por Nueva Zelanda, y aquí es donde surgen la mayoría de confusiones eléctricas. Las furgonetas camperizadas tienen dos circuitos separados: uno de 12V alimentado por la batería auxiliar (para luces, nevera y tomas USB/mechero) y otro de 230V con enchufes Tipo I normales.",
+        "Esos enchufes de 230V dentro de la camper solo tienen corriente cuando estacionas en un camping (Holiday Park) y conectas el cable azul exterior a la torreta eléctrica del recinto. Durante la ruta o si pernoctas por libre (freedom camping), no podrás usar enchufes de pared salvo que tu vehículo incluya un inversor específico."
+      ],
+      "bullets": [
+        "Lleva siempre un cargador rápido de mechero de 12V con USB-C PD (mínimo 45W-65W) para cargar tu portátil y cámara mientras conduces.",
+        "Acompaña tu equipaje con una power bank de hasta 27,000 mAh (<100Wh) para recargar dispositivos por la noche sin agotar la batería auxiliar de la furgoneta.",
+        "En campings compartidos con cocinas comunitarias, una regleta europea conectada a un único adaptador Tipo I te permitirá cargar varios aparatos desde un solo enchufe."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El adaptador de Australia sirve para Nueva Zelanda?",
+      "answer": "Sí, al 100%. Australia y Nueva Zelanda utilizan exactamente el mismo estándar de enchufe Tipo I (AS/NZS 3112) y operan a 230V y 50 Hz. Si ya tienes un adaptador comprado para Australia, te funcionará perfectamente en todo el territorio neozelandés."
+    },
+    {
+      "question": "¿Los enchufes Tipo I de China funcionan en Nueva Zelanda?",
+      "answer": "Los enchufes chinos de tres clavijas planas inclinadas tienen la misma geometría Tipo I y suelen encajar, aunque la normativa neozelandesa exige que la base de los pines activos esté aislada con plástico negro. Es recomendable usar adaptadores certificados para Australia/Nueva Zelanda."
+    },
+    {
+      "question": "¿Venden adaptadores Tipo I en el aeropuerto de Auckland o Christchurch?",
+      "answer": "Sí, en las tiendas de electrónica y conveniencia de los aeropuertos internacionales venden adaptadores Tipo I, pero suelen costar entre dos y tres veces más que comprarlos por adelantado en Amazon y rara vez incluyen puertos USB-C."
+    },
+    {
+      "question": "¿Puedo enchufar un cargador europeo de dos pines finos sin tierra en Nueva Zelanda?",
+      "answer": "No directamente en la pared. Aunque algunas regletas antiguas de hoteles tenían bocas mixtas, las tomas de pared estándar Tipo I tienen ranuras inclinadas incompatibles con los pines redondos paralelos del Tipo C europeo. Necesitas siempre un adaptador físico."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

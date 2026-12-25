@@ -1,0 +1,224 @@
+{
+  "id": 34,
+  "slug": "que-enchufe-se-usa-en-argentina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Argentina: Tipo I (Patas Oblicuas) y C a 220V",
+  "metaDescription": "Descubre que enchufe se usa en argentina: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en argentina",
+  "secondaryKeywords": [
+    "adaptador enchufe argentina",
+    "voltaje en argentina",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en argentina con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Tipo I Argentina/Australia",
+    "SKROSS Country Adapter Tipo I"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo I (3 patas planas oblicuas) y Tipo C (2 pines redondos, edificios antiguos)",
+    "voltage": "220V",
+    "frequency": "50Hz",
+    "adapterNeededFromSpain": "Sí, necesitas adaptador Tipo I para la mayoría de tomas modernas.",
+    "adapterNeededFromLatamUS": "Sí, necesitas adaptador Tipo I; además, si vienes de 110V-127V verifica que tu equipo sea 100-240V.",
+    "keyAlert": "La clavija Tipo I de Argentina tiene la polaridad de fase y neutro invertida respecto a la de Australia; para cargadores de doble aislamiento no afecta, pero sí en equipos con toma de tierra."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1609,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Argentina se utiliza el enchufe Tipo I (tres clavijas planas en forma de V invertida con toma de tierra) y, en instalaciones más antiguas, el Tipo C de dos pines redondos. La red eléctrica opera a 220V y 50Hz. Casi todos los viajeros desde España, México, Colombia, Chile, Perú o Estados Unidos necesitan llevar un adaptador Tipo I para conectar sus dispositivos con seguridad.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica y adaptadores necesarios para viajar a Argentina según país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe en origen",
+      "Voltaje en origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo F / C",
+        "230V / 50Hz",
+        "Sí (a Tipo I; Tipo C solo entra en tomas antiguas)",
+        "No (voltaje compatible)"
+      ],
+      [
+        "México",
+        "Tipo A / B",
+        "127V / 60Hz",
+        "Sí (a Tipo I)",
+        "Solo en aparatos de 120V fijos (secadores, planchas)"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B",
+        "110V / 60Hz",
+        "Sí (a Tipo I)",
+        "Solo en aparatos de 110V fijos"
+      ],
+      [
+        "Argentina (uso local)",
+        "Tipo I / C",
+        "220V / 50Hz",
+        "No",
+        "No"
+      ],
+      [
+        "Chile",
+        "Tipo L / C",
+        "220V / 50Hz",
+        "Sí (a Tipo I)",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C",
+        "220V / 60Hz",
+        "Sí (a Tipo I)",
+        "No (revisar motores sensibles a 50Hz)"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B",
+        "120V / 60Hz",
+        "Sí (a Tipo I)",
+        "Solo en aparatos de 120V fijos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Tipo I Argentina/Australia con USB-C",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Viajeros desde España y América que quieren cargar móvil, laptop y cámara en un solo enchufe Tipo I",
+      "plugStandard": "Entrada universal a salida Tipo I (IRAM 2073)",
+      "voltage": "100V-250V (no convierte voltaje)",
+      "powerOrCapacity": "2500W máx. en toma CA + 3 puertos USB (hasta 15W-20W)",
+      "priceRange": "15 € - 22 €",
+      "keySpecs": [
+        "Clavija Tipo I con 3 patas planas oblicuas y toma de tierra",
+        "Receptáculo frontal compatible con Tipo A, B, C, E, F y L sin tierra gruesa",
+        "Puertos USB-A y USB-C integrados para reducir cargadores en la maleta",
+        "Cuerpo ignífugo de policarbonato compacto de 95 gramos"
+      ],
+      "pros": [
+        "Permite conectar una regleta o multicontacto de tu país además de cargar por USB",
+        "Anclaje firme en tomas de pared argentinas sin caerse por el peso",
+        "Muy ligero para equipaje de mano y mochilas de trabajo"
+      ],
+      "cons": [
+        "No transforma el voltaje de 220V a 110V para aparatos de un solo voltaje",
+        "La potencia USB integrada no alcanza para cargar portátiles por USB-C"
+      ],
+      "analysis": "El TESSAN Tipo I resuelve el problema principal al aterrizar en Buenos Aires, Bariloche o Mendoza: pasar de clavija americana (Tipo A/B) o europea (Tipo F/C) a la toma IRAM 2073 de tres patas oblicuas. Su frontal acepta tanto clavijas planas como redondas con firmeza, evitando los falsos contactos habituales en adaptadores baratos de aeropuerto. Si viajas con ordenador portátil, conecta tu cargador GaN original en la toma frontal CA y reserva los puertos USB del propio adaptador para el celular, el reloj inteligente o los auriculares.",
+      "queryES": "TESSAN adaptador enchufe argentina tipo I",
+      "queryUS": "TESSAN Argentina Type I travel plug adapter"
+    },
+    {
+      "name": "SKROSS Country Adapter Europa/América a Tipo I",
+      "badge": "Estándar profesional con tierra",
+      "bestFor": "Quienes viajan con portátiles con toma de tierra o equipos médicos y buscan certificación suiza",
+      "plugStandard": "Entrada multipaís con tierra a salida Tipo I",
+      "voltage": "100V-250V / 10A",
+      "powerOrCapacity": "2200W a 220V",
+      "priceRange": "18 € - 26 €",
+      "keySpecs": [
+        "Conexión de toma de tierra real para enchufes Tipo B, E/F y L",
+        "Carcasa robusta certificada bajo normativa internacional IEC",
+        "Soporte de hasta 10 amperios continuos sin sobrecalentamiento",
+        "Diseño compacto libre de piezas móviles frágiles"
+      ],
+      "pros": [
+        "Soporta clavijas Schuko europeas con tierra sin forzar la toma de pared",
+        "Construcción muy duradera pensada para viajeros frecuentes",
+        "Excelente retención mecánica en hoteles antiguos y modernos"
+      ],
+      "cons": [
+        "No incluye puertos USB integrados en el modelo básico",
+        "Precio ligeramente superior frente a marcas genéricas"
+      ],
+      "analysis": "Cuando necesitas conectar un cargador de laptop de tres patas, un concentrador de trabajo o una regleta de viaje con protección, el SKROSS Country Adapter ofrece una ventaja técnica clara frente a los cubos económicos: mantiene la continuidad de la toma de tierra. En Argentina, las instalaciones domésticas y hoteleras modernas incorporan disyuntores diferenciales sensibles, por lo que usar un adaptador certificado reduce el riesgo de calambres estáticos en carcasas metálicas de portátiles.",
+      "queryES": "SKROSS adaptador tipo I argentina australia",
+      "queryUS": "SKROSS Country Adapter Australia China Argentina Type I"
+    }
+  ],
+  "sections": [
+    {
+      "id": "clavijas-argentina",
+      "heading": "Qué clavijas encontrarás realmente en hoteles y viviendas de Argentina",
+      "paragraphs": [
+        "Desde la implementación de la norma IRAM 2073 en la década de 1990, el estándar oficial en toda Argentina es el enchufe Tipo I. Se reconoce al instante por sus tres patas planas: dos superiores dispuestas en ángulo oblicuo (formando una V invertida) y una tercera pata vertical inferior destinada a la toma de tierra. Aunque visualmente es idéntico al enchufe de Australia o Nueva Zelanda, existe un matiz técnico importante: en Argentina la fase y el neutro están cableados en posición inversa respecto al estándar australiano.",
+        "En la práctica diaria, si viajas con cargadores de móvil, cámaras o portátiles que usan clavijas de dos polos sin tierra, esa inversión de polaridad no afecta al funcionamiento. Además, en edificios construidos antes de los años noventa o en ciertos alojamientos turísticos de Córdoba, Salta o el centro de Buenos Aires todavía persisten tomas Tipo C de dos agujeros redondos, donde entran los enchufes finos europeos (Europlug), pero nunca una clavija Tipo A americana ni una Schuko gruesa."
+      ],
+      "bullets": [
+        "Tipo I (IRAM 2073): obligatorio en obras nuevas, hoteles modernos, aeropuertos y oficinas de todo el país.",
+        "Tipo C (Europlug antiguo): presente en lámparas de mesilla o edificios históricos; admite pines redondos de 4 mm.",
+        "Tomas mixtas o combinadas: algunos alojamientos turísticos instalan regletas con ranuras compatibles con Tipo I y Tipo C a la vez."
+      ]
+    },
+    {
+      "id": "voltaje-frecuencia-riesgos",
+      "heading": "Voltaje de 220V y frecuencia de 50Hz: cuándo hay riesgo real para tus aparatos",
+      "paragraphs": [
+        "La red eléctrica argentina suministra 220 voltios a 50 hercios en todo el territorio nacional, desde Tierra del Fuego hasta Jujuy. Para quienes viajan desde España (230V / 50Hz), Chile (220V / 50Hz) o Uruguay, la compatibilidad eléctrica es total: no necesitas transformador ni convertidor de voltaje, únicamente un adaptador físico de clavija.",
+        "El riesgo aparece para los viajeros procedentes de México (127V), Colombia (110V), Ecuador, Centroamérica o Estados Unidos (120V). Si enchufas un aparato diseñado exclusivamente para 110V-120V en una toma argentina de 220V usando solo un adaptador de plástico, recibirá el doble de tensión y se quemará en cuestión de segundos. Antes de meter cualquier dispositivo en la maleta, revisa la etiqueta técnica impresa en el cuerpo o en el bloque de alimentación: debe indicar literalmente INPUT: 100-240V ~ 50/60Hz."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Todos los cargadores originales de Apple, Samsung, Xiaomi, Dell, Lenovo y Nintendo Switch modernos son multivoltaje (100-240V). Solo necesitas comprobar aparatos térmicos o con motor AC antiguo."
+      }
+    },
+    {
+      "id": "matriz-espana-latam",
+      "heading": "Guía rápida según tu país de salida: España frente a América",
+      "paragraphs": [
+        "Si sales desde España, recuerda que tu enchufe Tipo F (Schuko redondo grueso con tierra lateral) no entra en los tomacorrientes Tipo I ni tampoco encaja bien en las tomas Tipo C antiguas por el grosor de sus pines de 4,8 mm. Por tanto, llevar al menos un adaptador a Tipo I es imprescindible, incluso si te alojas en hoteles de categoría alta en Buenos Aires.",
+        "Para viajeros de México, Colombia, Venezuela o Estados Unidos, ningún enchufe plano paralelo (Tipo A o B) entra en Argentina sin adaptador. Si viajas desde Perú (220V / 60Hz), el voltaje sí coincide, pero la frecuencia baja de 60Hz a 50Hz; esto no afecta a cargadores conmutados de móviles ni laptops, aunque ciertos relojes despertadores o motores sincrónicos pueden variar ligeramente su velocidad."
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles",
+      "heading": "Qué pasa con secadores de pelo, planchas Dyson o GHD y ordenadores portátiles",
+      "paragraphs": [
+        "Los secadores de pelo, rizadores y planchas de cabello representan la causa número uno de averías eléctricas en viajes entre América y Argentina. Modelos de marcas populares como Dyson Airwrap o Supersonic comprados en Estados Unidos o México suelen ser de un solo voltaje (120V) y consumen entre 1,300W y 1,600W. Un convertidor pequeño de viaje no soporta esa potencia continua y puede fundirse junto con el secador. En cambio, las planchas GHD modernas suelen ser multivoltaje (110-240V), pero conviene verificar la pegatina interior del brazo antes de viajar.",
+        "En el caso de portátiles, cámaras réflex, drones y consolas portátiles, las fuentes de alimentación externas operan entre 100V y 240V y aceptan 50Hz y 60Hz sin problema. Para ahorrar espacio en el equipaje y evitar llevar tres adaptadores distintos, resulta muy práctico conectar una regleta sin protección contra sobretensiones (o un cargador multipuerto GaN de 65W-100W) a un único adaptador Tipo I de buena calidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve un adaptador de Australia o China en los enchufes de Argentina?",
+      "answer": "Físicamente la clavija Tipo I de Australia y China encaja en las tomas modernas de Argentina porque comparte el ángulo oblicuo de las patas. Sin embargo, Argentina invierte la polaridad entre fase y neutro. Para cargadores de móvil, tablet o portátil de doble aislamiento funciona sin inconvenientes, aunque para equipos sensibles con tierra conviene usar un adaptador específico."
+    },
+    {
+      "question": "¿Los hoteles en Buenos Aires o la Patagonia tienen enchufes universales?",
+      "answer": "Algunos hoteles internacionales de cuatro o cinco estrellas en Buenos Aires incluyen una toma universal junto al escritorio o puertos USB en la mesilla de noche, pero no es la norma general en departamentos turísticos, cabañas de Bariloche ni hospedajes de Mendoza o Salta. Conviene llevar siempre un adaptador Tipo I propio desde origen."
+    },
+    {
+      "question": "¿Puedo usar una regleta o multicontacto de España o México con un solo adaptador?",
+      "answer": "Sí, si viajas desde España, Chile o Perú puedes conectar tu regleta directamente al adaptador Tipo I porque el voltaje de 220V-230V es compatible. Si traes una regleta de México, Colombia o Estados Unidos, asegúrate de que no tenga protector contra sobretensiones (varistores diseñados para 120V que pueden dispararse o quemarse a 220V) y conecta solo equipos multivoltaje."
+    },
+    {
+      "question": "¿Es seguro cargar el celular directamente en puertos USB de aeropuertos u hoteles?",
+      "answer": "Técnicamente el puerto USB entrega 5V seguros para la batería, pero muchos puertos públicos entregan poca corriente (carga muy lenta) o presentan desgaste mecánico. Además, por ciberseguridad básica conviene usar tu propio cargador enchufado a la pared o un bloqueador de datos USB cuando cargues el móvil en terminales públicas."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "que-enchufe-se-usa-en-espana",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

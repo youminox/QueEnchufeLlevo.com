@@ -1,0 +1,207 @@
+{
+  "id": 228,
+  "slug": "anker-prime-100w-vs-ugreen-nexode-pro-100w",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "cargadores-gan-viaje",
+  "title": "Anker Prime 100W (A2688) vs UGREEN Nexode Pro 100W: Comparativa Real",
+  "metaDescription": "Comparativa cara a cara Anker Prime 100W (A2688) vs UGREEN Nexode Pro 100W: tabla de especificaciones, pruebas reales de viaje, pros/contras y cuál comprar según tu presupuesto.",
+  "primaryKeyword": "anker prime 100w vs ugreen nexode pro 100w",
+  "secondaryKeywords": [
+    "anker prime 100w vs ugreen nexode pro 100w",
+    "anker prime 100w gan a2688 vs ugreen nexode pro 100w",
+    "cual comprar amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en anker prime 100w vs ugreen nexode pro 100w con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "Anker Prime 100W GaN A2688",
+    "UGREEN Nexode Pro 100W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Clavija fija Tipo C/F (EU) en Europa o Tipo A plegable en versión USA/Latam (sin adaptadores extra en caja base)",
+    "voltage": "100V - 240V (Multivoltaje universal)",
+    "frequency": "50Hz / 60Hz",
+    "adapterNeededFromSpain": "Ninguno en España/Europa; requiere adaptador de clavija simple en Reino Unido, EE. UU. o Asia.",
+    "adapterNeededFromLatamUS": "La versión US con patas plegables encaja directa en EE. UU., México, Colombia y Japón; en Europa necesita adaptador Tipo C.",
+    "keyAlert": "Ambos alcanzan 100W en un solo puerto USB-C (PD 3.0), pero requieren cables USB-C certificados de 100W (5A con chip E-Marker) para no limitarse a 60W."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1532,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Anker Prime 100W (A2688) y el UGREEN Nexode Pro 100W son dos de los cargadores GaN de 3 puertos más compactos del mercado. El Anker Prime A2688 destaca por su menor tamaño y mejor sujeción en enchufes verticales flojos, mientras que el UGREEN Nexode Pro 100W suele costar menos y mantiene temperaturas ligeramente más bajas bajo carga sostenida.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Anker Prime 100W (A2688) vs UGREEN Nexode Pro 100W",
+    "headers": [
+      "Especificación",
+      "Anker Prime 100W GaN (A2688)",
+      "UGREEN Nexode Pro 100W"
+    ],
+    "rows": [
+      [
+        "Configuración de puertos",
+        "2x USB-C + 1x USB-A",
+        "2x USB-C + 1x USB-A"
+      ],
+      [
+        "Potencia máx. 1 puerto USB-C",
+        "100W PD 3.0 / PPS",
+        "100W PD 3.0 / PPS"
+      ],
+      [
+        "Reparto 2 puertos USB-C",
+        "65W + 35W (o 70W + 30W)",
+        "65W + 30W"
+      ],
+      [
+        "Reparto 3 puertos simultáneos",
+        "45W + 30W + 18W (93W-100W)",
+        "45W + 30W + 22.5W (97.5W)"
+      ],
+      [
+        "Peso aproximado",
+        "~170 gramos (versión US)",
+        "~205 gramos"
+      ],
+      [
+        "Sensor térmico activo",
+        "ActiveShield 2.0 (3M lecturas/día)",
+        "Thermal Guard (control en tiempo real)"
+      ],
+      [
+        "Rango de precio",
+        "69 € - 89 € / $69 - $84 USD",
+        "52 € - 69 € / $49 - $65 USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker Prime 100W GaN A2688",
+      "badge": "El Más Compacto",
+      "bestFor": "Viajeros minimalistas que priorizan tamaño mínimo y agarre firme",
+      "plugStandard": "Tipo A plegable (US/Latam) o Tipo C fijo (EU)",
+      "voltage": "100V - 240V ~ 50/60Hz",
+      "powerOrCapacity": "100W máx. (2x USB-C + 1x USB-A)",
+      "priceRange": "69 € - 89 € / $69 - $84 USD",
+      "keySpecs": [
+        "Diseño ultracompacto con centro de gravedad pegado a la pared",
+        "2 puertos USB-C de hasta 100W individuales + 1 puerto USB-A de 22.5W",
+        "Reparto dinámico PowerIQ 4.0 que prioriza el portátil al detectar demanda",
+        "Tecnología ActiveShield 2.0 de monitorización térmica continua"
+      ],
+      "pros": [
+        "Volumen notablemente reducido que cabe en cualquier bolsillo de pantalón o bolsa de cámara.",
+        "En la versión americana de patas plegables, su reparto de pesos evita que se descuelgue de tomas de avión o hotel flojas.",
+        "Acabado mate texturizado muy resistente a arañazos tras meses de rozamiento en la mochila."
+      ],
+      "cons": [
+        "Precio habitualmente entre 15 y 20 euros/dólares más caro que el UGREEN equivalente.",
+        "Se calienta de forma perceptible al entregar 100W sostenidos durante más de 45 minutos."
+      ],
+      "analysis": "El Anker Prime 100W (A2688) refina la arquitectura GaN de generación anterior para comprimir 100 vatios reales en un bloque que hace apenas tres años solo ofrecía 45W o 65W. En el uso diario de viaje, su gran virtud no es solo el tamaño, sino cómo gestiona la física del enchufe: al ser más corto y ligero (~170 g en su variante plegable), ejerce menos palanca sobre tomacorrientes desgastados de aeropuertos, trenes o habitaciones de hotel antiguas. Su sistema PowerIQ 4.0 distribuye la energía de forma inteligente entre un MacBook Pro, un iPhone y unos auriculares sin cortes bruscos constantes. Eso sí, al concentrar 100W en un volumen tan reducido, la carcasa alcanza temperaturas templadas-altas bajo carga máxima prolongada, algo normal dentro de los límites de seguridad de ActiveShield 2.0, aunque perceptible al tacto.",
+      "queryES": "Anker Prime 100W GaN A2688 cargador",
+      "queryUS": "Anker Prime 100W GaN wall charger A2688"
+    },
+    {
+      "name": "UGREEN Nexode Pro 100W",
+      "badge": "Mejor Relación Calidad-Precio",
+      "bestFor": "Quienes buscan 100W estables, menos calor y mejor precio",
+      "plugStandard": "Tipo A plegable (US/Latam) o Tipo C/F (EU)",
+      "voltage": "100V - 240V ~ 50/60Hz",
+      "powerOrCapacity": "100W máx. (2x USB-C + 1x USB-A)",
+      "priceRange": "52 € - 69 € / $49 - $65 USD",
+      "keySpecs": [
+        "Chip GaNInfinity con mayor eficiencia de conversión energética",
+        "USB-C1 de 100W + USB-C2 de 30W + USB-A de 22.5W",
+        "Chasis ligeramente más largo para mejorar la disipación pasiva",
+        "Compatibilidad amplia con PD 3.0, PPS (Samsung Super Fast Charging) y QC 4+"
+      ],
+      "pros": [
+        "Suele costar un 20% a 25% menos que el Anker Prime 100W con prestaciones casi idénticas.",
+        "Mantiene temperaturas externas más contenidas en cargas largas de portátiles exigentes.",
+        "Soporte PPS excelente para móviles Samsung Galaxy S24/S25 Ultra a 45W (vía C1)."
+      ],
+      "cons": [
+        "Ligeramente más pesado y alargado que el Anker A2688, lo que aumenta algo la palanca en enchufes verticales.",
+        "El puerto USB-C2 está limitado a 30W individuales incluso cuando es el único puerto en uso."
+      ],
+      "analysis": "La serie Nexode Pro de UGREEN dio un salto notable frente a los Nexode originales, reduciendo el tamaño y mejorando el control térmico mediante chips GaNInfinity. En esta versión de 100W, UGREEN ofrece exactamente los mismos tres puertos que Anker (2 USB-C y 1 USB-A) y una entrega de 100W reales por el primer puerto USB-C, suficiente para cargar un MacBook Pro de 14 o 16 pulgadas a toda velocidad o un ThinkPad de trabajo. Su principal diferencia práctica está en la arquitectura de reparto: el puerto C1 entrega hasta 100W, pero el C2 tiene un techo de 30W incluso en solitario, mientras que en el Anker ambos USB-C pueden alcanzar 100W de forma indistinta. A cambio, el Nexode Pro 100W disipa el calor de maravilla en sesiones largas de edición o teletrabajo y deja un ahorro claro en el bolsillo.",
+      "queryES": "UGREEN Nexode Pro 100W cargador GaN",
+      "queryUS": "UGREEN Nexode Pro 100W GaN charger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tamano-ergonomia-en-enchufes-viaje",
+      "heading": "Tamaño, peso y estabilidad en enchufes de avión y hotel",
+      "paragraphs": [
+        "Cuando viajas con un cargador de 100W, el peso y la profundidad del chasis importan tanto como los vatios. Un cargador demasiado largo genera un efecto palanca que lo hace resbalar de los enchufes desgastados bajo los asientos del avión o en las mesillas de hoteles antiguos.",
+        "En este apartado, el Anker Prime 100W (A2688) logra una ventaja clara al ser más corto y unos 35 gramos más ligero. Su centro de gravedad queda más cerca de la pared, mejorando la retención mecánica sin necesidad de sujetarlo con un adaptador intermedio."
+      ]
+    },
+    {
+      "id": "arquitectura-de-puertos-y-reparto",
+      "heading": "Reparto de potencia real: puertos ciegos vs puertos dedicados",
+      "paragraphs": [
+        "Aquí reside la diferencia técnica menos visible pero más importante en el día a día. El Anker Prime 100W permite conectar tu portátil en cualquiera de los dos puertos USB-C y recibir hasta 100W completos si es el único dispositivo conectado. Además, su sistema ajusta de forma dinámica entre 65W+35W o 70W+30W según la demanda real.",
+        "El UGREEN Nexode Pro 100W apuesta por un esquema asimétrico más tradicional: el puerto C1 es el único capaz de entregar 100W (o 65W en uso dual), mientras que el puerto C2 queda fijo en un máximo de 30W. Si siempre conectas el laptop en C1 y el celular en C2 no notarás diferencia, pero exige recordar qué puerto es cuál a oscuras."
+      ]
+    },
+    {
+      "id": "temperatura-y-estabilidad-sostenida",
+      "heading": "Gestión térmica en cargas de 100W continuos",
+      "paragraphs": [
+        "Ningún cargador GaN de 100W del tamaño de una baraja de cartas permanece frío cuando alimenta un portátil al 100% durante una hora. Tanto Anker con ActiveShield 2.0 como UGREEN con Thermal Guard reducen ligeramente la potencia de salida si detectan que la temperatura interna supera el umbral de seguridad.",
+        "Al contar con un chasis ligeramente más amplio y mayor masa térmica, el UGREEN Nexode Pro 100W suele mantenerse entre 3 °C y 5 °C más fresco en la superficie exterior bajo carga sostenida de 90W-100W."
+      ]
+    },
+    {
+      "id": "veredicto-anker-vs-ugreen",
+      "heading": "Veredicto: cuándo elegir el Anker Prime 100W y cuándo el UGREEN Nexode Pro",
+      "paragraphs": [
+        "Elige el Anker Prime 100W (A2688) si viajas ligero con equipaje de mano, valoras no tener que pensar en qué puerto USB-C enchufar tu portátil y buscas el máximo agarre en tomas de pared verticales o en enchufes de trenes y aviones.",
+        "Elige el UGREEN Nexode Pro 100W si quieres ahorrar alrededor de 15-20 euros manteniendo prácticamente la misma velocidad de carga, prefieres temperaturas externas más suaves durante jornadas largas de teletrabajo o aprovechas ofertas frecuentes en Amazon."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de compra: lo que debes revisar en un cargador GaN de 100W",
+    "paragraphs": [
+      "Un error habitual al comprar un cargador de 100W es conectarlo con el cable USB-C que venía en la caja del teléfono. La mayoría de cables estándar están limitados a 3 amperios (60W máximo a 20V). Para aprovechar los 100W reales de Anker o UGREEN con un portátil exigente, asegúrate de usar un cable USB-C certificado para 100W (5A) o 240W con chip E-Marker integrado.",
+      "También conviene revisar el estándar de enchufe según tu país de residencia y destino. Si compras en Amazon España, ambos modelos llegan con clavija europea Tipo C/F fija; si compras en Amazon USA, México o Colombia, incluyen patas plegables Tipo A que son comodísimas en el neceser pero que requerirán un adaptador de viaje sencillo al cruzar el Atlántico hacia Europa.",
+      "Por último, recuerda que la potencia total de 100W se reparte cuando conectas varios equipos a la vez: con un portátil y un teléfono conectados simultáneamente, el ordenador recibirá 65W (suficiente para mantener la carga de casi cualquier ultrabook y muchos modelos Pro) y el teléfono entre 30W y 35W de carga rápida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Pueden cargar un MacBook Pro de 16 pulgadas tanto el Anker Prime 100W como el UGREEN Nexode Pro 100W?",
+      "answer": "Sí. Ambos entregan 100W reales (20V/5A) a través de un único puerto USB-C usando un cable de 100W o 240W, lo que permite cargar un MacBook Pro de 14 o 16 pulgadas a muy buena velocidad."
+    },
+    {
+      "question": "¿Se corta la carga momentáneamente al conectar un segundo dispositivo?",
+      "answer": "Sí, es un comportamiento normal en casi todos los cargadores multipuerto GaN. Al enchufar un segundo cable, el controlador renegocia los perfiles de voltaje Power Delivery durante 1 o 2 segundos antes de reanudar la carga."
+    },
+    {
+      "question": "¿Funcionan estos cargadores en países con voltaje distinto al de mi país?",
+      "answer": "Sí. Tanto el Anker Prime 100W como el UGREEN Nexode Pro 100W son multivoltaje universales (100V-240V, 50/60Hz). Solo necesitarás un adaptador físico de clavija si el enchufe de pared del país destino es diferente."
+    },
+    {
+      "question": "¿Incluyen cable USB-C de 100W en la caja?",
+      "answer": "Depende de la edición y región en Amazon: el Anker Prime A2688 suele venderse solo el bloque cargador sin cable, mientras que algunos packs de UGREEN Nexode Pro sí incluyen o no cable según la oferta; conviene revisar el contenido antes de pagar."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis",
+    "mejores-cargadores-gan-viaje-multipuerto-usb-c",
+    "mejores-cargadores-inalambricos-plegables-3-en-1-qi2-viaje",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

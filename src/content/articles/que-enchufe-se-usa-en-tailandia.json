@@ -1,0 +1,204 @@
+{
+  "id": 32,
+  "slug": "que-enchufe-se-usa-en-tailandia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Tailandia: Tipo O, A y C (230V) y Adaptador Ideal",
+  "metaDescription": "Descubre que enchufe se usa en tailandia: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en tailandia",
+  "secondaryKeywords": [
+    "adaptador enchufe tailandia",
+    "voltaje en tailandia",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en tailandia con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN TS-WTA04 100W GaN",
+    "EPICKA TA-105 Universal"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo O (estándar tailandés híbrido), Tipo A, Tipo B y Tipo C",
+    "voltage": "220 - 230 V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "Recomendado llevar adaptador universal: muchas tomas híbridas aceptan Tipo C/F, pero hay hoteles con solo Tipo A",
+    "adapterNeededFromLatamUS": "No para Tipo A/B en tomas híbridas; sí desde Argentina y Chile (Tipo I/L)",
+    "keyAlert": "Tailandia opera a 220-230 V: si vienes de México, Colombia o EE. UU. (110-127 V), tus secadores de 110 V se quemarán aunque encajen directo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1444,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Tailandia se utilizan enchufes híbridos Tipo O (norma TIS 166-2549) junto con tomas Tipo A, Tipo B y Tipo C a 220-230 V y 50 Hz. La mayoría de hoteles modernos aceptan tanto clavijas planas americanas como redondas europeas Tipo C, pero en alojamientos antiguos o islas solo hay Tipo A. Si viajas desde México o Colombia (110 V), vigila el voltaje de secadores y planchas.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica para viajar a Tailandia según país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe y voltaje local",
+      "¿Necesitas adaptador físico?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España (230V, Tipo C/F)",
+        "Clavija redonda C/F a 230V / 50Hz",
+        "No en tomas híbridas para Tipo C; sí recomendado para Schuko grueso o tomas solo Tipo A",
+        "No (mismo voltaje de 220-230V y 50Hz)"
+      ],
+      [
+        "México / Colombia / EE. UU. (110-127V, Tipo A/B)",
+        "Clavija plana A/B a 110-127V / 60Hz",
+        "No en la mayoría de tomas (encaje directo en Tipo A/B/O)",
+        "Sí obligatorio en secadores, planchas o equipos exclusivos de 110-127V"
+      ],
+      [
+        "Argentina (220V, Tipo I)",
+        "Tres clavijas planas en V a 220V / 50Hz",
+        "Sí (de Tipo I a Tipo A o Tipo C)",
+        "No (220V / 50Hz compatible)"
+      ],
+      [
+        "Chile (220V, Tipo C/L)",
+        "Clavija redonda C/L a 220V / 50Hz",
+        "No para Tipo C en tomas híbridas; sí para clavija Tipo L o tomas antiguas Tipo A",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Perú (220V, Tipo A/C)",
+        "Clavija plana A o redonda C a 220V / 60Hz",
+        "No en la mayoría de enchufes tailandeses",
+        "No en electrónica multivoltaje ni equipos de 220V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN TS-WTA04 Adaptador Universal 100W GaN",
+      "badge": "Carga rápida portátil",
+      "bestFor": "Viajeros a Tailandia y Sudeste Asiático que llevan MacBook, móvil, cámara y drone",
+      "plugStandard": "Universal retráctil (Tipos A, C, G, I) compatible con tomas A/C/O de Tailandia",
+      "voltage": "100-250V AC (no convierte voltaje)",
+      "powerOrCapacity": "100W USB-C GaN + toma AC hasta 2500W (10A)",
+      "priceRange": "45 € - 60 € / $49 - $65 USD",
+      "keySpecs": [
+        "Tecnología GaN de hasta 100 W por USB-C (carga un portátil sin ladrillo aparte)",
+        "Clavijas retráctiles para Tailandia (Tipo A y C), Europa, UK y Australia",
+        "Múltiples puertos USB-C y USB-A simultáneos",
+        "Doble fusible de seguridad de 10 A incluido"
+      ],
+      "pros": [
+        "Sustituye al cargador del portátil y al adaptador de viaje en una sola pieza",
+        "Funciona en Tailandia y en escalas habituales en Dubái, Doha, Singapur o Japón",
+        "Permite elegir clavija Tipo A si la toma del hotel en islas está floja para Tipo C"
+      ],
+      "cons": [
+        "Más caro y pesado que un adaptador pasivo sin GaN",
+        "No transforma el voltaje para aparatos americanos de 110 V"
+      ],
+      "analysis": "En rutas por Tailandia (Bangkok, Chiang Mai, islas del sur) es frecuente combinar hoteles nuevos con bungalows sencillos donde las tomas de pared están desgastadas. El TESSAN TS-WTA04 con GaN de 100 W resuelve dos problemas a la vez: te permite sacar la clavija plana Tipo A o redonda Tipo C según cuál sujete mejor en la pared, y carga directamente tu portátil, móvil y batería de cámara por USB-C sin cargar con transformadores extra.",
+      "queryES": "TESSAN TS-WTA04 100W GaN",
+      "queryUS": "TESSAN 100W GaN Universal Travel Adapter"
+    },
+    {
+      "name": "EPICKA TA-105 Adaptador Universal de Viaje",
+      "badge": "Económico fiable",
+      "bestFor": "Viajeros que ya llevan su propio cargador de portátil y buscan un adaptador multipuerto económico",
+      "plugStandard": "Universal retráctil (Tipos A, C, G, I)",
+      "voltage": "100-240V AC (no convierte voltaje)",
+      "powerOrCapacity": "Fusible 8A (hasta 1840W a 230V) + 4 USB-A y 1 USB-C",
+      "priceRange": "22 € - 30 € / $20 - $28 USD",
+      "keySpecs": [
+        "Clavijas retráctiles Tipo A y Tipo C válidas en toda Tailandia",
+        "5 puertos USB integrados para móviles, reloj y power bank",
+        "Fusible de repuesto integrado en la carcasa",
+        "Toma AC frontal compatible con clavijas de España y América"
+      ],
+      "pros": [
+        "Cubre cualquier tipo de enchufe que encuentres en Tailandia o países vecinos",
+        "Excelente relación calidad-precio para viajes de ocio",
+        "Permite cargar cinco dispositivos USB a la vez por la noche"
+      ],
+      "cons": [
+        "Sus puertos USB no superan los 15-18 W (lentos para portátiles)",
+        "Su peso puede hacer que bascule en enchufes verticales muy flojos"
+      ],
+      "analysis": "El EPICKA TA-105 es la alternativa económica más equilibrada para viajar a Tailandia. Con sus clavijas retráctiles Tipo A y Tipo C encaja tanto en las modernas tomas híbridas de Bangkok como en los antiguos enchufes de dos patas planas de guesthouses rurales. Además, sus cinco puertos USB resultan muy útiles en habitaciones con pocos enchufes.",
+      "queryES": "EPICKA TA-105 Adaptador Universal",
+      "queryUS": "EPICKA Universal Travel Adapter TA-105"
+    }
+  ],
+  "sections": [
+    {
+      "id": "enchufes-tailandia-tipo-o-a-c",
+      "heading": "Tipos de enchufe en Tailandia: qué es el Tipo O y por qué convive con A y C",
+      "paragraphs": [
+        "Tailandia tiene un estándar oficial propio denominado Tipo O (norma TIS 166-2549), compuesto por tres clavijas redondas donde la toma de tierra superior forma un triángulo con las dos inferiores. En la práctica, casi todas las tomas murales modernas en Bangkok, Phuket o Chiang Mai son receptáculos híbridos diseñados para aceptar tanto clavijas redondas europeas (Tipo C) como clavijas planas americanas (Tipo A y Tipo B).",
+        "Sin embargo, en alojamientos económicos, islas pequeñas o edificios antiguos todavía es común encontrar enchufes exclusivamente Tipo A (dos patas planas) que además suelen tener poca sujeción mecánica. Por eso, incluso si viajas desde España, llevar un adaptador universal con salida Tipo A es una precaución muy inteligente para evitar quedarte sin carga."
+      ],
+      "bullets": [
+        "Tomas híbridas modernas: aceptan clavija plana Tipo A/B y clavija redonda Tipo C.",
+        "Clavijas gruesas Schuko (Tipo F de España): entran en muchas tomas híbridas, pero pueden quedar sin toma de tierra o resultar demasiado pesadas.",
+        "Si el enchufe de la pared está muy flojo, la clavija plana Tipo A suele sujetarse peor que una redonda, o viceversa según el desgaste."
+      ]
+    },
+    {
+      "id": "voltaje-230v-alerta-america",
+      "heading": "Voltaje de 220-230 V y 50 Hz: la gran trampa para viajeros de América",
+      "paragraphs": [
+        "La red eléctrica tailandesa funciona a 220-230 V y 50 Hz, prácticamente idéntica a la de España, Argentina, Chile y Perú. Si viajas desde estos países, el voltaje no supone ningún problema para tus cargadores ni para tus electrodomésticos personales.",
+        "En cambio, si viajas desde México, Colombia o Estados Unidos (110-127 V / 60 Hz), Tailandia esconde una trampa clásica: como tus clavijas planas Tipo A encajan directamente en la pared sin adaptador, es muy fácil olvidar que la tensión es del doble. Los móviles y portátiles (100-240 V) funcionarán perfectamente, pero si enchufas un secador o una plancha de pelo comprada en México o EE. UU. sin doble voltaje, se quemará en segundos."
+      ],
+      "callout": {
+        "label": "Alerta de voltaje para México, Colombia y EE. UU.",
+        "text": "Que tu clavija plana entre sin adaptador en Tailandia NO significa que el voltaje sea de 110 V. En Tailandia hay 220-230 V: nunca conectes secadores o planchas monovoltaje de 110 V."
+      }
+    },
+    {
+      "id": "consejos-rutas-islas-escalas",
+      "heading": "Consejos para escalas en Asia/Oriente Medio y rutas por islas",
+      "paragraphs": [
+        "La mayoría de vuelos a Tailandia desde España o Latinoamérica hacen escala en aeropuertos de Europa, Oriente Medio (Dubái o Doha, que usan Tipo G británico) o Asia (Singapur o Japón). Llevar un adaptador universal multipaís te cubre tanto el tránsito en el aeropuerto como cualquier tipo de enchufe que encuentres al llegar a Tailandia.",
+        "También es muy recomendable llevar una batería externa (power bank) de menos de 100 Wh (hasta 27.000 mAh) en el equipaje de mano para excursiones en barco por Krabi o Phi Phi y traslados largos en tren o minivan, teniendo en cuenta que la aerolínea exige siempre llevarla en cabina y nunca facturada."
+      ]
+    },
+    {
+      "id": "secadores-dyson-portatiles-tailandia",
+      "heading": "Secadores, planchas Dyson/GHD y portátiles en Tailandia",
+      "paragraphs": [
+        "Si viajas desde España, Argentina o Chile, tu secador, Dyson Airwrap o plancha GHD de 220-240 V funcionarán sin problema en Tailandia en tomas híbridas de buena calidad. Eso sí, en hoteles antiguos o bungalows de playa evita conectar aparatos de 2000 W en enchufes sueltos que hagan chispas o se calienten; usa siempre el secador del alojamiento si notas la instalación precaria.",
+        "Para portátiles, cámaras y drones, un cargador GaN USB-C de 65 W a 100 W con adaptador universal es la combinación más ligera y segura. Además, en Tailandia son frecuentes pequeñas fluctuaciones eléctricas durante tormentas tropicales en época de monzón, por lo que desconectar los equipos una vez cargados es una buena costumbre."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador para viajar de España a Tailandia?",
+      "answer": "En la mayoría de hoteles modernos de Bangkok o Phuket tus cargadores finos Tipo C entrarán directo en las tomas híbridas. Sin embargo, es muy recomendable llevar un adaptador universal con salida Tipo A por si encuentras alojamientos antiguos con tomas solo para clavija plana o enchufes Schuko que no encajen bien."
+    },
+    {
+      "question": "¿Sirven los enchufes de México o Estados Unidos en Tailandia?",
+      "answer": "Físicamente sí encajan las clavijas planas Tipo A y Tipo B en la mayoría de tomas tailandesas, pero el voltaje de Tailandia es de 220-230 V (el doble que en México o EE. UU.). Solo debes conectar cargadores y portátiles multivoltaje (100-240 V), nunca secadores ni planchas exclusivas de 110-127 V."
+    },
+    {
+      "question": "¿Qué voltaje hay en Tailandia: 110V o 220V?",
+      "answer": "Tailandia utiliza 220-230 V a una frecuencia de 50 Hz en todo el país, exactamente igual que en España y gran parte de Sudamérica."
+    },
+    {
+      "question": "¿Puedo comprar un adaptador barato en Tailandia si se me olvida?",
+      "answer": "Sí, en tiendas 7-Eleven, centros comerciales de Bangkok o mercados nocturnos venden adaptadores económicos, aunque muchos modelos locales baratos carecen de fusible de seguridad o tienen plásticos endebles. Para proteger un portátil o cámara cara conviene llevar uno certificado desde casa."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

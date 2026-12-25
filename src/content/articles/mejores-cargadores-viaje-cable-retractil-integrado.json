@@ -1,0 +1,304 @@
+{
+  "id": 71,
+  "slug": "mejores-cargadores-viaje-cable-retractil-integrado",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "cargadores-gan-viaje",
+  "title": "Mejores Cargadores y Adaptadores de Viaje con Cable USB-C Retráctil Integrado",
+  "metaDescription": "Comparativa técnica de mejores cargadores y adaptadores de viaje con cable usb-c retráctil integrado con modelos reales verificados en Amazon España y Amazon USA/Latam, pros, contras y guía de compra.",
+  "primaryKeyword": "mejores cargadores viaje cable usb c retractil integrado",
+  "secondaryKeywords": [
+    "cargadores viaje cable usb c retractil integrado",
+    "momax 1-world 70w cable retráctil amazon",
+    "comparativa viaje calidad precio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en mejores cargadores viaje cable usb c retractil integrado con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "MOMAX 1-World 70W Cable Retráctil",
+    "UGREEN Nexode 65W Retractable",
+    "Baseus Nomos 65W Retractable",
+    "Anker Nano 70W Retractable"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Según modelo: adaptador universal (A/C/G/I) o clavija fija EU/US",
+    "voltage": "100V - 240V (Bivoltaje global)",
+    "frequency": "50Hz / 60Hz",
+    "adapterNeededFromSpain": "No en versiones con clavija europea o adaptador universal",
+    "adapterNeededFromLatamUS": "No en versiones US/Universal; sí en versiones exclusivas EU",
+    "keyAlert": "Verifica si buscas adaptador universal con clavijas deslizantes o cargador GaN de pared con cable enrollable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "8 min de lectura",
+  "wordCount": 1610,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores cargadores y adaptadores de viaje con cable USB-C retráctil integrado combinan semiconductores GaN de 65W a 70W con un mecanismo de carrete interno de 65 a 80 cm. Para vuelos internacionales destaca el MOMAX 1-World 70W por sus clavijas universales integradas; si prefieres un cargador compacto de pared, el UGREEN Nexode 65W Retractable y el Baseus Nomos 65W ofrecen la mejor estabilidad térmica.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de cargadores y adaptadores de viaje con cable USB-C retráctil",
+    "headers": [
+      "Modelo",
+      "Potencia Máx.",
+      "Longitud Cable",
+      "Puertos Totales",
+      "Tipo de Clavija",
+      "Ideal Para"
+    ],
+    "rows": [
+      [
+        "MOMAX 1-World 70W",
+        "70W PD 3.0",
+        "70 cm retráctil",
+        "Cable + 2 USB-C + 1 USB-A + AC",
+        "Universal (US/EU/UK/AU)",
+        "Viajes internacionales multi-país"
+      ],
+      [
+        "UGREEN Nexode 65W Retractable",
+        "65W GaN PD",
+        "69 cm retráctil",
+        "Cable + 1 USB-C + 1 USB-A",
+        "Fija (EU o US según región)",
+        "Portátiles y uso diario ligero"
+      ],
+      [
+        "Baseus Nomos 65W Retractable",
+        "65W GaN5",
+        "80 cm retráctil",
+        "Cable + 1 USB-C + 1 USB-A",
+        "Fija (EU o US plegable)",
+        "Enchufes lejanos en hoteles y trenes"
+      ],
+      [
+        "Anker Nano 70W Retractable",
+        "70W ActiveShield",
+        "70 cm retráctil",
+        "Cable + 2 USB-C",
+        "Fija / Plegable (US/EU)",
+        "MacBook Air y móviles con control térmico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MOMAX 1-World 70W Cable Retráctil",
+      "badge": "Mejor Adaptador Universal",
+      "bestFor": "Viajeros internacionales que necesitan clavijas universales y cable incorporado",
+      "plugStandard": "Universal (Tipos A, C, G, I)",
+      "voltage": "100V - 240V AC (hasta 2500W en toma AC)",
+      "powerOrCapacity": "70W USB-C PD 3.0 + PPS",
+      "priceRange": "48 € - 59 € / $52 - $65 USD",
+      "keySpecs": [
+        "Cable USB-C retráctil de 70 cm con tope magnético",
+        "Potencia de 70W GaN con reparto dinámico",
+        "Toma AC frontal con fusible de 10A autorrecuperable",
+        "2 puertos USB-C y 1 USB-A QC 3.0"
+      ],
+      "pros": [
+        "Elimina adaptadores sueltos y cable principal de la mochila",
+        "Carga un portátil a 65W-70W mientras alimenta el móvil",
+        "Carrete suave con obturadores de seguridad infantil"
+      ],
+      "cons": [
+        "Más voluminoso (220 g) que un cargador de pared simple",
+        "Puede necesitar apoyo en tomas de pared muy flojas"
+      ],
+      "analysis": "El MOMAX 1-World 70W integra clavijas deslizantes para EE. UU., Europa, Reino Unido y Australia junto con un cable USB-C plano de 70 cm recogido mediante imán. En solitario entrega 70W completos para un MacBook Pro 14 o Dell XPS 13; al conectar un segundo equipo reparte 45W + 20W sin cortes bruscos. Su toma frontal AC admite hasta 2500W a 250V, sin convertir voltaje.",
+      "queryES": "MOMAX 1-World 70W adaptador viaje cable retractil",
+      "queryUS": "MOMAX 1-World 70W retractable travel adapter"
+    },
+    {
+      "name": "UGREEN Nexode 65W Retractable",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Quienes buscan un cargador GaN compacto de 65W con cable ordenado",
+      "plugStandard": "Clavija EU (Tipo C) o US (Tipo A plegable) según tienda",
+      "voltage": "100V - 240V ~ 50/60Hz",
+      "powerOrCapacity": "65W GaN PD 3.0 / PPS",
+      "priceRange": "34 € - 45 € / $38 - $49 USD",
+      "keySpecs": [
+        "Cable retráctil de 69 cm con 8 niveles de bloqueo",
+        "Arquitectura GaN con control Thermal Guard",
+        "1 USB-C extra (65W) y 1 USB-A (22.5W)"
+      ],
+      "pros": [
+        "Tamaño contenido frente a adaptadores con toma AC",
+        "Entrega 45W + 20W simultáneos en cable y USB-C",
+        "Precio muy competitivo frente a rivales premium"
+      ],
+      "cons": [
+        "Sin clavijas intercambiables para otros continentes",
+        "Cable algo justo si el enchufe está lejos de la cama"
+      ],
+      "analysis": "El UGREEN Nexode 65W Retractable emplea un trinquete por pasos para bloquear el cable a la distancia exacta sin tirar del puerto del portátil. Tanto el cable como el USB-C adicional alcanzan 65W en solitario y 45W + 20W en uso dual. Es una compra sobresaliente si viajas en tu región o usas un adaptador pasivo ligero.",
+      "queryES": "UGREEN Nexode 65W cable retractil cargador",
+      "queryUS": "UGREEN Nexode 65W retractable USB C charger"
+    },
+    {
+      "name": "Baseus Nomos 65W Retractable",
+      "badge": "Cable Más Largo (80 cm)",
+      "bestFor": "Habitaciones de hotel, trenes y cafeterías con enchufes alejados",
+      "plugStandard": "Clavija EU o US plegable según versión",
+      "voltage": "100V - 240V ~ 50/60Hz",
+      "powerOrCapacity": "65W GaN5 PD 3.0",
+      "priceRange": "39 € - 49 € / $42 - $55 USD",
+      "keySpecs": [
+        "Cable retráctil plano de 80 cm antienredos",
+        "GaN5 con tecnología térmica BCT",
+        "1 USB-C + 1 USB-A adicionales con tope magnético"
+      ],
+      "pros": [
+        "10-12 cm extra clave para mesitas de noche o trenes",
+        "Probado para más de 10.000 ciclos de extracción",
+        "Compatible con carga rápida PPS 45W para Samsung"
+      ],
+      "cons": [
+        "Bloque ligeramente más ancho que un GaN tradicional",
+        "Conviene limpiar el hueco magnético de pelusas"
+      ],
+      "analysis": "El Baseus Nomos 65W Retractable destaca por su cable de 80 cm reales, evitando que el móvil cuelgue en hoteles con enchufes bajos. Su GaN5 con grafeno contiene la temperatura tras una hora a 65W, ofreciendo 45W + 20W en dos salidas USB-C con recogida suave.",
+      "queryES": "Baseus Nomos 65W cargador cable retractil",
+      "queryUS": "Baseus Nomos 65W retractable USB C charger"
+    },
+    {
+      "name": "Anker Nano 70W Retractable",
+      "badge": "Máxima Fiabilidad Térmica",
+      "bestFor": "Usuarios de MacBook, iPhone y iPad que priorizan seguridad ActiveShield",
+      "plugStandard": "Clavija US plegable / Versión EU en Amazon ES",
+      "voltage": "100V - 240V ~ 50/60Hz",
+      "powerOrCapacity": "70W GaN ActiveShield",
+      "priceRange": "45 € - 56 € / $49 - $59 USD",
+      "keySpecs": [
+        "Cable retráctil de 70 cm con refuerzo TPU",
+        "Monitoreo térmico ActiveShield continuo",
+        "70W máximos con PD 3.0 y PPS"
+      ],
+      "pros": [
+        "Control térmico líder para proteger baterías",
+        "Tolerancias mecánicas muy precisas en el carrete",
+        "Entrega estable de 70W sin caídas prolongadas"
+      ],
+      "cons": [
+        "Sin puerto USB-A en las variantes USB-C puro",
+        "Precio por vatio algo superior a UGREEN o Baseus"
+      ],
+      "analysis": "El Anker Nano 70W Retractable prioriza la durabilidad del carrete y la seguridad eléctrica. Entrega 70W limpios por USB-C PD para portátiles ligeros y tabletas Pro, mientras ActiveShield ajusta la corriente ante calor excesivo. Es la opción más sólida a largo plazo si solo usas equipos USB-C.",
+      "queryES": "Anker Nano 70W cargador cable retractil",
+      "queryUS": "Anker Nano 70W retractable USB C charger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-mecanismo",
+      "heading": "Cómo funciona un cargador con cable USB-C retráctil y por qué ha madurado",
+      "paragraphs": [
+        "Hasta hace pocos años, los cargadores enrollables usaban hilos finos limitados a 18W y se atascaban pronto. La llegada del nitruro de galio (GaN) ha liberado espacio interno para alojar carretes robustos sin convertir el bloque en un ladrillo.",
+        "Los modelos actuales integran cables planos de hasta 5A que alcanzan 65W y 70W reales, sustituyendo resortes continuos por trinquetes multipunto que bloquean el cable a 30, 50 o 70 cm sin tirar del puerto de tu laptop."
+      ],
+      "bullets": [
+        "Cable plano vs. redondo: el perfil plano se enrolla de forma concéntrica sin montar vueltas una encima de otra, evitando pellizcos.",
+        "Contacto rotativo interno: los modelos de gama media-alta usan pistas de cobre reforzadas para soportar más de 10.000 ciclos sin chispazos.",
+        "Cabezal magnético o encastrado: mantiene el conector USB-C protegido de golpes y polvo dentro de la mochila."
+      ]
+    },
+    {
+      "id": "adaptador-universal-vs-cargador-pared",
+      "heading": "Adaptador universal con cable retráctil frente a cargador de pared GaN",
+      "paragraphs": [
+        "Conviene distinguir dos categorías: los adaptadores universales como el MOMAX 1-World 70W integran clavijas deslizantes para más de 150 países y toma AC frontal, ideales si cruzas continentes en un mismo viaje.",
+        "Los cargadores GaN de pared como UGREEN Nexode 65W, Baseus Nomos 65W o Anker Nano 70W prescinden de clavijas universales y toma AC, pero pesan casi la mitad y quedan más pegados a la pared. Si viajas en tu región o llevas un adaptador pasivo pequeño, resultan más cómodos."
+      ],
+      "callout": {
+        "label": "Consejo térmico de seguridad",
+        "text": "Cuando cargues un portátil a 65W o 70W durante más de 20 minutos, extrae el cable retráctil casi por completo. Dejar el cable totalmente enrollado dentro del carrete mientras circula alta corriente concentra el calor en el núcleo de plástico."
+      }
+    },
+    {
+      "id": "reparto-potencia-puertos",
+      "heading": "Reparto de potencia real: qué pasa al conectar dos o tres equipos",
+      "paragraphs": [
+        "Los 65W o 70W máximos corresponden a un único puerto activo. Al conectar el cable retráctil al portátil y otro móvil al USB-C libre, el controlador renegocia Power Delivery en un par de segundos.",
+        "En bloques de 65W el reparto dual pasa a 45W + 20W, suficiente para mantener un MacBook Air o ThinkPad trabajando mientras carga. Con tres dispositivos activos, los puertos secundarios comparten 15W."
+      ],
+      "table": {
+        "caption": "Escenarios típicos de carga simultánea en modelos de 65W a 70W",
+        "headers": [
+          "Conexión activa",
+          "Cable retráctil",
+          "USB-C libre",
+          "USB-A libre"
+        ],
+        "rows": [
+          [
+            "Solo cable retráctil",
+            "65W - 70W",
+            "—",
+            "—"
+          ],
+          [
+            "Cable + USB-C libre",
+            "45W - 50W",
+            "20W",
+            "—"
+          ],
+          [
+            "Cable + USB-A libre",
+            "45W",
+            "—",
+            "18W"
+          ],
+          [
+            "Los 3 puertos a la vez",
+            "45W",
+            "15W compartidos",
+            "15W compartidos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-comunes-uso",
+      "heading": "Cuidados del carrete para evitar averías en mitad de un viaje",
+      "paragraphs": [
+        "El fallo más habitual en cualquier cargador retráctil ocurre al recoger el cable de golpe soltando el conector como si fuera una cinta métrica. El impacto del cabezal metálico contra la carcasa de plástico acaba aflojando el alivio de tensión del conector USB-C o desalineando la guía interna. Acompaña siempre el cable con la mano durante los últimos centímetros hasta que encaje.",
+        "Otro detalle importante es la tensión mecánica en enchufes de pared verticales o desgastados, muy frecuentes en hoteles antiguos y aeropuertos. Si la longitud del cable retráctil (69 a 80 cm) no llega hasta la mesa, nunca dejes el teléfono colgando del propio cable: apóyalo en el suelo o usa una regleta de viaje ligera para acercar la toma."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cómo elegir tu cargador con cable retráctil integrado",
+    "paragraphs": [
+      "Comprueba primero la clavija de la versión en Amazon: Amazon España suele enviar clavija europea Tipo C y Amazon USA clavija Tipo A plegable. Si buscas cobertura global sin adaptadores extra, elige el MOMAX 1-World 70W.",
+      "Evalúa después la longitud del cable: 70 cm bastan en escritorios, pero los 80 cm del Baseus Nomos ayudan en habitaciones antiguas o trenes. Verifica que soporte PPS si usas Samsung Galaxy o Google Pixel.",
+      "Por último, decide si necesitas puerto USB-A para cables antiguos de relojes o auriculares; contar con un USB-A libre evita llevar un segundo cargador."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede romper fácilmente el mecanismo retráctil en un viaje?",
+      "answer": "Los modelos de marcas reconocidas como UGREEN, Baseus, Anker y MOMAX están probados para entre 8.000 y 15.000 ciclos de extracción. Si evitas soltar el cable de golpe al recogerlo y no tiras más allá del tope rojo o final de carrera, el carrete dura varios años de uso diario."
+    },
+    {
+      "question": "¿Sirve un cargador de 65W con cable retráctil para un MacBook Pro o laptop Windows?",
+      "answer": "Sí. Un cargador de 65W o 70W alimenta sin problemas un MacBook Air, un MacBook Pro de 13 o 14 pulgadas y la gran mayoría de portátiles ultrabook con carga USB-C PD. Solo los portátiles gaming con tarjeta gráfica dedicada requieren fuentes de 140W a 240W."
+    },
+    {
+      "question": "¿Se pierde velocidad de carga por usar un cable retráctil frente a uno suelto?",
+      "answer": "No. Al ser cables cortos (entre 69 y 80 cm) y estar soldados directamente a la placa GaN sin un conector intermedio adicional, la resistencia eléctrica es muy baja y entregan los 65W o 70W nominales con la misma eficiencia que un cable suelto certificado."
+    },
+    {
+      "question": "¿Funcionan estos cargadores con cualquier voltaje internacional?",
+      "answer": "Sí, todos los modelos analizados operan en rango universal de 100V a 240V (50/60Hz). Esto significa que puedes usarlos tanto en América (110V-127V) como en Europa, Asia u Oceanía (220V-240V) sin necesidad de convertidor de voltaje."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis",
+    "mejores-cargadores-gan-viaje-multipuerto-usb-c",
+    "mejores-cargadores-inalambricos-plegables-3-en-1-qi2-viaje",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

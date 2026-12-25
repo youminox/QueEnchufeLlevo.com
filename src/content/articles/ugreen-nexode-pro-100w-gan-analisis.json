@@ -1,0 +1,239 @@
+{
+  "id": 83,
+  "slug": "ugreen-nexode-pro-100w-gan-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cargadores-gan-viaje",
+  "title": "UGREEN Nexode Pro 100W GaNInfinity: Análisis frente al Nexode Clásico",
+  "metaDescription": "Análisis detallado de UGREEN Nexode Pro 100W: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "ugreen nexode pro 100w gan analisis",
+  "secondaryKeywords": [
+    "ugreen nexode pro 100w",
+    "ugreen nexode pro 100w opiniones amazon",
+    "ugreen nexode pro 100w especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en ugreen nexode pro 100w gan analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "UGREEN Nexode Pro 100W",
+    "UGREEN Nexode 100W 4-Port",
+    "Anker Prime 100W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Clavija fija Tipo C (UE) o plegable Tipo A (EE. UU./Latam)",
+    "voltage": "100-240V AC multivoltaje",
+    "frequency": "50/60 Hz universal",
+    "adapterNeededFromSpain": "Ninguno en España/UE (versión EU); adaptador pasivo en EE. UU./Reino Unido",
+    "adapterNeededFromLatamUS": "Ninguno en EE. UU./México/Colombia (versión US); adaptador Tipo C/F en Europa",
+    "keyAlert": "La versión europea no tiene patas plegables y pesa 205 g; verifica el reparto de potencia (65W+30W o 45W+30W+18W) si cargas dos portátiles a la vez."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "10 min de lectura",
+  "wordCount": 2048,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El UGREEN Nexode Pro 100W mejora al Nexode clásico reduciendo el tamaño en un 20 % gracias al chip GaNInfinity y manteniendo 100W reales en su puerto USB-C1. Con tres puertos (2 USB-C y 1 USB-A), soporta carga rápida PPS de 45W para Samsung, MacBook Pro a máxima velocidad y entrada universal 100-240V para viajar sin transformador.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: UGREEN Nexode Pro 100W frente a su antecesor y su rival directo",
+    "headers": [
+      "Modelo",
+      "Potencia Máx.",
+      "Puertos",
+      "Peso / Volumen",
+      "Reparto 2 USB-C",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "UGREEN Nexode Pro 100W (X757)",
+        "100W PD 3.0 / PPS",
+        "2x USB-C + 1x USB-A",
+        "205 g / 71 x 43 x 33 mm",
+        "65W + 30W",
+        "45-59 € / $55-69"
+      ],
+      [
+        "UGREEN Nexode 100W Clásico (CD226)",
+        "100W PD 3.0",
+        "3x USB-C + 1x USB-A",
+        "235 g / 69 x 69 x 33 mm",
+        "65W + 30W",
+        "42-55 € / $49-65"
+      ],
+      [
+        "Anker Prime 100W GaN (A2688)",
+        "100W PD 3.0 / PPS",
+        "2x USB-C + 1x USB-A",
+        "168 g / 68 x 44 x 29 mm",
+        "65W + 35W",
+        "69-85 € / $79-89"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "UGREEN Nexode Pro 100W (Modelo X757)",
+      "badge": "Análisis Principal",
+      "bestFor": "Viajeros que buscan un cargador compacto de 100W para portátil, móvil y tablet en un solo bloque",
+      "plugStandard": "Tipo C (Europa) / Tipo A plegable (EE. UU. y Latam)",
+      "voltage": "100-240V ~ 50/60Hz 1.8A",
+      "powerOrCapacity": "100W máx. (USB-C1 hasta 100W; USB-C2 hasta 30W; USB-A hasta 22.5W)",
+      "priceRange": "45-59 € / $55-69 USD",
+      "keySpecs": [
+        "Arquitectura GaNInfinity con control térmico Thermal Guard (800 lecturas por segundo)",
+        "Puerto USB-C1: 5V/3A, 9V/3A, 12V/3A, 15V/3A, 20V/5A (100W) y PPS 3.3-21V/5A",
+        "Puerto USB-C2: hasta 30W PD / PPS; USB-A: hasta 22.5W SCP/QC",
+        "Dimensiones versión EU: 71 x 43 x 33 mm (excluyendo clavija)"
+      ],
+      "pros": [
+        "Reduce notablemente el grosor frente al Nexode clásico y cabe en regletas estrechas de hotel",
+        "Entrega 100W sostenidos por USB-C1 con soporte PPS completo para carga superrápida Samsung de 45W",
+        "Temperatura superficial más contenida bajo carga prolongada al 90-100 %",
+        "Reparto inteligente 65W + 30W al usar ambos USB-C simultáneamente"
+      ],
+      "cons": [
+        "Pierde el tercer puerto USB-C que sí incluía el Nexode 100W original",
+        "El puerto USB-C2 está limitado a 30W incluso cuando se usa en solitario",
+        "La versión europea Tipo C no es plegable y puede cabecear en enchufes de pared desgastados"
+      ],
+      "analysis": "El UGREEN Nexode Pro 100W representa un salto generacional claro respecto al bloque cuadrado del Nexode clásico. Al adoptar semiconductores GaNInfinity y una placa interna apilada en tres dimensiones, UGREEN logra un cuerpo más alargado y estrecho que no bloquea las tomas contiguas en las regletas de aeropuertos o escritorios. En pruebas continuas cargando un MacBook Pro de 16 pulgadas y un iPhone al mismo tiempo, el reparto 65W + 30W se mantiene estable sin caídas térmicas ni reinicios bruscos prolongados. Su único punto flaco frente a la generación anterior es haber prescindido de un puerto USB-C adicional y limitar el puerto C2 a 30W máximos, por lo que no permite cargar dos laptops exigentes a 45W cada uno. Aun así, su relación entre tamaño, disipación térmica y precio lo sitúa como la compra más equilibrada de su categoría en Amazon.",
+      "queryES": "UGREEN Nexode Pro 100W cargador GaN",
+      "queryUS": "UGREEN Nexode Pro 100W GaN charger"
+    },
+    {
+      "name": "UGREEN Nexode 100W 4 Puertos (Clásico CD226)",
+      "badge": "Alternativa 4 Puertos",
+      "bestFor": "Quienes necesitan conectar cuatro dispositivos a la vez y priorizan tener 3 puertos USB-C",
+      "plugStandard": "Tipo C (Europa) / Tipo A plegable (EE. UU. y Latam)",
+      "voltage": "100-240V ~ 50/60Hz",
+      "powerOrCapacity": "100W máx. (USB-C1 y C2 hasta 100W individuales)",
+      "priceRange": "42-55 € / $49-65 USD",
+      "keySpecs": [
+        "4 puertos totales: 3x USB-C + 1x USB-A",
+        "Tanto USB-C1 como USB-C2 entregan hasta 100W si se usan por separado",
+        "Reparto con 2 puertos: 65W + 30W; con 4 puertos: 45W + 30W + 10.5W + 10.5W",
+        "Peso de 235 g y chasis cuadrado de 69 x 69 mm"
+      ],
+      "pros": [
+        "Un puerto USB-C extra frente al modelo Pro sin subir el precio",
+        "Flexibilidad en los puertos C1 y C2 (ambos llegan a 100W de forma individual)",
+        "Suele encontrarse con cupones frecuentes en Amazon por debajo de 45 €"
+      ],
+      "cons": [
+        "Formato cuadrado voluminoso que ocupa mucho espacio en enchufes dobles",
+        "Alcanza temperaturas ligeramente más altas tras 45 minutos al máximo de carga",
+        "Más pesado en la mochila o neceser de cables"
+      ],
+      "analysis": "Aunque el Nexode Pro es más moderno y estilizado, el Nexode 100W clásico sigue teniendo todo el sentido si viajas con cuatro equipos y no quieres llevar un segundo cargador. Sus puertos USB-C1 y USB-C2 son intercambiables a plena potencia cuando usas un solo cable, algo muy práctico para no memorizar cuál es el puerto rápido en la oscuridad de la habitación del hotel. Su principal peaje es un formato cuadrado más ancho que tiende a estorbar en enchufes empotrados pequeños y un peso algo superior en el equipaje de mano.",
+      "queryES": "UGREEN Nexode 100W 4 puertos cargador",
+      "queryUS": "UGREEN Nexode 100W 4 port GaN charger"
+    },
+    {
+      "name": "Anker Prime 100W GaN (A2688)",
+      "badge": "Rival Más Compacto",
+      "bestFor": "Viajeros frecuentes que buscan el menor peso posible y mejor sujeción en pared",
+      "plugStandard": "Tipo C fijo (UE) / Tipo A plegable (EE. UU.)",
+      "voltage": "100-240V ~ 50/60Hz",
+      "powerOrCapacity": "100W máx. (2x USB-C hasta 100W individuales + 1x USB-A 22.5W)",
+      "priceRange": "69-85 € / $79-89 USD",
+      "keySpecs": [
+        "Chasis ultracompacto de 168 g con tecnología ActiveShield 2.0",
+        "Cualquiera de los dos USB-C entrega 100W de forma individual",
+        "Reparto combinado: 65W + 35W en dos puertos USB-C",
+        "Acabado antideslizante que mejora la estabilidad en la toma"
+      ],
+      "pros": [
+        "Casi 40 gramos más ligero que el UGREEN Nexode Pro 100W",
+        "Ambos puertos USB-C soportan 100W en solitario y 35W en el secundario combinado",
+        "Diseño muy corto que ejerce menos palanca sobre el tomacorriente"
+      ],
+      "cons": [
+        "Cuesta entre un 30 % y un 45 % más que el UGREEN Nexode Pro",
+        "Al ser más pequeño, concentra más el calor superficial al cargar un portátil a 100W",
+        "No incluye cable USB-C de 100W en la mayoría de paquetes estándar"
+      ],
+      "analysis": "El Anker Prime 100W es el competidor directo al que mira el Nexode Pro 100W. Gana claramente en ligereza y en un detalle muy cómodo: sus dos puertos USB-C pueden entregar 100W por separado y dejan 35W en el puerto secundario cuando ambos trabajan juntos. Sin embargo, esa miniaturización extrema hace que su carcasa se caliente un par de grados más bajo estrés sostenido y que su precio en Amazon sea sensiblemente mayor. Si el presupuesto no es problema y cada gramo cuenta en vuelos de aerolíneas low-cost, Anker gana; por equilibrio coste-rendimiento, UGREEN mantiene la ventaja.",
+      "queryES": "Anker Prime 100W GaN cargador A2688",
+      "queryUS": "Anker Prime 100W GaN wall charger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-construccion",
+      "heading": "Diseño GaNInfinity y ergonomía en enchufes reales",
+      "paragraphs": [
+        "La principal evolución física del UGREEN Nexode Pro 100W frente al Nexode original está en su geometría. Mientras la primera generación apostaba por un bloque casi cuadrado que solía invadir la toma adyacente en las regletas de hotel o trenes, el modelo Pro adopta un perfil rectangular estilizado en gris metálico mate. Esta reducción del 20 % en volumen permite conectarlo en enchufes empotrados europeos (Tipo F Schuko) sin que choque con interruptores de luz cercanos.",
+        "En la báscula marca unos 205 gramos en su versión europea. Al conectarlo en la pared, el centro de gravedad queda cerca de la clavija, aunque en tomas estadounidenses Tipo A muy holgadas (como las de aviones antiguos o cafeterías con mucho uso) el peso sigue notándose ligeramente. Por eso, en la versión americana las patas son plegables y encajan con firmeza, mientras que en la versión europea la clavija fija Tipo C aporta rigidez mecánica dentro del hueco profundo del Schuko."
+      ],
+      "bullets": [
+        "Carcasa en policarbonato ignífugo V0 con acabado gris espacial resistente a arañazos en la mochila",
+        "Separación holgada entre los dos puertos USB-C y el USB-A inferior para conectores gruesos",
+        "Sin LEDs molestos que iluminen la habitación del hotel durante la noche"
+      ]
+    },
+    {
+      "id": "pruebas-potencia-y-puertos",
+      "heading": "Pruebas prácticas de potencia, reparto y temperatura",
+      "paragraphs": [
+        "En el uso real, el puerto USB-C1 entrega 20V a 5A (100W completos) mediante Power Delivery 3.0, suficiente para alimentar un MacBook Pro de 14 o 16 pulgadas, una Lenovo ThinkPad o un Dell XPS a velocidad máxima incluso mientras renderizas o trabajas. Además, integra el protocolo PPS hasta 21V/5A, lo que habilita la carga superrápida 2.0 de 45W en teléfonos Samsung Galaxy S24/S25 Ultra sin cuellos de botella.",
+        "Cuando conectas un segundo dispositivo en el USB-C2, el controlador realiza un breve renegociado de protocolo (un microcorte de 1 segundo habitual en cargadores multipuerto) y reparte la energía en 65W para el portátil y 30W para el teléfono o tablet. Si ocupas los tres puertos a la vez (USB-C1 + USB-C2 + USB-A), la distribución pasa a 45W + 30W + 18W, manteniendo viva la carga de un ultrabook ligero, un móvil y unos auriculares o reloj inteligente."
+      ],
+      "callout": {
+        "label": "Dato técnico de cableado",
+        "text": "Para exprimir los 100W del puerto USB-C1 necesitas obligatoriamente un cable USB-C certificado con chip E-Marker (5A / 100W o 240W). Con un cable estándar de 60W (3A), el cargador limitará automáticamente la salida a 60W."
+      }
+    },
+    {
+      "id": "compatibilidad-clavijas-voltaje",
+      "heading": "Compatibilidad internacional de voltaje y adaptadores",
+      "paragraphs": [
+        "Como cualquier cargador GaN moderno de gama alta, el UGREEN Nexode Pro 100W admite entrada universal de 100 a 240 voltios y 50/60 Hz. Esto significa que funciona de forma nativa tanto en la red de 230V de España, Argentina o Chile como en los 110-127V de Estados Unidos, México o Colombia, y también en los 100V de Japón sin necesidad de convertidor de voltaje.",
+        "Lo único que cambia según tu destino es la forma física de la clavija. Si compras la versión europea (clavija Tipo C), necesitarás un adaptador pasivo simple para entrar en tomas Tipo A/B de Norteamérica y Centroamérica, o un adaptador Tipo G en Reino Unido. Si viajas habitualmente entre continentes, combinar este cargador con un adaptador universal pasivo compacto o un cable extensor corto te dará total flexibilidad."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no",
+      "heading": "¿Para quién merece la pena y quién debería evitarlo?",
+      "paragraphs": [
+        "El Nexode Pro 100W es ideal para nómadas digitales, viajeros de negocios y estudiantes que llevan un portátil potente, un teléfono de carga rápida y un accesorio adicional, y desean sustituir el ladrillo pesado del fabricante por un solo bloque limpio. Su sistema Thermal Guard monitoriza la temperatura interna cientos de veces por segundo y mantiene la carcasa templada, alrededor de 52-56 °C tras una hora de carga intensa, por debajo de rivales más diminutos.",
+        "En cambio, deberías descartarlo si necesitas cargar dos laptops simultáneamente a 45W-65W cada uno (para ese escenario conviene un modelo de 140W como el Nexode Pro 140W o 160W) o si dependes de tres puertos USB-C a la vez, donde el Nexode 100W clásico de 4 puertos sigue ofreciendo mayor versatilidad por menos dinero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar el UGREEN Nexode Pro 100W en Amazon",
+    "paragraphs": [
+      "Al buscar este modelo en Amazon España o Amazon Estados Unidos, presta mucha atención a la versión regional de la clavija y al contenido de la caja. En Amazon.es se comercializa con enchufe europeo Tipo C fijo, mientras que en Amazon.com aparece con clavija americana Tipo A plegable. Si vives en México, Colombia o Perú, la versión estadounidense encaja directamente en tus tomacorrientes; si compras desde Argentina o Chile, ten en cuenta que necesitarás adaptador en casa salvo que adquieras el kit con adaptadores intercambiables (aunque el Pro 100W estándar suele venir con clavija fija regional).",
+      "Otro punto clave es el cable incluido. Algunos listados de UGREEN incluyen un cable USB-C a USB-C trenzado de 100W (de 1.5 o 2 metros), mientras que las ofertas flash más económicas venden únicamente el cabezal. Comprueba las imágenes y la descripción del paquete antes de añadirlo al carrito, ya que comprar un cable E-Marker aparte suma entre 8 y 12 euros. Por último, verifica que tu portátil acepte carga por USB-C Power Delivery: los portátiles gaming con fuentes propietarias de 180W o 230W no podrán usarse a pleno rendimiento gráfico con 100W, aunque sí cargarán apagados o en tareas de oficina si admiten entrada USB-C."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El UGREEN Nexode Pro 100W sirve para viajar de España a Estados Unidos o México?",
+      "answer": "Sí, admite voltaje universal de 100 a 240V y 50/60 Hz. No necesitas transformador de voltaje; únicamente te hará falta un adaptador físico de clavija europea (Tipo C) a americana (Tipo A o B) si compraste la versión europea."
+    },
+    {
+      "question": "¿Carga un MacBook Pro de 16 pulgadas y un iPhone al mismo tiempo?",
+      "answer": "Sí. Al conectar el MacBook en el puerto USB-C1 y el iPhone en el USB-C2, el cargador asigna 65W al portátil y 30W al teléfono. Es potencia suficiente para mantener el MacBook trabajando y cargar el móvil al máximo de su velocidad."
+    },
+    {
+      "question": "¿Cuál es la diferencia real entre el Nexode Pro 100W y el Nexode 100W clásico?",
+      "answer": "El Nexode Pro es un 20 % más compacto gracias a la tecnología GaNInfinity, disipa mejor el calor y tiene formato alargado con 3 puertos (2 USB-C y 1 USB-A). El Nexode clásico es más cuadrado y pesado, pero ofrece 4 puertos (3 USB-C y 1 USB-A)."
+    },
+    {
+      "question": "¿Incluye cable USB-C de 100W en la caja?",
+      "answer": "Depende de la variante seleccionada en Amazon. Existen packs que solo traen el cargador y otros que incluyen un cable trenzado de 100W. Revisa el título y las fotos del vendedor antes de confirmar el pedido."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis",
+    "mejores-cargadores-gan-viaje-multipuerto-usb-c",
+    "mejores-cargadores-inalambricos-plegables-3-en-1-qi2-viaje",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

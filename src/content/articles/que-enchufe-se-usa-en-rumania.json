@@ -1,0 +1,204 @@
+{
+  "id": 86,
+  "slug": "que-enchufe-se-usa-en-rumania",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Rumanía: Tipo C y F (230V 50Hz)",
+  "metaDescription": "Descubre que enchufe se usa en rumania: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en rumania",
+  "secondaryKeywords": [
+    "adaptador enchufe rumania",
+    "voltaje en rumania",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en rumania con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa Tipo E/F",
+    "EPICKA TA-105 Universal"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo F (Schuko) y Tipo C (Europlug)",
+    "voltage": "230V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "No necesitas adaptador; los enchufes de España encajan directamente en Rumanía.",
+    "adapterNeededFromLatamUS": "Sí necesitas adaptador a Tipo F/C desde EE. UU., México, Colombia, Perú, Argentina (Tipo I) y Chile (Tipo L en enchufes de 3 patas).",
+    "keyAlert": "Red de 230V / 50 Hz. Los aparatos de 110-120V sin soporte bivoltaje (como secadores de EE. UU. o México) sufrirán daños irreversibles si se conectan sin transformador."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1234,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Rumanía (Bucarest, Brașov, Cluj-Napoca y Transilvania) se utilizan enchufes Tipo F (Schuko) y Tipo C con un voltaje estándar de 230V y 50 Hz. Si viajas desde España no necesitas adaptador alguno. Si viajas desde México, Colombia, Estados Unidos, Perú, Argentina o Chile, necesitarás un adaptador físico hacia Tipo F o C.",
+  "comparisonTable": {
+    "caption": "Tabla de compatibilidad eléctrica para viajeros en Rumanía",
+    "headers": [
+      "País de origen",
+      "Clavija de tu aparato",
+      "Voltaje origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (Schuko)",
+        "230V 50Hz",
+        "No, compatibilidad total",
+        "No"
+      ],
+      [
+        "México / Colombia / EE. UU.",
+        "Tipo A / B (patas planas)",
+        "110-127V 60Hz",
+        "Sí, adaptador a Tipo F/C",
+        "Solo para aparatos de 110V (secadores, planchas)"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C",
+        "220V 60Hz",
+        "Sí para Tipo A/B; no para Tipo C",
+        "No (220V es compatible con 230V)"
+      ],
+      [
+        "Argentina",
+        "Tipo I (patas en V) / Tipo C",
+        "220V 50Hz",
+        "Sí para Tipo I; no para Tipo C",
+        "No"
+      ],
+      [
+        "Chile",
+        "Tipo C / L (3 patas en línea)",
+        "220V 50Hz",
+        "No para Tipo C; sí para Tipo L",
+        "No"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador de Viaje Europa Tipo E/F con 3 USB",
+      "badge": "Más Práctico para Rumanía",
+      "bestFor": "Viajeros desde América que necesitan conectar laptop y varios celulares en hoteles de Bucarest o Transilvania",
+      "plugStandard": "Entrada universal / Salida Tipo E/F Schuko",
+      "voltage": "100-250V (adaptador pasivo)",
+      "powerOrCapacity": "2500W máx. en toma AC + 2x USB-A + 1x USB-C",
+      "priceRange": "15-22 € / $16-24 USD",
+      "keySpecs": [
+        "Cuerpo redondo que encaja en tomas empotradas Schuko de Rumanía sin holgura",
+        "Admite clavijas americanas Tipo A/B con toma de tierra y Tipo I de Argentina",
+        "3 puertos USB integrados para cargar dispositivos pequeños de noche"
+      ],
+      "pros": [
+        "Conexión firme incluso en enchufes antiguos de pensiones rurales de Transilvania",
+        "Incluye toma de tierra real para portátiles con clavija Tipo B de 3 patas",
+        "Compacto y sin piezas móviles que puedan romperse en la mochila"
+      ],
+      "cons": [
+        "No convierte voltaje (debes verificar que tus equipos sean 100-240V)",
+        "Solo sirve para Europa continental (no funciona en Reino Unido o Irlanda)"
+      ],
+      "analysis": "El adaptador TESSAN Tipo E/F es la opción más fiable si visitas Rumanía desde México, Colombia, Estados Unidos o Argentina. En alojamientos tradicionales de Brașov o Sibiu es frecuente encontrar tomas de pared Schuko algo profundas donde los adaptadores planos baratos tienden a desconectarse por el peso del cargador de la laptop. Este modelo rellena el hueco circular de la toma Tipo F y añade tres puertos USB frontales para ahorrar espacio en la mesita de noche.",
+      "queryES": "TESSAN adaptador enchufe Europa Tipo F",
+      "queryUS": "TESSAN European travel plug adapter Type E F"
+    },
+    {
+      "name": "EPICKA TA-105 Adaptador Universal Todo en Uno",
+      "badge": "Ideal si Visitas Más Países",
+      "bestFor": "Viajeros con ruta por Rumanía, Bulgaria, Reino Unido o escalas fuera de la zona Euro",
+      "plugStandard": "Deslizador Tipo C (Europa), Tipo G (UK), Tipo A (USA), Tipo I (AUS/ARG)",
+      "voltage": "100-240V (adaptador pasivo con fusible de 10A)",
+      "powerOrCapacity": "2400W máx. a 240V + 4 USB-A + 1 USB-C",
+      "priceRange": "20-28 € / $20-26 USD",
+      "keySpecs": [
+        "Cubre más de 150 países mediante clavijas retráctiles",
+        "5 puertos USB integrados (hasta 15W-18W en USB-C)",
+        "Fusible de repuesto incluido en el propio chasis"
+      ],
+      "pros": [
+        "Permite cargar hasta 6 dispositivos simultáneamente desde un solo enchufe de hotel",
+        "Protección por fusible de 10A ante picos de corriente en edificios antiguos",
+        "Excelente relación prestaciones-precio para viajes largos"
+      ],
+      "cons": [
+        "Su salida europea es Tipo C (2 polos sin toma de tierra)",
+        "Es un bloque algo ancho que puede tapar el interruptor si está muy pegado"
+      ],
+      "analysis": "Si tu viaje a Rumanía forma parte de un circuito europeo más amplio que incluye escalas en Londres o vuelos desde América, el EPICKA TA-105 resuelve todas las conexiones en un único bloque. En Rumanía desplegarás su clavija Tipo C, compatible con todas las tomas F y C del país, y dispondrás de cinco salidas USB adicionales para cámaras, power banks y móviles. Su fusible de 10A aporta un extra de tranquilidad en instalaciones antiguas.",
+      "queryES": "EPICKA TA-105 adaptador universal",
+      "queryUS": "EPICKA universal travel adapter TA-105"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-clavija-rumania",
+      "heading": "Enchufes Tipo F (Schuko) y Tipo C en Rumanía",
+      "paragraphs": [
+        "Rumanía adoptó hace décadas el estándar eléctrico de Europa continental. En hoteles modernos de Bucarest, apartamentos de Airbnb y estaciones de tren encontrarás tomas Tipo F (Schuko), con dos orificios redondos de 4.8 mm y pestañas metálicas de toma de tierra en los laterales superior e inferior.",
+        "En edificios construidos durante el siglo XX o casas rurales de zonas como Maramureș y Bucovina todavía sobreviven algunas tomas Tipo C (sin toma de tierra y más planas), aunque aceptan sin problemas los cargadores europeos de dos patas finas. Cualquier aparato español con clavija C o F entra directamente."
+      ]
+    },
+    {
+      "id": "voltaje-frecuencia-rumania",
+      "heading": "Voltaje de 230V, 50 Hz y estabilidad de la red",
+      "paragraphs": [
+        "La red eléctrica rumana suministra 230 voltios a 50 hercios. En grandes ciudades como Bucarest, Timișoara o Cluj-Napoca la estabilidad es equivalente a la de España o Alemania. En zonas de montaña o pueblos remotos de Transilvania pueden producirse microcortes ocasionales durante tormentas de verano, por lo que conviene no dejar equipos delicados sin protección si hay aparato eléctrico.",
+        "Para viajeros de Latinoamérica con redes de 110-127V (México, Colombia, Venezuela, Centroamérica) o de Estados Unidos y Canadá, la diferencia de voltaje es el factor crítico: ningún aparato diseñado exclusivamente para 120V puede enchufarse con un adaptador simple en Rumanía."
+      ],
+      "callout": {
+        "label": "Precaución con las regletas de viaje",
+        "text": "Si traes una regleta estadounidense con supresor de picos (surge protector) diseñada para 125V, NO la conectes en Rumanía (230V): el circuito de protección se quemará y puede hacer saltar los plomos de la habitación."
+      }
+    },
+    {
+      "id": "matriz-viajeros-espana-latam",
+      "heading": "Compatibilidad práctica desde España, México, Colombia, Argentina, Chile y Perú",
+      "paragraphs": [
+        "Quienes viajan desde España disfrutan de compatibilidad total: no hace falta comprar adaptadores ni convertidores para ningún dispositivo, desde portátiles hasta maquinillas de afeitar o secadores.",
+        "Los viajeros de México, Colombia y Estados Unidos deben llevar al menos un adaptador de clavija plana (Tipo A/B) a Tipo F/C y confirmar que todos sus cargadores indiquen '100-240V'. En el caso de Argentina (clavija Tipo I) y Chile (clavija Tipo L de 3 patas), los cargadores pequeños de móvil con dos patas redondas Tipo C entran directo, mientras que los portátiles con cable de tres patas requerirán un adaptador hacia Tipo F Schuko."
+      ],
+      "bullets": [
+        "España: enchufe directo sin adaptadores",
+        "México, Colombia, EE. UU.: adaptador Tipo F/C obligatorio y revisión de 100-240V",
+        "Argentina y Chile: adaptador necesario solo si tu cargador tiene 3 patas (Tipo I o L)"
+      ]
+    },
+    {
+      "id": "secadores-dyson-ghd-portatiles",
+      "heading": "Qué pasa con secadores, planchas Dyson/GHD y ordenadores portátiles",
+      "paragraphs": [
+        "Todos los ordenadores portátiles, tabletas, drones y smartphones actuales incorporan fuentes universales de 100-240V, por lo que funcionarán perfectamente en Rumanía con el adaptador físico adecuado. En el caso de portátiles con cable de alimentación de tres polos (tierra), procura usar un adaptador con salida Schuko Tipo F en lugar de uno básico de dos patas para mantener la toma de tierra activa.",
+        "Con el cuidado del cabello hay que extremar la precaución. Las planchas GHD suelen ser multivoltaje automático, pero los secadores Dyson Supersonic, Airwrap y la mayoría de secadores de viaje comprados en EE. UU. o México son monovoltaje (120V). No funcionarán en Rumanía y quemarían cualquier transformador compacto de viaje; utiliza siempre el secador del hotel o adquiere uno económico europeo de 230V si tu estancia es larga."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador para ir de España a Rumanía?",
+      "answer": "No. Rumanía utiliza exactamente los mismos enchufes Tipo F (Schuko) y Tipo C que España, con el mismo voltaje (230V) y frecuencia (50 Hz)."
+    },
+    {
+      "question": "¿Puedo usar un cargador de iPhone o MacBook de México o EE. UU. en Rumanía?",
+      "answer": "Sí, los cargadores originales de Apple y la gran mayoría de marcas de portátiles admiten 100-240V. Solo necesitas un adaptador físico de clavija plana americana (Tipo A) a europea (Tipo C o F)."
+    },
+    {
+      "question": "¿Los enchufes en los trenes de Rumanía (CFR) funcionan igual?",
+      "answer": "Los trenes modernos InterCity e InterRegio de CFR disponen de tomas Tipo F estándar de 230V bajo los asientos o junto a las ventanas, aunque en rutas regionales antiguas puede no haber enchufes disponibles, por lo que es recomendable llevar una power bank."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

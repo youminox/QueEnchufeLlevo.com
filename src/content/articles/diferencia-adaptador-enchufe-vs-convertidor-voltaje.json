@@ -1,0 +1,231 @@
+{
+  "id": 40,
+  "slug": "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Adaptador de Enchufe vs Convertidor de Voltaje: Diferencia Clave para No Quemar Equipos",
+  "metaDescription": "Guía técnica clara y verificada sobre diferencia entre adaptador de enchufe y convertidor de voltaje: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "diferencia entre adaptador de enchufe y convertidor de voltaje",
+  "secondaryKeywords": [
+    "diferencia entre adaptador de",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre diferencia entre adaptador de enchufe y convertidor de voltaje con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "BESTEK MRJ201GU 300W Pure Sine Wave",
+    "TESSAN TS-WTA02 35W Universal"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipos A–O (Adaptador físico) vs 220V↔110V (Transformador)",
+    "voltage": "Pasivo (0% cambio) vs Activo (Step-Down / Step-Up)",
+    "frequency": "50 Hz / 60 Hz (solo convertidores avanzados la aíslan)",
+    "adapterNeededFromSpain": "Adaptador simple para móviles/laptops; convertidor si llevas equipo 230V fijo a 110V",
+    "adapterNeededFromLatamUS": "Adaptador simple para cargadores 100–240V; convertidor para equipos 110V en 230V",
+    "keyAlert": "Un adaptador de clavija NUNCA reduce 230V a 110V; conectar un equipo monovoltaje de 110V con solo adaptador en Europa lo quema al instante."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1597,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un adaptador de enchufe solo cambia la forma física de las clavijas para encajar en el tomacorriente extranjero, manteniendo intacto el voltaje de la pared. En cambio, un convertidor de voltaje transforma activamente la tensión eléctrica (por ejemplo, de 230V a 110V) para proteger aparatos que no son multivoltaje. Si tu equipo indica 100–240V, basta un adaptador; si marca un solo voltaje fijo, necesitas un convertidor.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Adaptador de enchufe frente a Convertidor de voltaje",
+    "headers": [
+      "Criterio técnico",
+      "Adaptador de enchufe",
+      "Convertidor / Transformador de voltaje"
+    ],
+    "rows": [
+      [
+        "Función principal",
+        "Cambio mecánico de clavijas (ej. Tipo A a Tipo F)",
+        "Transformación eléctrica de tensión (220–240V a 110–120V o viceversa)"
+      ],
+      [
+        "Modifica el voltaje",
+        "No. Entrega exactamente el voltaje del tomacorriente",
+        "Sí. Reduce (Step-Down) o eleva (Step-Up) la tensión"
+      ],
+      [
+        "Potencia soportada",
+        "Alta en paso directo (hasta 1,800W–2,500W según fusible)",
+        "Limitada (200W–300W en onda pura; hasta 2,000W en resistivos)"
+      ],
+      [
+        "Peso y tamaño",
+        "Muy compacto (80–180 gramos)",
+        "Voluminoso y pesado (450 g a más de 2 kg)"
+      ],
+      [
+        "Equipos compatibles",
+        "Móviles, portátiles, cámaras y cargadores USB 100–240V",
+        "Secadores monovoltaje, consolas antiguas, cafeteras o máquinas CPAP fijas"
+      ],
+      [
+        "Precio orientativo",
+        "12 € – 30 € / $15 – $35 USD",
+        "35 € – 85 € / $40 – $95 USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN TS-WTA02 35W Universal",
+      "badge": "Mejor adaptador multipuerto",
+      "bestFor": "Viajeros con móvil, laptop y cámara dual voltage (100–240V)",
+      "plugStandard": "Deslizantes Tipos A, C, G e I (cubre >150 países)",
+      "voltage": "100–250V AC (sin conversión de voltaje)",
+      "powerOrCapacity": "2,500W máx. en toma AC (10A) + 35W USB-C PD",
+      "priceRange": "22 € – 28 € / $24 – $30 USD",
+      "keySpecs": [
+        "1 toma universal AC + 2 USB-C (hasta 35W PD) + 2 USB-A",
+        "Doble fusible cerámico de 10A incluido (uno de repuesto)",
+        "Dimensiones compactas de 7.2 × 5.4 × 5.3 cm y 155 g"
+      ],
+      "pros": [
+        "Permite cargar cinco dispositivos simultáneos desde un solo tomacorriente",
+        "Fusible reemplazable de 10A que corta la corriente ante sobrecargas",
+        "Mecanismo de bloqueo seguro para que las clavijas no se hundan al enchufar"
+      ],
+      "cons": [
+        "No convierte el voltaje ni sustituye a un transformador",
+        "No incluye toma de tierra real para enchufes Schuko de alta potencia"
+      ],
+      "analysis": "El TESSAN TS-WTA02 representa la solución ideal cuando todo tu equipaje electrónico es bivoltaje (100–240V). Su toma frontal admite clavijas americanas, europeas, británicas y australianas, mientras que el bloque USB-C Power Delivery de 35W alimenta sin problemas un teléfono de carga rápida, una tablet o un MacBook Air en reposo. Al incorporar doble fusible de 10A soporta hasta 2,500W en redes de 250V (o 1,100W en redes de 110V), aunque conviene recordar que es un adaptador puramente pasivo en su salida alterna: si conectas un rizador de 120V fijo en un hotel de Madrid, el aparato recibirá 230V completos.",
+      "queryES": "TESSAN adaptador enchufe universal 35W USB C",
+      "queryUS": "TESSAN universal travel adapter 35W USB C"
+    },
+    {
+      "name": "BESTEK MRJ201GU 300W Pure Sine Wave",
+      "badge": "Mejor convertidor onda pura",
+      "bestFor": "Equipos sensibles monovoltaje de 110V llevados a países de 220–240V",
+      "plugStandard": "Cable desmontable EU (Tipo C/F) + adaptadores UK, AU e IT incluidos",
+      "voltage": "Entrada 100–240V AC → Salida regulada 110V AC / 60Hz",
+      "powerOrCapacity": "300W continuos en onda sinusoidal pura + 4 USB (6A)",
+      "priceRange": "55 € – 75 € / $60 – $80 USD",
+      "keySpecs": [
+        "Inversor de onda sinusoidal pura (Pure Sine Wave) seguro para motores y chips",
+        "3 tomas americanas NEMA 5-15 (110V) + 4 puertos USB-A",
+        "Ventilador termorregulado silencioso y protección contra cortocircuito"
+      ],
+      "pros": [
+        "Genera 110V reales a 60Hz limpios, aptos para electrónica médica o de belleza",
+        "Incluye cables y cabezales intercambiables para Europa, Reino Unido y Australia",
+        "Protección automática que apaga la salida si superas los 300W"
+      ],
+      "cons": [
+        "No sirve para secadores de pelo ni planchas de más de 300W",
+        "Pesa cerca de 520 gramos y ocupa espacio en la maleta"
+      ],
+      "analysis": "A diferencia de los convertidores baratos de resistencia que distorsionan la onda eléctrica y queman placas base, el BESTEK MRJ201GU rectifica la corriente alterna entrante y sintetiza una onda sinusoidal pura estable a 110V y 60Hz. Esto lo convierte en una herramienta fiable para llevar desde América hacia Europa o Asia aparatos monovoltaje delicados por debajo de 300W: máquinas CPAP, cepillos eléctricos sin batería bivoltaje, consolas portátiles antiguas o pequeños extractores de leche. Sus 300W reales marcan la frontera física: si intentas enchufar un secador de 1,600W, el circuito de protección cortará la energía en milisegundos para evitar el incendio.",
+      "queryES": "BESTEK convertidor voltaje 220v a 110v 300w onda pura",
+      "queryUS": "BESTEK 300W pure sine wave voltage converter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-adaptador-pasivo",
+      "heading": "Qué hace exactamente un adaptador de enchufe (y qué no hace)",
+      "paragraphs": [
+        "Un adaptador de viaje es, en esencia, un puente mecánico de cobre o latón recubierto de plástico ignífugo. Su única tarea consiste en conectar las patas planas paralelas de un enchufe estadounidense o mexicano (Tipo A/B) con los dos orificios redondos de una pared española o colombiana (Tipo C/F), o con las tres clavijas rectangulares del Reino Unido (Tipo G).",
+        "En su interior no existe ningún transformador pesado ni circuito elevador o reductor de tensión en la toma de corriente alterna. Si el tomacorriente de la habitación entrega 230V a 50Hz, el adaptador entrega exactamente esos mismos 230V a 50Hz en sus ranuras frontales. Los modelos modernos añaden un pequeño cargador USB integrado (con su propia fuente conmutada 100–240V), pero la toma de enchufe principal sigue siendo un paso directo sin regulación."
+      ],
+      "bullets": [
+        "Úsalo siempre que la etiqueta del equipo indique INPUT: 100–240V ~ 50/60Hz.",
+        "Respeta el amperaje máximo del adaptador (habitualmente 6A, 8A o 10A) para no fundir su fusible interno.",
+        "Verifica si tu aparato requiere toma de tierra obligatoria (3 clavijas), ya que muchos adaptadores universales baratos dejan el pin de tierra desconectado."
+      ]
+    },
+    {
+      "id": "tipos-convertidores-onda-pura-vs-resistivo",
+      "heading": "Convertidor electrónico vs transformador de onda pura: el peligro oculto",
+      "paragraphs": [
+        "Cuando un aparato solo admite un voltaje (por ejemplo, 120V AC en una cafetera de cápsulas o un rizador comprado en Estados Unidos), necesitas reducir el voltaje de los países de 220–240V. Sin embargo, no todos los convertidores que se venden en aeropuertos funcionan igual.",
+        "Los convertidores ligeros de bolsillo anunciados como de '1,600W o 2,000W' por menos de 25 euros utilizan un circuito tiristor (recorte de fase) que entrega una onda eléctrica deformada, llena de picos. Solo toleran cargas puramente resistivas como un secador básico antiguo sin pantalla digital. Si conectas ahí un ordenador, un cepillo sónico o una plancha con control electrónico de temperatura, esos picos destruyen los microcontroladores en segundos."
+      ],
+      "callout": {
+        "label": "Regla de cálculo de vatios (W = V × A)",
+        "text": "Para elegir un convertidor o transformador sin quedarte corto, multiplica los voltios por los amperios de la etiqueta de tu aparato y suma un margen de seguridad del 25%. Ejemplo: una consola de 120V y 1.5A consume 180W; necesitas un convertidor de onda pura de al menos 225W continuos (como un modelo de 300W)."
+      }
+    },
+    {
+      "id": "cuando-viajas-de-america-a-europa-y-viceversa",
+      "heading": "Escenarios reales: viajar entre España, Latinoamérica y EE. UU.",
+      "paragraphs": [
+        "En el eje América–Europa conviven dos grandes bloques eléctricos. Estados Unidos, Canadá, México, Colombia, Ecuador, Perú (en parte de su historia, hoy 220V) y gran parte de Centroamérica operan entre 110V y 127V a 60Hz (salvo Perú, Chile, Argentina, Uruguay y Bolivia que usan 220V–230V a 50/60Hz). España y el resto de Europa continental trabajan a 230V y 50Hz.",
+        "Un error muy frecuente ocurre cuando un viajero de México o Estados Unidos llega a Madrid o Buenos Aires con un rizador de pelo de 120V y compra en el aeropuerto un adaptador de clavija Tipo C de 10 euros. Al encenderlo, la resistencia recibe casi el doble de voltaje (230V frente a 120V). Según la ley de Joule (P = V² / R), duplicar el voltaje cuadruplica la potencia disipada en calor: el aparato alcanza temperaturas extremas en cinco segundos, derrite el plástico y dispara el diferencial del hotel."
+      ],
+      "table": {
+        "caption": "Matriz rápida de decisión según tu equipo",
+        "headers": [
+          "Dispositivo",
+          "Voltaje habitual",
+          "¿Qué necesito llevar?"
+        ],
+        "rows": [
+          [
+            "iPhone, Android, iPad, Kindle",
+            "100–240V (cargador USB)",
+            "Solo adaptador de enchufe físico"
+          ],
+          [
+            "Portátil / Laptop (MacBook, Dell, HP)",
+            "100–240V ~ 50/60Hz",
+            "Solo adaptador de enchufe (o cable C5/C7 local)"
+          ],
+          [
+            "Secador o plancha monovoltaje (120V)",
+            "110–125V fijo (1,200–1,875W)",
+            "No compensa convertidor pesado; usa el del hotel o compra uno bivoltaje"
+          ],
+          [
+            "Máquina CPAP o equipo médico fijo",
+            "Muchos son 100–240V; revisar etiqueta",
+            "Adaptador si es 100–240V; convertidor onda pura 300W si es 120V fijo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "coste-peso-y-alternativa-inteligente",
+      "heading": "Por qué casi nunca compensa cargar con un convertidor pesado",
+      "paragraphs": [
+        "Si viajas en avión con equipaje de mano, llevar un transformador toroidal de 1,500W (que pesa más de 4 kg) para usar una cafetera o un secador doméstico carece de sentido práctico y económico. Hoy en día, más del 90% de la electrónica portátil ya viene diseñada con fuentes conmutadas universales de 100–240V.",
+        "Para artículos de calor personal como secadores de viaje o planchas de pelo, resulta mucho más barato, ligero y seguro adquirir un modelo nativo dual voltage con selector manual 110/220V (o detección automática) y acompañarlo de un adaptador universal compacto con fusible de 10A."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un adaptador universal con puertos USB sirve como convertidor de voltaje?",
+      "answer": "Solo para los puertos USB integrados, porque el chip interno del adaptador transforma los 100–240V alternos de la pared en 5V–20V continuos para tu móvil o portátil. Sin embargo, la toma de enchufe grande donde conectas otros aparatos NO convierte el voltaje y entrega directamente la tensión de la pared."
+    },
+    {
+      "question": "¿Puedo usar un aparato de 220V en un enchufe de 110V solo con adaptador?",
+      "answer": "No se quemará de inmediato como ocurre al revés, pero tampoco funcionará bien. Un secador o tostadora de 230V conectado a 110V recibirá una cuarta parte de su potencia térmica, calentará poquísimo y un motor podría forzarse por baja tensión. Necesitarías un transformador elevador (Step-Up) de 110V a 220V."
+    },
+    {
+      "question": "¿Qué diferencia hay entre frecuencia (50Hz vs 60Hz) y voltaje?",
+      "answer": "El voltaje mide la presión eléctrica (110V o 230V) y es lo que quema un equipo incompatible. La frecuencia indica cuántas veces cambia de sentido la corriente por segundo (50Hz en Europa/Argentina vs 60Hz en EE. UU./México/Colombia). Los cargadores modernos ignoran la frecuencia, pero motores síncronos o relojes de pared antiguos pueden ir más lentos o rápidos."
+    },
+    {
+      "question": "¿Cuántos vatios soporta un adaptador de viaje normal?",
+      "answer": "Depende del fusible interno y del voltaje del país donde estés. Un adaptador certificado de 10 amperios soporta hasta 2,300W en una red europea de 230V (230V × 10A), pero en Estados Unidos o México (120V) ese mismo límite de 10A equivale a un máximo de 1,200W (120V × 10A)."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "por-que-cruceros-prohiben-regletas-protector-sobretension",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

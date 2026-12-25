@@ -1,0 +1,212 @@
+{
+  "id": 94,
+  "slug": "que-enchufe-se-usa-en-puerto-rico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Puerto Rico: Tipo A y B (120V 60Hz)",
+  "metaDescription": "Descubre que enchufe se usa en puerto rico: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en puerto rico",
+  "secondaryKeywords": [
+    "adaptador enchufe puerto rico",
+    "voltaje en puerto rico",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en puerto rico con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa a USA Tipo B",
+    "Anker Nano Travel Adapter"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo A (2 patas planas) y Tipo B (2 patas planas + tierra)",
+    "voltage": "120 V",
+    "frequency": "60 Hz",
+    "adapterNeededFromSpain": "Sí, adaptador obligatorio (Tipo C/F a Tipo A/B)",
+    "adapterNeededFromLatamUS": "No desde EE. UU., México o Colombia; sí desde Argentina, Chile o Perú (parcial)",
+    "keyAlert": "Red de 120V/60Hz idéntica a Estados Unidos. Secadores o planchas europeas monovoltaje de 230V perderán el 75% de potencia."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1483,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Puerto Rico se utilizan enchufes Tipo A y Tipo B (patas planas paralelas), con un voltaje estándar de 120 V y frecuencia de 60 Hz, exactamente igual que en Estados Unidos. Si viajas desde España, Argentina o Chile necesitarás un adaptador físico; desde México, Colombia o EE. UU. tus cargadores encajan directamente sin adaptador.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Puerto Rico según país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe habitual",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (230V 50Hz)",
+        "Sí, adaptador de Tipo C/F a Tipo A o B",
+        "Solo en aparatos monovoltaje 220-240V (secadores, planchas)"
+      ],
+      [
+        "México",
+        "Tipo A / B (127V 60Hz)",
+        "No, encajan directo en el tomacorriente",
+        "No, el rango de 120V es totalmente compatible"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B (110V 60Hz)",
+        "No, compatibilidad física directa",
+        "No, tus equipos operan sin variación relevante"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C (220V 50Hz)",
+        "Sí, adaptador a Tipo A/B obligatorio",
+        "Solo en electrodomésticos antiguos no multivoltaje"
+      ],
+      [
+        "Chile",
+        "Tipo C / L (220V 50Hz)",
+        "Sí, adaptador a Tipo A/B obligatorio",
+        "Solo en secadores o planchas fijas de 220V"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C (220V 60Hz)",
+        "Solo si tu cargador tiene clavija redonda Tipo C",
+        "Sí en aparatos de resistencia de 220V; no en cargadores USB"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B (120V 60Hz)",
+        "No, es el mismo estándar eléctrico",
+        "No, misma tensión y frecuencia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa a USA Tipo B",
+      "badge": "Más Práctico desde España",
+      "bestFor": "Viajeros desde España o Cono Sur que necesitan enchufar portátil y móvil en San Juan",
+      "plugStandard": "Tipo B (3 patas con toma de tierra americana)",
+      "voltage": "100V - 250V (pasivo, no convierte voltaje)",
+      "powerOrCapacity": "2500W máx. en toma AC + 2 USB-A + 1 USB-C (15W)",
+      "priceRange": "15 € - 22 €",
+      "keySpecs": [
+        "1 toma Schuko híbrida compatible con Tipo C/E/F",
+        "2 puertos USB-A (2.4A) y 1 puerto USB-C (3A)",
+        "Diseño compacto cúbico de 110 gramos",
+        "Indicador LED suave que no molesta al dormir"
+      ],
+      "pros": [
+        "Sujeción firme con tercera pata de tierra en tomas de hotel desgastadas",
+        "Permite cargar hasta 4 dispositivos simultáneos en un solo tomacorriente",
+        "No bloquea el enchufe inferior de las tomas dobles americanas"
+      ],
+      "cons": [
+        "El puerto USB-C de 15W es lento para cargar un portátil o laptop moderna",
+        "No transforma voltaje de 120V a 230V"
+      ],
+      "analysis": "El adaptador TESSAN Tipo B es la solución más fiable si viajas a Puerto Rico desde España, Argentina o Chile y quieres enchufar tu cargador original de portátil o regleta de viaje sin holguras. Al incorporar la clavija cilíndrica de toma de tierra (Tipo B), evita que el peso de un transformador europeo haga que el adaptador se desconecte de la pared por gravedad, un problema frecuente con los adaptadores planos baratos Tipo A. Sus tres puertos USB integrados sirven como respaldo nocturno para el celular, reloj inteligente y auriculares.",
+      "queryES": "TESSAN Adaptador Europa a USA Tipo B",
+      "queryUS": "TESSAN European Travel Plug Adapter Type B"
+    },
+    {
+      "name": "Anker Nano Travel Adapter",
+      "badge": "Ultra Compacto",
+      "bestFor": "Quienes viajan por varios países y buscan un adaptador universal delgado con carga USB-C",
+      "plugStandard": "Universal retráctil (A/B, C, G, I)",
+      "voltage": "100V - 240V (entrada universal)",
+      "powerOrCapacity": "Hasta 20W USB-C PD + 1 USB-A + toma AC",
+      "priceRange": "25 € - 32 €",
+      "keySpecs": [
+        "Patas retráctiles Tipo A integradas con bloqueo de seguridad",
+        "Carga rápida Power Delivery de 20W para smartphone",
+        "Fusible térmico de protección ante picos de tensión",
+        "Cuerpo ultradelgado fácil de llevar en riñonera o bolsillo"
+      ],
+      "pros": [
+        "Tamaño mínimo que cabe en cualquier organizador de cables",
+        "Calidad de construcción superior frente a adaptadores genéricos",
+        "Válido también para futuras escalas en Europa, Reino Unido o Asia"
+      ],
+      "cons": [
+        "Potencia USB-C limitada a móviles y tablets, insuficiente para laptops exigentes",
+        "En algunas tomas antiguas de dos ranuras en Viejo San Juan solo admite clavija Tipo A"
+      ],
+      "analysis": "Si además de Puerto Rico planeas visitar otros destinos con estándares distintos, el Anker Nano Travel Adapter resuelve la conectividad en un formato muy ligero. Su mecanismo retráctil saca las dos patas planas Tipo A con un clic sólido y ofrece salida USB-C de 20W reales para recargar un iPhone o Android al 50% en media hora. Es ideal para viajeros minimalistas que cargan su teléfono, cámara y power bank directamente por USB sin cargar con regletas voluminosas.",
+      "queryES": "Anker Nano Travel Adapter",
+      "queryUS": "Anker Nano Travel Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tipos de clavijas IEC en Puerto Rico: cómo distinguir Tipo A y Tipo B",
+      "paragraphs": [
+        "Al ser un territorio no incorporado de Estados Unidos, Puerto Rico sigue íntegramente el estándar eléctrico norteamericano NEMA. En hoteles de San Juan, Condado, Isla Verde y alojamientos rurales de la isla encontrarás dos variantes de tomacorrientes: el Tipo A y el Tipo B.",
+        "El enchufe Tipo A (NEMA 1-15) consta de dos patas metálicas planas y paralelas, sin toma de tierra. En instalaciones antiguas del Viejo San Juan o casas históricas todavía verás tomas exclusivamente Tipo A, donde una de las ranuras es ligeramente más ancha (clavija polarizada). Por su parte, el enchufe Tipo B (NEMA 5-15) añade un tercer pin redondo debajo de las dos patas planas destinado a la conexión a tierra, y es el estándar obligatorio en edificios modernos, aeropuertos y hoteles de cadena."
+      ],
+      "bullets": [
+        "Clavija Tipo A: compatible tanto en tomas Tipo A como en tomas Tipo B.",
+        "Clavija Tipo B: solo entra en tomas Tipo B; si tu adaptador tiene 3 patas y llegas a una habitación antigua con toma de 2 ranuras, necesitarás un adaptador Tipo A de dos pines.",
+        "Las clavijas redondas europeas (Tipo C, E y F) de 4 mm o 4,8 mm no encajan en ningún enchufe puertorriqueño sin adaptador."
+      ]
+    },
+    {
+      "heading": "Voltaje (120V) y frecuencia (60Hz): riesgos reales y estabilidad de la red",
+      "paragraphs": [
+        "La red eléctrica de Puerto Rico opera a 120 voltios nominales y una frecuencia de 60 hercios. Esto supone una diferencia importante para viajeros procedentes de España, Argentina, Chile o Perú, cuyas redes domésticas funcionan a 220V–230V.",
+        "Afortunadamente, casi toda la electrónica portátil moderna —cargadores de móvil, ordenadores portátiles, cámaras fotográficas, tabletas y maquinillas de afeitar recargables— utiliza fuentes conmutadas multivoltaje (100–240V, 50/60Hz). Basta con leer la etiqueta impresa en el cuerpo del cargador donde pone 'INPUT: 100-240V ~ 50/60Hz' para confirmar que no necesitas un transformador de voltaje."
+      ],
+      "callout": {
+        "label": "Alerta de infraestructura eléctrica",
+        "text": "La red eléctrica de Puerto Rico sufre fluctuaciones de tensión y microcortes ocasionales en zonas fuera de los grandes complejos hoteleros. Llevar un cargador GaN de marca reconocida con protección contra sobretensiones o un protector compacto evita daños en placas base de portátiles."
+      }
+    },
+    {
+      "heading": "Viajeros desde España vs Latinoamérica y Estados Unidos",
+      "paragraphs": [
+        "Si vuelas desde Estados Unidos, México, Colombia, Ecuador o Centroamérica, tu equipaje eléctrico es compatible al 100% con Puerto Rico. Tanto la forma física de las clavijas planas como el rango de voltaje (110V–127V a 60Hz) coinciden sin necesidad de comprar ningún accesorio adicional.",
+        "En cambio, si viajas desde España o desde países del Cono Sur como Argentina y Chile, es imprescindible meter en la maleta al menos dos adaptadores de Tipo C/F o Tipo I hacia Tipo A/B. Para viajeros de Perú, el panorama es mixto: muchos tomacorrientes peruanos aceptan patas planas y redondas, pero si tu cargador original tiene clavija redonda Tipo C, necesitarás un adaptador físico para conectarlo en la isla, aunque el voltaje multivoltaje de tu cargador USB funcionará sin problemas."
+      ]
+    },
+    {
+      "heading": "Qué ocurre con secadores de pelo, planchas Dyson o GHD y portátiles",
+      "paragraphs": [
+        "El error más habitual al viajar de Europa o Sudamérica a Puerto Rico es enchufar un secador de pelo, rizador o plancha de cabello monovoltaje de 220V–240V usando solo un adaptador de clavija. Al recibir únicamente 120V en lugar de 230V, una resistencia térmica entrega apenas una cuarta parte de su potencia nominal: el secador echará aire tibio y el ventilador girará lento, o directamente no alcanzará temperatura.",
+        "Marcas de gama alta como Dyson (Airwrap o Supersonic) fabrican versiones específicas por región; si compraste tu Dyson en España, está calibrada para 220–240V y no funcionará en Puerto Rico ni siquiera con adaptadores simples, requiriendo un transformador pesado de más de 1.800W que no compensa facturar. Por el contrario, modelos recientes de planchas como GHD Platinum+ o GHD Gold suelen ser multivoltaje universal (110–240V), por lo que sí calientan correctamente en la isla con un simple adaptador físico. En cuanto a ordenadores portátiles y laptops (MacBook, Dell XPS, Lenovo ThinkPad), todos sus cargadores USB-C o propietarios modernos son 100–240V y cargan a máxima velocidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El enchufe de Puerto Rico es exactamente igual al de Estados Unidos?",
+      "answer": "Sí. Puerto Rico utiliza las mismas clavijas Tipo A (dos patas planas) y Tipo B (dos patas planas más pin redondo de tierra), operando a 120V y 60Hz bajo la normativa norteamericana NEMA."
+    },
+    {
+      "question": "¿Necesito un convertidor de voltaje si viajo desde España a Puerto Rico?",
+      "answer": "No para móviles, portátiles, cámaras ni cepillos eléctricos que indiquen '100-240V' en su etiqueta. Solo necesitarías un convertidor para aparatos térmicos antiguos o secadores monovoltaje de 230V, aunque es mucho más práctico usar el secador del hotel."
+    },
+    {
+      "question": "¿Funcionan los cargadores de México o Colombia en Puerto Rico?",
+      "answer": "Sí, funcionan de forma directa tanto física como eléctricamente. No necesitas adaptador de clavija ni transformador de voltaje, ya que comparten el estándar Tipo A/B y frecuencias de 60Hz."
+    },
+    {
+      "question": "¿Conviene llevar una regleta o cargador multipuerto USB-C?",
+      "answer": "Totalmente recomendable. En muchas habitaciones de hotel en Puerto Rico hay pocos enchufes cerca de la cama. Un cargador GaN multipuerto USB-C con un único adaptador Tipo B te permite cargar móvil, reloj y portátil desde una sola toma."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

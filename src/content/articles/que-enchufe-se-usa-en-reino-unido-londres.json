@@ -1,0 +1,204 @@
+{
+  "id": 28,
+  "slug": "que-enchufe-se-usa-en-reino-unido-londres",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Reino Unido y Londres: Tipo G, 230V y Fusible",
+  "metaDescription": "Descubre que enchufe se usa en reino unido londres: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en reino unido londres",
+  "secondaryKeywords": [
+    "adaptador enchufe reino unido londres",
+    "voltaje en reino unido londres",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en reino unido londres con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa a UK Tipo G",
+    "SKROSS Country Adapter UK"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo G (3 clavijas rectangulares en triángulo, norma BS 1363)",
+    "voltage": "230 V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "Sí, adaptador obligatorio hacia clavija Tipo G",
+    "adapterNeededFromLatamUS": "Sí, adaptador obligatorio desde cualquier país de América",
+    "keyAlert": "Los enchufes Tipo G incluyen fusible e interruptor de pared; revisa que el interruptor esté en ON"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1430,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Reino Unido y Londres se utiliza exclusivamente el enchufe Tipo G (norma BS 1363), compuesto por tres clavijas rectangulares gruesas dispuestas en triángulo con fusible integrado, a un voltaje de 230 V y 50 Hz. Necesitas adaptador físico sin importar si viajas desde España o desde Latinoamérica, aunque los viajeros de América de 110-127 V deben vigilar aparatos monovoltaje.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica para viajar a Reino Unido y Londres según origen",
+    "headers": [
+      "País de origen",
+      "Enchufe y voltaje local",
+      "¿Necesitas adaptador físico?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España (230V, Tipo C/F)",
+        "Clavija redonda C/F a 230V / 50Hz",
+        "Sí (de C/F a Tipo G británico)",
+        "No (mismo voltaje de 230V y 50Hz)"
+      ],
+      [
+        "México / Colombia / EE. UU. (110-127V, Tipo A/B)",
+        "Clavija plana A/B a 110-127V / 60Hz",
+        "Sí (de A/B a Tipo G)",
+        "Sí en secadores, planchas o aparatos exclusivos de 110-127V"
+      ],
+      [
+        "Argentina (220V, Tipo I)",
+        "Tres clavijas planas en V a 220V / 50Hz",
+        "Sí (de Tipo I a Tipo G)",
+        "No (voltaje y frecuencia compatibles)"
+      ],
+      [
+        "Chile (220V, Tipo C/L)",
+        "Clavija redonda C/L a 220V / 50Hz",
+        "Sí (de C/L a Tipo G)",
+        "No (220V / 50Hz compatible con 230V)"
+      ],
+      [
+        "Perú (220V, Tipo A/C)",
+        "Clavija plana A o redonda C a 220V / 60Hz",
+        "Sí (de A/C a Tipo G)",
+        "No en electrónica multivoltaje ni en la mayoría de equipos de 220V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa a UK Tipo G (con USB-C y USB-A)",
+      "badge": "Más práctico",
+      "bestFor": "Viajeros desde España o Europa que quieren conectar regletas o cargadores Schuko y sumar puertos USB",
+      "plugStandard": "Entrada Schuko/Europlug (C/F) a salida Reino Unido Tipo G (BS 1363)",
+      "voltage": "100-250V AC (no convierte voltaje)",
+      "powerOrCapacity": "Hasta 3250W (13A a 250V) + puertos USB integrados",
+      "priceRange": "14 € - 22 € / $15 - $24 USD",
+      "keySpecs": [
+        "Soporta hasta 13A reales (3250W a 250V) con fusible interno",
+        "Compatible con clavijas Schuko con toma de tierra de España",
+        "Puertos USB-A / USB-C integrados para carga nocturna",
+        "Carcasa compacta que no bloquea el interruptor de pared"
+      ],
+      "pros": [
+        "Permite usar secadores o planchas de 230 V gracias a sus 13 amperios",
+        "Encaje sólido en las tomas británicas sin holguras",
+        "Precio muy contenido frente a adaptadores de aeropuerto"
+      ],
+      "cons": [
+        "La toma trasera acepta clavijas europeas C/F, no clavijas americanas A/B",
+        "No incluye conversión de voltaje para viajeros de 110 V"
+      ],
+      "analysis": "Este adaptador TESSAN específico para Reino Unido resuelve de raíz el problema de las clavijas Schuko españolas y chilenas. Al soportar hasta 13 amperios (3250 W), puedes conectar sin miedo un secador de pelo europeo de 2000 W o una plancha de viaje de 230 V sin fundir el fusible, algo que muchos adaptadores universales baratos de 6 A o 8 A no aguantan. Además, los puertos USB incorporados liberan el enchufe principal para el portátil.",
+      "queryES": "TESSAN Adaptador Europa a UK Tipo G",
+      "queryUS": "TESSAN Europe to UK Plug Adapter Type G"
+    },
+    {
+      "name": "SKROSS Country Adapter Europe to UK (o World to UK)",
+      "badge": "Alta seguridad",
+      "bestFor": "Viajeros desde España y Latinoamérica que priorizan certificación suiza y fusible certificado BS 1363",
+      "plugStandard": "Entrada europea o multipaís hacia salida Tipo G británica",
+      "voltage": "100-250V AC (no convierte voltaje)",
+      "powerOrCapacity": "Hasta 1625W - 3250W según versión (fusible 7A o 13A)",
+      "priceRange": "15 € - 25 € / $17 - $27 USD",
+      "keySpecs": [
+        "Diseño suizo con certificación de seguridad CE y BS 1363",
+        "Toma de tierra real conectada al pin superior plástico/metálico",
+        "Disponible en versión específica Europa->UK y versión World->UK",
+        "Construcción robusta resistente a caídas en equipaje"
+      ],
+      "pros": [
+        "Cumple estrictamente con las normas de seguridad británicas",
+        "La versión World acepta clavijas de México, Colombia, Argentina y España",
+        "Compacto y muy duradero para viajes repetidos a Londres o Dublín"
+      ],
+      "cons": [
+        "Los modelos básicos no incluyen puertos USB adicionales",
+        "Más caro por vatio que opciones de TESSAN sin marca suiza"
+      ],
+      "analysis": "SKROSS fabrica algunos de los adaptadores más seguros del mercado europeo para el exigente estándar británico BS 1363. Si viajas desde Latinoamérica con clavijas Tipo A/B o Tipo I, la versión 'World to UK' te permite enchufar cualquier formato sin forzar contactos. Si sales desde España, la versión 'Europe to UK' ofrece un ajuste exacto para clavijas Schuko con toma de tierra, garantizando máxima estabilidad térmica incluso con cargas continuas.",
+      "queryES": "SKROSS Country Adapter UK",
+      "queryUS": "SKROSS World to UK Plug Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-es-enchufe-tipo-g",
+      "heading": "Cómo funciona el enchufe Tipo G en Reino Unido y Londres",
+      "paragraphs": [
+        "El enchufe británico Tipo G (norma BS 1363) es uno de los sistemas más seguros y robustos del mundo, y también uno de los más peculiares para el viajero. Consta de tres clavijas rectangulares dispuestas en triángulo: la superior es más larga y actúa como toma de tierra y mecanismo mecánico que abre las compuertas internas de seguridad de las dos clavijas inferiores.",
+        "Por ese motivo, jamás intentes introducir una clavija europea Tipo C forzando los orificios ni uses objetos para empujar la compuerta superior. Además, casi todos los enchufes de pared en Londres incorporan un interruptor basculante individual: si conectas el móvil y no carga, comprueba primero que el interruptor de la pared esté encendido (normalmente muestra una marca roja en posición ON)."
+      ],
+      "bullets": [
+        "Tipo G obligatorio en hoteles, Airbnbs, trenes y aeropuertos de todo Reino Unido e Irlanda.",
+        "Cada clavija británica lleva un fusible interno (habitualmente de 3 A o 13 A).",
+        "En los baños británicos suele haber solo una toma especial de bajo amperaje para afeitadoras (2 pins), no apta para secadores."
+      ]
+    },
+    {
+      "id": "voltaje-230v-frecuencia",
+      "heading": "Voltaje de 230 V y 50 Hz: diferencias clave entre España y América",
+      "paragraphs": [
+        "Reino Unido trabaja exactamente con la misma tensión y frecuencia que España y la mayor parte de Europa continental: 230 V y 50 Hz. Esto significa que los viajeros españoles, argentinos, chilenos y peruanos no tienen ningún problema de voltaje con sus aparatos, ya sean cargadores de móvil, portátiles o electrodomésticos personales de 220-230 V.",
+        "La situación cambia radicalmente si viajas desde México, Colombia, Estados Unidos u otros países de 110-127 V. Aunque tus cargadores USB, portátiles y cámaras (100-240 V) funcionarán sin problema con un adaptador Tipo G, cualquier aparato monovoltaje de 110 V —como un secador o plancha comprados en América— puede quemarse al instante si lo conectas a los 230 V de Londres."
+      ],
+      "callout": {
+        "label": "Atención viajeros de México, Colombia y EE. UU.",
+        "text": "Un adaptador de clavija NO reduce el voltaje de 230 V a 110 V. Revisa la etiqueta de tu plancha de pelo o afeitadora antes de enchufarla en Londres para evitar cortocircuitos."
+      }
+    },
+    {
+      "id": "consejos-hoteles-londres",
+      "heading": "Trucos prácticos para enchufar en hoteles y alojamientos de Londres",
+      "paragraphs": [
+        "En muchos hoteles históricos de Londres los enchufes están situados lejos de la cama o a ras de suelo, y a menudo el interruptor de pared queda muy pegado al borde de la toma. Conviene elegir un adaptador Tipo G compacto para que no choque con el marco ni bloquee el botón de encendido.",
+        "Si viajas en pareja o llevas portátil, teléfono, cámara y power bank, una excelente estrategia desde España es llevar una pequeña regleta europea sin interruptor o un cargador GaN multipuerto (65 W - 100 W) conectado a un único adaptador Tipo G. Así cargas todo desde un solo enchufe de la habitación."
+      ]
+    },
+    {
+      "id": "secadores-dyson-portatiles",
+      "heading": "Secadores, planchas Dyson/GHD y portátiles en Reino Unido",
+      "paragraphs": [
+        "Si viajas desde España, Argentina o Chile, tu secador de pelo, Dyson Airwrap, Dyson Supersonic o plancha GHD de 220-240 V funcionarán exactamente igual que en casa en Londres, siempre que utilices un adaptador Tipo G con capacidad suficiente (mínimo 10 A - 13 A, es decir, más de 2300 W reales). Evita los adaptadores universales baratos limitados a 6 A o 8 A para aparatos de calor.",
+        "Para viajeros de 110-120 V (México, Colombia, EE. UU.), los secadores locales y planchas sin doble voltaje no deben conectarse en Reino Unido. En ese caso es mucho más práctico utilizar el secador del hotel o adquirir uno básico de 230 V al llegar. Los portátiles y cargadores USB-C GaN, por supuesto, funcionan en Londres sin restricciones desde cualquier país."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El enchufe de España sirve en Londres o necesito adaptador?",
+      "answer": "Necesitas adaptador obligatorio. Aunque el voltaje es el mismo (230 V y 50 Hz), España usa clavijas redondas Tipo C y F mientras que Londres y todo Reino Unido usan exclusivamente enchufes Tipo G de tres patas rectangulares."
+    },
+    {
+      "question": "¿Sirve el mismo adaptador de Reino Unido para Escocia e Irlanda?",
+      "answer": "Sí. Inglaterra, Escocia, Gales, Irlanda del Norte y la República de Irlanda utilizan el mismo enchufe Tipo G (BS 1363) a 230 V y 50 Hz. Un único adaptador Tipo G te cubrirá todo el viaje por las islas británicas."
+    },
+    {
+      "question": "¿Por qué no carga mi adaptador si ya lo enchufé en la pared en Londres?",
+      "answer": "Casi todas las tomas de pared británicas cuentan con un interruptor individual junto al enchufe. Comprueba que el interruptor esté presionado hacia abajo en posición ON y verifica también si el fusible interno del adaptador no se ha fundido al conectar un aparato de alta potencia."
+    },
+    {
+      "question": "¿Puedo conectar un secador europeo a un adaptador universal en Reino Unido?",
+      "answer": "Solo si el adaptador especifica una potencia máxima de al menos 2300 W a 2500 W (fusible de 10 A o 13 A). Muchos adaptadores universales multipuerto tienen fusibles de 6 A u 8 A (máximo 1380-1840 W a 230 V) y se fundirán al encender un secador potente."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

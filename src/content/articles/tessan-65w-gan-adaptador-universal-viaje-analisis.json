@@ -1,0 +1,239 @@
+{
+  "id": 61,
+  "slug": "tessan-65w-gan-adaptador-universal-viaje-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "adaptadores-universales",
+  "title": "TESSAN 65W GaN Universal: Análisis para Portátiles y Viajes Internacionales",
+  "metaDescription": "Análisis detallado de TESSAN 65W GaN Universal: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "tessan 65w gan adaptador universal viaje analisis",
+  "secondaryKeywords": [
+    "tessan 65w gan universal",
+    "tessan 65w gan universal opiniones amazon",
+    "tessan 65w gan universal especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en tessan 65w gan adaptador universal viaje analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "TESSAN 65W GaN Universal",
+    "LENCENT PA055W 65W GaN",
+    "EPICKA TA-105 Max 75W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Deslizadores universales Tipo A, C, G e I integrados + toma AC universal",
+    "voltage": "100-250V AC (adaptador físico sin conversión de voltaje)",
+    "frequency": "50 / 60 Hz",
+    "adapterNeededFromSpain": "Funciona como adaptador todo-en-uno desde España hacia EE. UU., Reino Unido, Japón o Australia",
+    "adapterNeededFromLatamUS": "Funciona desde México, Colombia, Argentina o Chile hacia Europa, Reino Unido y Asia",
+    "keyAlert": "Entrega 65W reales por USB-C1 usando tecnología GaN, pero no incluye toma de tierra en el enchufe de pared ni transforma voltaje."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "10 min de lectura",
+  "wordCount": 1995,
+  "directAnswer": "El TESSAN 65W GaN Universal es un adaptador de viaje todo-en-uno que combina clavijas retráctiles para más de 150 países con una fuente GaN de 65W capaz de cargar un MacBook Air o portátil ultrabook por USB-C sin llevar el cargador original. Destaca por su doble fusible de 10A y buena relación calidad-precio, aunque carece de toma de tierra física.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del TESSAN 65W GaN Universal frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Potencia USB-C máx.",
+      "Puertos totales",
+      "Potencia AC máx.",
+      "Fusible y seguridad",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "TESSAN 65W GaN Universal",
+        "65W PD (USB-C1)",
+        "1 AC + 3 USB-C + 2 USB-A",
+        "2500W (250V / 10A)",
+        "Doble fusible 10A + obturadores",
+        "Viajeros con ultrabook, móvil y tablet en un solo bloque"
+      ],
+      [
+        "LENCENT PA055W 65W GaN",
+        "65W PD (USB-C1)",
+        "1 AC + 3 USB-C + 2 USB-A",
+        "2500W (250V / 10A)",
+        "Doble fusible 10A + bloqueo",
+        "Quienes buscan diseño compacto ligeramente más ligero"
+      ],
+      [
+        "EPICKA TA-105 Max 75W",
+        "75W PD combinados (65W C1)",
+        "1 AC + 4 USB-C + 1 USB-A",
+        "2000W (250V / 8A)",
+        "Fusible 8A + bloqueo de pines",
+        "Usuarios con cuatro dispositivos USB-C simultáneos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN 65W GaN Adaptador Universal de Viaje (TS-WTA02 / serie 65W)",
+      "badge": "Modelo analizado",
+      "bestFor": "Viajeros y nómadas digitales que quieren cargar un portátil de hasta 65W y cuatro accesorios sin llevar cargadores extra",
+      "plugStandard": "Universal retráctil (Tipo A/B, C, G, I)",
+      "voltage": "100-250V AC (no convierte voltaje)",
+      "powerOrCapacity": "65W GaN USB-C PD + 2500W AC",
+      "priceRange": "36 € - 46 € / $39 - $49 USD",
+      "keySpecs": [
+        "1 puerto USB-C1 de hasta 65W PD (PPS incluido)",
+        "2 puertos USB-C adicionales + 2 USB-A + 1 toma AC universal",
+        "Doble fusible reemplazable de 10A (1 activo + 1 de repuesto)",
+        "Clavijas deslizantes para EE. UU., UE, Reino Unido y Australia"
+      ],
+      "pros": [
+        "Sustituye por completo al cargador original de MacBook Air, Dell XPS 13 o ThinkPad",
+        "Incluye fusible de repuesto integrado en la carcasa para emergencias",
+        "Excelente gestión térmica gracias a los semiconductores GaN",
+        "Seis salidas totales (1 AC + 5 USB) en un bloque manejable"
+      ],
+      "cons": [
+        "Al conectar varios USB a la vez, el puerto C1 baja de 65W a 45W",
+        "Sin pin de tierra física en el conector de pared (solo 2 polos)",
+        "En enchufes Tipo A/C de pared muy flojos puede cabecear por su peso (~195 g)"
+      ],
+      "analysis": "El TESSAN 65W GaN Universal se ha consolidado como una de las opciones más equilibradas de Amazon para viajar ligero con ordenador portátil. Su punto fuerte radica en integrar un módulo de nitruro de galio (GaN) capaz de entregar 20V a 3,25A (65W) sostenidos por el puerto USB-C1, manteniendo dimensiones contenidas en comparación con modelos de 100W o 140W. Durante jornadas de trabajo en hoteles de Europa, Norteamérica o Asia, permite alimentar un portátil y cargar el móvil simultáneamente (repartiendo 45W + 15W/20W según puertos ocupados) sin necesidad de llevar una regleta adicional. Además, el detalle del doble fusible de 10A —uno en uso y otro de reserva en una ranura lateral— aporta tranquilidad cuando viajas a destinos con redes eléctricas irregulares. Eso sí, conviene recordar que no convierte el voltaje de la toma AC frontal y que, al carecer de toma de tierra real, no es el producto indicado para electrodomésticos metálicos de alto consumo.",
+      "queryES": "TESSAN 65W GaN Adaptador Universal Viaje",
+      "queryUS": "TESSAN 65W GaN Universal Travel Adapter"
+    },
+    {
+      "name": "LENCENT PA055W 65W GaN Adaptador Universal",
+      "badge": "Alternativa muy similar",
+      "bestFor": "Quienes buscan prácticamente las mismas prestaciones que el TESSAN con un acabado ligeramente distinto o mejor oferta puntual",
+      "plugStandard": "Universal retráctil (Tipo A, C, G, I)",
+      "voltage": "100-250V AC (sin conversión)",
+      "powerOrCapacity": "65W GaN USB-C + 2500W AC",
+      "priceRange": "34 € - 45 € / $37 - $48 USD",
+      "keySpecs": [
+        "USB-C1 de 65W PD con reparto 45W + 20W en carga dual",
+        "3 puertos USB-C + 2 puertos USB-A + toma AC frontal",
+        "Doble fusible de 10A y carcasa ignífuga de policarbonato"
+      ],
+      "pros": [
+        "Misma capacidad de 65W GaN en formato casi idéntico",
+        "Suele encontrarse en oferta por debajo de los 40 euros",
+        "Deslizadores suaves con bloqueo lateral estable"
+      ],
+      "cons": [
+        "Acabado plástico brillante que marca huellas con facilidad",
+        "Tampoco ofrece toma de tierra real en la salida de pared"
+      ],
+      "analysis": "El LENCENT PA055W es el competidor más directo del TESSAN 65W GaN tanto en arquitectura interna como en disposición de puertos. Ofrece exactamente la misma potencia máxima de 65W en el USB-C principal y una toma AC apta hasta 2500W a 250V. En la práctica, la decisión entre ambos suele depender del precio del día en Amazon y de la disponibilidad de envío, aunque el sistema de ranura del fusible y el tacto mate de TESSAN suelen resistir mejor los roces dentro de la mochila.",
+      "queryES": "LENCENT 65W GaN Adaptador Universal Viaje",
+      "queryUS": "LENCENT 65W GaN Universal Travel Adapter"
+    },
+    {
+      "name": "EPICKA TA-105 Max 75W GaN",
+      "badge": "Más puertos USB-C",
+      "bestFor": "Viajeros que priorizan tener cuatro puertos USB-C y un control de calidad muy contrastado en EE. UU.",
+      "plugStandard": "Universal retráctil (Tipo A, C, G, I)",
+      "voltage": "100-240V AC (sin conversión)",
+      "powerOrCapacity": "75W totales (65W máx. en C1) + 2000W AC",
+      "priceRange": "45 € - 55 € / $45 - $52 USD",
+      "keySpecs": [
+        "4 puertos USB-C + 1 USB-A + 1 toma AC universal",
+        "Salida USB-C1 de hasta 65W y 75W totales combinados",
+        "Fusible de 8A (hasta 2000W a 250V)"
+      ],
+      "pros": [
+        "Cuatro puertos USB-C nativos, ideal para ecosistema moderno",
+        "Mecanismo de bloqueo de clavijas muy sólido en tomas de pared",
+        "Alta fiabilidad térmica bajo carga continua"
+      ],
+      "cons": [
+        "Fusible limitado a 8A (2000W) frente a los 10A (2500W) de TESSAN",
+        "Precio habitualmente superior en Amazon España"
+      ],
+      "analysis": "El EPICKA TA-105 Max sube el listón en conectividad USB-C al sustituir uno de los viejos USB-A por un cuarto puerto USB-C y elevar el presupuesto total combinado a 75W. En carga de un solo portátil empata con TESSAN a 65W, pero al conectar portátil, móvil y tablet al mismo tiempo mantiene algo más de margen energético. Su punto débil frente al TESSAN es el límite de 8A en la toma AC (2000W máx.) y un precio ligeramente más alto.",
+      "queryES": "EPICKA TA-105 Max 75W Adaptador Universal",
+      "queryUS": "EPICKA TA-105 Max 75W Travel Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diseño, construcción y calidad de los deslizadores",
+      "paragraphs": [
+        "El TESSAN 65W GaN Universal apuesta por una carcasa rectangular compacta de policarbonato ignífugo en tono negro o gris grafito, con esquinas suavizadas para no engancharse en los bolsillos de la mochila. Con un peso cercano a los 195 gramos, resulta más denso que un adaptador pasivo básico de 15 euros, algo lógico porque alberga una fuente de alimentación GaN completa en su interior.",
+        "En el lateral integra los tres deslizadores mecánicos con botón de desbloqueo: uno para Europa (Tipo C), otro para Reino Unido (Tipo G) y un tercero convertible entre Norteamérica/Japón (Tipo A) y Australia/Argentina (Tipo I). El desplazamiento tiene buena resistencia y queda fijado al llegar al tope, evitando que las patas se retraigan hacia dentro cuando presionas el adaptador contra un enchufe de pared duro."
+      ],
+      "bullets": [
+        "Dimensiones aproximadas: 7,5 x 5,4 x 5,3 cm, fáciles de guardar en un estuche de cables.",
+        "Incluye tapa protectora de fusible con unidad de repuesto de 10A lista para usar.",
+        "Luz LED discreta frontal que indica alimentación sin iluminar toda la habitación de noche."
+      ]
+    },
+    {
+      "heading": "Pruebas prácticas de potencia y reparto de puertos USB",
+      "paragraphs": [
+        "La gran ventaja de este modelo frente a los adaptadores universales antiguos de 15W o 20W es su puerto USB-C1 de 65W con protocolo Power Delivery 3.0 y PPS. Conectado en solitario, alimenta sin problemas un MacBook Air M2/M3, un MacBook Pro de 14 pulgadas en tareas de oficina o un portátil Windows ultrabook, alcanzando el 50 % de batería en unos 35 minutos en equipos compatibles.",
+        "Como ocurre en todos los cargadores GaN multipuerto de 65W, la potencia se redistribuye dinámicamente cuando conectas más cables. Si enchufas el portátil en USB-C1 y un smartphone en USB-C2, el adaptador negocia 45W para el portátil y hasta 20W para el teléfono, un reparto muy inteligente para trabajar mientras recargas el móvil. Si ocupas los cinco puertos USB a la vez, la carga de los puertos secundarios baja a 5V/3A compartidos."
+      ],
+      "callout": {
+        "label": "Consejo de uso",
+        "text": "Para obtener los 65W reales en tu portátil, utiliza un cable USB-C a USB-C certificado de 100W (con chip E-Marker) y conéctalo exclusivamente al puerto marcado como PD 65W / C1."
+      }
+    },
+    {
+      "heading": "Compatibilidad de clavijas, toma de tierra y límites de voltaje",
+      "paragraphs": [
+        "La toma AC frontal del TESSAN admite clavijas de EE. UU. (Tipo A y B), Europa (Tipo C, E y F), Reino Unido (Tipo G) y Australia/Argentina (Tipo I). Sin embargo, hay un matiz técnico que debes conocer antes de comprarlo: aunque la toma frontal acepta clavijas de tres patas con tierra, los deslizadores traseros que van a la pared tienen dos polos activos sin pin de tierra (salvo el tercer pin plástico aislante en el estándar Tipo G británico).",
+        "Por otro lado, la toma AC soporta hasta 10A —es decir, 2500W en países de 250V/230V y 1100W en países de 110V—, pero no realiza ninguna conversión de voltaje. Si conectas un aparato de 110V fijo a un enchufe europeo de 230V a través de la toma frontal, el equipo recibirá 230V y se dañará. Úsalo siempre con cargadores y dispositivos dual voltage (100-240V)."
+      ]
+    },
+    {
+      "heading": "Para quién sí merece la pena y para quién no",
+      "paragraphs": [
+        "Este TESSAN 65W GaN merece mucho la pena si viajas por trabajo o placer con un portátil ligero (MacBook Air, Asus Zenbook, Lenovo Yoga), un teléfono, auriculares y reloj inteligente, y quieres reducir tu equipaje a un único ladrillo para Estados Unidos, Europa, Reino Unido o Japón.",
+        "En cambio, no es la mejor compra si utilizas un portátil gaming o workstation que exige 100W o 140W constantes bajo carga, si necesitas conectar dos laptops a la vez a máxima velocidad (para eso existen modelos de 100W o 140W), o si buscas un adaptador específico para un secador de pelo de alta potencia con toma de tierra obligatoria en un solo país."
+      ]
+    },
+    {
+      "heading": "Comparativa directa con LENCENT 65W y EPICKA TA-105 Max",
+      "paragraphs": [
+        "Frente al LENCENT PA055W 65W GaN, el rendimiento eléctrico es prácticamente gemelo, pero TESSAN suele ofrecer un plástico mate menos propenso a rayarse y una disponibilidad muy sólida tanto en Amazon España como en Amazon EE. UU. Si el precio es similar, el TESSAN resulta más recomendable por su servicio posventa y presencia en múltiples mercados.",
+        "Respecto al EPICKA TA-105 Max 75W, el EPICKA gana si todos tus cables ya son USB-C gracias a sus cuatro puertos Tipo C y sus 75W totales. No obstante, TESSAN mantiene un fusible superior de 10A (2500W frente a 2000W) en la toma AC y suele costar entre 8 y 12 euros menos, convirtiéndose en el punto dulce calidad-precio de la gama."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida antes de elegir un adaptador universal de 65W GaN",
+    "paragraphs": [
+      "Antes de comprar un adaptador universal con carga GaN integrada, verifica tres aspectos técnicos clave. El primero es el protocolo de tu portátil: la mayoría de ultrabooks modernos cargan bien a 65W (20V/3,25A), pero los portátiles con tarjeta gráfica dedicada necesitan al menos 100W o 140W para no descargar la batería mientras trabajas.",
+      "El segundo factor es el reparto de potencia multipuerto. Fíjate siempre en cómo cae la potencia del puerto principal al conectar un segundo dispositivo; un buen modelo de 65W debe mantener al menos 45W en USB-C1 cuando cargas el móvil en USB-C2, evitando que el ordenador deje de recibir carga.",
+      "Por último, comprueba la seguridad de la toma AC: busca doble fusible reemplazable de 8A o 10A, obturadores infantiles en los orificios frontales y un sistema de bloqueo que impida sacar más de una clavija a la vez. Recuerda que ningún adaptador universal de bolsillo convierte voltaje; revisa siempre la etiqueta 100-240V de tus aparatos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El TESSAN 65W GaN Universal sirve para cargar un MacBook Pro o MacBook Air?",
+      "answer": "Sí. Carga perfectamente cualquier MacBook Air (M1, M2, M3) a máxima velocidad y también alimenta un MacBook Pro de 14 o 16 pulgadas en tareas de oficina, navegación o videollamadas a 65W por el puerto USB-C1."
+    },
+    {
+      "question": "¿Este adaptador convierte el voltaje de 220V a 110V?",
+      "answer": "No. Es un adaptador físico de clavijas con cargador USB GaN integrado (100-250V), pero no es un transformador de voltaje en la toma AC frontal. Solo debes enchufar en él dispositivos que indiquen 100-240V."
+    },
+    {
+      "question": "¿Qué ocurre si se quema el fusible durante el viaje?",
+      "answer": "El TESSAN 65W GaN incluye un fusible activo de 10A y un fusible de repuesto alojado dentro de la propia carcasa. Basta con abrir la pestaña del compartimento e intercambiarlo en segundos sin herramientas."
+    },
+    {
+      "question": "¿Se puede usar en países con enchufe Tipo F (Schuko) como España o Alemania?",
+      "answer": "Sí, su clavija retráctil Tipo C de dos pines redondos encaja en todas las tomas Tipo C, E y F de Europa. Eso sí, al ser de dos polos sin tierra y pesar casi 200 gramos, procura enchufarlo en tomas de pared firmes."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-nano-travel-adapter-5-en-1-analisis",
+    "epicka-ta-105-max-75w-gan-adaptador-viaje-analisis",
+    "mejores-adaptadores-enchufe-universales-viaje",
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis"
+  ]
+}

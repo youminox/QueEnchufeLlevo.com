@@ -1,0 +1,247 @@
+{
+  "id": 147,
+  "slug": "mejores-adaptadores-viaje-epicka-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "adaptadores-universales",
+  "title": "Mejores Adaptadores Universales EPICKA (TA-105, Pulse 45W y Max 75W)",
+  "metaDescription": "Guía completa de la gama de viaje de Mejores Adaptadores Universales EPICKA (TA-105, Pulse 45W y Max 75W): diferencias entre modelos, potencias reales y cuál comprar en Amazon España o USA/Latam.",
+  "primaryKeyword": "mejores adaptadores de viaje epicka modelos",
+  "secondaryKeywords": [
+    "adaptadores de viaje epicka modelos",
+    "epicka ta-105 amazon",
+    "comparativa gama modelos"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en mejores adaptadores de viaje epicka modelos con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "EPICKA TA-105",
+    "EPICKA Pulse 45W",
+    "EPICKA TA-105 Max 75W GaN",
+    "EPICKA TA-205"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Universal deslizante (Tipos A/B, C/E/F, G, I)",
+    "voltage": "100V–240V (solo adaptador, no convierte voltaje)",
+    "frequency": "50Hz / 60Hz",
+    "adapterNeededFromSpain": "Válido para viajar desde España a más de 150 países",
+    "adapterNeededFromLatamUS": "Válido para EE. UU., México, Colombia, Argentina, Chile y Perú",
+    "keyAlert": "Ningún EPICKA convierte voltaje ni incluye clavija Tipo M (Sudáfrica). La diferencia clave entre modelos está en el fusible (8A vs 10A) y la potencia USB-C PD (15W a 75W GaN)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1528,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor adaptador de viaje EPICKA depende de tus dispositivos: el EPICKA TA-105 Max 75W GaN es el más completo para cargar portátil y móvil sin llevar cargador aparte; el EPICKA Pulse 45W equilibra tamaño y carga rápida para tablets; el TA-105 estándar es el más económico para móviles y cámaras, y el TA-205 destaca por incluir fusible de 10A.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de la gama de adaptadores universales EPICKA en Amazon",
+    "headers": [
+      "Modelo EPICKA",
+      "Potencia USB-C máxima",
+      "Puertos USB totales",
+      "Límite AC / Fusible",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "EPICKA TA-105 Max 75W GaN",
+        "75W PD (65W–70W en multipuerto)",
+        "3 USB-C + 2 USB-A (5)",
+        "10A · 2.400W a 240V",
+        "Nómadas digitales y laptops USB-C"
+      ],
+      [
+        "EPICKA Pulse 45W",
+        "45W PD (GaN compacto)",
+        "2 USB-C + 2 USB-A (4)",
+        "10A · 2.400W a 240V",
+        "Viajeros ligeros con iPad / ultrabook"
+      ],
+      [
+        "EPICKA TA-105 (Clásico)",
+        "15W–18W (sin PD alto)",
+        "1 USB-C + 4 USB-A (5)",
+        "8A · 1.840W a 230V",
+        "Móviles, cámaras y uso vacacional"
+      ],
+      [
+        "EPICKA TA-205",
+        "15W–20W según versión",
+        "2 USB-C + 3 USB-A (5)",
+        "10A · 2.300W a 230V",
+        "Quienes priorizan 10A y doble USB-C básico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "EPICKA TA-105 Max 75W GaN",
+      "badge": "Mejor gama alta para portátiles",
+      "bestFor": "Viajeros que quieren dejar en casa el cargador del MacBook o portátil Windows y cargar todo desde un bloque",
+      "plugStandard": "Universal deslizante (Tipos A, C, G, I) · Entrada AC universal",
+      "voltage": "100V–240V (sin conversión de voltaje)",
+      "powerOrCapacity": "75W GaN USB-C PD + toma AC hasta 2.400W (10A)",
+      "priceRange": "42 € – 55 € / $45 – $59 USD",
+      "keySpecs": [
+        "Tecnología GaN de 75W reales por puerto USB-C1 para portátiles",
+        "Cinco puertos USB simultáneos (3 USB-C + 2 USB-A)",
+        "Fusible de 10A autorrearmable o de repuesto según lote",
+        "Cobertura en más de 150 países con bloqueo de clavijas"
+      ],
+      "pros": [
+        "Sustituye al cargador original de MacBook Air, MacBook Pro 14\" y Dell XPS",
+        "Mantiene hasta 6 dispositivos conectados en un solo enchufe de hotel",
+        "Eficiencia térmica GaN que reduce el calentamiento en cargas largas"
+      ],
+      "cons": [
+        "Más pesado y voluminoso que el TA-105 básico en tomas de pared flojas",
+        "Precio superior al doble del modelo clásico"
+      ],
+      "analysis": "El EPICKA TA-105 Max 75W GaN convierte un adaptador universal en una estación de carga completa. Su puerto USB-C principal entrega 75W Power Delivery para alimentar un portátil exigente mientras carga móvil y auriculares. Con semiconductores GaN disipa mejor el calor y su toma AC sube a 10A para mayor seguridad eléctrica.",
+      "queryES": "EPICKA TA-105 Max 75W GaN",
+      "queryUS": "EPICKA TA-105 Max 75W GaN travel adapter"
+    },
+    {
+      "name": "EPICKA Pulse 45W",
+      "badge": "Mejor equilibrio peso-potencia",
+      "bestFor": "Viajeros de cabina con tablet, móvil de carga rápida y portátil ligero tipo MacBook Air",
+      "plugStandard": "Universal deslizante (Tipos A, C, G, I)",
+      "voltage": "100V–240V (solo adaptador físico)",
+      "powerOrCapacity": "45W USB-C PD GaN + toma AC hasta 10A (2.400W a 240V)",
+      "priceRange": "32 € – 42 € / $34 – $44 USD",
+      "keySpecs": [
+        "Carga rápida USB-C Power Delivery de 45W (compatible con Samsung SFC 2.0)",
+        "Cuatro puertos USB (2 USB-C + 2 USB-A) con reparto inteligente",
+        "Perfil más estilizado que el TA-105 Max de 75W",
+        "Obturadores de seguridad infantil y fusible de 10A"
+      ],
+      "pros": [
+        "Carga al máximo de velocidad teléfonos Samsung Galaxy, iPhone y iPad Pro",
+        "Peso contenido que se sujeta mejor en enchufes verticales tipo A de EE. UU.",
+        "Incluye 10A de soporte en su toma frontal AC"
+      ],
+      "cons": [
+        "Si conectas dos portátiles o varios equipos a la vez, la potencia se reparte y baja de 45W",
+        "Un puerto USB menos que la familia TA-105"
+      ],
+      "analysis": "El EPICKA Pulse 45W es el punto dulce para viajar ligero. Sus 45W USB-C cargan un MacBook Air, Nintendo Switch o tablet profesional a buen ritmo, además de activar carga superrápida en móviles Samsung. Es más compacto y ejerce menos palanca en enchufes verticales flojos, manteniendo 10A en su toma frontal.",
+      "queryES": "EPICKA Pulse 45W adaptador viaje",
+      "queryUS": "EPICKA Pulse 45W universal travel adapter"
+    },
+    {
+      "name": "EPICKA TA-105 (Clásico)",
+      "badge": "Superventas económico",
+      "bestFor": "Vacaciones en pareja o familia donde solo se cargan móviles, cámaras, relojes y power banks",
+      "plugStandard": "Universal deslizante (Tipos A, C, G, I)",
+      "voltage": "100V–240V (sin conversión)",
+      "powerOrCapacity": "Hasta 15W–18W USB-C + 4 USB-A · Toma AC de 8A (1.840W a 230V)",
+      "priceRange": "19 € – 25 € / $18 – $24 USD",
+      "keySpecs": [
+        "Cuatro puertos USB-A (2,4A) más un puerto USB-C estándar (3A)",
+        "Fusible de 8A integrado más un fusible de repuesto dentro de la carcasa",
+        "Mecanismo deslizante con botón de desbloqueo lateral",
+        "Indicador LED discreto de corriente"
+      ],
+      "pros": [
+        "Relación precio-prestaciones imbatible si ya llevas el cargador de tu portátil",
+        "Cinco puertos USB para repartir entre toda la familia por la noche",
+        "Funda semirrígida incluida en muchos packs de Amazon"
+      ],
+      "cons": [
+        "Su puerto USB-C de 15W no sirve para cargar portátiles encendidos",
+        "Fusible limitado a 8A (880W a 110V): salta con secadores de pelo"
+      ],
+      "analysis": "El EPICKA TA-105 original es un superventas sencillo para cargar móviles, relojes y power banks durante la noche. Ofrece cuatro USB-A y un USB-C básico de 15W junto con una toma frontal AC para el cargador del laptop. Respeta su fusible de 8A (unos 880W a 110V) evitando secadores o planchas.",
+      "queryES": "EPICKA TA-105 adaptador viaje universal",
+      "queryUS": "EPICKA TA-105 universal travel adapter"
+    },
+    {
+      "name": "EPICKA TA-205",
+      "badge": "Alternativa 10A con doble USB-C",
+      "bestFor": "Viajeros que buscan más amperaje AC (10A) y dos puertos USB-C sin pagar el sobrecoste GaN",
+      "plugStandard": "Universal deslizante (Tipos A, C, G, I)",
+      "voltage": "100V–240V (no convierte voltaje)",
+      "powerOrCapacity": "10A (1.100W a 110V / 2.300W a 230V) + 2 USB-C + 3 USB-A",
+      "priceRange": "24 € – 30 € / $23 – $29 USD",
+      "keySpecs": [
+        "Aumenta la toma AC a 10A frente a los 8A del TA-105 clásico",
+        "Incluye dos puertos USB-C y tres USB-A (5 puertos totales)",
+        "Doble fusible de 10A (uno activo y otro de recambio)",
+        "Toma frontal compatible con clavijas de tierra de 3 polos en ciertos formatos"
+      ],
+      "pros": [
+        "Mayor margen de seguridad térmica en la toma AC que el TA-105 básico",
+        "Dos puertos USB-C para cables modernos sin adaptadores",
+        "Precio muy contenido respecto a los modelos GaN"
+      ],
+      "cons": [
+        "La carga USB-C sigue siendo moderada (alrededor de 15W–20W), no apta para portátiles exigentes",
+        "Menos disponible en Amazon España que en Amazon USA"
+      ],
+      "analysis": "El EPICKA TA-205 ocupa un escalón intermedio práctico: mantiene un precio asequible, actualiza sus puertos a dos USB-C y tres USB-A para cables actuales, y eleva el fusible principal de 8A a 10A. Ese amperaje extra da margen si conectas una regleta de viaje, aunque no sustituye al cargador de un portátil.",
+      "queryES": "EPICKA TA-205 adaptador universal",
+      "queryUS": "EPICKA TA-205 universal travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se organiza realmente el catálogo de adaptadores EPICKA",
+      "paragraphs": [
+        "EPICKA se ha convertido en una de las marcas de referencia en adaptadores universales en Amazon gracias a un diseño cúbico robusto con pestañas deslizantes. Sin embargo, sus nombres comerciales generan confusión porque comparten estética exterior mientras cambian por completo la electrónica interna.",
+        "La gama actual se divide en dos familias claras: los modelos estándar de silicio (TA-105 y TA-205), pensados como adaptador pasivo con puertos USB de carga lenta o media para teléfonos, y los modelos GaN de alta potencia (Pulse 45W y TA-105 Max 75W), que integran un auténtico cargador rápido Power Delivery capaz de alimentar portátiles y tablets profesionales."
+      ],
+      "callout": {
+        "label": "Ojo con los países incompatibles",
+        "text": "Todos los adaptadores EPICKA cubren Tipo A/B, C/E/F, G e I, pero ninguno incluye clavijas Tipo M para Sudáfrica ni entra bien en las tomas hexagonales empotradas de Suiza (Tipo J) o Brasil (Tipo N)."
+      }
+    },
+    {
+      "heading": "Diferencias prácticas entre 8A y 10A en el fusible de seguridad",
+      "paragraphs": [
+        "Un detalle técnico que suele pasar inadvertido al comprar un adaptador EPICKA es la capacidad del fusible cerámico interno. En el TA-105 clásico el límite es de 8 amperios: a 230V (Europa, Asia, Australia) soporta hasta 1.840W, pero al viajar a Estados Unidos, México o Japón (100V–120V) la potencia máxima cae a unos 880W–960W.",
+        "Los modelos TA-205, Pulse 45W y TA-105 Max 75W suben a 10 amperios (hasta 1.100W–1.200W en América y 2.300W–2.400W en Europa). Aunque ningún adaptador universal está pensado para secadores de pelo industriales de 2.000W, contar con 10A ofrece mayor margen ante picos de arranque de fuentes de portátil o regletas multipuerto."
+      ]
+    },
+    {
+      "heading": "Cuándo compensa pagar por GaN (45W o 75W) frente al TA-105 básico",
+      "paragraphs": [
+        "Si ya viajas con un buen cargador GaN de Anker o Ugreen para tu portátil, comprar el EPICKA TA-105 Max 75W duplica peso y gasto sin necesidad: en ese caso te basta el TA-105 o el TA-205 para enchufar tu cargador en la toma frontal y aprovechar los USB secundarios para relojes y baterías.",
+        "Por el contrario, si buscas viajar con equipaje de mano minimalista, el Pulse 45W o el TA-105 Max 75W te permiten eliminar de la mochila el ladrillo de carga del portátil. Solo necesitas un cable USB-C a USB-C de 100W y el adaptador EPICKA se encarga de todo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué modelo EPICKA elegir según tu tipo de viaje",
+    "paragraphs": [
+      "Elige tu modelo EPICKA según tres factores: potencia USB-C del portátil, voltaje del destino y peso soportado en pared. Si trabajas con MacBook Pro de 14 o 16 pulgadas o pantallas portátiles, opta por el EPICKA TA-105 Max 75W GaN.",
+      "Para viajar ligero con MacBook Air, iPad Pro o móviles rápidos, el EPICKA Pulse 45W equilibra tamaño, sujeción y velocidad. Si buscas presupuesto ajustado para móviles y cámaras en familia, el TA-105 clásico cumple siempre que respetes su límite de 8A.",
+      "Recuerda que ningún EPICKA convierte voltaje de 220V a 110V: verifica siempre la etiqueta 100–240V en tus cargadores y ten presente que Sudáfrica (Tipo M), Suiza (Tipo J) y Brasil (Tipo N) requieren adaptadores dedicados."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El adaptador EPICKA TA-105 sirve para cargar un portátil por su puerto USB-C?",
+      "answer": "El modelo clásico TA-105 solo entrega unos 15W en su puerto USB-C, insuficiente para cargar un portátil encendido. Para cargar laptops directamente por USB-C necesitas el EPICKA Pulse 45W o el EPICKA TA-105 Max 75W GaN."
+    },
+    {
+      "question": "¿Qué hago si se funde el fusible de mi adaptador EPICKA durante el viaje?",
+      "answer": "La mayoría de los modelos EPICKA guardan un fusible de repuesto dentro de una pequeña bandeja extraíble en la base del adaptador. Si se funde por conectar un aparato de demasiada potencia, desconéctalo de la pared, extrae la bandeja e intercambia el fusible."
+    },
+    {
+      "question": "¿Puedo conectar una plancha de pelo o un secador en un adaptador EPICKA?",
+      "answer": "Solo si el aparato es de voltaje universal (100–240V) y su consumo en vatios es inferior al límite del adaptador en ese país (por ejemplo, menos de 880W a 110V en el TA-105). Los secadores convencionales de 1.800W–2.200W fundirán el fusible en países de 110V."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-nano-travel-adapter-5-en-1-analisis",
+    "epicka-ta-105-max-75w-gan-adaptador-viaje-analisis",
+    "mejores-adaptadores-enchufe-universales-viaje",
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis"
+  ]
+}

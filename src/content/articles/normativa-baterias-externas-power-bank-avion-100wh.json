@@ -1,0 +1,208 @@
+{
+  "id": 43,
+  "slug": "normativa-baterias-externas-power-bank-avion-100wh",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Normativa de Power Banks en Aviones (IATA/TSA): Límite de 100 Wh y Cálculo mAh a Wh",
+  "metaDescription": "Guía técnica clara y verificada sobre normativa baterias externas power bank avion 100wh: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "normativa baterias externas power bank avion 100wh",
+  "secondaryKeywords": [
+    "normativa baterias externas power",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre normativa baterias externas power bank avion 100wh con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "Anker Prime 20000mAh 200W",
+    "UGREEN Nexode 20000mAh 145W"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Equipaje de mano obligatorio (PROHIBIDO en bodega facturada)",
+    "voltage": "3.6V–3.7V tensión nominal de celda interna (base del cálculo Wh)",
+    "frequency": "N/A (Corriente continua DC)",
+    "adapterNeededFromSpain": "Vuelos AESA/EASA (Europa): máx. 100 Wh sin permiso (100–160 Wh con aprobación)",
+    "adapterNeededFromLatamUS": "Vuelos TSA/FAA (EE. UU./LATAM): máx. 100 Wh libre; 101–160 Wh máx. 2 unidades autorizadas",
+    "keyAlert": "Una power bank de 27,000 mAh a 3.7V equivale exactamente a 99.9 Wh (el techo legal sin permisos). Desde 2025 muchas aerolíneas asiáticas prohíben usarlas o cargarlas durante el vuelo."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1426,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Según la normativa internacional IATA y TSA, las baterías externas (power banks) deben viajar siempre en el equipaje de mano y nunca en la maleta facturada. El límite estándar sin permiso previo es de 100 Wh (vatios-hora), equivalente a unos 27,000 mAh a 3.7V. Entre 100 Wh y 160 Wh necesitas autorización expresa de la aerolínea (máximo dos unidades), y más de 160 Wh está totalmente prohibido.",
+  "comparisonTable": {
+    "caption": "Equivalencia real de mAh a Wh y reglas de embarque IATA / TSA / AESA",
+    "headers": [
+      "Capacidad comercial (mAh)",
+      "Energía real (Wh a 3.7V)",
+      "¿Permitida en cabina?",
+      "¿Permitida en bodega?",
+      "Requisito aerolínea"
+    ],
+    "rows": [
+      [
+        "10,000 mAh",
+        "37 Wh",
+        "Sí",
+        "No (prohibido)",
+        "Sin permiso previo"
+      ],
+      [
+        "20,000 mAh",
+        "74 Wh",
+        "Sí",
+        "No (prohibido)",
+        "Sin permiso previo"
+      ],
+      [
+        "27,000 mAh",
+        "99.9 Wh",
+        "Sí (límite máximo libre)",
+        "No (prohibido)",
+        "Sin permiso; etiqueta Wh visible recomendada"
+      ],
+      [
+        "30,000 mAh – 40,000 mAh",
+        "111 Wh – 148 Wh",
+        "Condicionada (máx. 2 uds.)",
+        "No (prohibido)",
+        "Autorización previa de la aerolínea obligatoria"
+      ],
+      [
+        "50,000 mAh o superior",
+        "185 Wh+",
+        "No (prohibido)",
+        "No (prohibido)",
+        "Prohibida en vuelos comerciales de pasajeros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker Prime 20000mAh 200W",
+      "badge": "Aprobada para avión (72 Wh)",
+      "bestFor": "Cargar un portátil USB-C y un móvil a máxima velocidad en vuelo",
+      "plugStandard": "2 puertos USB-C (100W c/u) + 1 USB-A (65W)",
+      "voltage": "Entrada/Salida USB-C PD 3.0 (5V a 20V)",
+      "powerOrCapacity": "20,000 mAh / 72 Wh reales — 200W totales",
+      "priceRange": "110 € – 139 € / $120 – $149 USD",
+      "keySpecs": [
+        "Capacidad certificada de 72 Wh (muy por debajo del límite IATA de 100 Wh)",
+        "Pantalla digital inteligente con vatios en tiempo real y tiempo restante",
+        "Recarga ultrarrápida de la propia batería a 100W en apenas 75 minutos"
+      ],
+      "pros": [
+        "Pasa cualquier control TSA, AESA o asiático al marcar claramente 72 Wh",
+        "Entrega 100W simultáneos en dos portátiles (200W combinados)",
+        "Formato compacto vertical que cabe en el bolsillo del asiento"
+      ],
+      "cons": [
+        "Precio elevado frente a baterías convencionales de 20W",
+        "Pesa 540 gramos debido a sus celdas de alta descarga"
+      ],
+      "analysis": "La Anker Prime 20000mAh 200W está diseñada específicamente pensando en el viajero aéreo exigente. Con 72 Wh impresos en su base, supera holgadamente cualquier inspección de seguridad aeroportuaria sin trámites ni autorizaciones. Su gran baza frente a modelos económicos radica en la entrega de 200W totales: permite alimentar un MacBook Pro de 14 o 16 pulgadas a 100W mientras cargas un segundo portátil o una cámara sin sufrir caídas de potencia. Además, su pantalla muestra el flujo exacto en vatios y la salud térmica de las celdas.",
+      "queryES": "Anker Prime 20000mAh 200W power bank",
+      "queryUS": "Anker Prime 20000mAh 200W portable charger"
+    },
+    {
+      "name": "UGREEN Nexode 20000mAh 145W",
+      "badge": "Mejor equilibrio precio/avión",
+      "bestFor": "Viajeros con laptop ligero, tablet y smartphone con presupuesto contenido",
+      "plugStandard": "2 USB-C (100W + 45W) + 1 USB-A (18W)",
+      "voltage": "USB-C PD 3.1 / PPS compatible",
+      "powerOrCapacity": "20,000 mAh / 72 Wh — 145W totales",
+      "priceRange": "65 € – 89 € / $70 – $99 USD",
+      "keySpecs": [
+        "Capacidad aérea segura de 72 Wh (20,000 mAh nominales)",
+        "Puerto principal USB-C de hasta 100W para portátiles + secundario de 45W",
+        "Recarga bidireccional de 65W (0 a 100% en menos de 2 horas)"
+      ],
+      "pros": [
+        "Excelente relación potencia-precio para volar sin restricciones",
+        "Compatible con carga rápida superrápida Samsung PPS 45W y MacBook Air/Pro",
+        "Incluye cable USB-C de 100W trenzado en la caja"
+      ],
+      "cons": [
+        "Pantalla LED numérica básica de porcentaje (no muestra vatios en vivo)",
+        "El puerto USB-C2 se limita a 45W cuando se usan varios puertos"
+      ],
+      "analysis": "Con 72 Wh certificados en la carcasa, el UGREEN Nexode 20000mAh 145W cumple sin rozar el umbral de los 100 Wh de IATA y TSA. Su arquitectura de tres puertos permite cargar un ordenador portátil a 100W por el primer USB-C y mantener un teléfono o iPad a 45W por el segundo, sumando 145W reales. Es una alternativa más ligera y asequible que el modelo de 200W de Anker, ideal para vuelos transatlánticos donde los enchufes del asiento fallan o entregan poca potencia.",
+      "queryES": "UGREEN Nexode 20000mAh 145W power bank",
+      "queryUS": "UGREEN 145W 20000mAh laptop power bank"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-mah-a-wh",
+      "heading": "Cómo calcular los vatios-hora (Wh) a partir de los miliamperios-hora (mAh)",
+      "paragraphs": [
+        "Los fabricantes anuncian las baterías externas en miliamperios-hora (10,000 mAh, 20,000 mAh, 30,000 mAh), pero los inspectores de seguridad aeroportuaria y la regulación de mercancías peligrosas de la IATA trabajan exclusivamente en vatios-hora (Wh). Para convertir una unidad en otra se utiliza el voltaje nominal de las celdas internas de ion-litio o polímero de litio, que es de 3.7V (en algunos modelos de celdas LFP o 3.6V puede variar ligeramente).",
+        "La fórmula exacta es: Wh = (mAh ÷ 1,000) × 3.7V. Si aplicas esta operación a una batería de 20,000 mAh obtienes (20,000 ÷ 1,000) × 3.7 = 74 Wh. Si haces lo mismo con una de 27,000 mAh, el resultado es 99.9 Wh, justo una décima por debajo del límite legal de 100 Wh. En cambio, una power bank de 30,000 mAh alcanza 111 Wh y entra en la franja restringida que exige autorización previa de la compañía aérea."
+      ],
+      "callout": {
+        "label": "Alerta en controles de China, Corea y Asia",
+        "text": "En aeropuertos de China, Corea del Sur o Tailandia, los agentes confiscan de inmediato cualquier batería externa cuya etiqueta de Wh o mAh esté borrada o sea ilegible, incluso si físicamente es pequeña."
+      }
+    },
+    {
+      "id": "por-que-prohibidas-en-bodega",
+      "heading": "Por qué nunca pueden ir en la maleta facturada (ni siquiera apagadas)",
+      "paragraphs": [
+        "Las baterías de litio almacenan una densidad energética enorme y, si sufren un aplastamiento, un fallo interno o un cortocircuito accidental por vibración o cambio térmico, pueden entrar en 'embalamiento térmico' (thermal runaway). En ese estado generan su propio oxígeno, superan los 600 °C en segundos y provocan incendios muy difíciles de extinguir con los halones automáticos de la bodega.",
+        "En la cabina de pasajeros, la tripulación cuenta con bolsas ignífugas de contención térmica y extintores de agua/halón para enfriar de inmediato un dispositivo humeante. Por eso la regla es tajante: toda batería suelta o power bank viaja contigo en la mochila o maleta de cabina, con los puertos protegidos para evitar cortocircuitos con llaves o monedas."
+      ]
+    },
+    {
+      "id": "reglas-especiales-2025-2026-vuelo",
+      "heading": "Nuevas restricciones a bordo: prohibición de uso y carga en vuelo en ciertas aerolíneas",
+      "paragraphs": [
+        "Además del límite clásico de 100 Wh para pasar el control de seguridad, desde 2025 varias aerolíneas asiáticas e internacionales (entre ellas Korean Air, Air Busan, EVA Air, Thai Airways o Singapore Airlines en rutas específicas) han endurecido sus normas dentro del avión debido a incidentes en compartimentos superiores.",
+        "En estas compañías ya no se permite guardar la power bank en el maletero superior (overhead bin) ni conectarla al puerto USB del asiento para recargarla durante el vuelo. Tampoco dejan usarla para cargar tu móvil en determinadas fases o durante todo el trayecto en algunas aerolíneas coreanas y taiwanesas: debes llevarla contigo en el bolsillo del asiento delantero o bajo el asiento."
+      ],
+      "bullets": [
+        "Lleva siempre el número de Wh impreso de fábrica visible en la carcasa.",
+        "No guardes power banks en el compartimento superior del equipaje de cabina.",
+        "Si vuelas con aerolíneas asiáticas, verifica si permiten cargar tu móvil con la batería en vuelo."
+      ]
+    },
+    {
+      "id": "cuantas-baterias-puedes-llevar",
+      "heading": "Cuántas power banks puedes llevar por persona en un mismo vuelo",
+      "paragraphs": [
+        "Para baterías de hasta 100 Wh (como modelos de 10,000 mAh o 20,000 mAh), tanto la FAA/TSA estadounidense como la EASA europea permiten transportarlas 'para uso personal', lo que en la práctica suele aceptarse entre 2 y 4 unidades sin preguntas en la mayoría de aerolíneas occidentales (aunque algunas compañías como Lufthansa o Emirates limitan a un máximo estricto de 2 baterías externas por pasajero).",
+        "En la franja intermedia de 100 Wh a 160 Wh (por ejemplo, estaciones portátiles mini o baterías V-Mount de cine de 140 Wh), el límite internacional absoluto es de 2 unidades por persona y siempre con aprobación documentada de la aerolínea antes de llegar al mostrador de embarque."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo subir al avión con una power bank de 26,800 mAh o 27,000 mAh?",
+      "answer": "Sí. Esa es precisamente la razón por la que marcas como Anker o Zendure fabrican modelos de 26,800 mAh o 27,000 mAh: multiplicados por 3.7V dan 99.16 Wh o 99.9 Wh, quedándose justo en el límite máximo de 100 Wh que permite embarcar sin pedir permiso a la aerolínea."
+    },
+    {
+      "question": "¿Qué pasa si mi batería es de 30,000 mAh y no pedí permiso?",
+      "answer": "Una power bank de 30,000 mAh a 3.7V suma 111 Wh, superando el tope libre de 100 Wh. Si la detectan en el escáner del aeropuerto sin autorización previa de la aerolínea, el personal de seguridad puede retirarla y no dejarte embarcar con ella."
+    },
+    {
+      "question": "¿Los portátiles o cámaras también cuentan dentro del límite de 100 Wh?",
+      "answer": "Sí, aunque casi ningún portátil comercial supera los 100 Wh por diseño precisamente para poder volar. Por ejemplo, el MacBook Pro de 16 pulgadas tiene una batería de 99.6 Wh. Las baterías instaladas dentro del equipo pueden ir en cabina o, en casos excepcionales y apagadas del todo, en bodega, aunque siempre se recomienda llevarlas en cabina."
+    },
+    {
+      "question": "¿Si mi power bank es solar o inalámbrica MagSafe aplica la misma norma?",
+      "answer": "Exactamente la misma. No importa si se carga por panel solar, por cable USB-C o si tiene imán MagSafe para iPhone: sigue siendo una batería de litio suelta, debe ir obligatoriamente en el equipaje de mano y su capacidad debe figurar por debajo de 100 Wh."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "por-que-cruceros-prohiben-regletas-protector-sobretension",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

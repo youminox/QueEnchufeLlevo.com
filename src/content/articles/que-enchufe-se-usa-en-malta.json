@@ -1,0 +1,223 @@
+{
+  "id": 56,
+  "slug": "que-enchufe-se-usa-en-malta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Malta: Sorpresa del Tipo G Británico a 230V",
+  "metaDescription": "Descubre que enchufe se usa en malta: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en malta",
+  "secondaryKeywords": [
+    "adaptador enchufe malta",
+    "voltaje en malta",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en malta con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Tipo G UK/Malta",
+    "SKROSS Country Adapter UK"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo G (3 clavijas rectangulares gruesas, estándar británico)",
+    "voltage": "230V",
+    "frequency": "50Hz",
+    "adapterNeededFromSpain": "Sí, necesitas adaptador Tipo G aunque Malta esté en la Unión Europea y use el euro.",
+    "adapterNeededFromLatamUS": "Sí, necesitas adaptador Tipo G; además revisa si tus equipos admiten 100-240V si vienes de países de 110V-127V.",
+    "keyAlert": "Muchos viajeros europeos llegan a La Valeta confiados en que sirve el enchufe español, pero las tomas de pared en Malta y Gozo son Tipo G británico."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1408,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Malta y en la isla de Gozo se utiliza exclusivamente el enchufe Tipo G de tres clavijas rectangulares (estándar británico), con un voltaje de 230V y frecuencia de 50Hz. Aunque Malta forma parte de la Unión Europea, los viajeros desde España, Latinoamérica o Estados Unidos necesitan llevar un adaptador Tipo G.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Malta según país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe en origen",
+      "Voltaje en origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo F / C",
+        "230V / 50Hz",
+        "Sí (a Tipo G)",
+        "No (mismo voltaje y frecuencia)"
+      ],
+      [
+        "México",
+        "Tipo A / B",
+        "127V / 60Hz",
+        "Sí (a Tipo G)",
+        "Solo en aparatos de 120V fijos (secadores, planchas)"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B",
+        "110V / 60Hz",
+        "Sí (a Tipo G)",
+        "Solo en aparatos de 110V fijos"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C",
+        "220V / 50Hz",
+        "Sí (a Tipo G)",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Chile",
+        "Tipo L / C",
+        "220V / 50Hz",
+        "Sí (a Tipo G)",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C",
+        "220V / 60Hz",
+        "Sí (a Tipo G)",
+        "No (revisar motores sensibles a 50Hz)"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B",
+        "120V / 60Hz",
+        "Sí (a Tipo G)",
+        "Solo en equipos de 120V no multivoltaje"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Tipo G UK/Malta con USB-C y 2 USB-A",
+      "badge": "Recomendado",
+      "bestFor": "Viajeros a Malta y Gozo que quieren cargar móvil, power bank y portátil desde una sola toma Tipo G",
+      "plugStandard": "Entrada universal / europea hacia salida Tipo G",
+      "voltage": "100V-250V (máx. 3250W / 13A)",
+      "powerOrCapacity": "3250W AC + USB-C 15W + 2 USB-A 12W",
+      "priceRange": "15 € - 20 € / $16 - $22",
+      "keySpecs": [
+        "Clavija Tipo G con fusible certificado de 13A",
+        "1 toma AC frontal + 3 puertos USB integrados",
+        "Compatible con clavijas Tipo F, C, A y B",
+        "Diseño compacto para equipaje de mano"
+      ],
+      "pros": [
+        "Aprovecha al máximo las pocas tomas libres de hoteles y apartamentos en Sliema o St. Julian's",
+        "Sujeción firme sin holguras incluso con cargadores pesados",
+        "Incluye protección infantil mediante obturadores internos"
+      ],
+      "cons": [
+        "El puerto USB-C no ofrece carga rápida Power Delivery para portátiles",
+        "No transforma el voltaje de 230V a 110V"
+      ],
+      "analysis": "El adaptador TESSAN Tipo G resulta especialmente práctico en Malta porque muchos apartamentos turísticos de La Valeta o Sliema disponen de pocas tomas cerca de la cama. Al combinar una toma AC de hasta 3250W con tres salidas USB, te permite conectar tu cargador rápido de portátil al frente mientras recargas el teléfono y la batería externa sin ocupar otro enchufe.",
+      "queryES": "TESSAN Adaptador Enchufe UK Malta Tipo G USB C",
+      "queryUS": "TESSAN UK Malta Type G Travel Plug Adapter"
+    },
+    {
+      "name": "SKROSS Country Adapter Europe to UK / Malta",
+      "badge": "Alta durabilidad",
+      "bestFor": "Viajeros desde España o Sudamérica con secadores o cargadores Tipo F/C que priorizan certificación suiza",
+      "plugStandard": "Entrada Europa (Schuko/Euro) hacia salida Tipo G",
+      "voltage": "100V-250V (máx. 3250W / 13A)",
+      "powerOrCapacity": "Hasta 13A (3250W a 250V) con toma de tierra",
+      "priceRange": "12 € - 18 € / $14 - $20",
+      "keySpecs": [
+        "Ingeniería suiza con toma de tierra real para clavija Schuko",
+        "Fusible reemplazable de 13A integrado",
+        "Cuerpo compacto sin puertos USB que se puedan quedar obsoletos",
+        "Soporta aparatos de alto consumo de 230V"
+      ],
+      "pros": [
+        "Acabado mecánico muy sólido que dura años de viajes",
+        "Admite secadores y planchas europeas de hasta 3250W sin calentarse",
+        "Muy ligero para llevar en mochila de cabina"
+      ],
+      "cons": [
+        "No acepta clavijas americanas Tipo A/B, solo estándar europeo",
+        "Sin puertos USB integrados"
+      ],
+      "analysis": "Si viajas desde España, Argentina o Chile y ya tienes un buen cargador GaN o una regleta de viaje, el SKROSS Europe to UK es una apuesta segura. Al prescindir de electrónica USB interna, ofrece una conexión eléctrica directa muy robusta con toma de tierra real para clavijas Schuko y soporta cargas elevadas de forma continua.",
+      "queryES": "SKROSS Country Adapter UK Tipo G",
+      "queryUS": "SKROSS Country Adapter Europe to UK"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-malta-usa-tipo-g",
+      "heading": "Por qué Malta usa enchufe Tipo G y cómo reconocerlo en tu alojamiento",
+      "paragraphs": [
+        "La presencia del enchufe Tipo G en Malta suele pillar por sorpresa a quienes viajan desde España, Italia o Francia, ya que el país pertenece a la Unión Europea, usa el euro y está a menos de cien kilómetros de Sicilia. Sin embargo, al haber sido colonia británica hasta 1964, Malta conservó la circulación por la izquierda y toda la infraestructura eléctrica bajo el estándar británico BS 1363.",
+        "Tanto en los hoteles de St. Julian's y Sliema como en casas tradicionales de piedra en La Valeta, Mdina o la isla de Gozo, las tomas de pared tienen tres orificios rectangulares dispuestos en triángulo. Al igual que en el Reino Unido, la gran mayoría incluye un pequeño interruptor individual junto a la toma y obturadores internos de seguridad que bloquean el paso si intentas introducir un enchufe redondo europeo."
+      ],
+      "bullets": [
+        "Si el alojamiento ha sido reformado hace poco, es posible encontrar alguna toma auxiliar con puertos USB-A integrados en la mesilla, pero el enchufe principal seguirá siendo Tipo G.",
+        "En hoteles antiguos de Bugibba o Marsaxlokk suele haber muy pocas tomas libres en la habitación, por lo que conviene llevar un adaptador multipuerto o un cargador GaN con varias salidas."
+      ],
+      "callout": {
+        "label": "Cuidado con el interruptor de pared",
+        "text": "En Malta es muy habitual que la llave electrónica de la habitación corte la electricidad al salir, y además cada enchufe Tipo G tiene su propio interruptor basculante. Comprueba que ambos estén activos si notas que tu móvil no carga."
+      }
+    },
+    {
+      "id": "voltaje-y-frecuencia-malta",
+      "heading": "Voltaje y frecuencia en Malta: compatibilidad desde España y Latinoamérica",
+      "paragraphs": [
+        "La red eléctrica maltesa opera a 230V y 50Hz. Esto coincide exactamente con el estándar de España y resulta plenamente compatible con los 220V y 50Hz de Argentina y Chile. Por tanto, los viajeros de estos países no necesitan ningún convertidor de voltaje: toda su electrónica e incluso sus aparatos de calor funcionan con un simple adaptador físico Tipo G.",
+        "Para quienes vuelan a Malta desde México (127V/60Hz), Colombia (110V/60Hz) o Estados Unidos (120V/60Hz), el punto crítico es la etiqueta 'INPUT' del cargador. Los teléfonos, tablets, cámaras y portátiles modernos aceptan 100-240V y 50/60Hz, de modo que trabajan sin problemas con un adaptador Tipo G. En cambio, cualquier dispositivo diseñado solo para 110V-120V sufrirá daños inmediatos si lo conectas a los 230V malteses."
+      ]
+    },
+    {
+      "id": "secadores-planchas-electronica-malta",
+      "heading": "Secadores, planchas de pelo y portátiles durante tu viaje a Malta",
+      "paragraphs": [
+        "El clima húmedo y ventoso de Malta hace que muchos viajeros metan en la maleta una plancha de pelo o un secador propio. Si tu equipo es europeo o sudamericano de 220V-240V, puedes usarlo en Malta sin riesgo siempre que utilices un adaptador Tipo G con fusible de 13A (3000W-3250W). Evita los adaptadores universales económicos limitados a 6A o 1500W, porque un secador potente fundirá su fusible interno.",
+        "Si vienes de un país de 110V-127V con una plancha GHD o secador Dyson de versión americana (monovoltaje 120V), no lo conectes con un adaptador simple. En cuanto a los ordenadores portátiles y drones de viaje, sus fuentes de alimentación son casi siempre multivoltaje 100-240V y consumen entre 45W y 140W, por lo que funcionan en Malta con total normalidad."
+      ]
+    },
+    {
+      "id": "donde-conseguir-adaptador-malta",
+      "heading": "Dónde comprar un adaptador en Malta si olvidaste el tuyo",
+      "paragraphs": [
+        "Si aterrizas en el Aeropuerto Internacional de Malta (MLA) sin adaptador, encontrarás modelos básicos en las tiendas de conveniencia y farmacias de la terminal de llegadas, así como en ferreterías ('ironmongers') de Sliema, Valletta o Victoria en Gozo por unos 4 a 10 euros. No obstante, muchos hoteles de cuatro y cinco estrellas prestan adaptadores en recepción dejando un pequeño depósito reembolsable.",
+        "Aun así, los adaptadores genéricos que se venden en quioscos turísticos suelen tener clavijas de plástico endeble, carecen de puertos USB y no siempre sujetan bien los cargadores pesados. Llevar desde casa un adaptador Tipo G certificado o un cargador GaN compacto con cabezal intercambiable te garantiza carga rápida y segura desde la primera noche."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el enchufe de España en Malta sin adaptador?",
+      "answer": "No. Aunque Malta está en la Unión Europea y tiene el mismo voltaje (230V y 50Hz) que España, utiliza enchufes Tipo G de tres clavijas rectangulares británicas. Las clavijas españolas Tipo F y Tipo C no caben y necesitan obligatoriamente un adaptador a Tipo G."
+    },
+    {
+      "question": "¿En la isla de Gozo se usa el mismo enchufe que en La Valeta?",
+      "answer": "Sí. Todo el archipiélago maltés —incluidas Malta, Gozo y Comino— comparte la misma red eléctrica de 230V a 50Hz y utiliza exclusivamente tomas de pared Tipo G."
+    },
+    {
+      "question": "¿Puedo usar un adaptador universal barato para mi portátil o secador en Malta?",
+      "answer": "Para un portátil de 65W o un móvil sí sirve cualquier adaptador universal en buen estado, pero para un secador o plancha de 1800W-2200W debes comprobar que el adaptador soporte al menos 10A o 13A. Muchos adaptadores universales baratos solo aguantan 6A u 8A y funden el fusible con aparatos de calor."
+    },
+    {
+      "question": "¿Los hoteles en Malta suelen tener puertos USB en la habitación?",
+      "answer": "Los hoteles modernos y reformados de St. Julian's, Sliema y La Valeta suelen incluir puertos USB-A integrados en las mesillas de noche, pero su carga es lenta (5W-10W) y en apartamentos turísticos no siempre existen. Llevar tu propio adaptador Tipo G sigue siendo imprescindible."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

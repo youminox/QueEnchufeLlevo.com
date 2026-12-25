@@ -1,0 +1,239 @@
+{
+  "id": 65,
+  "slug": "tessan-140w-gan-adaptador-universal-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "adaptadores-universales",
+  "title": "TESSAN 140W GaN Universal: Análisis de Alta Potencia para Dos Portátiles",
+  "metaDescription": "Análisis detallado de TESSAN 140W GaN Universal: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "tessan 140w gan adaptador universal analisis",
+  "secondaryKeywords": [
+    "tessan 140w gan universal",
+    "tessan 140w gan universal opiniones amazon",
+    "tessan 140w gan universal especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en tessan 140w gan adaptador universal analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "TESSAN 140W GaN Universal",
+    "MOMAX 1-World 140W GaN",
+    "TESSAN TS-WTA04 100W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Deslizadores universales Tipo A, C, G e I integrados + toma AC universal",
+    "voltage": "100-250V AC (adaptador físico sin conversión de voltaje)",
+    "frequency": "50 / 60 Hz",
+    "adapterNeededFromSpain": "Funciona como adaptador todo-en-uno desde España hacia EE. UU., Reino Unido, Japón y Australia",
+    "adapterNeededFromLatamUS": "Funciona desde México, Colombia, Argentina o Chile hacia Europa, Reino Unido y Asia",
+    "keyAlert": "Soporta PD 3.1 (140W / 28V-5A) por USB-C1; para alcanzar 140W en MacBook Pro 16\" necesitas un cable USB-C certificado de 240W (EPR)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "10 min de lectura",
+  "wordCount": 1896,
+  "directAnswer": "El TESSAN 140W GaN Universal es un adaptador de viaje de alta potencia con protocolo USB PD 3.1 capaz de entregar hasta 140W por un solo puerto USB-C o alimentar dos portátiles simultáneamente (65W + 65W) en más de 150 países. Es ideal para creadores, parejas de nómadas digitales y usuarios de MacBook Pro 16\", aunque su peso exige enchufes de pared firmes.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del TESSAN 140W GaN Universal frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Potencia máx. USB-C",
+      "Reparto 2 portátiles",
+      "Puertos totales",
+      "Fusible AC",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "TESSAN 140W GaN Universal",
+        "140W PD 3.1 (C1)",
+        "65W + 65W o 100W + 35W",
+        "1 AC + 3 USB-C + 1 USB-A",
+        "Doble 10A (2500W)",
+        "Dos portátiles a la vez o MacBook Pro 16\" con cable 240W"
+      ],
+      [
+        "MOMAX 1-World 140W GaN",
+        "140W PD 3.1 (C1)",
+        "65W + 65W",
+        "1 AC + 3 USB-C + 1 USB-A",
+        "10A (2500W)",
+        "Diseño premium compacto con acabados cuidados"
+      ],
+      [
+        "TESSAN TS-WTA04 100W GaN",
+        "100W PD 3.0 (C1)",
+        "65W + 30W",
+        "1 AC + 3 USB-C + 1 USB-A",
+        "Doble 10A (2500W)",
+        "Quienes no necesitan PD 3.1 de 140W y buscan ahorrar dinero"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN 140W GaN Adaptador Universal de Viaje (PD 3.1)",
+      "badge": "Modelo analizado",
+      "bestFor": "Equipos de trabajo, parejas de nómadas digitales o usuarios de MacBook Pro 16\" que necesitan 140W reales o cargar dos portátiles a la vez",
+      "plugStandard": "Universal retráctil (Tipo A/B, C, G, I)",
+      "voltage": "100-250V AC (sin conversión de voltaje)",
+      "powerOrCapacity": "140W GaN PD 3.1 + 2500W AC",
+      "priceRange": "59 € - 79 € / $62 - $82 USD",
+      "keySpecs": [
+        "USB-C1 compatible con PD 3.1 EPR (28V/5A = 140W máx.)",
+        "3 puertos USB-C + 1 USB-A + 1 toma AC universal frontal",
+        "Reparto inteligente de 65W + 65W al conectar dos portátiles en C1 y C2",
+        "Doble fusible reemplazable de 10A (1 activo + 1 de repuesto)"
+      ],
+      "pros": [
+        "Carga un MacBook Pro de 16 pulgadas al 50 % en menos de 30 minutos",
+        "Alimenta dos ultrabooks simultáneamente a 65W cada uno sin caídas",
+        "Sustituye dos cargadores de portátil y un adaptador internacional en una sola pieza",
+        "Doble fusible de 10A accesible desde el exterior"
+      ],
+      "cons": [
+        "Peso elevado (~280-300 g) que puede hacer palanca en enchufes flojos",
+        "Sin toma de tierra física en los deslizadores traseros de pared",
+        "Exige cable USB-C de 240W para superar la barrera de los 100W"
+      ],
+      "analysis": "El TESSAN 140W GaN Universal lleva el concepto del adaptador todo-en-uno al terreno profesional. Mientras los modelos de 65W se quedan cortos cuando viajas en pareja con dos ordenadores o editas vídeo con un MacBook Pro de 16 pulgadas, esta versión incorpora soporte USB Power Delivery 3.1 (28V a 5A) para entregar 140W reales por el puerto USB-C1. En la práctica, su mayor virtud cotidiana es la versatilidad de reparto: puedes conectar dos portátiles a la vez a 65W + 65W (o 100W + 35W según combinación) y sumar un móvil y auriculares en los puertos restantes, eliminando por completo los ladrillos originales de la maleta. Como contrapartida lógica de tanta potencia en un bloque con mecanismos retráctiles, su peso ronda los 290 gramos y carece de toma de tierra física hacia la pared.",
+      "queryES": "TESSAN 140W GaN Adaptador Universal Viaje",
+      "queryUS": "TESSAN 140W GaN Universal Travel Adapter"
+    },
+    {
+      "name": "MOMAX 1-World 140W GaN Travel Adapter",
+      "badge": "Rival directo premium",
+      "bestFor": "Viajeros frecuentes que valoran un diseño muy pulido y presencia consolidada en tiendas internacionales",
+      "plugStandard": "Universal retráctil (Tipo A, C, G, I)",
+      "voltage": "100-250V AC (sin conversión)",
+      "powerOrCapacity": "140W GaN PD 3.1 + 2500W AC",
+      "priceRange": "69 € - 89 € / $72 - $92 USD",
+      "keySpecs": [
+        "USB-C1 de hasta 140W PD 3.1 y USB-C2 de hasta 100W",
+        "3 puertos USB-C + 1 USB-A + toma AC universal",
+        "Protección contra sobrecargas con fusible de 10A"
+      ],
+      "pros": [
+        "Excelente calidad de ensamblaje en los deslizadores de clavijas",
+        "Estabilidad térmica muy buena bajo cargas prolongadas de 120-140W",
+        "Reparto 65W + 65W equivalente para dos laptops"
+      ],
+      "cons": [
+        "Habitualmente entre 10 y 15 euros más caro que el TESSAN 140W",
+        "También es voluminoso y pesado en tomas de pared verticales"
+      ],
+      "analysis": "El MOMAX 1-World 140W GaN comparte arquitectura y capacidades casi idénticas con el TESSAN 140W: ambos ofrecen 140W PD 3.1 en solitario, 65W + 65W en uso dual y una toma AC frontal de 10A (2500W). MOMAX destaca por un acabado exterior ligeramente más estilizado y un mecanismo de deslizadores muy suave, pero suele costar más en Amazon España y EE. UU. Si encuentras ambos al mismo precio, es una alternativa excelente; si TESSAN está en oferta, ofrece el mismo rendimiento eléctrico por menos dinero.",
+      "queryES": "MOMAX 140W GaN Adaptador Universal Viaje",
+      "queryUS": "MOMAX 1-World 140W GaN Travel Adapter"
+    },
+    {
+      "name": "TESSAN TS-WTA04 100W GaN Universal",
+      "badge": "Alternativa más ligera",
+      "bestFor": "Usuarios con un solo portátil de hasta 100W que prefieren menos peso y precio más contenido",
+      "plugStandard": "Universal retráctil (Tipo A, C, G, I)",
+      "voltage": "100-250V AC (sin conversión)",
+      "powerOrCapacity": "100W GaN PD 3.0 + 2500W AC",
+      "priceRange": "46 € - 58 € / $49 - $62 USD",
+      "keySpecs": [
+        "USB-C1 de hasta 100W PD 3.0 (20V/5A)",
+        "3 puertos USB-C + 1 USB-A + toma AC frontal",
+        "Cuerpo ligeramente más compacto que la versión de 140W"
+      ],
+      "pros": [
+        "Más ligero y compacto en el enchufe de pared",
+        "Ahorra entre 15 y 20 euros frente al modelo de 140W",
+        "Suficiente para la mayoría de MacBook Pro 14\" y ultrabooks"
+      ],
+      "cons": [
+        "Al conectar dos portátiles baja a 65W + 30W (el segundo carga lento)",
+        "Sin soporte PD 3.1 de 140W para equipos workstation"
+      ],
+      "analysis": "Dentro del propio catálogo de la marca, el TESSAN TS-WTA04 de 100W es el hermano menor directo. Si viajas solo con un portátil que no supera los 100W de entrada, este modelo te ofrece prácticamente la misma experiencia de puertos y seguridad (doble fusible de 10A) reduciendo el peso y el coste. Solo merece la pena dar el salto al TESSAN 140W cuando cargas dos portátiles a diario o usas un equipo que aproveche los 140W PD 3.1.",
+      "queryES": "TESSAN 100W GaN Adaptador Universal",
+      "queryUS": "TESSAN 100W GaN Universal Travel Adapter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diseño, tamaño y comportamiento en enchufes de pared",
+      "paragraphs": [
+        "Concentrar una fuente GaN de 140W, cuatro puertos USB y un sistema mecánico de clavijas retráctiles para cuatro regiones en un solo cuerpo tiene una consecuencia física inevitable: el TESSAN 140W GaN es un bloque robusto que ronda los 290 gramos de peso y unos 8,5 cm de profundidad.",
+        "En enchufes firmes de Europa (Tipo F empotrados) o Reino Unido (Tipo G de tres patas rectangulares), el adaptador se sujeta con mucha seguridad. Sin embargo, en tomas Tipo A americanas muy desgastadas de hoteles antiguos o aviones, el peso puede hacer que el bloque cabecee ligeramente hacia abajo; en esos casos conviene apoyarlo sobre una mesita o usar un cable alargador corto."
+      ],
+      "bullets": [
+        "Carcasa ignífuga de policarbonato con acabado mate antideslizante.",
+        "Sistema de bloqueo mecánico que impide desplegar dos clavijas a la vez.",
+        "Compartimento lateral con fusible de 10A en uso y segundo fusible de repuesto."
+      ]
+    },
+    {
+      "heading": "Pruebas prácticas de potencia: PD 3.1 de 140W y carga dual de portátiles",
+      "paragraphs": [
+        "La gran diferencia técnica de este modelo reside en su compatibilidad con el estándar USB Power Delivery 3.1 EPR (Extended Power Range). Mientras los adaptadores de 100W alcanzan como máximo 20V a 5A, el puerto USB-C1 del TESSAN 140W negocia hasta 28V a 5A (140W), permitiendo cargar un MacBook Pro de 16 pulgadas (M1/M2/M3/M4 Pro o Max) a la misma velocidad que el cargador original de Apple.",
+        "En escenarios de trabajo en pareja o con dos ordenadores, la tabla de reparto brilla especialmente: al conectar dos portátiles en USB-C1 y USB-C2, el adaptador entrega 65W + 65W reales (o 100W + 35W si el segundo equipo es una tablet o ultrabook ligero). Si además ocupas el tercer USB-C y el USB-A, mantiene potencia suficiente para el portátil principal mientras recarga teléfonos y accesorios durante la noche."
+      ],
+      "callout": {
+        "label": "Requisito imprescindible para 140W",
+        "text": "Un cable USB-C convencional de 60W o 100W limitará la carga a 100W como máximo. Para desbloquear los 140W (28V/5A) en un portátil compatible necesitas un cable certificado USB-C de 240W (PD 3.1) o el cable MagSafe 3 original de Apple."
+      }
+    },
+    {
+      "heading": "Compatibilidad internacional de clavijas y límites de la toma AC",
+      "paragraphs": [
+        "Mediante sus tres deslizadores laterales, el TESSAN 140W cubre Norteamérica y Japón (Tipo A), Europa continental y gran parte de Sudamérica (Tipo C), Reino Unido, Irlanda, Singapur y Dubái (Tipo G), y Australia, Nueva Zelanda o Argentina (Tipo I).",
+        "La toma AC universal frontal soporta hasta 10A (2500W a 250V y 1100W a 110V), pero recuerda dos límites clave: no convierte el voltaje de red ni ofrece toma de tierra física en la salida trasera de pared. Es perfecta para conectar el cargador de una cámara, un monitor portátil o una batería externa dual voltage, pero no está pensada para aparatos de 110V fijos en países de 230V."
+      ]
+    },
+    {
+      "heading": "Para quién sí merece la pena y cuándo elegir el modelo de 100W o 65W",
+      "paragraphs": [
+        "El TESSAN 140W GaN Universal merece mucho la pena si viajas con un portátil de alto rendimiento (MacBook Pro 16\", Dell Precision, Asus ROG Zephyrus por USB-C), si trabajas en pareja y queréis compartir un único adaptador para dos ordenadores, o si llevas dron, cámara, tablet y móvil y quieres cargarlo todo desde un solo enchufe de hotel.",
+        "Por el contrario, si viajas solo con un MacBook Air o un portátil de oficina ligero y valoras por encima de todo ahorrar peso y volumen en la mochila, el TESSAN 65W GaN o el TESSAN 100W TS-WTA04 serán más cómodos en enchufes de pared verticales y más económicos."
+      ]
+    },
+    {
+      "heading": "Comparativa directa frente a MOMAX 1-World 140W y TESSAN 100W",
+      "paragraphs": [
+        "Frente al MOMAX 1-World 140W GaN, el TESSAN ofrece prácticamente las mismas especificaciones eléctricas (140W PD 3.1, reparto 65W + 65W, 3 USB-C + 1 USB-A y fusible de 10A), pero suele encontrarse entre un 15 % y un 20 % más barato en Amazon y añade el fusible de repuesto integrado en la carcasa.",
+        "Comparado con el TESSAN TS-WTA04 de 100W, la decisión es puramente de carga de trabajo: pagas un extra de precio y unos 60 gramos más de peso a cambio de desbloquear el protocolo PD 3.1 de 140W y duplicar la potencia disponible para un segundo portátil."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un adaptador universal de 140W",
+    "paragraphs": [
+      "El primer punto es confirmar que realmente necesitas 140W. Muchos portátiles Windows gaming o profesionales limitan su entrada USB-C a 100W aunque su cargador propietario sea de 180W o 230W; consulta las especificaciones de tu equipo antes de pagar de más por un modelo PD 3.1, salvo que quieras los 140W precisamente para repartir 65W + 65W entre dos ordenadores.",
+      "El segundo aspecto es el cableado. Ningún adaptador de 140W entregará más de 100W si lo conectas con un cable antiguo. Asegúrate de incluir en tu estuche al menos un cable USB-C a USB-C certificado para 240W (EPR) o tu cable MagSafe 3 si usas Mac.",
+      "Por último, ten presente la ergonomía en enchufes de pared. Los bloques de 140W son pesados; si viajas mucho a países con tomas Tipo A americanas muy flojas, comprueba que el mecanismo de bloqueo de las clavijas sea firme y considera apoyarlo o no colgar cables pesados tirando hacia abajo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El TESSAN 140W GaN Universal carga dos MacBook o portátiles al mismo tiempo?",
+      "answer": "Sí. Cuando conectas dos portátiles en los puertos USB-C1 y USB-C2, el adaptador reparte la potencia en 65W + 65W (130W combinados), suficiente para cargar y usar ambos equipos simultáneamente."
+    },
+    {
+      "question": "¿Necesito un cable especial para conseguir los 140W reales?",
+      "answer": "Sí. Para alcanzar los 140W (28V/5A bajo USB PD 3.1) necesitas un cable USB-C certificado de 240W con chip E-Marker o un cable MagSafe 3 de Apple. Con un cable de 100W la carga se limitará a 100W."
+    },
+    {
+      "question": "¿Se puede usar este adaptador en un avión o tren?",
+      "answer": "En trenes europeos o británicos con tomas Tipo F o G suele funcionar bien, aunque por su peso (~290 g) en tomas de avión Tipo A muy gastadas puede desconectarse con facilidad. Para vuelos largos es más práctico usar una power bank o un cargador compacto."
+    },
+    {
+      "question": "¿Convierte el voltaje de 230V a 110V en la toma AC frontal?",
+      "answer": "No. Al igual que el resto de adaptadores universales de viaje, no transforma el voltaje de la toma AC. Solo debes enchufar aparatos multivoltaje (100-240V)."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-nano-travel-adapter-5-en-1-analisis",
+    "epicka-ta-105-max-75w-gan-adaptador-viaje-analisis",
+    "mejores-adaptadores-enchufe-universales-viaje",
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis"
+  ]
+}

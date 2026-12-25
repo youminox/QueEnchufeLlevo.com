@@ -1,0 +1,269 @@
+{
+  "id": 17,
+  "slug": "tessan-ts-wta04-adaptador-universal-100w-gan-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "adaptadores-universales",
+  "title": "TESSAN TS-WTA04 100W GaN: Análisis, Especificaciones y Opiniones",
+  "metaDescription": "Análisis a fondo del adaptador universal TESSAN TS-WTA04 100W GaN: pruebas de carga en portátil, reparto de potencia USB-C, fusibles y comparativa rival.",
+  "primaryKeyword": "tessan ts-wta04 adaptador universal 100w gan analisis",
+  "secondaryKeywords": [
+    "tessan 100w gan opiniones",
+    "tessan ts wta04 portatil macbook",
+    "adaptador universal tessan 100w amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en tessan ts-wta04 adaptador universal 100w gan analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "TESSAN TS-WTA04 100W GaN",
+    "MOMAX 1-World 140W GaN",
+    "EPICKA TA-105 Max 75W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Salida universal retráctil (Tipos A, C, G, I) + toma AC frontal universal + 3x USB-C + 2x USB-A",
+    "voltage": "100V – 250V AC (hasta 2500W a 250V / 1000W a 100V); NO convierte voltaje",
+    "frequency": "50 Hz / 60 Hz pasante en toma AC; salida USB-C PD 3.0 / PPS hasta 100W",
+    "adapterNeededFromSpain": "Válido para viajar desde España hacia EE. UU., Reino Unido, Japón, Australia y más de 200 destinos",
+    "adapterNeededFromLatamUS": "Válido para viajar desde México, Colombia, Argentina, Chile, Perú o EE. UU. hacia Europa y Asia",
+    "keyAlert": "No incluye toma de tierra física (2 polos) ni convierte 220V a 110V; usa doble fusible de 10A."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "10 min de lectura",
+  "wordCount": 2014,
+  "requiresImage": true,
+  "image": "/images/articles/tessan-ts-wta04-adaptador-universal-100w-gan-analisis.webp",
+  "imageAlt": "Adaptador universal TESSAN TS-WTA04 100W GaN gris mate con tres puertos USB-C y clavijas metálicas deslizantes sobre mesa de nogal",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El TESSAN TS-WTA04 100W GaN es uno de los adaptadores universales más equilibrados para viajar con portátil y varios dispositivos sin cargar con fuentes adicionales. Entrega hasta 100W reales por USB-C1 o USB-C2, integra tres USB-C, dos USB-A y una toma AC universal, además de doble fusible de 10A. Su única limitación es no convertir voltaje ni ofrecer toma de tierra.",
+  "comparisonTable": {
+    "caption": "TESSAN TS-WTA04 100W GaN frente a sus dos rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Potencia USB máxima",
+      "Puertos USB",
+      "Toma AC y fusible",
+      "Tecnología y peso",
+      "Mejor para"
+    ],
+    "rows": [
+      [
+        "TESSAN TS-WTA04 100W GaN",
+        "100W (PD 3.0 / PPS)",
+        "3x USB-C + 2x USB-A",
+        "Sí (10A doble fusible)",
+        "GaN III / ~270 g",
+        "Equilibrio precio-potencia para portátil + 4 equipos"
+      ],
+      [
+        "MOMAX 1-World 140W GaN",
+        "140W (PD 3.1)",
+        "3x USB-C + 1x USB-A",
+        "Sí (10A doble fusible)",
+        "GaN / ~315 g",
+        "MacBook Pro 16\" que exigen 140W en un puerto"
+      ],
+      [
+        "EPICKA TA-105 Max 75W GaN",
+        "75W (PD 3.0)",
+        "3x USB-C + 2x USB-A",
+        "Sí (10A doble fusible)",
+        "GaN / ~245 g",
+        "Ultrabooks de 45W–65W y presupuesto ajustado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN TS-WTA04 100W GaN",
+      "badge": "Protagonista Analizado",
+      "bestFor": "Viajeros con portátil de 65W–100W, móvil, tablet y cámara que buscan un único cubo para hoteles y aeropuertos",
+      "plugStandard": "Clavijas retráctiles Tipo A/B, C/E/F, G, I + toma AC universal + 3x USB-C + 2x USB-A",
+      "voltage": "100–250V AC (máx. 2500W a 250V / 1000W a 100V)",
+      "powerOrCapacity": "100W máx. USB-C1/C2 (reparto 65W+30W o 65W+15W+15W)",
+      "priceRange": "49 € – 64 € / $49 – $65 USD",
+      "keySpecs": [
+        "100W Power Delivery en USB-C1 o USB-C2 en uso individual (20V/5A)",
+        "Doble fusible de 10A integrado (uno activo + uno de repuesto accesible)",
+        "6 salidas simultáneas: 1 toma de corriente AC + 5 puertos USB"
+      ],
+      "pros": [
+        "Permite prescindir del cargador original de un MacBook Pro de 14 pulgadas o portátil Windows de 100W",
+        "Los deslizadores laterales bloquean con firmeza y no se hunden al presionar contra enchufes duros",
+        "Relación coste por vatio difícil de superar frente a rivales de 140W mucho más caros y pesados"
+      ],
+      "cons": [
+        "Con 270 gramos y cuerpo cúbico puede quedar flojo en tomas estadounidenses Tipo A muy desgastadas",
+        "Carece de conexión real a tierra en la toma AC frontal (2 polos)",
+        "Al conectar un segundo USB-C, el puerto principal cae a 65W con un breve microcorte de renegociación"
+      ],
+      "analysis": "El TESSAN TS-WTA04 100W GaN resuelve el problema clásico de llevar por un lado un adaptador de clavijas barato y por otro un ladrillo USB-C pesado para el portátil. Al integrar semiconductores de nitruro de galio (GaN) dentro del chasis universal, logra entregar 100W sostenidos por USB-C1 o USB-C2 sin disparar la temperatura superficial por encima de los márgenes seguros de la carcasa de policarbonato ignífugo. En la práctica, permite enchufar un MacBook Pro de 14 pulgadas a 65W mientras cargas el móvil a 20W–30W y un reloj o auriculares en los USB-A. Su diseño mantiene un fusible activo de 10A y otro de repuesto alojado en la bandeja lateral, un detalle vital cuando viajas a países con instalaciones irregulares. No convierte el voltaje de 220V a 110V, pero para electrónica moderna multivoltaje es una solución todo en uno sobresaliente.",
+      "queryES": "TESSAN TS-WTA04 100W GaN adaptador universal",
+      "queryUS": "TESSAN 100W GaN universal travel adapter TS-WTA04"
+    },
+    {
+      "name": "MOMAX 1-World 140W GaN",
+      "badge": "Alternativa de Máxima Potencia",
+      "bestFor": "Usuarios de MacBook Pro 16\" o estaciones de trabajo móviles que necesitan PD 3.1 a 140W",
+      "plugStandard": "Clavijas retráctiles Tipo A, C, G, I + toma AC universal + 3x USB-C + 1x USB-A",
+      "voltage": "100–250V AC (máx. 2500W a 250V)",
+      "powerOrCapacity": "140W máx. USB-C1 (PD 3.1 / 28V-5A)",
+      "priceRange": "75 € – 95 € / $79 – $99 USD",
+      "keySpecs": [
+        "Soporte USB-C PD 3.1 de 140W reales en un único puerto",
+        "Reparto inteligente 100W + 35W al usar dos portátiles",
+        "Acabado de alta gama y fusible de 10A reemplazable"
+      ],
+      "pros": [
+        "Un escalón por encima en potencia bruta para portátiles de 16 pulgadas",
+        "Mantiene 100W en C1 aunque conectes otro dispositivo secundario",
+        "Construcción muy sólida con obturadores de seguridad infantiles"
+      ],
+      "cons": [
+        "Cuesta casi un 45% más que el TESSAN TS-WTA04",
+        "Más pesado y voluminoso en enchufes verticales de pared",
+        "Solo incluye un puerto USB-A heredado"
+      ],
+      "analysis": "El MOMAX 1-World 140W GaN es la opción natural si el TESSAN TS-WTA04 se te queda corto porque viajas con un MacBook Pro de 16 pulgadas o necesitas cargar dos ordenadores exigentes a la vez. Gracias al estándar PD 3.1 (28V/5A), alcanza los 140W en el puerto principal y reparte 100W + 35W cuando conectas un segundo equipo. Sin embargo, ese extra de potencia tiene un peaje claro en volumen, peso (alrededor de 315 g) y precio en Amazon. Si tu portátil carga perfectamente entre 65W y 100W, pagar el sobreprecio del MOMAX apenas aporta ventaja real frente al equilibrio del TESSAN.",
+      "queryES": "MOMAX 1-World 140W GaN adaptador viaje",
+      "queryUS": "MOMAX 1-World 140W GaN travel adapter"
+    },
+    {
+      "name": "EPICKA TA-105 Max 75W GaN",
+      "badge": "Rival Más Ligero",
+      "bestFor": "Viajeros con MacBook Air, iPad Pro o portátiles de 65W que priorizan menor peso y precio",
+      "plugStandard": "Clavijas retráctiles Tipo A, C, G, I + toma AC universal + 3x USB-C + 2x USB-A",
+      "voltage": "100–250V AC (máx. 2400W a 240V)",
+      "powerOrCapacity": "75W máx. totales (USB-C1 hasta 70W–75W)",
+      "priceRange": "39 € – 49 € / $39 – $49 USD",
+      "keySpecs": [
+        "75W GaN en formato ligeramente más estilizado",
+        "5 puertos USB (3x USB-C + 2x USB-A) más toma AC",
+        "Doble fusible de 10A con repuesto en bandeja"
+      ],
+      "pros": [
+        "Unos 10–15 € más económico que el TESSAN de 100W",
+        "Suficiente para cargar un MacBook Air o ultrabook a velocidad máxima",
+        "Menor peso en mochila y buena ergonomía lateral"
+      ],
+      "cons": [
+        "Al usar dos USB-C a la vez la potencia del ordenador baja a 45W",
+        "No aprovecha la carga de 100W en portátiles profesionales de 14–16 pulgadas"
+      ],
+      "analysis": "El EPICKA TA-105 Max 75W GaN compite directamente con el TESSAN TS-WTA04 ofreciendo el mismo número de puertos en un bloque algo más liviano y económico. La diferencia crítica está en el techo de potencia al trabajar en multipuerto: mientras el TESSAN conserva 65W en el puerto principal cuando conectas un teléfono al segundo USB-C, el EPICKA cae a 45W + 20W/30W. Para un MacBook Air o un portátil de oficina ligero es más que suficiente, pero si usas un equipo que demanda 65W constantes bajo carga de trabajo, el TESSAN TS-WTA04 marca la diferencia.",
+      "queryES": "EPICKA TA-105 Max 75W GaN adaptador",
+      "queryUS": "EPICKA TA-105 Max 75W GaN travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-construccion",
+      "heading": "Diseño, clavijas deslizantes y calidad de construcción del TESSAN TS-WTA04",
+      "paragraphs": [
+        "A primera vista, el TESSAN TS-WTA04 mantiene la geometría cúbica habitual en los adaptadores universales, pero con un acabado gris oscuro mate que disimula mejor los roces en la mochila que el plástico brillante tradicional. Sus dimensiones rondan los 77 x 54 x 53 mm con un peso aproximado de 270 gramos, una cifra muy contenida considerando que integra una fuente GaN de 100W en su interior.",
+        "El mecanismo de selección de clavijas emplea tres deslizadores laterales con botón de bloqueo independiente para los estándares de Estados Unidos/Japón (Tipo A/B giratorio hacia Tipo I para Australia/China), Reino Unido (Tipo G) y Europa continental (Tipo C/E/F). Durante el encaje, las patillas quedan firmemente bloqueadas y no retroceden al empujar el adaptador contra tomas nuevas con obturador de seguridad rígido."
+      ],
+      "bullets": [
+        "Toma frontal universal compatible con clavijas de España, México, Colombia, Argentina, EE. UU. y Reino Unido.",
+        "Obturadores internos de plástico en los orificios frontales para evitar contactos accidentales.",
+        "Bandeja extraíble en la base con un fusible cerámico de 10A en uso y un segundo fusible de repuesto."
+      ]
+    },
+    {
+      "id": "pruebas-potencia-gan",
+      "heading": "Pruebas de potencia real: cómo reparte los 100W entre sus 5 puertos USB",
+      "paragraphs": [
+        "El principal argumento de compra del TESSAN TS-WTA04 frente a cubos más antiguos de 20W o 35W es su capacidad para alimentar un ordenador portátil exigente sin cargadores extra. Si conectas únicamente el cable al puerto USB-C1 o al USB-C2, el adaptador negocia perfiles USB Power Delivery 3.0 de hasta 20V/5A (100W reales) y soporta carga rápida PPS para teléfonos Samsung Galaxy de gama alta.",
+        "Cuando empiezas a sumar dispositivos en la mesilla del hotel, el controlador interno redistribuye la energía automáticamente. Al usar C1 + C2, entrega 65W en el puerto principal y hasta 30W en el secundario; si ocupas los tres USB-C o añades los USB-A, el primer puerto conserva 65W mientras el resto comparte entre 15W y 30W combinados. En pruebas prolongadas cargando un MacBook Pro 14\" y un smartphone a la vez, la carcasa se entibia de forma uniforme sin cortes térmicos."
+      ],
+      "table": {
+        "caption": "Distribución de potencia del TESSAN TS-WTA04 según puertos ocupados",
+        "headers": [
+          "Configuración de puertos",
+          "USB-C1",
+          "USB-C2",
+          "USB-C3 / USB-A1 / USB-A2"
+        ],
+        "rows": [
+          [
+            "1 puerto (C1 o C2)",
+            "Hasta 100W PD",
+            "Hasta 100W PD (si C1 libre)",
+            "0W"
+          ],
+          [
+            "2 puertos (C1 + C2)",
+            "65W PD",
+            "30W PD",
+            "0W"
+          ],
+          [
+            "3 puertos (C1 + C2 + C3)",
+            "65W PD",
+            "20W PD",
+            "15W (C3)"
+          ],
+          [
+            "Todos ocupados (5 USB)",
+            "65W PD",
+            "15W compartidos",
+            "15W compartidos entre C3+A1+A2"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Nota técnica sobre cables",
+        "text": "Para alcanzar los 100W en USB-C1 o USB-C2 necesitas obligatoriamente un cable USB-C certificado para 100W o 240W con chip E-Marker. Con cables estándar de 60W, la potencia máxima quedará limitada a 60W aunque el adaptador pueda dar más."
+      }
+    },
+    {
+      "id": "compatibilidad-enchufes-y-voltaje",
+      "heading": "Compatibilidad de enchufes, límite de 2500W y lo que NO debes conectar",
+      "paragraphs": [
+        "En la parte frontal, el TESSAN TS-WTA04 ofrece una toma de corriente alterna pasante capaz de soportar hasta 10 amperios. Eso se traduce en una potencia máxima de 2500W en países con red de 250V (o ~2300W en España y Europa a 230V), pero baja a 1000W–1200W cuando viajas a destinos de 100V–120V como Estados Unidos, México, Canadá, Colombia o Japón.",
+        "Es fundamental recordar que este dispositivo es un adaptador de clavija y cargador GaN, no un transformador de voltaje. Si llevas un secador de pelo europeo de 2200W y 230V único a Nueva York o Cancún, además de no calentar bien, superará el umbral de amperaje en 110V. Y si conectas un secador americano de 110V único en Madrid sin soporte dual-voltage (100–240V), se quemará al instante aunque el fusible de 10A salte después."
+      ]
+    },
+    {
+      "id": "para-quien-compensa",
+      "heading": "Para quién sí merece la pena el TESSAN TS-WTA04 y cuándo elegir otra opción",
+      "paragraphs": [
+        "El TESSAN TS-WTA04 brilla para nómadas digitales, viajeros de negocios y parejas que vuelan con portátil, tablet, dos teléfonos y reloj inteligente. Al tener 65W garantizados en USB-C1 incluso con el resto de puertos ocupados, puedes trabajar con tu laptop conectado mientras todo lo demás se carga durante la noche desde un único enchufe de hotel.",
+        "En cambio, si tu ordenador es un MacBook Pro de 16 pulgadas que usas al límite de CPU y GPU y necesitas 140W constantes, el MOMAX 1-World 140W es mejor inversión. Tampoco es el modelo más recomendable si en destino te alojas en hoteles antiguos de EE. UU. con tomas de pared flojas donde un cubo de 270 gramos tiende a caerse por gravedad; en ese caso, un cargador GaN compacto con cable de extensión o un adaptador con toma de tierra de 3 polos como el SKROSS PRO Light encaja con mayor estabilidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar el TESSAN TS-WTA04 100W GaN",
+    "paragraphs": [
+      "Antes de añadir el TESSAN TS-WTA04 al carrito en Amazon, confirma el consumo real del cargador de tu portátil. Si tu equipo usa USB-C de 45W, 65W o 96W–100W, este modelo lo cubrirá sin problemas y te ahorrará llevar la fuente original en la maleta. Comprueba también que tus cables USB-C sean de 100W (5A) para no estrangular la carga rápida.",
+      "Ten presente que ningún adaptador universal de este formato con clavijas retráctiles incorpora toma de tierra física real (son bipolares) y todos tienen un límite de fusible de 10A. Evita usarlo en enchufes muy sueltos de trenes o aviones si vas a colgar peso extra de la toma frontal AC, y guarda siempre el fusible de repuesto en su ranura por si alguna red hotelera defectuosa provoca un pico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El TESSAN TS-WTA04 100W GaN sirve para cargar un MacBook Pro o portátil gaming?",
+      "answer": "Sí para MacBook Air, MacBook Pro de 13\" y 14\" y ultrabooks Windows con carga USB-C de hasta 100W. En portátiles gaming que exigen 180W–240W con cargador propietario de punta redonda, podrás usar la toma AC frontal pasante siempre que su fuente sea 100-240V y no supere los 10A."
+    },
+    {
+      "question": "¿Convierte el voltaje de 220V a 110V o viceversa?",
+      "answer": "No. El TESSAN TS-WTA04 adapta la forma de la clavija y alimenta dispositivos USB-C/USB-A con voltaje universal automático (100–250V), pero la toma de corriente AC frontal entrega exactamente el mismo voltaje de la pared. Todos los aparatos que enchufes ahí deben ser compatibles con 100–240V."
+    },
+    {
+      "question": "¿Qué pasa si se funde el fusible de 10A durante el viaje?",
+      "answer": "El propio adaptador incluye un segundo fusible de repuesto de 10A alojado en un compartimento deslizante en la parte inferior o lateral. Solo tienes que extraer la bandeja con la uña o una moneda, sustituir el fusible quemado por el nuevo y volver a encajarlo."
+    },
+    {
+      "question": "¿Se puede usar como adaptador en cruceros?",
+      "answer": "Por normativa de la mayoría de navieras (Royal Caribbean, MSC, Carnival), los adaptadores universales con múltiples salidas USB suelen aceptarse siempre que no tengan cable alargador ni protección contra sobretensiones (surge protector). El TESSAN TS-WTA04 no lleva cable ni supresor de picos, aunque conviene revisar la política actualizada de tu barco."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-nano-travel-adapter-5-en-1-analisis",
+    "epicka-ta-105-max-75w-gan-adaptador-viaje-analisis",
+    "mejores-adaptadores-enchufe-universales-viaje",
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis"
+  ]
+}

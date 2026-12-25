@@ -1,0 +1,210 @@
+{
+  "id": 52,
+  "slug": "que-enchufe-se-usa-en-portugal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Portugal: Tipo F y C (230V) para Viajeros de Latam y España",
+  "metaDescription": "Descubre que enchufe se usa en portugal: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en portugal",
+  "secondaryKeywords": [
+    "adaptador enchufe portugal",
+    "voltaje en portugal",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en portugal con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa Tipo E/F",
+    "EPICKA TA-105 Universal"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo F (Schuko) y compatible con Tipo C (Europlug)",
+    "voltage": "230 V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "NO necesitas adaptador (Portugal y España comparten exactamente el mismo sistema eléctrico)",
+    "adapterNeededFromLatamUS": "SÍ necesitas adaptador Tipo C o Tipo F desde México, EE. UU., Colombia, Perú, Argentina y para clavijas Tipo L de Chile",
+    "keyAlert": "Si viajas desde México, Colombia, Perú o EE. UU. (110V–127V), comprueba que tus aparatos de calor soporten 230V para evitar que se quemen."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "7 min de lectura",
+  "wordCount": 1291,
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ],
+  "directAnswer": "En Portugal se utilizan enchufes de Tipo F (Schuko, con dos clavijas redondas de 4,8 mm y toma de tierra lateral) y de Tipo C (Europlug plano de dos patillas de 4 mm). La corriente eléctrica funciona a 230V y 50 Hz. Quienes viajan desde España no necesitan adaptador; los viajeros de México, Colombia, Argentina, Chile, Perú o EE. UU. necesitan adaptador de clavija y verificar el voltaje en secadores o planchas.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad para viajar a Portugal según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe local",
+      "Voltaje local",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo F / C",
+        "230V / 50Hz",
+        "No (compatibilidad total)",
+        "No"
+      ],
+      [
+        "México",
+        "Tipo A / B",
+        "127V / 60Hz",
+        "Sí (Adaptador Tipo F o C)",
+        "Solo en aparatos térmicos de 110V–127V únicamente"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B",
+        "110V / 60Hz",
+        "Sí (Adaptador Tipo F o C)",
+        "Solo en secadores, planchas o rizadores de 110V"
+      ],
+      [
+        "Argentina",
+        "Tipo I (y C antiguo)",
+        "220V / 50Hz",
+        "Sí (de Tipo I a Tipo F/C)",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Chile",
+        "Tipo C / L",
+        "220V / 50Hz",
+        "No en cargadores Tipo C; Sí en clavijas Tipo L de 3 patillas",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C",
+        "220V / 60Hz",
+        "Sí para clavijas planas A/B; No para Tipo C",
+        "No (salvo motores antiguos sensibles a 50Hz)"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B",
+        "120V / 60Hz",
+        "Sí (Adaptador Tipo F o C)",
+        "Sí en electrodomésticos de 120V únicamente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa Tipo E/F",
+      "badge": "Mejor para Lisboa y Oporto",
+      "bestFor": "Viajeros de Latinoamérica y EE. UU. que visitan Portugal y España en un mismo itinerario",
+      "plugStandard": "Entrada universal a salida Schuko Tipo E/F",
+      "voltage": "100V – 250V (solo adaptador)",
+      "powerOrCapacity": "2500W–3600W AC + puertos USB integrados",
+      "priceRange": "13 € – 17 € / $14 – $18",
+      "keySpecs": [
+        "Clavija Schuko Tipo E/F que encaja con firmeza en los tomacorrientes empotrados portugueses",
+        "Puertos USB-A y USB-C adicionales para cargar móvil y power bank a la vez",
+        "Compatible con clavijas americanas Tipo A y Tipo B (con tierra)"
+      ],
+      "pros": [
+        "Mucho más estable y compacto que un cubo universal con deslizadores",
+        "Te sirve exactamente igual si cruzas la frontera hacia España o Francia",
+        "Permite conectar el cargador de la laptop mientras recargas dos teléfonos"
+      ],
+      "cons": [
+        "No funciona si tu ruta continúa hacia Reino Unido o Irlanda",
+        "No reduce el voltaje de 230V a 110V"
+      ],
+      "analysis": "Si vuelas desde México, Colombia, Argentina o Estados Unidos a Lisboa, Oporto o el Algarve, este adaptador dedicado Tipo E/F de TESSAN es la solución más fiable y barata. A diferencia de los adaptadores planos sin cuerpo circular, su base Schuko encaja dentro del hueco redondo de los enchufes portugueses, evitando que el peso del cargador de tu laptop tire de las patillas hacia abajo. Además, al incorporar puertos USB en la parte frontal, aprovechas un único tomacorriente del hotel para tener listos todos tus dispositivos cada mañana.",
+      "queryES": "TESSAN adaptador enchufe europeo tipo E F",
+      "queryUS": "TESSAN European travel plug adapter Type E F"
+    },
+    {
+      "name": "EPICKA TA-105 Universal",
+      "badge": "Si combinas Portugal con Reino Unido",
+      "bestFor": "Viajeros con escalas en Londres o rutas multidestino por Europa y América",
+      "plugStandard": "Tipos A, C, G, I integrados + toma AC universal",
+      "voltage": "100V – 240V",
+      "powerOrCapacity": "2000W AC (8A) + 4 USB-A + 1 USB-C",
+      "priceRange": "18 € – 24 € / $19 – $25",
+      "keySpecs": [
+        "Cinco salidas USB en total para cargar varios dispositivos simultáneamente",
+        "Clavija retráctil europea Tipo C compatible con todos los enchufes de Portugal",
+        "Fusible de 8A con repuesto incluido en el lateral"
+      ],
+      "pros": [
+        "Si haces escala en Londres (Tipo G) o viajas después a Asia, no necesitas otro adaptador",
+        "Muy fácil de usar con deslizadores laterales independientes",
+        "Ahorra llevar múltiples cargadores de pared en la maleta"
+      ],
+      "cons": [
+        "Su clavija europea es Tipo C sin toma de tierra (bipolar) y queda algo más suelta que un Schuko",
+        "Límite de 8A (hasta 1840W a 230V)"
+      ],
+      "analysis": "Para quienes aprovechan un vuelo transatlántico con escala en Reino Unido o planean recorrer varios continentes, el EPICKA TA-105 Universal ofrece la flexibilidad de cubrir más de 150 países en un solo bloque. En Portugal despliegas la clavija europea Tipo C y obtienes al instante cinco puertos USB para tu celular, cámara y reloj, más la toma frontal para el ordenador portátil. Eso sí, en apartamentos antiguos de Alfama o el centro de Oporto con tomas de pared algo holgadas, conviene conectar el EPICKA en enchufes horizontales o en la mesita de noche para evitar que cabecee.",
+      "queryES": "EPICKA TA-105 adaptador viaje universal",
+      "queryUS": "EPICKA universal travel adapter TA-105"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué enchufes hay en Portugal: Tipo F (Schuko) y Tipo C en todo el país",
+      "paragraphs": [
+        "Portugal utiliza exactamente el mismo estándar eléctrico que España, Alemania y la mayor parte de Europa continental. En hoteles, alojamientos locales, cafeterías y aeropuertos como el de Lisboa (Humberto Delgado) o Oporto encontrarás tomas Tipo F (Schuko) con hueco redondo profundo, dos orificios de 4,8 mm y clips laterales de toma de tierra.",
+        "También es frecuente ver tomas Tipo C (Europlug) en lámparas o edificios antiguos rehabilitados. Ambas son totalmente compatibles entre sí para cargadores de teléfono móvil, cámaras y pequeños electrodomésticos con clavija plana europea de dos patillas de 4 mm. Las islas de Madeira y Azores siguen exactamente la misma norma sin excepciones."
+      ],
+      "callout": {
+        "label": "Viajeros desde España y Brasil",
+        "text": "Si viajas desde España, no compres ningún adaptador: todo funciona directo. Si viajas desde Brasil, ten en cuenta que aunque la clavija brasileña Tipo N se parece al Tipo C europeo, las tomas brasileñas de 20A (patillas de 4,8 mm con tercer pin central) NO entran en Portugal sin adaptador."
+      }
+    },
+    {
+      "heading": "Voltaje (230V) y frecuencia (50Hz): cuidado con los secadores de América",
+      "paragraphs": [
+        "La red portuguesa opera a 230 voltios y 50 hercios. Si viajas desde Argentina, Chile, Uruguay o Perú, tus equipos ya trabajan a 220V y no sufrirán ningún daño por diferencia de tensión; únicamente necesitarás cambiar la forma física de la clavija (por ejemplo, de Tipo I argentino o Tipo A/B peruano a Tipo F/C europeo).",
+        "En cambio, si vienes de México (127V), Colombia (110V), Ecuador (120V) o Estados Unidos (120V), debes revisar la etiqueta de cada aparato antes de enchufarlo. Los cargadores de celulares, laptops, Nintendo Switch y cámaras fotográficas indican '100–240V' y funcionan sin problemas con un adaptador simple. Por el contrario, los secadores de pelo, planchas de ropa o rizadores diseñados solo para 110V–120V se quemarán en segundos al recibir los 230V portugueses."
+      ],
+      "bullets": [
+        "Móviles, tablets y portátiles: 100 % compatibles en voltaje, solo requieren adaptador de clavija desde América.",
+        "Planchas GHD modernas: la mayoría son bitensión universal (110–240V), pero compruébalo en el cable.",
+        "Secadores Dyson de EE. UU./México: son de voltaje único (120V) y no deben usarse en Portugal."
+      ]
+    },
+    {
+      "heading": "Enchufes en trenes Alfa Pendular y alojamientos históricos",
+      "paragraphs": [
+        "Si te desplazas entre Lisboa, Coímbra y Oporto en los trenes rápidos Alfa Pendular o Intercidades de Comboios de Portugal, dispondrás de enchufes Tipo F estándar junto a los asientos. En casas tradicionales o apartamentos antiguos del centro de Lisboa es habitual que haya pocos tomacorrientes por habitación, por lo que llevar un adaptador con 2 o 3 puertos USB integrados te ahorrará tener que turnar la carga del móvil y la batería externa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador si viajo desde España a Portugal?",
+      "answer": "No. España y Portugal comparten idénticos enchufes (Tipo F Schuko y Tipo C) y el mismo voltaje de 230V a 50 Hz. Puedes usar todos tus cargadores, regletas y secadores españoles directamente sin adaptador."
+    },
+    {
+      "question": "¿Sirve el mismo adaptador para Portugal y España desde México o Colombia?",
+      "answer": "Sí. Un adaptador europeo Tipo C o Tipo F (Schuko) funciona exactamente igual en Portugal, España, Francia, Alemania e Italia. No necesitas comprar adaptadores distintos si haces una ruta por la Península Ibérica."
+    },
+    {
+      "question": "¿Qué hago si mi plancha de pelo es de 110V y viajo a Lisboa?",
+      "answer": "Lo más recomendable es dejarla en casa y utilizar el secador del hotel o comprar una plancha económica de viaje bitensión (100–240V). Los convertidores de voltaje capaces de soportar 1500W–2000W son muy pesados y suelen dañar la electrónica de las planchas modernas."
+    },
+    {
+      "question": "¿Funcionan las clavijas chilenas en Portugal?",
+      "answer": "Los cargadores de móvil chilenos con dos patillas redondas (Tipo C) entran directamente en Portugal. Sin embargo, los cables de portátil o regletas chilenas con tres patillas en línea (Tipo L) no caben en los enchufes portugueses y requieren un adaptador a Tipo F."
+    }
+  ]
+}

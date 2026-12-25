@@ -1,0 +1,222 @@
+{
+  "id": 66,
+  "slug": "que-enchufe-se-usa-en-belgica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Bélgica y Bruselas: Tipo E (Tierra Sobresaliente) y C",
+  "metaDescription": "Descubre que enchufe se usa en belgica: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en belgica",
+  "secondaryKeywords": [
+    "adaptador enchufe belgica",
+    "voltaje en belgica",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en belgica con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa Tipo E/F",
+    "EPICKA European Travel Plug"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C y Tipo E",
+    "voltage": "230V",
+    "frequency": "50Hz",
+    "adapterNeededFromSpain": "No (las clavijas C y F híbridas encajan directo)",
+    "adapterNeededFromLatamUS": "Sí (obligatorio para México, Colombia, EE. UU., Argentina, Chile y Perú salvo Europlug C sin tierra)",
+    "keyAlert": "El Tipo E tiene un pin macho de toma a tierra que sobresale de la pared; evita adaptadores Tipo F antiguos sin orificio central."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1516,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Bélgica, incluida Bruselas, Brujas y Amberes, se utilizan enchufes Tipo C (Europlug de dos clavijas redondas de 4 mm) y Tipo E (dos clavijas redondas de 4,8 mm con un pin de tierra macho que sobresale de la base de pared). El suministro eléctrico opera a 230V y 50Hz. Si viajas desde España no necesitas adaptador; desde América Latina o EE. UU. sí requerirás adaptador.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica y de clavijas para viajar a Bélgica según país de origen",
+    "headers": [
+      "País de origen",
+      "Clavijas habituales",
+      "¿Necesitas adaptador?",
+      "Voltaje y frecuencia origen vs. Bélgica",
+      "Recomendación técnica"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C y F (Schuko)",
+        "No (el Schuko moderno CEE 7/7 es híbrido E/F)",
+        "230V / 50Hz -> 230V / 50Hz",
+        "Enchufas directo; revisa solo regletas antiguas sin hueco central"
+      ],
+      [
+        "México",
+        "Tipo A y B (planas)",
+        "Sí, obligatorio",
+        "127V / 60Hz -> 230V / 50Hz",
+        "Adaptador a Tipo E/F; usa convertidor solo en secadores de 120V"
+      ],
+      [
+        "Colombia",
+        "Tipo A y B (planas)",
+        "Sí, obligatorio",
+        "110V / 60Hz -> 230V / 50Hz",
+        "Adaptador Tipo E; verifica etiqueta 100-240V en planchas o rizadores"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A y B (planas)",
+        "Sí, obligatorio",
+        "120V / 60Hz -> 230V / 50Hz",
+        "Adaptador con toma a tierra (CEE 7/7) para laptops y cargadores"
+      ],
+      [
+        "Argentina",
+        "Tipo I (oblicuas) y C",
+        "Sí para Tipo I / No para Tipo C",
+        "220V / 50Hz -> 230V / 50Hz",
+        "Adaptador a Tipo E para laptops Tipo I; voltaje totalmente compatible"
+      ],
+      [
+        "Chile",
+        "Tipo C y L (3 en línea)",
+        "Sí para Tipo L / No para Tipo C",
+        "220V / 50Hz -> 230V / 50Hz",
+        "El Tipo L no entra en Bélgica; lleva adaptador Tipo E/F con tierra"
+      ],
+      [
+        "Perú",
+        "Tipo A, B y C",
+        "Sí para A y B / No para C",
+        "220V / 60Hz -> 230V / 50Hz",
+        "Adaptador a Tipo E para clavijas planas; la frecuencia 50Hz no afecta a USB"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa Tipo E/F (TS-161-DE)",
+      "badge": "Más fiable para Bélgica y UE",
+      "bestFor": "Viajeros desde México, Colombia, EE. UU., Argentina o Chile que visitan Bruselas y Europa continental",
+      "plugStandard": "Entrada universal a salida CEE 7/7 (híbrida Tipo E/F con orificio de tierra)",
+      "voltage": "Soporta 100V-250V (no convierte voltaje)",
+      "powerOrCapacity": "2500W máx. (10A) + 2 puertos USB-A y 1 USB-C",
+      "priceRange": "15€ - 22€ / $16 - $24 USD",
+      "keySpecs": [
+        "Orificio central receptor para el pin de tierra Tipo E belga",
+        "Toma CA frontal + puertos USB integrados (hasta 15W USB-C)",
+        "Tamaño compacto sin bloqueo de tomas adyacentes"
+      ],
+      "pros": [
+        "Encaja con total firmeza en las cajas empotradas francesas y belgas Tipo E",
+        "Permite conectar un portátil con clavija Tipo B o I sin perder toma a tierra",
+        "Añade carga USB nocturna para celular y reloj sin ocupar otro enchufe de hotel"
+      ],
+      "cons": [
+        "No incluye carga rápida Power Delivery para laptops por USB-C",
+        "No reduce de 230V a 110V para electrodomésticos de motor sencillo"
+      ],
+      "analysis": "El TESSAN TS-161-DE resuelve el problema clásico de los adaptadores genéricos baratos en Bélgica: incluye la cavidad metálica central para alojar el pin macho sobresaliente del tomacorriente Tipo E. Su clavija híbrida CEE 7/7 sirve tanto en Bruselas y París como en Alemania, España o Países Bajos, manteniendo una sujeción mecánica sólida que evita caídas en enchufes verticales desgastados.",
+      "queryES": "TESSAN adaptador enchufe europeo tipo E F USB C",
+      "queryUS": "TESSAN European travel plug adapter Type E F"
+    },
+    {
+      "name": "EPICKA European Travel Plug (TA-101 / Tipo E/F)",
+      "badge": "Compacto multipuerto",
+      "bestFor": "Equipaje ligero con móvil, cámara y cargador de portátil multivoltaje",
+      "plugStandard": "Salida europea CEE 7/7 compatible con Tipo C, E y F",
+      "voltage": "100V-240V (adaptador pasivo de clavija)",
+      "powerOrCapacity": "2500W en toma CA + USB-C PD 20W y USB-A",
+      "priceRange": "18€ - 25€ / $18 - $26 USD",
+      "keySpecs": [
+        "Diseño cubo con toma de corriente universal y toma a tierra real",
+        "Carga rápida USB-C de 20W para iPhone y Android",
+        "Carcasa ignífuga de policarbonato con obturadores de seguridad"
+      ],
+      "pros": [
+        "Excelente relación tamaño-potencia para habitaciones de hotel con pocas tomas",
+        "Compatible con clavijas planas americanas, australianas/argentinas e italianas/chilenas",
+        "Mantiene la conexión a tierra activa en tomas Tipo E belgas"
+      ],
+      "cons": [
+        "Los 20W del USB-C se quedan cortos para alimentar un portátil en uso",
+        "En regletas muy juntas puede tapar el interruptor lateral si es ancho"
+      ],
+      "analysis": "Para quienes viajan a Bélgica desde Latinoamérica o Norteamérica con varios dispositivos pequeños, el adaptador europeo de EPICKA ofrece un punto medio muy práctico. A diferencia de los bloques universales deslizantes que a veces bailan dentro del hueco redondo belga, esta pieza fija encaja al ras con el borde de la caja Tipo E y suma 20W por USB-C.",
+      "queryES": "EPICKA adaptador enchufe europa tipo E F",
+      "queryUS": "EPICKA European travel plug adapter Type E F"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-de-clavija-belgica",
+      "heading": "Tipos de enchufe en Bélgica: cómo funciona el estándar Tipo E frente al Tipo C",
+      "paragraphs": [
+        "Al entrar en un hotel de Bruselas, un apartamento en Gante o un vagón de tren de la SNCB, te encontrarás casi siempre con el tomacorriente Tipo E (norma francesa/belga). Físicamente es un receptáculo redondo y hundido con dos orificios hembra de 4,8 mm separados por 19 mm y una varilla metálica macho de toma a tierra que sobresale en la parte superior central.",
+        "Junto al Tipo E convive el enchufe Tipo C (Europlug), el clásico conector plano hexagonal con dos patas redondas finas de 4 mm y sin tierra. Cualquier cargador de móvil o cámara con clavija Tipo C entra sin esfuerzo en los enchufes belgas, pero los aparatos que requieren conexión a tierra —como muchos cargadores de laptop o planchas— necesitan una clavija compatible con ese pin saliente."
+      ],
+      "bullets": [
+        "Tipo E (CEE 7/5): clavija estándar en viviendas, oficinas y hoteles de toda Bélgica.",
+        "Tipo C (CEE 7/16): compatible al 100 % en cualquier base Tipo E para dispositivos de bajo consumo (hasta 2,5 A).",
+        "Híbrido CEE 7/7: la clavija redonda moderna de España y Alemania que combina ranuras laterales (Tipo F) y orificio central (Tipo E)."
+      ]
+    },
+    {
+      "id": "voltaje-frecuencia-riesgos",
+      "heading": "Voltaje y frecuencia en Bélgica: ¿necesitas adaptador o transformador?",
+      "paragraphs": [
+        "La red eléctrica belga distribuye corriente alterna a 230V y una frecuencia de 50Hz, exactamente los mismos valores nominales que España, Argentina, Chile o gran parte de Europa. Para los viajeros europeos, chilenos, argentinos y peruanos (220V), no existe riesgo de sobrecarga por voltaje.",
+        "El cuidado real recae sobre quienes vuelan desde México, Colombia, Centroamérica, Caribe o Estados Unidos (110V-127V a 60Hz). Tus cargadores de celular, tablet, cámara y portátil suelen indicar en la etiqueta 'INPUT: 100-240V ~ 50/60Hz': eso confirma que son multivoltaje y solo piden un adaptador físico de clavija, nunca un convertidor pesado."
+      ],
+      "callout": {
+        "label": "Alerta técnica de voltaje",
+        "text": "Si tu etiqueta indica únicamente '120V ~ 60Hz' (frecuente en secadores de pelo, planchas de ropa, cepillos eléctricos baratos o rizadores de EE. UU. y México), conectarlo en Bélgica con un simple adaptador de clavija quemará la resistencia en segundos."
+      }
+    },
+    {
+      "id": "matriz-viajeros-espana-latam",
+      "heading": "Viajar a Bélgica desde España frente a América Latina y EE. UU.",
+      "paragraphs": [
+        "Si sales desde España, la respuesta práctica es que no necesitas comprar adaptador. Casi todos los enchufes gruesos modernos de España (CEE 7/7) incorporan el orificio hembra en el centro precisamente para acoplarse al pin macho belga y francés. El único tropiezo ocasional ocurre con regletas o cargadores muy antiguos puramente Schuko (CEE 7/4) sin agujero central, que chocarían contra la patilla de tierra de la pared.",
+        "Si viajas desde México, Colombia o Estados Unidos con clavijas planas Tipo A y B, o desde Argentina (Tipo I) y Chile (Tipo L), el adaptador de entrada universal a salida europea CEE 7/7 es indispensable. En hoteles históricos de Brujas o Amberes los enchufes junto a la cama suelen escasear, por lo que llevar un adaptador con salidas USB adicionales te ahorrará cargar con múltiples ladrillos."
+      ]
+    },
+    {
+      "id": "secadores-dyson-portatiles-belgica",
+      "heading": "Secadores, planchas Dyson/GHD y portátiles en hoteles belgas",
+      "paragraphs": [
+        "Las herramientas térmicas de peluquería generan la mayoría de incidencias eléctricas en viajes transatlánticos. Las planchas GHD modernas suelen ser multivoltaje (110V-240V) y funcionan en Bélgica con solo adaptar la clavija, mientras que un secador Dyson Supersonic o Airwrap comprado en Estados Unidos o México está calibrado solo para 120V y no es compatible con la red de 230V europea ni siquiera con convertidores ligeros de viaje.",
+        "En cuanto a ordenadores portátiles, prácticamente el 100 % de las fuentes de alimentación actuales de Apple, Lenovo, Dell o HP aceptan de 100V a 240V. Solo asegúrate de que el adaptador a Tipo E que elijas soporte al menos 10A y ofrezca contacto firme para el pin de tierra si el cable de tu laptop lleva tercera clavija."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el enchufe de España en Bélgica y Bruselas?",
+      "answer": "Sí, en la inmensa mayoría de casos. Las clavijas finas Tipo C entran directo y los enchufes gruesos modernos españoles (estándar híbrido CEE 7/7) tienen un orificio central diseñado para encajar en el pin de tierra sobresaliente de los tomacorrientes Tipo E de Bélgica."
+    },
+    {
+      "question": "¿Puedo usar un adaptador Tipo C plano para mi laptop de México o Colombia en Bélgica?",
+      "answer": "Solo si el cargador de tu laptop tiene dos patas planas (Tipo A) y es de bajo amperaje. Si tu portátil tiene clavija de tres patas con tierra (Tipo B) o consume más de 65W, usa un adaptador CEE 7/7 con toma a tierra para evitar chispazos o holgura en la pared."
+    },
+    {
+      "question": "¿Hay diferencia entre el enchufe de Bélgica y el de Países Bajos o Alemania?",
+      "answer": "Sí: Bélgica y Francia usan Tipo E (pin de tierra macho en la pared), mientras que Alemania, España y Países Bajos usan Tipo F (dos clips de tierra laterales). Por eso conviene comprar un adaptador híbrido CEE 7/7, que funciona en todos ellos sin cambiar de pieza."
+    },
+    {
+      "question": "¿Qué pasa si conecto una plancha o secador de 110V en Bélgica sin convertidor?",
+      "answer": "Al recibir 230V en lugar de 110V-120V, el aparato recibirá casi cuatro veces más potencia térmica de la diseñada, provocando sobrecalentamiento inmediato, olor a quemado, disparo del térmico del hotel o daño irreversible del motor."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

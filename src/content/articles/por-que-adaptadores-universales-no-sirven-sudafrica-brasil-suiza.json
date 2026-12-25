@@ -1,0 +1,187 @@
+{
+  "id": 146,
+  "slug": "por-que-adaptadores-universales-no-sirven-sudafrica-brasil-suiza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Por Qué tu Adaptador Universal Falla en Sudáfrica (Tipo M), Brasil (Tipo N) y Suiza (Tipo J)",
+  "metaDescription": "Guía técnica clara y verificada sobre por que adaptadores universales no sirven sudafrica brasil suiza: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "por que adaptadores universales no sirven sudafrica brasil suiza",
+  "secondaryKeywords": [
+    "por que adaptadores universales",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre por que adaptadores universales no sirven sudafrica brasil suiza con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Sudáfrica Tipo M",
+    "Ceptics Brazil Type N Adapter"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo M (Sudáfrica) · Tipo N (Brasil) · Tipo J (Suiza)",
+    "voltage": "230V (ZA/CH) · 127V/220V (BR)",
+    "frequency": "50Hz (ZA/CH) · 60Hz (BR)",
+    "adapterNeededFromSpain": "Sí: Tipo M en Sudáfrica; Tipo C fino en Brasil/Suiza (o Tipo N/J con tierra)",
+    "adapterNeededFromLatamUS": "Sí: adaptador dedicado Tipo M, Tipo N o Tipo J según destino",
+    "keyAlert": "Los adaptadores universales deslizantes carecen de clavijas Tipo M y su carcasa choca con el hueco hexagonal empotrado de Brasil (Tipo N) y Suiza (Tipo J)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1208,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los adaptadores universales deslizantes fallan en Sudáfrica porque carecen de las tres gruesas clavijas redondas del estándar Tipo M (15A). En Brasil (Tipo N) y Suiza (Tipo J), el problema es mecánico: sus bases de pared están empotradas en un pozo hexagonal donde la carcasa ancha de un bloque universal choca antes de hacer contacto.",
+  "comparisonTable": {
+    "caption": "Por qué falla un adaptador universal estándar en Sudáfrica, Brasil y Suiza y qué solución usar",
+    "headers": [
+      "País y estándar IEC",
+      "Voltaje y frecuencia",
+      "Motivo técnico del fallo universal",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Sudáfrica (Tipo M / SANS 164-1)",
+        "230V · 50Hz",
+        "Clavijas gigantes (8,7 mm tierra; 7,1 mm fase/neutro) ausentes en bloques deslizantes",
+        "Adaptador dedicado Tipo M de 15A"
+      ],
+      [
+        "Brasil (Tipo N / NBR 14136)",
+        "127V o 220V · 60Hz",
+        "Toma empotrada en pozo hexagonal; los pines 10A/20A y el cuerpo ancho no entran",
+        "Adaptador dedicado Tipo N o clavija fina Tipo C (sin tierra)"
+      ],
+      [
+        "Suiza (Tipo J / SEV 1011)",
+        "230V · 50Hz",
+        "Toma empotrada hexagonal y pin de tierra desplazado; bloquea enchufes Schuko y universales",
+        "Adaptador dedicado Tipo J de 3 clavijas o Europlug Tipo C fino"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Sudáfrica Tipo M",
+      "badge": "Imprescindible para Sudáfrica",
+      "bestFor": "Viajeros a Sudáfrica, Namibia o Lesoto que necesitan conectar portátiles, cámaras y regletas con toma de tierra",
+      "plugStandard": "Tipo M (SANS 164-1) entrada universal / Schuko",
+      "voltage": "100V–250V (solo adaptador, no convierte voltaje)",
+      "powerOrCapacity": "Hasta 3.250W (13A–15A) + puertos USB según versión",
+      "priceRange": "14 € – 22 € / $15 – $24 USD",
+      "keySpecs": [
+        "Tres clavijas redondas gruesas homologadas para tomas Tipo M",
+        "Entrada frontal compatible con enchufes europeos Schuko y americanos",
+        "Puertos USB-A / USB-C integrados para cargar el móvil sin ocupar el enchufe",
+        "Carcasa ignífuga de policarbonato resistente a 750 °C"
+      ],
+      "pros": [
+        "Encaja con firmeza en las tomas sudafricanas sin holguras peligrosas",
+        "Soporta equipos con toma de tierra como cargadores de portátil",
+        "Permite cargar varios dispositivos a la vez en hoteles o lodges"
+      ],
+      "cons": [
+        "No sirve para otros países fuera del sur de África e India antigua",
+        "Es algo voluminoso en la maleta por el tamaño de sus clavijas Tipo M"
+      ],
+      "analysis": "El adaptador TESSAN Tipo M resuelve el fallo habitual al viajar a Sudáfrica. Mientras un bloque universal solo ofrece pines finos o rectangulares, este modelo incorpora las tres clavijas cilíndricas sobredimensionadas de la norma SANS 164-1. Su ajuste firme evita chispazos y desconexiones al conectar un cargador GaN o regleta.",
+      "queryES": "TESSAN adaptador Sudafrica Tipo M",
+      "queryUS": "TESSAN South Africa Type M travel adapter"
+    },
+    {
+      "name": "Ceptics Brazil Type N Adapter",
+      "badge": "Diseño empotrado Tipo N",
+      "bestFor": "Viajeros a Brasil que usan cargadores de portátil con tierra o equipos americanos/europeos",
+      "plugStandard": "Tipo N (NBR 14136, 10A)",
+      "voltage": "100V–250V (no convierte voltaje)",
+      "powerOrCapacity": "Hasta 10A / 2.200W a 220V",
+      "priceRange": "12 € – 18 € / $12 – $18 USD",
+      "keySpecs": [
+        "Cuerpo hexagonal biselado que entra sin topar en las tomas brasileñas",
+        "Tres clavijas de 4,0 mm con pin central de tierra desplazado",
+        "Formato ultracompacto de una sola pieza sin partes móviles",
+        "Compatible con clavijas Tipo A, B y C en su cara frontal"
+      ],
+      "pros": [
+        "Penetra por completo en los tomacorrientes empotrados de Brasil",
+        "Mantiene la conexión a tierra para proteger laptops y electrónica",
+        "Muy ligero y económico para llevar un par en la mochila"
+      ],
+      "cons": [
+        "La versión de 10A no admite enchufes industriales de 20A (4,8 mm) con clavija más gruesa",
+        "No incluye puertos USB integrados en el modelo básico"
+      ],
+      "analysis": "El Ceptics Tipo N reproduce el perfil hexagonal reducido que exigen las paredes brasileñas bajo la norma NBR 14136. Sin mecanismos deslizantes ni caja ancha, llega hasta el fondo del tomacorriente para garantizar contacto estable frente a adaptadores universales que quedan bailando en el borde.",
+      "queryES": "Ceptics adaptador Brasil Tipo N",
+      "queryUS": "Ceptics Brazil Type N travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La promesa rota del adaptador «universal» y los tres estándares olvidados",
+      "paragraphs": [
+        "Casi todos los adaptadores universales cúbicos cubren cuatro geometrías mediante pestañas deslizantes: Tipo A/B (EE. UU. y Japón), Tipo C/E/F (Europa), Tipo G (Reino Unido) y Tipo I (Australia, China y Argentina). Aunque parecen cubrir todo el planeta, dejan fuera tres estándares nacionales clave: el Tipo M de Sudáfrica, el Tipo N de Brasil y el Tipo J de Suiza.",
+        "Los fabricantes los excluyen por física y seguridad: integrar pines de distintos grosores y profundidades dentro de un bloque compacto con obturadores internos haría el adaptador enorme y difícil de certificar."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Un adaptador universal nunca incluye clavijas Tipo M. Si viajas a Sudáfrica confiando en tu cubo multiusos habitual, no podrás enchufar nada en las tomas estándar de pared."
+      }
+    },
+    {
+      "heading": "Sudáfrica (Tipo M): clavijas gigantes imposibles de replicar en un bloque deslizante",
+      "paragraphs": [
+        "El estándar sudafricano Tipo M (SANS 164-1) utiliza tres clavijas cilíndricas en triángulo amplio: tierra de 8,7 mm de diámetro y fase/neutro de 7,1 mm, diseñadas para 15A–16A a 230V.",
+        "Ningún adaptador universal deslizante posee pines tan gruesos ni la separación necesaria para abrir el obturador de seguridad Tipo M. Aunque algunos hoteles modernos instalan tomas híbridas SANS 164-2 compatibles con Tipo C fino, la inmensa mayoría del país sigue usando Tipo M."
+      ],
+      "bullets": [
+        "No confundas el Tipo M con el Tipo D indio: tienen formas parecidas, pero el Tipo M es notablemente más grande y sus pines no son intercambiables.",
+        "Si viajas desde España, tu enchufe Schuko (Tipo F) tampoco entra en una toma Tipo M sin adaptador dedicado."
+      ]
+    },
+    {
+      "heading": "Brasil (Tipo N) y Suiza (Tipo J): el problema del pozo hexagonal empotrado",
+      "paragraphs": [
+        "Los enchufes de Brasil (Tipo N) y Suiza (Tipo J) usan clavijas redondas de 4,0 mm similares al Europlug, pero sus tomas de pared están empotradas en un pozo hexagonal de 10–12 mm de profundidad para evitar contactos accidentales.",
+        "Al intentar conectar un adaptador universal rectangular, su carcasa choca contra el marco del pozo hexagonal antes de que los pines toquen el fondo. Además, ambos desplazan el pin central de tierra, bloqueando los enchufes Schuko europeos."
+      ],
+      "bullets": [
+        "En Brasil, recuerda que existen tomas Tipo N de 10A (pines de 4,0 mm) y de 20A (pines de 4,8 mm): en un enchufe de 20A entra un conector de 10A, pero no al revés.",
+        "En Brasil el voltaje varía por ciudad (127V en São Paulo o Río de Janeiro; 220V en Brasilia o Recife), aunque los cargadores de móvil y portátil 100–240V funcionan en ambos sin convertidor."
+      ]
+    },
+    {
+      "heading": "Cuándo te salva una clavija fina Tipo C (Europlug) y cuándo necesitas adaptador dedicado",
+      "paragraphs": [
+        "Si viajas desde España o países con enchufe plano fino de dos patas (Tipo C, 4,0 mm sin tierra), un cargador estrecho suele entrar en el hueco hexagonal de Brasil y Suiza sin adaptador.",
+        "En cambio, si tu portátil lleva Schuko grueso (Tipo F), o viajas desde México, Colombia, EE. UU., Argentina o Chile con clavijas planas (Tipo A/B o Tipo I), necesitas obligatoriamente un adaptador fino Tipo N o Tipo J."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un adaptador universal en Suiza si solo tiene dos clavijas redondas?",
+      "answer": "Solo funcionará si las dos clavijas redondas (Tipo C/E/F) sobresalen de un cuello estrecho y alargado que quepa dentro del pozo hexagonal suizo. En la mayoría de los adaptadores universales cúbicos, la carcasa es demasiado ancha y choca con el borde del tomacorriente."
+    },
+    {
+      "question": "¿Qué pasa si intento meter un enchufe europeo en Sudáfrica a la fuerza?",
+      "answer": "En una toma Tipo M estándar no entrará porque los orificios son mucho más anchos y están más separados, además de contar con obturadores mecánicos que solo se abren al introducir primero la clavija larga de tierra. Forzarlo con objetos metálicos supone riesgo grave de cortocircuito."
+    },
+    {
+      "question": "¿Necesito convertidor de voltaje además del adaptador en Brasil, Suiza o Sudáfrica?",
+      "answer": "Para móviles, portátiles, cámaras y cargadores USB-C etiquetados como 100–240V, nunca necesitas convertidor, solo el adaptador físico correcto. Únicamente deberás revisar el voltaje si llevas secadores o planchas de un solo voltaje de 110V–127V hacia Suiza (230V), Sudáfrica (230V) o zonas de Brasil a 220V."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

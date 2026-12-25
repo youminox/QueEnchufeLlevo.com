@@ -1,0 +1,207 @@
+{
+  "id": 96,
+  "slug": "que-enchufe-se-usa-en-costa-rica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Costa Rica: Tipo A y B (120V 60Hz) y Protección de Picos",
+  "metaDescription": "Descubre que enchufe se usa en costa rica: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en costa rica",
+  "secondaryKeywords": [
+    "adaptador enchufe costa rica",
+    "voltaje en costa rica",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en costa rica con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa a USA Tipo B",
+    "Anker Prime 100W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo A (2 patas planas) y Tipo B (2 patas planas + tierra)",
+    "voltage": "120 V",
+    "frequency": "60 Hz",
+    "adapterNeededFromSpain": "Sí, adaptador obligatorio (Tipo C/F a Tipo A/B)",
+    "adapterNeededFromLatamUS": "No desde EE. UU., México o Colombia; sí desde Argentina, Chile o Perú (parcial)",
+    "keyAlert": "Red de 120V/60Hz con tormentas eléctricas frecuentes en temporada verde. Imprescindible proteger portátiles en ecolodges rurales."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1364,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Costa Rica se emplean enchufes Tipo A y Tipo B (patas planas paralelas), con una tensión de 120 V y frecuencia de 60 Hz. Los viajeros de España, Argentina y Chile necesitan adaptador físico obligatorio; quienes viajan desde México, Colombia o Estados Unidos pueden conectar sus cargadores directamente sin adaptador ni convertidor.",
+  "comparisonTable": {
+    "caption": "Matriz de compatibilidad eléctrica para viajar a Costa Rica según país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe habitual",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (230V 50Hz)",
+        "Sí, adaptador a Tipo A o B obligatorio",
+        "Solo en aparatos térmicos fijos de 230V (secadores, planchas)"
+      ],
+      [
+        "México",
+        "Tipo A / B (127V 60Hz)",
+        "No, encaja directo en el tomacorriente",
+        "No, el voltaje de 120V es compatible"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B (110V 60Hz)",
+        "No, compatibilidad física directa",
+        "No, funciona igual que en tu país"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C (220V 50Hz)",
+        "Sí, adaptador a Tipo A/B obligatorio",
+        "Solo en electrodomésticos monovoltaje de 220V"
+      ],
+      [
+        "Chile",
+        "Tipo C / L (220V 50Hz)",
+        "Sí, adaptador a Tipo A/B obligatorio",
+        "Solo en secadores o rizadores exclusivos de 220V"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C (220V 60Hz)",
+        "Sí si tu clavija es redonda (Tipo C)",
+        "Sí en aparatos de resistencia de 220V; no en cargadores multivoltaje"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B (120V 60Hz)",
+        "No, estándar idéntico",
+        "No, mismo voltaje y frecuencia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa a USA Tipo B",
+      "badge": "Recomendado España y Cono Sur",
+      "bestFor": "Viajeros que salen desde España, Argentina o Chile hacia San José, Arenal o Guanacaste",
+      "plugStandard": "Tipo B (con toma de tierra americana)",
+      "voltage": "100V - 250V (pasivo, no convierte voltaje)",
+      "powerOrCapacity": "1 toma AC Schuko/Europea + 2 USB-A + 1 USB-C",
+      "priceRange": "15 € - 22 €",
+      "keySpecs": [
+        "Compatible con clavijas Tipo C, E y F de España y Sudamérica",
+        "Tres puertos USB integrados para móvil, cámara y power bank",
+        "Tercera pata de tierra que evita holguras en cabañas y ecolodges",
+        "Diseño compacto sin cables que cabe en cualquier bolsillo de mochila"
+      ],
+      "pros": [
+        "Anclaje muy firme en tomas de pared verticales",
+        "Permite cargar 4 dispositivos a la vez en habitaciones con un solo enchufe libre",
+        "Apto para el cargador original de tu portátil europeo"
+      ],
+      "cons": [
+        "Puerto USB-C limitado a 15W (carga estándar, no rápida para laptops)",
+        "Si un alojamiento rural antiguo solo tiene tomas Tipo A de 2 ranuras, el tercer pin no entra"
+      ],
+      "analysis": "En Costa Rica es muy habitual hospedarse en ecolodges, cabinas de madera en Monteverde o pequeños hoteles de playa en Manuel Antonio donde las tomas de corriente son escasas o están algo sueltas por la humedad tropical. El adaptador TESSAN Tipo B soluciona ambos problemas: ofrece una toma europea completa para tu cargador de portátil o cámara y suma tres puertos USB extra para teléfonos y relojes, todo mientras la tercera clavija de tierra mantiene el bloque firme en la pared. Como precaución adicional en alojamientos rurales muy antiguos sin toma de tierra, conviene llevar también un pequeño adaptador plano Tipo A de 2 patas de respaldo.",
+      "queryES": "TESSAN Adaptador Europa a USA Tipo B",
+      "queryUS": "TESSAN European Travel Plug Adapter Type B"
+    },
+    {
+      "name": "Anker Prime 100W GaN",
+      "badge": "Máxima Protección y Potencia",
+      "bestFor": "Nómadas digitales y fotógrafos que trabajan con portátil, dron y cámaras en Costa Rica",
+      "plugStandard": "Tipo C (EU) o Tipo A plegable (US)",
+      "voltage": "100V - 240V ~ 50/60Hz",
+      "powerOrCapacity": "100 W reales (2x USB-C + 1x USB-A)",
+      "priceRange": "59 € - 79 €",
+      "keySpecs": [
+        "Carga simultánea de portátil (65W) y teléfono (30W)",
+        "Sistema de monitorización térmica y eléctrica ActiveShield 2.0",
+        "Tamaño un 43% más pequeño que cargadores Apple de 96W",
+        "Soporte PD 3.0 y PPS para carga rápida universal"
+      ],
+      "pros": [
+        "Sustituye todos los cargadores pesados en viajes de aventura",
+        "Excelente estabilidad frente a variaciones de la red eléctrica rural",
+        "Acabado muy sólido ideal para mochilas de senderismo"
+      ],
+      "cons": [
+        "Requiere adaptador Tipo A/B si compras la versión europea",
+        "Precio superior al de un adaptador simple"
+      ],
+      "analysis": "Si viajas a Costa Rica para teletrabajar desde Santa Teresa, Tamarindo o Puerto Viejo, o llevas equipo fotográfico y drones que consumen mucha batería, el Anker Prime 100W GaN es una inversión muy inteligente. Su electrónica interna regula con precisión la corriente ante las variaciones de tensión habituales en zonas costeras y montañosas durante la época de lluvias. Con 100W disponibles en tres puertos, puedes cargar un MacBook Pro, la batería del dron y tu smartphone a máxima velocidad desde una sola toma de pared.",
+      "queryES": "Anker Prime 100W GaN",
+      "queryUS": "Anker Prime 100W GaN"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Clavijas Tipo A y Tipo B en Costa Rica: qué esperar en hoteles y cabinas",
+      "paragraphs": [
+        "Costa Rica utiliza los mismos estándares de enchufe que Estados Unidos y Canadá: el Tipo A (dos patas metálicas planas paralelas) y el Tipo B (dos patas planas más un tercer pin redondo inferior para toma de tierra).",
+        "En hoteles modernos de San José, resorts de Guanacaste y apartamentos urbanos encontrarás mayoritariamente tomas Tipo B de tres orificios. No obstante, en cabinas rurales de Tortuguero, Corcovado o zonas de montaña aún sobreviven tomacorrientes Tipo A de dos ranuras sin tierra. Si viajas desde Europa con un adaptador de tres patas Tipo B, es recomendable llevar en la mochila un adaptador sencillo Tipo A de dos pines por si te topas con un enchufe antiguo en la selva."
+      ]
+    },
+    {
+      "heading": "Voltaje de 120V (60Hz) y protección contra picos en temporada verde",
+      "paragraphs": [
+        "La red eléctrica costarricense suministra 120 voltios a 60 hercios. Esto significa que todos tus dispositivos electrónicos modernos etiquetados como 'INPUT: 100-240V ~ 50/60Hz' —móviles, ordenadores portátiles, tabletas, cargadores de cámara y baterías externas— funcionarán con total normalidad sin transformador de voltaje.",
+        "Sin embargo, Costa Rica tiene un clima tropical con tormentas eléctricas intensas entre mayo y noviembre (la llamada temporada verde). En pueblos costeros y zonas de bosque nuboso son frecuentes los picos de tensión y los cortes breves de luz cuando caen rayos cerca del tendido eléctrico."
+      ],
+      "callout": {
+        "label": "Consejo práctico en ecolodges",
+        "text": "Desenchufa tu portátil y cargadores de cámara cuando salgas de excursión o durante tormentas eléctricas fuertes en zonas rurales. Usar un cargador GaN de marca fiable con protección de circuito integrado reduce el riesgo de averías."
+      }
+    },
+    {
+      "heading": "Comparativa para viajeros desde España vs México, Colombia, Argentina, Chile y Perú",
+      "paragraphs": [
+        "La experiencia al llegar a Costa Rica cambia radicalmente según tu punto de partida. Si vuelas desde Estados Unidos, México, Colombia o Panamá, tus enchufes encajan directamente y tu voltaje doméstico (110V–127V a 60Hz) coincide con el local: no necesitas comprar adaptadores ni convertidores.",
+        "Para viajeros de España, Argentina y Chile (redes de 220V–230V y clavijas redondas Tipo C/F/L o en V Tipo I), el adaptador físico a Tipo A/B es obligatorio desde el primer minuto en el aeropuerto Juan Santamaría. En el caso de Perú, quienes lleven cargadores con patas planas podrán enchufarlos directo, mientras que los enchufes peruanos de clavija redonda Tipo C necesitarán un adaptador físico, aunque la electrónica multivoltaje trabajará sin inconvenientes."
+      ]
+    },
+    {
+      "heading": "Secadores de pelo, planchas de cabello y equipos portátiles en Costa Rica",
+      "paragraphs": [
+        "Debido a la diferencia de voltaje entre 120V y 230V, los aparatos de calor comprados en España, Argentina o Chile —como secadores de viaje monovoltaje, rizadores o hervidores de agua— no rendirán adecuadamente en Costa Rica. Si enchufas un secador europeo de 230V en una toma costarricense de 120V con un simple adaptador, el aparato apenas calentará y perderá tres cuartas partes de su potencia.",
+        "Lo mismo ocurre con modelos de Dyson Airwrap o Dyson Supersonic adquiridos en Europa, que están diseñados exclusivamente para 220–240V y se apagarán o no encenderán en Costa Rica. En cambio, planchas de pelo modernas con doble voltaje automático (como GHD Gold o GHD Platinum+) y todos los cargadores de laptops y MacBook sí operan al 100% de su capacidad con un adaptador de clavija simple."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué adaptador necesito para viajar de España a Costa Rica?",
+      "answer": "Necesitas un adaptador de enchufe europeo (Tipo C o F) a enchufe americano Tipo A o Tipo B (patas planas). No necesitas transformador de voltaje para móviles, cámaras ni portátiles modernos."
+    },
+    {
+      "question": "¿Necesito adaptador si viajo desde México o Colombia a Costa Rica?",
+      "answer": "No. México, Colombia y Costa Rica comparten el estándar eléctrico de clavijas planas Tipo A/B y frecuencias de 60Hz en el rango de 110V–127V, por lo que tus cargadores encajan directo."
+    },
+    {
+      "question": "¿Es seguro cargar mi portátil y teléfono en ecolodges de Costa Rica?",
+      "answer": "Sí, pero conviene tomar precauciones en temporada de lluvias. Utiliza cargadores originales o GaN de calidad con protección contra sobretensiones y desconéctalos durante tormentas eléctricas intensas."
+    },
+    {
+      "question": "¿Funcionará mi plancha de pelo o secador europeo en Costa Rica?",
+      "answer": "Solo si en la etiqueta del aparato indica '100-240V' o tiene un selector manual de voltaje 110/220V. Los secadores fijos de 230V pierden casi toda su potencia a 120V; es mejor usar el secador del alojamiento."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

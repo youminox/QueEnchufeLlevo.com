@@ -1,0 +1,206 @@
+{
+  "id": 166,
+  "slug": "como-calcular-watts-consumo-electrodomestico-transformador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Cómo Calcular los Watts (W = V × A) de tu Aparato Antes de Elegir un Transformador",
+  "metaDescription": "Guía técnica clara y verificada sobre como calcular watts electrodomestico elegir transformador viaje: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "como calcular watts electrodomestico elegir transformador viaje",
+  "secondaryKeywords": [
+    "como calcular watts electrodomestico",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre como calcular watts electrodomestico elegir transformador viaje con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "Ceptics PC-200D 200W Toroidal",
+    "Bronson++ TI-500 Step-Up/Down"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Fórmula universal: Watts (W) = Voltios (V) × Amperios (A)",
+    "voltage": "100V–127V (América/Japón) vs 220V–240V (Europa/Cono Sur/Asia)",
+    "frequency": "50 Hz vs 60 Hz (afecta a motores de inducción y relojes)",
+    "adapterNeededFromSpain": "Solo si tu aparato es de 230V fijo y vas a un país de 110V (requiere Step-Up con margen +25%)",
+    "adapterNeededFromLatamUS": "Solo si tu aparato es de 110-120V fijo y vas a Europa, Asia u Oceanía (requiere Step-Down)",
+    "keyAlert": "Nunca compres un transformador justo al límite de los watts de tu aparato: aplica siempre un margen de seguridad del 25% al 50% (y hasta 3x en motores con pico de arranque)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1322,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular los watts reales de cualquier aparato antes de comprar un transformador de voltaje, multiplica los voltios (V) por los amperios (A) indicados en su etiqueta trasera (W = V × A). Después, suma un margen de seguridad mínimo del 25% al 30% en electrónica y del 200% en aparatos con motor o compresor. Si el dispositivo marca '100-240V', no necesitas ningún transformador.",
+  "comparisonTable": {
+    "caption": "Tabla de referencia rápida: consumo en watts y transformador mínimo recomendado",
+    "headers": [
+      "Tipo de aparato",
+      "Consumo típico (Watts)",
+      "Factor de seguridad",
+      "Transformador mínimo recomendado"
+    ],
+    "rows": [
+      [
+        "Cepillo dental / Afeitadora (110V)",
+        "10W – 25W",
+        "+50% margen",
+        "Transformador 50W – 100W"
+      ],
+      [
+        "Consola de videojuegos (PS5 / Xbox)",
+        "200W – 350W",
+        "+40% margen",
+        "Transformador toroidal 500W (Step-Up/Down)"
+      ],
+      [
+        "Batidora / Cafetera de cápsulas",
+        "800W – 1400W",
+        "+50% pico motor/caldera",
+        "Transformador pesado 2000W – 3000W"
+      ],
+      [
+        "Secador de pelo básico (sin electrónica)",
+        "1200W – 1875W",
+        "+20% margen",
+        "Convertidor SCR 2000W (solo resistencias puras)"
+      ],
+      [
+        "Plancha de pelo GHD / Dyson Supersonic",
+        "150W – 1600W",
+        "Requiere onda senoidal pura",
+        "No usar convertidor SCR; usar modelo dual voltage"
+      ],
+      [
+        "Portátil / Móvil / Cámara (100-240V)",
+        "20W – 140W",
+        "Multivoltaje nativo",
+        "0W (solo adaptador de clavija simple)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ceptics PC-200D 200W Toroidal",
+      "badge": "Onda senoidal pura",
+      "bestFor": "Electrónica delicada de hasta 140W (CPAP, consolas portátiles, audio)",
+      "plugStandard": "Cable desmontable (incluye adaptadores EU, UK, AU, US)",
+      "voltage": "Entrada 220-240V / Salida 110V onda pura",
+      "powerOrCapacity": "200W continuos reales + 4× USB-A + 1× USB-C",
+      "priceRange": "55€ – 70€ / $59 – $75 USD",
+      "keySpecs": [
+        "Transformador toroidal real de cobre con onda senoidal pura sin distorsión",
+        "Capacidad continua de 200W (recomendado hasta 150W con margen)",
+        "Display digital LCD de voltaje y consumo en tiempo real",
+        "Protección automática contra sobrecarga y cortocircuito"
+      ],
+      "pros": [
+        "Seguro para máquinas CPAP, cepillos sónicos, cámaras y equipos médicos",
+        "Mucho más ligero que un transformador industrial de 500W (aprox. 1,1 kg)",
+        "Incluye pantalla para vigilar que no superas los watts permitidos"
+      ],
+      "cons": [
+        "No sirve para secadores de pelo ni cafeteras ni planchas de calor",
+        "Solo reduce 220V a 110V (no sube de 110V a 220V)"
+      ],
+      "analysis": "Cuando necesitas alimentar un dispositivo de 110V que contiene electrónica sensible —como una máquina CPAP de apnea del sueño, un altavoz Hi-Fi o una fuente de alimentación de consola portátil— un convertidor barato de 2000W lo quemará. El Ceptics PC-200D utiliza un núcleo toroidal real que entrega una onda senoidal pura idéntica a la de la red doméstica de Norteamérica. Su límite práctico tras aplicar el margen de seguridad del 25% se sitúa en torno a los 150W continuos, más que suficiente para equipos de audio, cargadores de herramientas pequeñas o afeitadoras americanas, y suma puertos USB integrados para el móvil.",
+      "queryES": "Ceptics transformador toroidal 200W viaje",
+      "queryUS": "Ceptics 200W pure sine wave voltage converter"
+    },
+    {
+      "name": "Bronson++ TI-500 Step-Up/Down",
+      "badge": "Bidireccional 500W",
+      "bestFor": "Mudanzas o estancias largas con equipos de hasta 350W en ambos sentidos",
+      "plugStandard": "Enchufe europeo Schuko (entrada) y salidas US + EU",
+      "voltage": "Bidireccional: 110V ↔ 230V (selector trasero)",
+      "powerOrCapacity": "500W pico / 350W carga continua recomendada",
+      "priceRange": "58€ – 75€ / $65 – $85 USD",
+      "keySpecs": [
+        "Transformador toroidal bidireccional (sube y baja voltaje)",
+        "Soporta hasta 350W continuos aplicando margen de seguridad",
+        "Carcasa metálica robusta con disipación pasiva silenciosa",
+        "Fusible térmico rearmable ante excesos de consumo"
+      ],
+      "pros": [
+        "Funciona tanto para llevar aparatos de 110V a Europa como de 230V a EE. UU.",
+        "Totalmente silencioso al no depender de ventiladores ruidosos",
+        "Apto para televisores pequeños, consolas, tocadiscos y equipos de estudio"
+      ],
+      "cons": [
+        "Pesa cerca de 3,8 kg: pensado para maleta facturada o uso doméstico, no mochila",
+        "Insuficiente para electrodomésticos de cocina o secadores de pelo"
+      ],
+      "analysis": "El Bronson++ TI-500 es la herramienta adecuada cuando la fórmula W = V × A te da un resultado entre 150W y 350W y necesitas fiabilidad total. A diferencia de los convertidores compactos de viaje, este transformador toroidal pesa casi cuatro kilos porque alberga cobre real capaz de convertir 230V a 110V o viceversa mediante un selector trasero. Es el estándar recomendado para expatriados que trasladan una consola, un equipo de sonido o una máquina de coser entre Europa y América. Al mantenerte por debajo de los 350W continuos, evitas sobrecalentamientos y proteges la fuente interna de tus aparatos.",
+      "queryES": "Bronson TI 500 transformador voltaje 230V 110V",
+      "queryUS": "Bronson++ TI-500 step up down transformer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "leer-etiqueta-electrica",
+      "heading": "Paso 1: Cómo leer la etiqueta trasera y aplicar la fórmula W = V × A",
+      "paragraphs": [
+        "Todo aparato eléctrico vendido legalmente lleva una placa o etiqueta grabada (cerca de la entrada del cable o en el propio enchufe) donde figuran tres datos clave: el voltaje de entrada (Input), la frecuencia (Hz) y el consumo en amperios (A) o directamente en vatios/watts (W).",
+        "Si la etiqueta ya muestra el número seguido de una 'W' (por ejemplo, '1800W'), no tienes que calcular nada. Pero muchos cargadores, fuentes de alimentación y electrodomésticos americanos solo indican los voltios y los amperios, como 'Input: 120V ~ 60Hz 1.5A'. En ese caso, aplica la ley de potencia eléctrica: multiplica 120 × 1.5 = 180 Watts."
+      ],
+      "callout": {
+        "label": "Atajo antes de calcular",
+        "text": "Si en la etiqueta lees 'INPUT: 100-240V ~ 50/60Hz', guarda la calculadora: tu aparato es multivoltaje nativo y funciona en todo el mundo con un simple adaptador de clavija de 10 euros."
+      }
+    },
+    {
+      "id": "margen-seguridad-y-picos-arranque",
+      "heading": "Paso 2: Por qué nunca debes comprar un transformador del mismo vataje exacto",
+      "paragraphs": [
+        "Un error clásico al elegir transformador es ver que una consola o un robot de cocina consume 300W y comprar un transformador etiquetado como '300W'. Los fabricantes suelen indicar la potencia pico máxima durante unos segundos, no la potencia continua que el bobinado puede sostener durante horas sin degradar su aislamiento térmico.",
+        "Además, los aparatos con motor eléctrico (batidoras, ventiladores, cafeteras con bomba, aspiradoras o compresores) generan un pico de corriente de arranque (inrush current) que puede duplicar o triplicar su consumo nominal durante el primer segundo al pulsar el botón de encendido. Si el transformador no tiene margen suficiente, saltará el fusible al instante."
+      ],
+      "bullets": [
+        "Cargas electrónicas estables (consolas, monitores, cargadores): suma un 25% a 30% al cálculo W = V × A.",
+        "Cargas térmicas continuas (planchas de ropa, hervidores): suma un 35% a 50% de margen.",
+        "Cargas inductivas con motor o compresor (licuadoras, herramientas): multiplica los watts nominales por 2 o por 3."
+      ]
+    },
+    {
+      "id": "diferencia-va-y-watts",
+      "heading": "Voltiamperios (VA) vs Watts (W): el detalle oculto en transformadores",
+      "paragraphs": [
+        "Al buscar transformadores en Amazon o ferreterías especializadas, notarás que muchos modelos indican su capacidad en VA (Voltiamperios) en lugar de W (Watts), como '500VA'. Aunque en resistencias puras (factor de potencia 1) ambos valores coinciden, en motores y fuentes conmutadas existe una diferencia.",
+        "Como regla práctica para viajeros, asume un factor de potencia conservador de 0.8: un transformador de 500VA equivale a unos 400W reales de carga útil continua. Si además restas el margen de seguridad térmico recomendado, un equipo de 500VA es ideal para cargas de hasta 300W-320W."
+      ]
+    },
+    {
+      "id": "cuando-no-merece-la-pena-transformador",
+      "heading": "Cuándo dejar el aparato en casa en lugar de cargar con un transformador",
+      "paragraphs": [
+        "Hacer el cálculo W = V × A te ahorrará dinero y sustos en el aeropuerto. Si descubres que tu cafetera espresso americana consume 1450W o tu tostadora 1200W, necesitarías un transformador toroidal de al menos 2000W que pesa entre 6 y 8 kilogramos y cuesta más que comprar una cafetera nueva en tu país de destino.",
+        "Para viajes de turismo o negocios de menos de un mes, la regla práctica es contundente: lleva solo dispositivos multivoltaje (100-240V) o aparatos de calor diseñados con doble voltaje nativo, y reserva los transformadores pesados exclusivamente para mudanzas internacionales o equipos especializados insustituibles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo calculo los watts si la etiqueta muestra un rango de voltios como 100-240V 1.5A?",
+      "answer": "Si ya pone 100-240V, no necesitas transformador, solo adaptador de enchufe. Si igualmente quieres saber su consumo máximo en vatios para calcular la capacidad de una regleta o batería externa, multiplica el voltaje mínimo por los amperios máximos (100V × 1.5A = 150W) o revisa el voltaje de salida en DC."
+    },
+    {
+      "question": "¿Qué pasa si conecto un aparato de 400W a un transformador de 300W?",
+      "answer": "El transformador sufrirá una sobrecarga inmediata. Si tiene fusible térmico o protección electrónica, se apagará de golpe para evitar daños; si es un modelo barato sin protección adecuada, el bobinado interno se sobrecalentará y podría quemarse o provocar un cortocircuito."
+    },
+    {
+      "question": "¿Un convertidor de viaje de 2000W sirve para una cafetera Nespresso de 1200W?",
+      "answer": "No es recomendable. Aunque 1200W está por debajo de 2000W, las cafeteras Nespresso actuales llevan bomba de agua y placa electrónica de control térmico que no toleran la onda recortada de un convertidor SCR ligero de 2000W. Requieren un transformador toroidal real de al menos 2000W."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

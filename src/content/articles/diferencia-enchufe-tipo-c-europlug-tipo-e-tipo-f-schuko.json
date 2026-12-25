@@ -1,0 +1,200 @@
+{
+  "id": 130,
+  "slug": "diferencia-enchufe-tipo-c-europlug-tipo-e-tipo-f-schuko",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Enchufe Tipo C (Europlug) vs Tipo E (Francés) vs Tipo F (Schuko): Compatibilidad Real",
+  "metaDescription": "Guía técnica clara y verificada sobre diferencia enchufe tipo c europlug tipo e y tipo f schuko: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "diferencia enchufe tipo c europlug tipo e y tipo f schuko",
+  "secondaryKeywords": [
+    "diferencia enchufe tipo c",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre diferencia enchufe tipo c europlug tipo e y tipo f schuko con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa Tipo E/F",
+    "SKROSS PRO Light USB AC45PD"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C (Europlug), Tipo E (Francés) y Tipo F (Schuko)",
+    "voltage": "230 V (Europa continental estándar)",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "No entre E y F híbridos, ni con Tipo C hacia E/F",
+    "adapterNeededFromLatamUS": "Sí (clavijas Tipo A/B o Tipo I/N necesitan adaptador a E/F)",
+    "keyAlert": "Una clavija Tipo E/F entra en tomas E y F modernas, pero una clavija F pura antigua sin orificio superior no entra en una toma E francesa."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "7 min de lectura",
+  "wordCount": 1411,
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ],
+  "directAnswer": "El enchufe Tipo C (Europlug) tiene dos pines redondos de 4 mm sin toma de tierra y soporta hasta 2.5A, encajando en casi toda Europa. El Tipo E (francés) añade un pin macho de tierra en la pared, mientras el Tipo F (Schuko) usa clips laterales de tierra con pines de 4.8 mm y 16A. Los enchufes modernos son híbridos CEE 7/7 compatibles con ambos.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre enchufe Tipo C, Tipo E y Tipo F en Europa",
+    "headers": [
+      "Estándar",
+      "Diámetro de pines",
+      "Toma de tierra",
+      "Corriente máxima",
+      "Países principales",
+      "Compatibilidad cruzada"
+    ],
+    "rows": [
+      [
+        "Tipo C (Europlug CEE 7/16)",
+        "4.0 mm (pines convergentes)",
+        "No (Clase II doble aislamiento)",
+        "2.5 A (~575W)",
+        "Toda Europa continental y gran parte de Asia/Latam",
+        "Entra en tomas C, E, F, J, K, L, N y O"
+      ],
+      [
+        "Tipo E (Francés)",
+        "4.8 mm",
+        "Pin macho sobresaliente en la base de pared",
+        "16 A (~3,680W)",
+        "Francia, Bélgica, Polonia, Eslovaquia, República Checa",
+        "Solo acepta clavijas C, E o híbridas CEE 7/7"
+      ],
+      [
+        "Tipo F (Schuko)",
+        "4.8 mm",
+        "Clips metálicos laterales superior e inferior",
+        "16 A (~3,680W)",
+        "España, Alemania, Países Bajos, Portugal, Austria, Nórdicos",
+        "Acepta clavijas C, F o híbridas CEE 7/7"
+      ],
+      [
+        "Clavija Híbrida CEE 7/7",
+        "4.8 mm",
+        "Orificio frontal (E) + ranuras laterales (F)",
+        "16 A (~3,680W)",
+        "Estándar unificado en electrodomésticos europeos actuales",
+        "Compatible al 100% con bases Tipo E y Tipo F"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa Tipo E/F",
+      "badge": "Para Viajeros América -> Europa",
+      "bestFor": "Viajeros de EE. UU., México o Colombia que visitan España, Francia o Alemania",
+      "plugStandard": "Entrada universal / Salida Tipo E/F híbrida (CEE 7/7)",
+      "voltage": "100V - 250V (sin conversión)",
+      "powerOrCapacity": "Hasta 2500W + 3 puertos USB",
+      "priceRange": "15 - 22 EUR / USD",
+      "keySpecs": [
+        "Clavija híbrida CEE 7/7 válida tanto en enchufes franceses (E) como Schuko (F)",
+        "Incluye toma AC principal con conexión a tierra",
+        "Puertos USB-A y USB-C integrados para cargar móvil y tablet",
+        "Cuerpo compacto que se sujeta firmemente en tomas empotradas europeas"
+      ],
+      "pros": [
+        "Funciona sin problemas en París, Madrid, Berlín, Ámsterdam o Lisboa",
+        "Aprovecha el hueco profundo de las tomas E/F para no quedar suelto",
+        "Permite conectar un portátil y varios teléfonos a la vez"
+      ],
+      "cons": [
+        "No convierte el voltaje de 230V a 110V",
+        "No sirve para enchufes del Reino Unido (Tipo G) ni Suiza (Tipo J)"
+      ],
+      "analysis": "Para quien viaja desde Latinoamérica o Estados Unidos hacia Europa continental, el error más habitual es comprar un adaptador barato Tipo C plano sin toma de tierra. Aunque ese adaptador entra físicamente en una base Tipo E o F, al conectar un cargador pesado de portátil o un secador de pelo compatible, suele quedar flojo y perder contacto por el peso. El TESSAN Adaptador Europa Tipo E/F utiliza una clavija gruesa de 4.8 mm con formato híbrido CEE 7/7 que encaja a presión dentro del pozo de las tomas Schuko españolas o alemanas y también incluye el orificio para el pin de tierra francés. Además, aporta puertos USB integrados para liberar la toma principal.",
+      "queryES": "TESSAN Adaptador Enchufe Europa Tipo E F",
+      "queryUS": "TESSAN European Travel Plug Adapter Type E F"
+    },
+    {
+      "name": "SKROSS PRO Light USB AC45PD",
+      "badge": "Universal con Tierra",
+      "bestFor": "Viajeros frecuentes entre Europa, Reino Unido, EE. UU. y Suiza",
+      "plugStandard": "Multinorma con salida Tipo E/F, G, B, J, L, I",
+      "voltage": "100V - 250V",
+      "powerOrCapacity": "Hasta 1750W AC + 45W USB-C PD",
+      "priceRange": "45 - 60 EUR / USD",
+      "keySpecs": [
+        "Deslizadores con toma de tierra real para enchufes Tipo E/F, B y G",
+        "Cargador USB-C Power Delivery de 45W integrado",
+        "Certificación suiza de seguridad con fusible reemplazable",
+        "Diseño modular que evita chispazos en tomas empotradas"
+      ],
+      "pros": [
+        "Cubre prácticamente toda Europa incluyendo Suiza, Italia y Reino Unido",
+        "Soporta clavijas gruesas con tierra sin perder estabilidad mecánica",
+        "Carga rápida real para portátiles ligeros como MacBook Air"
+      ],
+      "cons": [
+        "Precio notablemente superior al de un adaptador simple regional",
+        "Tamaño más voluminoso en el neceser"
+      ],
+      "analysis": "Cuando un viaje por Europa combina países con estándar E/F (como España y Francia) con destinos que mantienen enchufes propios como Reino Unido (Tipo G) o Suiza (Tipo J), un adaptador sencillo no basta. El SKROSS PRO Light USB AC45PD está diseñado en Suiza con mecanismos deslizantes que mantienen la conexión a tierra activa al conectarse en bases Schuko y francesas. Su cargador integrado de 45W USB-C PD permite alimentar directamente un ordenador portátil sin llevar otro transformador aparte, manteniendo además la toma frontal disponible para un segundo equipo.",
+      "queryES": "SKROSS PRO Light USB AC45PD",
+      "queryUS": "SKROSS PRO Light USB AC45PD"
+    }
+  ],
+  "sections": [
+    {
+      "id": "europlug-tipo-c",
+      "heading": "El enchufe Tipo C (Europlug): el comodín universal de bajo consumo",
+      "paragraphs": [
+        "El Tipo C, conocido oficialmente como Europlug (norma CEE 7/16), es esa clavija plana y estrecha con dos pines cilíndricos de 4 milímetros ligeramente inclinados hacia el centro. No dispone de toma de tierra y está limitado por normativa a 2.5 amperios, lo que equivale a unos 575W a 230V.",
+        "Lo encontrarás en prácticamente todos los cargadores de móvil, máquinas de afeitar, cepillos eléctricos y fuentes de alimentación ligeras. Su mayor virtud es la versatilidad mecánica: gracias al diámetro fino de sus pines y a la flexibilidad de su base plana, encaja en tomas Tipo E, Tipo F, Tipo J (Suiza), Tipo L (Italia) y Tipo N (Brasil), aunque en algunos enchufes muy desgastados puede quedar algo holgado."
+      ]
+    },
+    {
+      "id": "diferencia-tipo-e-y-tipo-f",
+      "heading": "Tipo E (francés) vs Tipo F (Schuko): dos filosofías para la toma de tierra",
+      "paragraphs": [
+        "Cuando un aparato supera los 2.5 amperios o tiene carcasa metálica —como un portátil con toma de tierra, un secador de viaje o una plancha—, necesita clavijas robustas de 4.8 mm capaces de soportar hasta 16 amperios (3,680W) y una conexión a tierra segura. Aquí es donde Europa se dividió históricamente en dos grandes familias.",
+        "El sistema Tipo F o Schuko (típico de España, Alemania, Portugal y Países Bajos) emplea dos clips metálicos en los bordes superior e inferior de la base empotrada que abrazan los contactos laterales de la clavija. Es un enchufe simétrico y reversible: da igual en qué sentido lo gires. En cambio, el sistema Tipo E (utilizado en Francia, Bélgica, Polonia y República Checa) coloca un pin macho metálico saliente en la parte superior de la pared que se introduce en un orificio hembra de la clavija."
+      ],
+      "callout": {
+        "label": "El truco de la clavija híbrida CEE 7/7",
+        "text": "Para evitar incompatibilidades entre España/Alemania y Francia/Bélgica, la industria creó la clavija híbrida CEE 7/7: tiene tanto el orificio frontal para el pin francés (Tipo E) como las muescas metálicas laterales para el clip Schuko (Tipo F). Casi todos los cables modernos en Europa la usan."
+      }
+    },
+    {
+      "id": "problemas-reales-viaje",
+      "heading": "Cuándo puedes tener problemas reales de compatibilidad",
+      "paragraphs": [
+        "Si viajas desde España hacia Francia o viceversa con electrodomésticos modernos, lo normal es que no necesites ningún adaptador gracias al estándar híbrido CEE 7/7 y al Europlug Tipo C. Sin embargo, existen dos excepciones frecuentes que conviene vigilar antes de hacer la maleta.",
+        "La primera ocurre con regletas o cables antiguos puramente Schuko (Tipo F) que carecen del orificio central para el pin macho de la pared francesa: al intentar enchufarlos en París o Bruselas, el pin metálico de la toma choca contra el plástico de la clavija e impide que entre. La segunda afecta a las tomas Tipo C de pared muy antiguas sin hueco profundo, donde una clavija gruesa de 4.8 mm (E o F) no entra físicamente por el diámetro de los agujeros."
+      ],
+      "bullets": [
+        "España a Francia/Bélgica: 95% compatible sin adaptador si tu clavija es Tipo C o CEE 7/7.",
+        "Europa continental a Suiza o Italia: el Tipo C entra, pero los conectores gruesos E/F de 4.8 mm NO entran en tomas suizas (Tipo J) ni italianas estrechas (Tipo L de 10A).",
+        "América a Europa: necesitas adaptador físico obligatoriamente y verificar que tu aparato soporte 230V."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un enchufe Tipo C español en una toma Tipo E de Francia o Tipo F de Alemania?",
+      "answer": "Sí, sin ningún problema. La clavija Tipo C (Europlug) tiene pines de 4 mm de diámetro diseñados específicamente para encajar tanto en tomas Tipo E francesas como en tomas Tipo F Schuko de España o Alemania, sin necesidad de adaptador."
+    },
+    {
+      "question": "¿El voltaje cambia entre un enchufe Tipo C, Tipo E y Tipo F?",
+      "answer": "No. Los tres estándares trabajan en Europa bajo la misma red nominal de 230 voltios y 50 Hz de frecuencia. La diferencia entre ellos es exclusivamente mecánica y depende de cómo gestionan la toma de tierra y la corriente máxima."
+    },
+    {
+      "question": "¿Necesito adaptador si viajo de España a Italia o Suiza con un enchufe Schuko?",
+      "answer": "Sí, si el aparato lleva una clavija gruesa Tipo F o híbrida CEE 7/7 (como muchos portátiles o secadores). Aunque el cargador fino Tipo C entra en Italia y Suiza, las clavijas de 4.8 mm con tierra no caben en las tomas suizas Tipo J ni en las tomas italianas Tipo L de 10A."
+    },
+    {
+      "question": "¿Es seguro usar un adaptador Tipo C plano para conectar un aparato potente en Europa?",
+      "answer": "No es recomendable para aparatos de alto consumo ni para transformadores pesados. El estándar Tipo C está limitado a 2.5A (~575W) y no ofrece conexión a tierra ni sujeción firme dentro del pozo de las tomas Tipo E y F."
+    }
+  ]
+}

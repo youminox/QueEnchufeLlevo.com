@@ -1,0 +1,220 @@
+{
+  "id": 120,
+  "slug": "que-enchufe-se-usa-en-hong-kong-macao",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Hong Kong y Macao: Tipo G Británico (220V)",
+  "metaDescription": "Descubre que enchufe se usa en hong kong macao: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en hong kong macao",
+  "secondaryKeywords": [
+    "adaptador enchufe hong kong macao",
+    "voltaje en hong kong macao",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en hong kong macao con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Tipo G UK",
+    "MOMAX 1-World 70W Retractable"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo G (tres patas rectangulares gruesas dispuestas en triángulo, estándar británico BS 1363)",
+    "voltage": "220V AC",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "Sí, obligatorio adaptador Tipo G en Hong Kong y Macao (aunque algunos hoteles incluyen un puerto USB de pared)",
+    "adapterNeededFromLatamUS": "Sí, obligatorio adaptador Tipo G desde cualquier país americano; además verifica que tus aparatos soporten 100-240V",
+    "keyAlert": "Hong Kong y Macao usan el enchufe británico Tipo G, completamente distinto al Tipo A/C/I de China continental."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1362,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Hong Kong y Macao se utiliza el enchufe británico Tipo G de tres clavijas rectangulares gruesas dispuestas en triángulo, con un voltaje de 220V y frecuencia de 50 Hz. Necesitarás obligatoriamente un adaptador físico Tipo G si viajas desde España o desde cualquier país de Latinoamérica y Estados Unidos. Los cargadores modernos 100-240V no requieren convertidor de voltaje.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica en Hong Kong y Macao según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe habitual",
+      "Voltaje origen",
+      "¿Necesitas adaptador en Hong Kong / Macao?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / Tipo F (Schuko)",
+        "230V / 50Hz",
+        "Sí, adaptador Tipo G obligatorio",
+        "No (mismo rango de voltaje 220-230V)"
+      ],
+      [
+        "México",
+        "Tipo A / Tipo B",
+        "127V / 60Hz",
+        "Sí, adaptador Tipo G obligatorio",
+        "No en cargadores 100-240V; sí en secadores/planchas de 120V"
+      ],
+      [
+        "Colombia",
+        "Tipo A / Tipo B",
+        "110V / 60Hz",
+        "Sí, adaptador Tipo G obligatorio",
+        "No en electrónica 100-240V; sí en aparatos de calor 110V"
+      ],
+      [
+        "Argentina",
+        "Tipo I / Tipo C",
+        "220V / 50Hz",
+        "Sí, adaptador Tipo G obligatorio",
+        "No (mismo voltaje y frecuencia)"
+      ],
+      [
+        "Chile",
+        "Tipo C / Tipo L",
+        "220V / 50Hz",
+        "Sí, adaptador Tipo G obligatorio",
+        "No (mismo voltaje 220V)"
+      ],
+      [
+        "Perú",
+        "Tipo A / Tipo B / Tipo C",
+        "220V / 60Hz",
+        "Sí, adaptador Tipo G obligatorio",
+        "No en equipos 220V o 100-240V"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / Tipo B",
+        "120V / 60Hz",
+        "Sí, adaptador Tipo G obligatorio",
+        "No en electrónica 100-240V; sí en aparatos solo 120V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Tipo G UK",
+      "badge": "Más fiable para Tipo G",
+      "bestFor": "Viajeros que buscan un adaptador dedicado con fusible británico y puertos USB",
+      "plugStandard": "Salida Tipo G (BS 1363) con toma frontal universal",
+      "voltage": "100-250V máx. 3250W (no convierte voltaje)",
+      "powerOrCapacity": "1 toma AC + 2x USB-A + 1x USB-C",
+      "priceRange": "16 € - 24 € / $16 - $25 USD",
+      "keySpecs": [
+        "Clavija Tipo G de tres patas rectangulares con fusible de seguridad",
+        "Compatible con enchufes europeos (Tipo C/F) y americanos (Tipo A/B)",
+        "Puertos USB integrados para cargar móvil, reloj y batería externa",
+        "Interruptor o ajuste firme que no se afloja en enchufes de pared"
+      ],
+      "pros": [
+        "Mucho más estable y seguro que los cubos universales baratos sin fusible",
+        "Permite conectar el portátil en la toma frontal y dos teléfonos por USB",
+        "Reutilizable en Reino Unido, Irlanda, Singapur, Dubái y Malasia"
+      ],
+      "cons": [
+        "No incluye clavijas para China continental ni Japón",
+        "No transforma el voltaje de 220V a 110V"
+      ],
+      "analysis": "El adaptador TESSAN Tipo G UK ofrece exactamente lo que exigen las tomas de corriente de Hong Kong y Macao. A diferencia de las clavijas de plástico endebles que venden en tiendas de conveniencia locales, este modelo respeta las dimensiones exactas del estándar británico BS 1363 para abrir con suavidad los obturadores de seguridad internos de la pared. Sus puertos USB integrados ahorran espacio en hoteles céntricos donde los enchufes junto a la cama escasean.",
+      "queryES": "TESSAN adaptador enchufe Tipo G UK",
+      "queryUS": "TESSAN UK Type G travel plug adapter"
+    },
+    {
+      "name": "MOMAX 1-World 70W Retractable",
+      "badge": "Ideal si cruzas a China continental",
+      "bestFor": "Rutas combinadas por Hong Kong, Macao, Shenzhen, Cantón o Japón",
+      "plugStandard": "Universal deslizante (Tipo G, Tipo A, Tipo C, Tipo I)",
+      "voltage": "100-240V ~ 50/60Hz",
+      "powerOrCapacity": "70W GaN + cable USB-C retráctil integrado",
+      "priceRange": "45 € - 65 € / $49 - $69 USD",
+      "keySpecs": [
+        "Cubre enchufes Tipo G (Hong Kong/Macao) y Tipo A/C/I (China continental)",
+        "Cargador GaN de 70W capaz de alimentar portátiles y tablets rápidas",
+        "Cable USB-C retráctil incorporado para evitar enredos",
+        "Doble fusible de 10A de protección contra sobrecargas"
+      ],
+      "pros": [
+        "Un solo dispositivo para cruzar la frontera entre Hong Kong y China",
+        "Elimina el cargador independiente del ordenador portátil",
+        "Marca muy reconocida precisamente en tiendas de electrónica de Hong Kong"
+      ],
+      "cons": [
+        "Más voluminoso que un adaptador pasivo simple",
+        "Precio superior si no necesitas carga rápida de 70W"
+      ],
+      "analysis": "Si tu itinerario combina Hong Kong y Macao con una escapada en tren de alta velocidad a Shenzhen, Cantón o Shanghái, cambiar de adaptador en cada hotel resulta molesto. El MOMAX 1-World 70W Retractable integra clavijas deslizantes para ambos sistemas junto a un cargador GaN de 70W y un cable USB-C retráctil, permitiéndote viajar con un único bloque para el portátil, el móvil y la cámara.",
+      "queryES": "MOMAX 1-World 70W adaptador universal",
+      "queryUS": "MOMAX 1-World 70W universal travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "enchufe-tipo-g-hong-kong-macao",
+      "heading": "Por qué Hong Kong y Macao usan el enchufe Tipo G y no el de China",
+      "paragraphs": [
+        "Aunque Hong Kong y Macao son Regiones Administrativas Especiales de China, su infraestructura eléctrica conserva el estándar heredado de la época británica (BS 1363), igual que Reino Unido, Singapur o Dubái. En cualquier hotel, apartamento o cafetería encontrarás tomas de pared Tipo G con tres orificios rectangulares dispuestos en forma de triángulo.",
+        "Un detalle importante del estándar Tipo G es su sistema de seguridad mecánico: los dos orificios inferiores (fase y neutro) están bloqueados por una compuerta interna que solo se abre cuando entra primero la pata superior más larga (toma de tierra). Por eso es imposible —y peligroso— intentar forzar una clavija europea de dos patas redondas sin un adaptador Tipo G homologado. Además, casi todas las tomas de pared en Hong Kong incorporan un pequeño interruptor individual justo al lado: recuerda encenderlo si ves que tu móvil no empieza a cargar."
+      ],
+      "callout": {
+        "label": "No olvides el interruptor de pared",
+        "text": "En Hong Kong y Macao la mayoría de enchufes Tipo G tienen un interruptor basculante propio. Si conectas el adaptador y no hay corriente, comprueba que la pestaña esté pulsada hacia abajo (posición ON)."
+      }
+    },
+    {
+      "id": "voltaje-y-frecuencia-hk",
+      "heading": "Voltaje (220V), frecuencia (50 Hz) y diferencia con Macao",
+      "paragraphs": [
+        "Tanto Hong Kong como Macao suministran electricidad doméstica a 220 voltios y 50 hercios. En Macao algunos edificios muy antiguos conservan puntualmente tomas antiguas de patas redondas heredadas de la etapa portuguesa o mezclan tomas británicas Tipo G con algún adaptador local, pero prácticamente el 100 % de hoteles, casinos, alojamientos turísticos y centros comerciales modernos están estandarizados en Tipo G a 220V.",
+        "Si viajas desde España, Argentina, Chile o Perú, tus aparatos ya operan en la banda de 220V–230V, así que no corres riesgo de sobrecarga eléctrica. Si viajas desde México, Colombia o Estados Unidos (110V–127V), deberás comprobar que cada cargador indique '100-240V' en su etiqueta antes de conectarlo al adaptador."
+      ],
+      "bullets": [
+        "Tipo de enchufe oficial: Tipo G (tres patas rectangulares gruesas).",
+        "Voltaje nominal: 220V AC / Frecuencia: 50 Hz.",
+        "Enchufes de baño: muchos hoteles incluyen una toma especial de 110V/220V solo para maquinillas de afeitar de baja potencia (20W máx.), no apta para secadores."
+      ]
+    },
+    {
+      "id": "matriz-espana-latam-hk",
+      "heading": "Qué adaptador necesitas desde España o Latinoamérica",
+      "paragraphs": [
+        "A diferencia de lo que ocurre en China continental, en Hong Kong y Macao no existe compatibilidad parcial: ni las clavijas europeas Tipo C/F ni las americanas Tipo A/B encajan directamente en la pared. Todo viajero procedente de España, México, Colombia, Argentina, Chile, Perú o Estados Unidos necesita incluir un adaptador Tipo G en la maleta.",
+        "Muchos hoteles de cuatro y cinco estrellas en Kowloon o la isla de Hong Kong prestan un adaptador en recepción o integran puertos USB en la mesilla, pero suelen ser de carga lenta (5W–10W) y se agotan en temporada alta. Llevar tu propio adaptador Tipo G con fusible interno o un cargador universal GaN te evita depender del mostrador del hotel."
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles-hk",
+      "heading": "Secadores, planchas Dyson/GHD y portátiles en Hong Kong y Macao",
+      "paragraphs": [
+        "Los cargadores de portátiles, cámaras réflex, drones y teléfonos actuales son multivoltaje (100-240V) y funcionarán sin problemas en Hong Kong y Macao con un simple adaptador Tipo G. En el caso de planchas de pelo GHD recientes, también suelen aceptar rango universal 110-240V.",
+        "La precaución máxima vuelve a estar en secadores y moldeadores Dyson (Supersonic / Airwrap) u otros aparatos térmicos de alta potencia comprados en Norteamérica o Colombia/México (120V): nunca los conectes a la red de 220V de Hong Kong, ya que se quemarán al instante. Si los compraste en España o Argentina (220-240V), sí podrás usarlos usando un adaptador Tipo G que soporte al menos 10A o 13A (2.500W–3.000W)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El adaptador de Reino Unido sirve para Hong Kong y Macao?",
+      "answer": "Sí, exactamente el mismo. Hong Kong y Macao utilizan la clavija británica Tipo G (BS 1363) de tres patas rectangulares a 220V y 50 Hz, por lo que cualquier adaptador para Londres o Reino Unido funciona a la perfección."
+    },
+    {
+      "question": "¿Puedo usar el mismo adaptador en Hong Kong y en China continental?",
+      "answer": "No con un adaptador simple. En Hong Kong y Macao se usa Tipo G británico, mientras que en China continental se usan tomas Tipo A, C e I. Si vas a cruzar entre ambos territorios, lleva un adaptador universal multipaís."
+    },
+    {
+      "question": "¿Por qué no funciona el enchufe de la pared en mi hotel de Hong Kong?",
+      "answer": "Lo más probable es que el interruptor individual situado junto a la toma Tipo G esté apagado. En el sistema británico cada enchufe suele tener un interruptor propio; púlsalo hacia abajo para activar la corriente."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "id": 196,
+  "slug": "que-enchufe-se-usa-en-australia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Australia: Tipo I de Clavijas Oblicuas (230V 50Hz)",
+  "metaDescription": "Descubre que enchufe se usa en australia: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en australia",
+  "secondaryKeywords": [
+    "adaptador enchufe australia",
+    "voltaje en australia",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en australia con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Tipo I Australia",
+    "SKROSS Country Adapter Australia"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo I (AS/NZS 3112: dos clavijas planas oblicuas en V + pin vertical de tierra)",
+    "voltage": "230 V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "Sí, obligatorio (las clavijas redondas Tipo C y F no encajan en absoluto)",
+    "adapterNeededFromLatamUS": "Obligatorio desde México, Colombia, Chile, Perú y EE. UU.; NO necesario desde Argentina (mismo Tipo I)",
+    "keyAlert": "Los enchufes australianos suelen tener un interruptor individual en la pared que debe estar encendido (posición roja visible) para dar corriente."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1289,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Australia se usa exclusivamente el enchufe Tipo I (estándar AS/NZS 3112), reconocible por sus dos clavijas planas inclinadas en forma de V invertida y una tercera clavija vertical de toma de tierra. La red eléctrica opera a 230V y 50Hz. Necesitas adaptador físico obligatorio desde España y casi toda América, excepto si viajas desde Argentina, donde se emplea el mismo Tipo I.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica hacia Australia según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe de origen",
+      "Voltaje / Hz origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / Tipo F",
+        "230V / 50Hz",
+        "Sí (Tipo I obligatorio)",
+        "No"
+      ],
+      [
+        "México",
+        "Tipo A / Tipo B",
+        "127V / 60Hz",
+        "Sí (Tipo I obligatorio)",
+        "Solo en aparatos de 120V fijos (secadores)"
+      ],
+      [
+        "Colombia",
+        "Tipo A / Tipo B",
+        "110V / 60Hz",
+        "Sí (Tipo I obligatorio)",
+        "Solo en aparatos de 110V fijos"
+      ],
+      [
+        "Argentina",
+        "Tipo I / Tipo C",
+        "220V / 50Hz",
+        "No para clavijas Tipo I (Sí si llevas Tipo C)",
+        "No"
+      ],
+      [
+        "Chile",
+        "Tipo C / Tipo L",
+        "220V / 50Hz",
+        "Sí (Tipo I obligatorio)",
+        "No"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C",
+        "220V / 60Hz",
+        "Sí (Tipo I obligatorio)",
+        "No (salvo motores sensibles a 50Hz)"
+      ],
+      [
+        "EE. UU.",
+        "Tipo A / Tipo B",
+        "120V / 60Hz",
+        "Sí (Tipo I obligatorio)",
+        "Solo en aparatos de 120V fijos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Tipo I Australia",
+      "badge": "Más vendido",
+      "bestFor": "Viajeros a Sídney, Melbourne o Nueva Zelanda que quieren puertos USB integrados en un adaptador fijo",
+      "plugStandard": "Entrada universal a salida Tipo I (AS/NZS 3112)",
+      "voltage": "100-250V (hasta 2500W / 10A)",
+      "powerOrCapacity": "1 toma AC + 2 USB-A + 1 USB-C (según variante)",
+      "priceRange": "14 € – 19 € / $15 – $20 USD",
+      "keySpecs": [
+        "Clavijas planas oblicuas Tipo I con pines aislados parcialmente",
+        "Soporte hasta 10A (2500W a 250V) con toma de tierra real",
+        "Entrada compatible con clavijas de España (C/F) y América (A/B)",
+        "Diseño compacto que no bloquea el interruptor de pared australiano"
+      ],
+      "pros": [
+        "Sujeción firme gracias a sus tres pines rígidos (incluye tierra)",
+        "Válido también para Nueva Zelanda, Fiyi y Papúa Nueva Guinea",
+        "Permite cargar varios dispositivos por la noche desde un solo enchufe"
+      ],
+      "cons": [
+        "No es compatible con otros continentes fuera del estándar Tipo I",
+        "Sus puertos USB son de carga estándar, no reemplazan un cargador GaN de portátil"
+      ],
+      "analysis": "El adaptador dedicado Tipo I de TESSAN es una apuesta segura para viajar por Australia y Nueva Zelanda. Su mayor ventaja frente a un adaptador universal barato es que incorpora los tres pines rígidos completos (incluido el pin vertical de tierra) y una geometría compacta que evita tapar el interruptor individual de las tomas australianas. Admite tanto clavijas gruesas europeas Schuko como americanas de dos o tres patas y soporta hasta 10 amperios reales.",
+      "queryES": "TESSAN adaptador enchufe Australia Tipo I",
+      "queryUS": "TESSAN Australia Travel Plug Adapter Type I"
+    },
+    {
+      "name": "SKROSS Country Adapter Australia",
+      "badge": "Certificación suiza",
+      "bestFor": "Viajeros que conectan portátiles exigentes o aparatos con toma de tierra obligatoria",
+      "plugStandard": "Entrada Schuko/Euro/USA a salida Tipo I",
+      "voltage": "100-250V (hasta 2500W / 10A)",
+      "powerOrCapacity": "1 toma AC directa (o versión con USB dual)",
+      "priceRange": "16 € – 24 € / $18 – $26 USD",
+      "keySpecs": [
+        "Ingeniería suiza con pines Tipo I con funda aislante normativa AS/NZS",
+        "Conexión de toma de tierra real de extremo a extremo",
+        "Soporte continuo de 10A (2500W)",
+        "Carcasa compacta de alta resistencia térmica"
+      ],
+      "pros": [
+        "Cumple estrictamente con el aislamiento parcial de pines exigido en Australia",
+        "Conexión muy segura para regletas de viaje y cargadores de laptops",
+        "Ocupa un espacio mínimo en el bolsillo de la mochila"
+      ],
+      "cons": [
+        "La versión básica no incluye puertos USB",
+        "Precio ligeramente superior por unidad frente a marcas genéricas"
+      ],
+      "analysis": "SKROSS fabrica uno de los adaptadores dedicados Tipo I más fiables del mercado. Un detalle técnico importante en Australia es que la normativa local exige que la mitad inferior de las clavijas planas esté recubierta de plástico aislante para evitar descargas accidentales con los dedos al enchufar. El modelo de SKROSS respeta esta especificación al milímetro y ofrece toma de tierra continua para enchufes europeos Tipo F y americanos Tipo B.",
+      "queryES": "SKROSS Country Adapter Australia",
+      "queryUS": "SKROSS World to Australia travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo es el enchufe Tipo I de Australia y por qué debes fijarte en el interruptor",
+      "paragraphs": [
+        "El tomacorriente oficial en toda Australia (Sídney, Melbourne, Brisbane, Perth, Cairns y Tasmania), así como en Nueva Zelanda, es el Tipo I bajo la norma AS/NZS 3112. Tiene dos ranuras planas inclinadas a 30 grados formando una V invertida y una tercera ranura vertical inferior para la toma de tierra. Algunos cargadores pequeños de bajo consumo vendidos en el país solo tienen las dos patas oblicuas sin pin de tierra, pero todas las tomas de pared aceptan ambos formatos.",
+        "Un detalle que sorprende a muchos viajeros al llegar al hotel es que casi todos los enchufes australianos cuentan con un pequeño interruptor basculante justo al lado o encima de la toma. Si enchufas tu adaptador y ves que el móvil no carga, comprueba que el interruptor esté presionado hacia abajo mostrando la marca roja de encendido."
+      ],
+      "bullets": [
+        "Clavijas oblicuas: dos láminas planas en ángulo de 30° + pin vertical de tierra.",
+        "Compatibilidad regional: idéntico al de Nueva Zelanda y Fiyi.",
+        "Diferencia con China: China usa enchufes muy parecidos al Tipo I, pero con la toma de tierra arriba; en Australia el pin de tierra va abajo."
+      ]
+    },
+    {
+      "heading": "Voltaje y frecuencia en Australia: análisis para España y Latinoamérica",
+      "paragraphs": [
+        "Australia opera nominalmente a 230V y 50Hz (con una tolerancia legal entre 216V y 253V). Para quienes viajan desde España (230V / 50Hz), Chile (220V / 50Hz) o Argentina (220V / 50Hz), la compatibilidad eléctrica de voltaje y frecuencia es total: no necesitas convertidor de corriente para ningún aparato.",
+        "Un caso especial es el de Argentina: el estándar residencial argentino (IRAM 2073) utiliza físicamente el mismo enchufe Tipo I que Australia, aunque en Argentina la fase y el neutro están invertidos respecto a Australia. Para cargadores de móviles, portátiles y electrodomésticos modernos de doble aislamiento, los enchufes argentinos Tipo I entran y funcionan directamente en Australia sin adaptador."
+      ],
+      "callout": {
+        "label": "Precaución desde México, Colombia, Perú y EE. UU.",
+        "text": "Si viajas desde países de 110V–127V (México, Colombia, EE. UU.), los 230V de Australia duplican la tensión de tu red local. Revisa la etiqueta de cada dispositivo: si pone «INPUT: 100-240V», solo necesitas adaptador Tipo I; si pone «120V ONLY», se quemará al enchufarlo."
+      }
+    },
+    {
+      "heading": "Secadores de pelo, planchas Dyson/GHD y ordenadores portátiles en Australia",
+      "paragraphs": [
+        "Si llevas un secador, rizador o plancha GHD o Dyson comprada en España, Argentina o Chile (220V-240V), funcionará perfectamente en Australia siempre que uses un adaptador Tipo I certificado para 10 amperios (2,300W–2,500W) y con toma de tierra si el aparato la incluye. No uses adaptadores baratos de plástico endeble con aparatos térmicos.",
+        "Si tu secador o Dyson Airwrap fue comprado en Estados Unidos, México o Colombia (110V-120V), no es compatible con la red australiana de 230V ni siquiera usando un convertidor compacto de viaje, ya que los motores digitales y resistencias de alta potencia requieren transformadores pesados. En cambio, los cargadores de laptops, cámaras y móviles son prácticamente todos multivoltaje (100-240V)."
+      ]
+    },
+    {
+      "heading": "Qué adaptador llevar si haces escala en Asia o Oriente Medio",
+      "paragraphs": [
+        "Los vuelos desde España y Latinoamérica hacia Australia suelen hacer escala en Dubái, Doha, Singapur, Tokio o Los Ángeles. Si planeas pasar un par de días en la ciudad de escala o trabajar en el aeropuerto con enchufes locales, un adaptador universal GaN (que incluye las clavijas Tipo I de Australia junto con Tipo G, A y C) te evitará llevar dos piezas distintas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los enchufes de España sirven en Australia sin adaptador?",
+      "answer": "No. Las clavijas redondas españolas (Tipo C y Tipo F) no encajan bajo ningún concepto en las ranuras planas inclinadas del estándar Tipo I australiano. Necesitas un adaptador físico obligatoriamente."
+    },
+    {
+      "question": "¿Sirve el enchufe de Argentina en Australia?",
+      "answer": "Sí. Los aparatos argentinos que usan la clavija de tres patas planas oblicuas (Tipo I) encajan directamente en los enchufes de Australia y comparten un voltaje compatible (220V frente a 230V a 50Hz). Solo necesitarás adaptador si llevas cargadores argentinos antiguos de dos patas redondas Tipo C."
+    },
+    {
+      "question": "¿Un adaptador de Estados Unidos (Tipo A/B) sirve en Australia?",
+      "answer": "No. Aunque ambos usan clavijas planas, en Estados Unidos son paralelas y en Australia están inclinadas en ángulo de 30 grados. Además, el voltaje en Australia es de 230V frente a los 120V estadounidenses."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

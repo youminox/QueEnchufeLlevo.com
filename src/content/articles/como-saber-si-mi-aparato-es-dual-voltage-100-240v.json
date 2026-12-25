@@ -1,0 +1,196 @@
+{
+  "id": 41,
+  "slug": "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "Cómo Saber en 5 Segundos si tu Cargador o Aparato es Dual Voltage (100–240V)",
+  "metaDescription": "Guía técnica clara y verificada sobre como saber si un aparato es dual voltage 100 240v: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "como saber si un aparato es dual voltage 100 240v",
+  "secondaryKeywords": [
+    "como saber si un",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre como saber si un aparato es dual voltage 100 240v con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "Anker Prime 100W GaN A2688",
+    "BESTEK 300W Convertidor"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Clavija física independiente del rango de voltaje interno",
+    "voltage": "100–240V AC (Bivoltaje universal) vs 110–125V / 220–240V (Monovoltaje)",
+    "frequency": "50/60 Hz compatible en fuentes conmutadas",
+    "adapterNeededFromSpain": "Solo adaptador mecánico si la etiqueta marca 100–240V",
+    "adapterNeededFromLatamUS": "Solo adaptador mecánico si la etiqueta marca 100–240V",
+    "keyAlert": "Fíjate siempre en la línea INPUT (Entrada), nunca en OUTPUT (Salida): un cargador que dice Output 5V sigue necesitando confirmar su rango de entrada."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1387,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comprobar si tu aparato es dual voltage, busca la placa técnica impresa en el cargador o la base del dispositivo y localiza la palabra INPUT (Entrada). Si muestra un rango amplio como '100–240V ~ 50/60Hz', es multivoltaje automático y funciona en cualquier país usando solo un adaptador de clavija. Si indica un único valor como '120V' o '230V', es monovoltaje y requiere convertidor.",
+  "comparisonTable": {
+    "caption": "Cómo interpretar las etiquetas eléctricas de tus dispositivos",
+    "headers": [
+      "Texto en la etiqueta (INPUT)",
+      "Tipo de equipo",
+      "¿Funciona en todo el mundo?",
+      "Qué accesorio necesitas"
+    ],
+    "rows": [
+      [
+        "100–240V ~ 50/60Hz",
+        "Dual Voltage automático",
+        "Sí (Japón 100V, EE. UU. 120V, Europa 230V)",
+        "Solo adaptador de enchufe físico"
+      ],
+      [
+        "110–120V / 220–240V (con tornillo)",
+        "Bivoltaje manual",
+        "Sí, girando el selector con una moneda",
+        "Adaptador físico + ajustar el selector antes de enchufar"
+      ],
+      [
+        "120V ~ 60Hz (sin rango)",
+        "Monovoltaje América",
+        "No en países de 220–240V",
+        "Convertidor de voltaje (230V a 110V) + adaptador"
+      ],
+      [
+        "220–240V ~ 50Hz",
+        "Monovoltaje Europa / Suramérica",
+        "No en países de 100–127V",
+        "Transformador elevador (110V a 220V) o usar equipo local"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Anker Prime 100W GaN A2688",
+      "badge": "Cargador universal 100–240V",
+      "bestFor": "Sustituir varios cargadores pesados por un único bloque bivoltaje",
+      "plugStandard": "Clavija plegable Tipo A (US) o fija Tipo C (EU) según región",
+      "voltage": "100–240V ~ 50/60Hz automático",
+      "powerOrCapacity": "100W totales (2 USB-C + 1 USB-A)",
+      "priceRange": "55 € – 75 € / $60 – $80 USD",
+      "keySpecs": [
+        "Rango eléctrico universal certificado 100–240V a 50/60Hz",
+        "Dos puertos USB-C de hasta 100W individuales + un USB-A de 22.5W",
+        "Tecnología ActiveShield 2.0 con control térmico de 3 millones de lecturas diarias"
+      ],
+      "pros": [
+        "Alimenta un portátil exigente y dos dispositivos más desde un único enchufe",
+        "Tamaño un 43% inferior al cargador original de 96W de Apple",
+        "Funciona en redes inestables de 100V (Japón) hasta 240V (Reino Unido)"
+      ],
+      "cons": [
+        "La versión estadounidense con clavija plegable requiere adaptador en Europa",
+        "No incluye cable USB-C de 100W en todas las presentaciones de caja"
+      ],
+      "analysis": "El Anker Prime 100W GaN A2688 resuelve de raíz la duda del voltaje para casi toda tu mochila tecnológica. Al incorporar una fuente conmutada con semiconductores de nitruro de galio certificada para 100–240V y 50/60Hz, acepta sin inmutarse tanto los 100V de Tokio como los 230V de Madrid o los 120V de Ciudad de México. Su sistema ActiveShield 2.0 monitoriza la temperatura interna de forma continua y reparte hasta 100W entre sus dos USB-C y su USB-A. Combinado con un adaptador de clavija simple, reemplaza al ladrillo original de tu laptop, la base de tu tablet y el cubo del teléfono.",
+      "queryES": "Anker Prime 100W GaN A2688 cargador",
+      "queryUS": "Anker Prime 100W GaN charger A2688"
+    },
+    {
+      "name": "BESTEK 300W Convertidor",
+      "badge": "Para equipos monovoltaje",
+      "bestFor": "Viajeros que descubren que su aparato marca solo 110–120V",
+      "plugStandard": "Cable EU + adaptadores UK/AU/IT incluidos",
+      "voltage": "Entrada 100–240V → Salida pura 110V 60Hz",
+      "powerOrCapacity": "300W continuos + 4 USB (5V)",
+      "priceRange": "55 € – 75 € / $60 – $80 USD",
+      "keySpecs": [
+        "Salida sinusoidal pura de 110V estable para dispositivos no dual voltage",
+        "3 enchufes americanos + 4 puertos USB para carga simultánea",
+        "Apagado automático ante sobrecarga o cortocircuito"
+      ],
+      "pros": [
+        "Evita quemar equipos monovoltaje de 110V en redes de 220–240V",
+        "Compatible con motores pequeños y electrónica sensible por su onda pura",
+        "Incluye juego completo de clavijas internacionales"
+      ],
+      "cons": [
+        "Límite estricto de 300W: no apto para planchas o secadores domésticos",
+        "Añade medio kilo de peso al equipaje"
+      ],
+      "analysis": "Si al revisar la etiqueta de tu aparato descubres que marca exclusivamente '120V ~ 60Hz' y no puedes prescindir de él en un viaje a Europa o Sudamérica (por ejemplo, una máquina de afeitar antigua, un esterilizador portátil o un equipo médico), el convertidor BESTEK de 300W actúa como escudo eléctrico. Toma los 220–240V de la pared extranjera y genera 110V limpios de onda sinusoidal pura en sus tres tomas frontales. Solo debes comprobar que el consumo del aparato (en vatios o multiplicando voltios por amperios) sea inferior a 300W.",
+      "queryES": "BESTEK 300W convertidor voltaje onda pura",
+      "queryUS": "BESTEK 300W pure sine wave voltage converter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "donde-buscar-etiqueta-input",
+      "heading": "Dónde mirar exactamente: la línea INPUT y el símbolo de corriente alterna (~)",
+      "paragraphs": [
+        "Todos los fabricantes están obligados por normativa de seguridad eléctrica (CE, UL, FCC o NOM) a grabar o imprimir las especificaciones de alimentación en el propio cuerpo del dispositivo o en su fuente externa. En cargadores de móvil, el texto suele ir en letra diminuta gris sobre fondo blanco justo al lado de las clavijas.",
+        "Lo primero que debes localizar es la palabra 'INPUT:' o 'ENTRADA:' (en ocasiones abreviada como 'PRI:'). Justo después aparece el rango de tensión seguido de una V y el símbolo de onda senoidal (~) o las siglas AC, que significan corriente alterna. Si ves '100–240V' o '100-240V~', tu dispositivo incluye una fuente conmutada inteligente capaz de adaptarse automáticamente a cualquier red eléctrica del planeta."
+      ],
+      "bullets": [
+        "Ejemplo válido universal: INPUT: 100–240V ~ 1.5A 50–60Hz (funciona en todo el mundo).",
+        "Ejemplo NO universal: INPUT: 120V ~ 60Hz 15A (solo válido en países de 110–127V).",
+        "Ignora la línea OUTPUT (por ejemplo, 5V 3A o 20V 5A): eso indica lo que sale hacia la batería, no lo que entra desde la pared."
+      ]
+    },
+    {
+      "id": "casos-especiales-cables-portatiles-y-consolas",
+      "heading": "Portátiles, cámaras y consolas: cuidado con los cables intercambiables",
+      "paragraphs": [
+        "En los ordenadores portátiles con cargador tipo 'ladrillo' (Dell, HP, Lenovo, Asus o MSI), el bloque rectangular negro casi siempre es 100–240V. No obstante, el cable que va del ladrillo a la pared tiene impresa en su goma una tensión nominal como '250V 10A' o '125V 7A'. Esa cifra del cable no significa que el cargador sea monovoltaje, aunque conviene usar un adaptador seguro.",
+        "Un caso especial son las consolas de sobremesa (como PlayStation 5 o Xbox Series X) y algunos televisores o altavoces inteligentes. Aunque muchas fuentes internas modernas de PlayStation 5 son 100–240V de fábrica, las etiquetas exteriores de las unidades vendidas en América a veces solo imprimen '120V' por certificación regional, mientras que equipos antiguos (como una Xbox 360 o una Wii) sí eran estrictamente monovoltaje y se queman al cruzar el Atlántico."
+      ],
+      "callout": {
+        "label": "Truco rápido con la cámara del móvil",
+        "text": "Si la letra del cargador es casi ilegible (algo muy habitual en cubos blancos de Apple o Samsung), hazle una foto con el modo macro de tu teléfono y amplía la imagen con los dedos. En dos segundos confirmarás si pone 100–240V."
+      }
+    },
+    {
+      "id": "bivoltaje-manual-vs-automatico",
+      "heading": "Aparatos bivoltaje manuales: el interruptor oculto que muchos olvidan girar",
+      "paragraphs": [
+        "Mientras que la electrónica digital cambia de voltaje de forma automática, muchos secadores de pelo de viaje, planchas económicas o fuentes de ordenador de escritorio utilizan un sistema bivoltaje mecánico. En el mango del secador verás un pequeño tornillo de plástico rojo o negro con dos posiciones marcadas: '110–125V' y '220–240V'.",
+        "Si viajas desde Madrid (230V) a Nueva York (120V) y olvidas girar el interruptor a 110V, el secador echará aire tibio sin fuerza. Pero si haces el viaje inverso —de Ciudad de México a París— y dejas el selector en 110V al enchufarlo en una pared de 230V, la resistencia se sobrecalentará en segundos y fundirá el aparato."
+      ]
+    },
+    {
+      "id": "que-pasa-con-electrodomesticos-pequenos",
+      "heading": "Cepillos eléctricos, depiladoras y máquinas de afeitar",
+      "paragraphs": [
+        "Los dispositivos de baño con batería recargable engañan con frecuencia. Algunas bases de carga inductiva de cepillos Oral-B o Philips Sonicare vendidas en Estados Unidos son estrictamente de 110–130V (para ahorrar costes en la bobina), mientras que las versiones europeas suelen ser de 220–240V fijos. Solo las gamas altas de viaje con estuche USB-C son 100–240V.",
+        "Antes de meter la base de tu cepillo o tu recortadora en la maleta, dale la vuelta al soporte plástico. Si indica un solo voltaje (por ejemplo, '220–240V ~ 50/60Hz 0.9W'), no la conectes en un país de voltaje distinto; si solo vas pocos días, carga la batería al 100% antes de volar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si mi cargador pone 100–240V necesito transformador para viajar?",
+      "answer": "No. Un cargador con etiqueta 100–240V es dual voltage (multivoltaje universal) y se adapta automáticamente tanto a los 100V de Japón y los 120V de América como a los 230V de Europa. Solo necesitas un adaptador mecánico barato si la forma de las clavijas no encaja en el tomacorriente."
+    },
+    {
+      "question": "¿Qué significa que ponga 50/60Hz en la etiqueta?",
+      "answer": "Significa que el aparato tolera tanto redes eléctricas que oscilan a 50 ciclos por segundo (Europa, Argentina, Chile) como redes de 60 ciclos por segundo (EE. UU., México, Colombia, Perú). Hoy casi todos los cargadores GaN y fuentes de portátiles admiten 50/60Hz sin problema."
+    },
+    {
+      "question": "¿Cómo sé cuántos vatios consume un aparato si solo pone amperios?",
+      "answer": "Multiplica el voltaje por los amperios (W = V × A). Por ejemplo, si la etiqueta de tu secador dice '125V ~ 12A', consume 1,500W (125 × 12). Si dice '230V ~ 0.5A', consume como máximo 115W."
+    },
+    {
+      "question": "¿Qué ocurre si un cargador dice 110–240V en lugar de 100–240V?",
+      "answer": "Funciona perfectamente en prácticamente todo el mundo, incluidos países de 110V–127V y 220V–240V. La única precaución mínima es Japón, donde la red estándar es de 100V exactos, aunque la mayoría de fuentes conmutadas modernas de 110–240V tienen tolerancia suficiente para operar a 100V."
+    }
+  ],
+  "relatedSlugs": [
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "por-que-cruceros-prohiben-regletas-protector-sobretension",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": 45,
+  "slug": "que-pasa-si-conecto-110v-en-220v-y-viceversa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "¿Qué Pasa si Conecto un Aparato de 110V en 220V (y de 220V en 110V)?",
+  "metaDescription": "Guía técnica clara y verificada sobre que pasa si conecto aparato 110v en enchufe 220v: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "que pasa si conecto aparato 110v en enchufe 220v",
+  "secondaryKeywords": [
+    "que pasa si conecto",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre que pasa si conecto aparato 110v en enchufe 220v con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "BESTEK MRJ201GU 300W Pure Sine Wave",
+    "Ceptics PC-200D 200W Toroidal"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Riesgo presente al usar adaptadores pasivos entre redes distintas",
+    "voltage": "110–127V en 220–240V (Sobretensión ×4 en potencia) vs 220–240V en 110–127V (Subtensión ¼ en potencia)",
+    "frequency": "50 Hz vs 60 Hz",
+    "adapterNeededFromSpain": "Un equipo español de 230V fijo en 110V rinde al 25% o no arranca (necesita Step-Up)",
+    "adapterNeededFromLatamUS": "Un equipo americano de 110V fijo en 230V se quema en segundos (necesita Step-Down)",
+    "keyAlert": "Duplicar el voltaje cuadruplica el calor generado (P = V²/R): conectar 110V en 220V destruye el equipo en segundos y puede disparar el cuadro eléctrico."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1376,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si conectas un aparato monovoltaje de 110V en un enchufe de 220V–240V, recibirá el doble de tensión y generará cuatro veces más potencia térmica, quemándose en segundos con riesgo de chispas o incendio. Al revés, conectar un aparato de 220V en 110V no suele quemarlo al instante, pero recibirá solo una cuarta parte de su potencia, calentará muy poco o no logrará arrancar.",
+  "comparisonTable": {
+    "caption": "Efectos eléctricos reales al cruzar voltajes sin convertidor (solo para aparatos monovoltaje)",
+    "headers": [
+      "Escenario de conexión",
+      "Voltaje recibido vs diseño",
+      "Potencia real (P = V²/R)",
+      "Consecuencia práctica inmediata"
+    ],
+    "rows": [
+      [
+        "Aparato 110V en enchufe 220–230V",
+        "200% (el doble de tensión)",
+        "400% (4 veces más calor)",
+        "Destrucción rápida, fusible quemado, humo o disparo del diferencial"
+      ],
+      [
+        "Aparato 220–230V en enchufe 110–120V",
+        "50% (la mitad de tensión)",
+        "25% (una cuarta parte)",
+        "Secador tibio sin fuerza; motores pueden recalentarse por baja tensión"
+      ],
+      [
+        "Aparato 100–240V en 110V o 230V",
+        "100% regulado internamente",
+        "100% nominal",
+        "Funciona perfecto con solo adaptador de clavija física"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BESTEK MRJ201GU 300W Pure Sine Wave",
+      "badge": "Reductor 220V → 110V seguro",
+      "bestFor": "Proteger equipos sensibles de 110V (CPAP, consolas, electrónica) en Europa/Asia",
+      "plugStandard": "Cable EU incluido + adaptadores UK, AU e IT",
+      "voltage": "Entrada 100–240V → Salida pura 110V 60Hz",
+      "powerOrCapacity": "300W continuos (onda sinusoidal pura)",
+      "priceRange": "55 € – 75 € / $60 – $80 USD",
+      "keySpecs": [
+        "Onda sinusoidal pura idéntica a la red doméstica de EE. UU. o México",
+        "3 tomas americanas NEMA 5-15 + 4 puertos USB",
+        "Corte automático ante sobrecarga térmica o picos de corriente"
+      ],
+      "pros": [
+        "Evita que un equipo de 110V reciba 230V y se queme al instante",
+        "Estabiliza la frecuencia a 60Hz reales incluso en redes europeas de 50Hz",
+        "Incluye clavijas para viajar por Europa, Reino Unido y Oceanía"
+      ],
+      "cons": [
+        "Límite de 300W: incompatible con secadores, planchas o hervidores",
+        "Ventilador audible cuando trabaja cerca de su carga máxima"
+      ],
+      "analysis": "Cuando necesitas llevar un aparato monovoltaje de 110V a un país de 220V–240V y su consumo no supera los 300W, el BESTEK MRJ201GU actúa como barrera protectora total. A diferencia de los adaptadores pasivos, transforma internamente los 230V a 50Hz en unos estables 110V a 60Hz con onda sinusoidal pura. Así evitas la sobretensión mortal del 200% que fundiría placas base, fuentes lineales o motores de precisión en segundos.",
+      "queryES": "BESTEK convertidor 220v a 110v 300w onda pura",
+      "queryUS": "BESTEK 300W pure sine wave voltage converter"
+    },
+    {
+      "name": "Ceptics PC-200D 200W Toroidal",
+      "badge": "Transformador bidireccional compacto",
+      "bestFor": "Viajeros que necesitan reducir 220V→110V para electrónica de menos de 200W",
+      "plugStandard": "Enchufe universal de entrada + adaptadores regionales",
+      "voltage": "Step-Down 220–240V a 110–120V",
+      "powerOrCapacity": "200W máximos continuos",
+      "priceRange": "40 € – 58 € / $45 – $65 USD",
+      "keySpecs": [
+        "Diseño compacto con fusibles de protección reemplazables",
+        "Múltiples salidas para pequeños electrodomésticos y cargadores antiguos",
+        "Kit de clavijas intercambiables para destinos internacionales"
+      ],
+      "pros": [
+        "Más ligero que los transformadores industriales de hierro tradicionales",
+        "Solución fiable para maquinillas de afeitar, depiladoras o altavoces de 110V",
+        "Protección integrada contra cortocircuitos"
+      ],
+      "cons": [
+        "Solo 200W de techo; margen ajustado si el equipo marca 180W",
+        "No eleva de 110V a 220V (solo Step-Down)"
+      ],
+      "analysis": "El Ceptics PC-200D ofrece una alternativa compacta de hasta 200W para evitar accidentes al conectar pequeños dispositivos de 110V en países de 220V–240V. Resulta especialmente útil para equipos de aseo personal monovoltaje, bases de carga antiguas o consolas portátiles que no superen los 150W reales (dejando el 25% de margen recomendado). No sirve para aparatos térmicos de alta potencia, pero cumple con solvencia para salvar electrónica delicada de viaje.",
+      "queryES": "Ceptics convertidor voltaje 220v a 110v 200w",
+      "queryUS": "Ceptics 200W voltage converter step down"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-110v-en-220v",
+      "heading": "Por qué conectar 110V en 220V es destructivo: la ley de Joule (P = V² / R)",
+      "paragraphs": [
+        "Intuitivamente mucha gente piensa que si el voltaje se multiplica por dos (de 115V a 230V), el aparato trabajará 'al doble de potencia'. La física eléctrica demuestra que es mucho peor: la potencia disipada es proporcional al cuadrado del voltaje dividido por la resistencia (P = V² / R).",
+        "Pongamos un ejemplo numérico real: una resistencia de cafetera o rizador diseñada para 115V y 1,000W tiene una resistencia interna de unos 13.2 ohmios. Si la enchufas con un adaptador barato en un hotel de Madrid a 230V, la potencia real pasa a ser 230² ÷ 13.2 = 4,007W. El aparato intenta disipar cuatro veces la energía para la que fue fabricado: los cables internos se ponen al rojo vivo, el plástico humea y el magnetotérmico de la habitación salta en pocos segundos."
+      ],
+      "callout": {
+        "label": "Qué ocurre en electrónica digital de 110V",
+        "text": "Si el aparato tiene placa electrónica (una consola, un televisor o una fuente lineal), los condensadores de entrada suelen tener un límite de 200V–250V DC tras rectificar. Al recibir 230V AC (cuyo pico alcanza los 325V), los condensadores y varistores de protección explotan con un chasquido seco y olor a quemado."
+      }
+    },
+    {
+      "id": "que-pasa-al-reves-220v-en-110v",
+      "heading": "El caso inverso: qué pasa si enchufas un aparato de 220V en 110V",
+      "paragraphs": [
+        "Aplicando la misma fórmula cuadrática al revés (la mitad de voltaje), la potencia cae a una cuarta parte (0.5² = 0.25). Si llevas un secador español de 2,000W (230V) a Nueva York o Cancún (120V) usando solo un adaptador de clavija, no habrá explosión ni humo, pero el secador apenas entregará unos 500W: el aire saldrá tibio y el ventilador girará muy lento.",
+        "¿Significa eso que conectar 220V en 110V siempre es inofensivo? En resistencias simples (tostadora, secador básico, plancha analógica) no suele romperse nada a corto plazo. Sin embargo, en equipos con motores de inducción (como una batidora, un compresor o un ventilador de pie), el motor no logra alcanzar su velocidad nominal, consume más corriente intentando arrancar y puede sobrecalentar el bobinado tras unos minutos."
+      ]
+    },
+    {
+      "id": "excepcion-equipos-100-240v",
+      "heading": "La gran excepción: por qué tu móvil y tu portátil no sufren ningún daño",
+      "paragraphs": [
+        "Si alguna vez enchufaste tu iPhone de México en París o tu MacBook de España en Miami solo con un adaptador de plástico y no pasó nada malo, no fue cuestión de suerte. Todos los cargadores modernos de móviles, tablets, portátiles y cámaras incorporan una fuente conmutada (SMPS) etiquetada como 100–240V ~ 50/60Hz.",
+        "Esa fuente mide el voltaje entrante miles de veces por segundo y ajusta la anchura del pulso de sus transistores para entregar siempre los mismos 5V, 9V o 20V limpios por el cable USB-C, sin importar si la pared entrega 100V o 240V."
+      ],
+      "bullets": [
+        "Revisa siempre la etiqueta INPUT antes de enchufar en el extranjero.",
+        "Si ves 100–240V: conecta tranquilo usando únicamente un adaptador físico.",
+        "Si ves un solo número (120V o 230V): aplica la regla de no cruzar voltajes sin transformador."
+      ]
+    },
+    {
+      "id": "que-hacer-si-ya-lo-conectaste-por-error",
+      "heading": "Qué hacer si conectaste por error un aparato de 110V en 220V",
+      "paragraphs": [
+        "Si acabas de enchufar un equipo de 110V en una toma de 220V y escuchaste un chasquido o saltó la luz del hotel, desenchúfalo de inmediato sujetando el cuerpo plástico (nunca tires del cable). En muchos equipos de gama media o alta, el fabricante instala un fusible térmico o un varistor de sacrificio en la entrada justamente para cortar el paso antes de que arda la placa principal.",
+        "No vuelvas a enchufarlo para 'probar si enciende'. Si el daño se limitó al fusible de entrada o a una fuente externa desmontable (como el ladrillo de una consola o un monitor), sustituir únicamente ese componente en un servicio técnico suele devolverle la vida al aparato."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede quemar mi móvil si lo cargo en un país de 220V o 110V?",
+      "answer": "No, siempre que uses un cargador oficial o certificado que indique 'INPUT: 100–240V' en su etiqueta. Casi el 100% de los cargadores USB de móviles, tablets y ordenadores portátiles actuales son multivoltaje automáticos y funcionan igual de bien en 110V que en 230V."
+    },
+    {
+      "question": "¿Qué pasa si conecto una regleta española de 230V en EE. UU. (110V)?",
+      "answer": "Si es una regleta simple (sin protector de sobretensión ni piloto luminoso de neón específico de 230V), funcionará como un simple alargador entregando 110V en todas sus tomas. Eso sí, si lleva un protector de sobretensión diseñado para 230V no protegerá ante picos de 110V, y si lleva interruptor luminoso de 230V la luz brillará muy tenue o no encenderá."
+    },
+    {
+      "question": "¿Puedo arreglar un aparato quemado por conectarlo a 220V?",
+      "answer": "Depende de si el daño afectó solo al fusible de entrada o a toda la placa electrónica. En fuentes externas o equipos con fusible reemplazable, la reparación es sencilla y barata; en secadores, cafeteras o planchas de pelo sin electrónica recuperable, suele ser más caro reparar la resistencia fundida que comprar un equipo nuevo."
+    },
+    {
+      "question": "¿Un adaptador con fusible de 10A evita que un aparato de 110V se queme en 220V?",
+      "answer": "No. El fusible de 10A solo corta la corriente si el aparato pide más de 10 amperios (es decir, más de 2,300W en Europa). Un aparato de 110V y 300W conectado a 220V se quemará internamente consumiendo apenas 5 o 6 amperios, mucho antes de que el fusible de 10A del adaptador llegue a fundirse."
+    }
+  ],
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": 50,
+  "slug": "que-enchufe-se-usa-en-alemania",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Alemania: Tipo F Schuko y C (230V 50Hz)",
+  "metaDescription": "Descubre que enchufe se usa en alemania: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en alemania",
+  "secondaryKeywords": [
+    "adaptador enchufe alemania",
+    "voltaje en alemania",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en alemania con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa Tipo E/F",
+    "Anker Prime 100W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo F (Schuko) y compatible con Tipo C (Europlug)",
+    "voltage": "230 V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "NO necesitas adaptador (España usa exactamente el mismo sistema Tipo F/C a 230V)",
+    "adapterNeededFromLatamUS": "SÍ necesitas adaptador Tipo C o Tipo F desde México, EE. UU., Colombia, Perú, Argentina y en aparatos de 3 patillas de Chile",
+    "keyAlert": "Si viajas desde países de 110V–120V (México, Colombia, Perú, EE. UU.), verifica que tu secador o plancha soporte 230V o se quemará al enchufarlo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "7 min de lectura",
+  "wordCount": 1356,
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ],
+  "directAnswer": "En Alemania se utilizan enchufes de Tipo F (Schuko, dos clavijas redondas de 4,8 mm con toma de tierra lateral en hueco circular) y de Tipo C (Europlug plano de dos patillas de 4 mm). La red eléctrica funciona a 230V y 50 Hz. Los viajeros de España no necesitan adaptador; quienes viajen desde México, Colombia, Argentina, Chile, Perú o EE. UU. sí necesitarán adaptador físico y, en aparatos térmicos de 110V, convertidor de voltaje.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica para viajar a Alemania según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Clavija local",
+      "Voltaje local",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo F / C",
+        "230V / 50Hz",
+        "No (100% compatible)",
+        "No"
+      ],
+      [
+        "México",
+        "Tipo A / B",
+        "127V / 60Hz",
+        "Sí (Adaptador Tipo F o C)",
+        "Solo en aparatos de 110V–127V únicamente (secadores, planchas)"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B",
+        "110V / 60Hz",
+        "Sí (Adaptador Tipo F o C)",
+        "Solo en aparatos de 110V únicamente"
+      ],
+      [
+        "Argentina",
+        "Tipo I (y C antiguo)",
+        "220V / 50Hz",
+        "Sí (de Tipo I a Tipo F/C)",
+        "No (voltaje y frecuencia compatibles)"
+      ],
+      [
+        "Chile",
+        "Tipo C / L",
+        "220V / 50Hz",
+        "No en cargadores Tipo C; Sí en clavijas Tipo L de 3 patillas",
+        "No (voltaje compatible)"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C",
+        "220V / 60Hz",
+        "Sí para clavijas A/B; No para Tipo C",
+        "No (salvo aparatos antiguos sensibles a 50Hz)"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B",
+        "120V / 60Hz",
+        "Sí (Adaptador Tipo F o C)",
+        "Sí en secadores, rizadores o cafeteras de 120V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Europa Tipo E/F",
+      "badge": "Recomendado para América",
+      "bestFor": "Viajeros de México, Colombia, EE. UU., Perú o Argentina que visitan Alemania",
+      "plugStandard": "Entrada universal (A/B/C/I/G) a salida Schuko Tipo E/F con tierra",
+      "voltage": "100V – 250V (pasarela directa)",
+      "powerOrCapacity": "Hasta 2500W – 3600W + 2 a 3 puertos USB según variante",
+      "priceRange": "13 € – 17 € / $14 – $18",
+      "keySpecs": [
+        "Clavija Schuko Tipo E/F robusta con patillas de 4,8 mm que encajan sin holgura",
+        "Incluye puertos USB integrados para cargar móvil y power bank sin adaptador extra",
+        "Diseño compacto que respeta el hueco redondo profundo de las tomas alemanas"
+      ],
+      "pros": [
+        "Mucho más estable en la pared que los adaptadores universales deslizantes",
+        "Soporta clavijas americanas de 3 patillas (Tipo B) manteniendo la toma de tierra",
+        "Precio muy económico para viajes por Alemania, Francia, España e Italia"
+      ],
+      "cons": [
+        "Solo sirve en países con enchufe europeo Tipo E/F (no vale para Reino Unido o Suiza)",
+        "No convierte el voltaje de 230V a 110V"
+      ],
+      "analysis": "Si vuelas desde Latinoamérica o Estados Unidos hacia Alemania, un adaptador dedicado Tipo E/F como este de TESSAN es muy superior a un cubo universal genérico. Los tomacorrientes alemanes Schuko tienen un hueco circular profundo pensado para agarrar el cuerpo cilíndrico del enchufe; muchos adaptadores baratos con patillas finas quedan bailando y hacen mal contacto. Este modelo encaja a presión dentro de la cavidad Schuko, soporta hasta 2500W–3600W en su toma frontal y añade puertos USB para cargar el celular durante la noche en hoteles de Berlín, Múnich o Frankfurt.",
+      "queryES": "TESSAN adaptador enchufe europeo tipo E F",
+      "queryUS": "TESSAN European travel plug adapter Type E F"
+    },
+    {
+      "name": "Anker Prime 100W GaN",
+      "badge": "Mejor cargador multipuerto",
+      "bestFor": "Viajeros desde España o Europa que quieren cargar laptop, móvil y tablet en un enchufe",
+      "plugStandard": "Clavija europea Tipo C integrada (versión EU) o Tipo A plegable (versión US)",
+      "voltage": "100V – 240V (50/60 Hz)",
+      "powerOrCapacity": "100W GaN (2 USB-C + 1 USB-A)",
+      "priceRange": "59 € – 75 € / $65 – $79",
+      "keySpecs": [
+        "Carga rápida de hasta 100W para MacBook Pro, Dell XPS y móviles modernos",
+        "Tres puertos simultáneos con reparto dinámico ActiveShield 2.0",
+        "Tamaño ultracompacto fácil de llevar en trenes ICE o cafeterías alemanas"
+      ],
+      "pros": [
+        "Si compras la versión europea, encaja directo en Alemania y España sin adaptador",
+        "Reemplaza tres cargadores individuales en la mochila",
+        "Control térmico excelente incluso cargando un portátil durante horas"
+      ],
+      "cons": [
+        "La versión de EE. UU. necesita un pequeño adaptador Tipo C/F para usarse en Alemania",
+        "Precio superior a cargadores básicos de un solo puerto"
+      ],
+      "analysis": "En muchos hoteles históricos y trenes ICE de Alemania solo encontrarás un tomacorriente libre junto a la cama o al asiento. El Anker Prime 100W GaN resuelve esa limitación concentrando dos puertos USB-C de alta potencia y un USB-A en un bloque diminuto. Quienes viajan desde España pueden usar la versión europea directamente en Alemania sin ningún adaptador intermedio, mientras que quienes llegan desde América con la versión americana solo necesitan acoplarle una clavija sencilla Tipo C para tener 100W disponibles en todo su viaje por Europa.",
+      "queryES": "Anker Prime 100W GaN cargador",
+      "queryUS": "Anker Prime 100W GaN charger"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tipos de enchufe en Alemania: Schuko (Tipo F) y Europlug (Tipo C)",
+      "paragraphs": [
+        "El estándar oficial en toda Alemania —desde Berlín y Hamburgo hasta Baviera— es el enchufe Tipo F, conocido internacionalmente como Schuko (acrónimo de Schutzkontakt, contacto de protección). Se reconoce al instante por su cavidad circular profunda con dos orificios para patillas redondas de 4,8 mm de diámetro y dos clips metálicos superior e inferior encargados de la toma de tierra.",
+        "De forma complementaria, todas las tomas Tipo F alemanas aceptan sin problemas la clavija Tipo C (Europlug), el enchufe plano hexagonal con dos patillas de 4 mm que utilizan prácticamente todos los cargadores de teléfono móvil, cepillos eléctricos y pequeños electrodomésticos europeos. En cambio, las clavijas italianas Tipo L de tres patillas en línea o las suizas Tipo J no encajan en Alemania."
+      ],
+      "callout": {
+        "label": "Atención a los viajeros de Chile y Suiza",
+        "text": "Aunque el cargador de tu móvil chileno (Tipo C) entra directo en Alemania, una clavija chilena Tipo L de 3 patillas en línea (como la de una laptop o regleta) NO entrará en el tomacorriente alemán y requerirá un adaptador a Tipo F."
+      }
+    },
+    {
+      "heading": "Voltaje y frecuencia en Alemania (230V / 50Hz): el peligro real para América del Norte",
+      "paragraphs": [
+        "La red eléctrica alemana suministra corriente alterna a 230 voltios y 50 hercios, exactamente igual que en España, Francia o Italia. Esto significa que cualquier viajero procedente de España, Argentina, Chile o Perú (países de 220V–230V) tiene compatibilidad de voltaje total y no corre riesgo de quemar sus aparatos.",
+        "La situación cambia drásticamente si vuelas desde México (127V), Estados Unidos (120V), Canadá (120V) o Colombia (110V). En esos casos, el voltaje alemán es casi el doble del de tu país. Conectar un aparato diseñado exclusivamente para 110V–120V mediante un adaptador simple provocará un cortocircuito inmediato, humo o la rotura de la resistencia interna."
+      ],
+      "bullets": [
+        "Cargadores de móvil, tablets, cámaras y laptops: revisa la etiqueta 'INPUT: 100–240V ~ 50/60Hz'. Si la lleva, solo necesitas adaptador de clavija.",
+        "Secadores de pelo y planchas GHD/Dyson: la mayoría de modelos Dyson Airwrap o Supersonic comprados en EE. UU. o México son de voltaje único (120V) y NO funcionan en Alemania ni siquiera con adaptadores caros.",
+        "Planchas de viaje bitensión: algunas llevan un selector giratorio 110V/230V en el mango; recuerda girarlo a 230V antes de enchufar en Alemania."
+      ]
+    },
+    {
+      "heading": "Enchufes en trenes ICE de Deutsche Bahn, aeropuertos y hoteles alemanes",
+      "paragraphs": [
+        "Si vas a recorrer el país en trenes de alta velocidad ICE, encontrarás tomas Schuko Tipo F estándar entre los asientos o debajo de los reposabrazos, normalmente a 230V. Sin embargo, al estar ubicadas en espacios estrechos o boca abajo bajo el asiento, los adaptadores universales cúbicos muy pesados tienden a soltarse con la vibración del tren.",
+        "Para trayectos en tren y habitaciones de hotel antiguas, resulta mucho más práctico llevar un adaptador compacto específico de tipo europeo (Tipo C o Tipo F) o un cargador GaN ligero con clavija europea. Así evitas quedarte sin batería en el portátil o el móvil a mitad de un viaje entre Múnich y Frankfurt."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador si viajo desde España a Alemania?",
+      "answer": "No. España y Alemania comparten exactamente el mismo sistema de enchufes Tipo F (Schuko) y Tipo C (Europlug), además del mismo voltaje de 230V y frecuencia de 50 Hz. Todos tus cargadores, secadores y portátiles españoles funcionarán directamente."
+    },
+    {
+      "question": "¿Sirve un adaptador Tipo C plano en los enchufes Schuko de Alemania?",
+      "answer": "Sí, para dispositivos de doble aislamiento sin toma de tierra como cargadores de móvil, cámaras o maquinillas de afeitar. Para portátiles con clavija gruesa de tres patillas (Tipo B americana o similar) debes usar un adaptador Tipo F con tierra."
+    },
+    {
+      "question": "¿Puedo usar mi secador Dyson o plancha de pelo de México o EE. UU. en Alemania?",
+      "answer": "En la inmensa mayoría de casos, no. Los secadores Dyson y muchas planchas compradas en Norteamérica funcionan solo a 110V–120V y superan los 1500W, lo que exige un transformador pesado inviables para viajar. Lo más seguro es usar el secador del hotel o comprar un modelo bitensión."
+    },
+    {
+      "question": "¿Los enchufes en Alemania tienen botón de encendido como en Reino Unido?",
+      "answer": "No, las tomas de pared en Alemania están activas de forma continua sin interruptor lateral, igual que en el resto de Europa continental y Latinoamérica."
+    }
+  ]
+}

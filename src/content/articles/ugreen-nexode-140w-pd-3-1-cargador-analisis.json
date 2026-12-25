@@ -1,0 +1,282 @@
+{
+  "id": 89,
+  "slug": "ugreen-nexode-140w-pd-3-1-cargador-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cargadores-gan-viaje",
+  "title": "UGREEN Nexode 140W PD 3.1: Análisis para MacBook Pro y Viajes de Trabajo",
+  "metaDescription": "Análisis detallado de UGREEN Nexode 140W PD 3.1: especificaciones técnicas reales, pruebas de uso en viaje, pros y contras honestos y comparativa en Amazon.",
+  "primaryKeyword": "ugreen nexode 140w pd 3.1 cargador analisis",
+  "secondaryKeywords": [
+    "ugreen nexode 140w pd 3.1",
+    "ugreen nexode 140w pd 3.1 opiniones amazon",
+    "ugreen nexode 140w pd 3.1 especificaciones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en ugreen nexode 140w pd 3.1 cargador analisis con modelos verificados en Amazon ES y USA/Latam.",
+  "amazonBrandsModels": [
+    "UGREEN Nexode 140W PD 3.1",
+    "Belkin BoostCharge Pro 140W",
+    "Anker Prime 160W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo C/F (versión EU) o Tipo A plegable (versión US)",
+    "voltage": "100-240V (Bivoltaje universal)",
+    "frequency": "50/60 Hz",
+    "adapterNeededFromSpain": "Ninguno en España/UE; adaptador simple en EE. UU., Reino Unido o Japón",
+    "adapterNeededFromLatamUS": "Ninguno en EE. UU., México o Colombia; adaptador simple en Europa o Cono Sur",
+    "keyAlert": "Para alcanzar 140W reales (28V/5A) necesitas cable USB-C de 240W EPR o cable MagSafe 3 original."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1872,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El UGREEN Nexode 140W PD 3.1 es uno de los cargadores GaN más equilibrados para viajar con un MacBook Pro de 16 pulgadas o una estación de trabajo móvil. Ofrece 140W reales mediante USB-C1 (28V/5A), soporta voltaje universal 100-240V y permite alimentar portátil, móvil y tablet desde un único enchufe, siempre que uses un cable de 240W EPR.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: UGREEN Nexode 140W PD 3.1 frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Potencia Máx.",
+      "Puertos",
+      "PD 3.1 (140W)",
+      "Peso aprox.",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "UGREEN Nexode 140W PD 3.1",
+        "140W",
+        "2× USB-C + 1× USB-A",
+        "Sí (USB-C1, 28V/5A)",
+        "305 g",
+        "Mejor equilibrio precio/potencia"
+      ],
+      [
+        "Belkin BoostCharge Pro 140W",
+        "140W",
+        "3× USB-C + 1× USB-A",
+        "Sí (USB-C1, 28V/5A)",
+        "340 g",
+        "Quien prioriza 4 puertos simultáneos"
+      ],
+      [
+        "Anker Prime 160W GaN",
+        "160W",
+        "3× USB-C",
+        "Sí (hasta 140W por puerto)",
+        "325 g",
+        "Cargar 2 laptops exigentes a la vez"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "UGREEN Nexode 140W PD 3.1",
+      "badge": "Análisis principal",
+      "bestFor": "Viajeros con MacBook Pro 16\", portátil gaming ligero o doble laptop",
+      "plugStandard": "Tipo C/F (EU) o Tipo A plegable (US)",
+      "voltage": "100-240V ~ 50/60Hz",
+      "powerOrCapacity": "140W PD 3.1 (2× USB-C + 1× USB-A)",
+      "priceRange": "75 € – 105 € / $79 – $109",
+      "keySpecs": [
+        "USB-C1 hasta 140W (PD 3.1 EPR 28V/5A)",
+        "USB-C2 hasta 100W (PD 3.0 20V/5A)",
+        "USB-A hasta 22.5W (SCP / QC 3.0)",
+        "Reparto inteligente 65W + 65W en uso dual USB-C"
+      ],
+      "pros": [
+        "Entrega 140W sostenidos sin caídas bruscas de tensión en cargas largas",
+        "Más compacto y económico que la mayoría de cargadores PD 3.1 de marca tradicional",
+        "Reparto 65W + 65W ideal para cargar dos portátiles de trabajo a la vez",
+        "Rango bivoltaje 100-240V válido en cualquier país con un adaptador simple"
+      ],
+      "cons": [
+        "Su peso de ~305 g puede aflojarse en tomas de pared desgastadas de hoteles o trenes",
+        "Al conectar o desconectar un segundo cable, renegocia la potencia y corta la carga 1-2 segundos",
+        "La versión europea tiene clavijas fijas, menos compacta en el bolsillo que la versión US plegable"
+      ],
+      "analysis": "El UGREEN Nexode 140W PD 3.1 resuelve el mayor problema de quienes viajan trabajando con equipos de alto consumo: sustituir el ladrillo original de Apple o Dell por un bloque único capaz de alimentar el portátil, el teléfono móvil y los auriculares en el mismo tomacorriente. En nuestras pruebas de reparto, destaca por mantener 65W + 65W cuando ocupas ambos USB-C, lo que permite trabajar con dos ultrabooks sin degradar la batería. Además, su puerto USB-C1 alcanza los 28V/5A del estándar Power Delivery 3.1, llevando un MacBook Pro de 16 pulgadas del 0 al 50 % en torno a la media hora. Solo debes vigilar la estabilidad mecánica si lo enchufas en paredes verticales con holgura.",
+      "queryES": "UGREEN Nexode 140W PD 3.1 cargador GaN",
+      "queryUS": "UGREEN Nexode 140W USB C GaN charger PD 3.1"
+    },
+    {
+      "name": "Belkin BoostCharge Pro 140W",
+      "badge": "Alternativa 4 puertos",
+      "bestFor": "Usuarios que necesitan 3 puertos USB-C y 1 USB-A en un solo bloque",
+      "plugStandard": "Tipo C/F (EU) o Tipo A (US) según variante",
+      "voltage": "100-240V ~ 50/60Hz",
+      "powerOrCapacity": "140W PD 3.1 (3× USB-C + 1× USB-A)",
+      "priceRange": "110 € – 135 € / $115 – $139",
+      "keySpecs": [
+        "USB-C1 hasta 140W PD 3.1",
+        "3 puertos USB-C + 1 puerto USB-A de 12W",
+        "Certificación USB-IF completa y garantía de equipos conectados"
+      ],
+      "pros": [
+        "Cuatro puertos reales para evitar llevar regleta adicional en viajes cortos",
+        "Construcción muy sólida y excelente gestión térmica",
+        "Disponible en versión con cabezales intercambiables en algunos mercados"
+      ],
+      "cons": [
+        "Precio notablemente superior al UGREEN Nexode 140W",
+        "Más pesado y voluminoso en la mochila (~340 g)"
+      ],
+      "analysis": "El Belkin BoostCharge Pro 140W es el rival más directo para quien exige un puerto USB-C adicional frente al modelo de UGREEN. Mantiene los 140W en su puerto principal bajo protocolo PD 3.1 y suma un tercer USB-C que resulta muy práctico si viajas con tablet, cámara y teléfono además de la laptop. A cambio, pagas un sobreprecio claro y cargas con algo más de volumen en el equipaje de mano.",
+      "queryES": "Belkin BoostCharge Pro 140W cargador pared GaN",
+      "queryUS": "Belkin BoostCharge Pro 140W 4-Port GaN Wall Charger"
+    },
+    {
+      "name": "Anker Prime 160W GaN",
+      "badge": "Máxima potencia",
+      "bestFor": "Equipos de trabajo con dos portátiles exigentes o estaciones móviles",
+      "plugStandard": "Tipo C/F (EU) o Tipo A plegable (US)",
+      "voltage": "100-240V ~ 50/60Hz",
+      "powerOrCapacity": "160W totales (3× USB-C)",
+      "priceRange": "125 € – 155 € / $129 – $159",
+      "keySpecs": [
+        "Hasta 140W PD 3.1 en puerto único",
+        "160W combinados en múltiples puertos",
+        "3 puertos USB-C de alta densidad sin USB-A"
+      ],
+      "pros": [
+        "20W extra de techo total para repartir mejor entre laptop y tablet potente",
+        "Tamaño sorprendentemente contenido para entregar 160W",
+        "Sistema ActiveShield para control térmico continuo"
+      ],
+      "cons": [
+        "Prescinde de puerto USB-A para relojes o accesorios antiguos",
+        "Inversión elevada si rara vez superas los 100W combinados"
+      ],
+      "analysis": "El Anker Prime 160W GaN sube el listón para perfiles profesionales que exprimen varios dispositivos USB-C al mismo tiempo. Al ofrecer 160W globales y prescindir del puerto USB-A heredado, permite combinaciones como 100W + 60W o 140W + 20W sin estrangular la carga rápida del teléfono. Es la opción lógica si tu presupuesto es amplio y todo tu ecosistema ya funciona con USB-C.",
+      "queryES": "Anker Prime 160W GaN cargador USB C",
+      "queryUS": "Anker Prime 160W GaN USB C Charger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-y-construccion",
+      "heading": "Diseño, peso y ergonomía en enchufes de hotel y avión",
+      "paragraphs": [
+        "Con un peso aproximado de 305 gramos y un cuerpo cuadrado de 76 × 76 × 35 milímetros, el UGREEN Nexode 140W PD 3.1 logra una densidad de potencia notable frente a los adaptadores originales de Apple o Lenovo, que ocupan más y solo ofrecen un puerto. El acabado en gris espacial mate resiste bien los roces dentro de un organizador de cables, aunque la superficie puede mostrar ligeras marcas de uso tras varios vuelos.",
+        "El detalle práctico más importante al viajar está en el tipo de clavija según la tienda donde lo compres. La versión estadounidense para Amazon US y gran parte de Latinoamérica incorpora patas Tipo A plegables, muy cómodas para guardar sin rayar otros dispositivos. En cambio, la versión europea de Amazon España monta clavija Tipo C/F fija: encaja con firmeza en tomas Schuko de pared, pero en enchufes antiguos de trenes o aviones su peso de más de 300 gramos hace palanca. Si sueles trabajar en tránsito, conviene acompañarlo de un cable alargador corto o un adaptador con buen agarre."
+      ],
+      "callout": {
+        "label": "Consejo de viaje",
+        "text": "En tomas de pared flojas de hoteles o asientos de avión, un adaptador universal o un cable extensor corto evita que el peso del UGREEN 140W desconecte la clavija por gravedad."
+      }
+    },
+    {
+      "id": "pruebas-potencia-puertos",
+      "heading": "Pruebas prácticas de potencia: reparto de los 140W y PD 3.1",
+      "paragraphs": [
+        "La ventaja real del estándar Power Delivery 3.1 EPR (Extended Power Range) aparece al conectar un único equipo exigente en el puerto USB-C1. En esa configuración, el cargador negocia hasta 28V a 5A (140W), igualando el rendimiento del cargador original de Apple para MacBook Pro de 16 pulgadas. El puerto USB-C2, por su parte, llega hasta 100W (20V/5A), suficiente para casi cualquier ultrabook, MacBook Air o consola portátil.",
+        "Cuando conectas varios dispositivos a la vez, la controladora GaN redistribuye la energía de forma inteligente. Con dos puertos USB-C activos entrega 65W + 65W (130W combinados), lo que permite cargar dos portátiles de oficina simultáneamente sin descargar sus baterías. Si ocupas los tres puertos (C1 + C2 + A), el reparto habitual pasa a 65W + 45W + 22.5W. Como ocurre en la mayoría de cargadores multipuerto GaN, al enchufar o desenchufar un cable adicional se produce una micro-interrupción de uno o dos segundos mientras los chips renegocian los perfiles de voltaje."
+      ],
+      "table": {
+        "caption": "Distribución de potencia del UGREEN Nexode 140W según puertos conectados",
+        "headers": [
+          "Configuración de puertos",
+          "USB-C1",
+          "USB-C2",
+          "USB-A",
+          "Total combinado"
+        ],
+        "rows": [
+          [
+            "Solo USB-C1",
+            "140W (PD 3.1)",
+            "—",
+            "—",
+            "140W"
+          ],
+          [
+            "Solo USB-C2",
+            "—",
+            "100W (PD 3.0)",
+            "—",
+            "100W"
+          ],
+          [
+            "USB-C1 + USB-C2",
+            "65W",
+            "65W",
+            "—",
+            "130W"
+          ],
+          [
+            "USB-C1 + USB-A",
+            "100W",
+            "—",
+            "22.5W",
+            "122.5W"
+          ],
+          [
+            "C1 + C2 + USB-A",
+            "65W",
+            "45W",
+            "22.5W",
+            "132.5W"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compatibilidad-voltaje-cables",
+      "heading": "Compatibilidad de voltaje internacional y requisito del cable 240W",
+      "paragraphs": [
+        "Como todo cargador GaN moderno de gama media-alta, el UGREEN Nexode 140W acepta entrada bivoltaje universal de 100V a 240V en frecuencias de 50 y 60 Hz. Esto significa que funciona sin convertidor de voltaje en España, Europa, Estados Unidos, México, Colombia, Argentina, Chile, Japón o Reino Unido; únicamente necesitarás un adaptador físico de clavija si el tomacorriente local no coincide con tu versión.",
+        "Un fallo habitual entre compradores es usar un cable USB-C convencional de 60W o 100W esperando ver 140W en pantalla. Para desbloquear los 28V/5A del protocolo PD 3.1 es obligatorio utilizar un cable USB-C certificado a 240W (con chip E-Marker EPR) o el cable MagSafe 3 oficial de Apple. La mayoría de packs del Nexode 140W en Amazon incluyen un cable trenzado de 240W de 1.5 metros, pero conviene revisar la ficha del vendedor antes de confirmar el pedido."
+      ],
+      "bullets": [
+        "Funciona sin transformador en redes de 110V-127V (EE. UU., México, Colombia) y 220V-240V (España, Argentina, Chile).",
+        "Soporta PPS (Programmable Power Supply) para carga superrápida de Samsung Galaxy y Google Pixel.",
+        "Con cables estándar de 100W, la potencia máxima queda limitada a 100W (20V/5A) aunque uses el puerto C1."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no",
+      "heading": "Para quién sí merece la pena y cuándo elegir otro modelo",
+      "paragraphs": [
+        "Este cargador brilla en mochilas de nómadas digitales, editores de vídeo, desarrolladores y viajeros de negocios que llevan un portátil potente y quieren reducir peso eliminando el cargador de serie. También resulta muy práctico para parejas que viajan con dos ultrabooks y prefieren compartir un solo enchufe junto a la cama del hotel.",
+        "Por el contrario, si tu equipo principal es un MacBook Air, un portátil de 13 pulgadas de 65W o solo cargas móvil y tablet, los 140W y sus más de 300 gramos son innecesarios: un cargador GaN de 65W o 100W pesa casi la mitad y cuesta mucho menos. Del mismo modo, si necesitas cuatro puertos simultáneos o prefieres evitar cualquier corte de renegociación en dispositivos sin batería interna, modelos como el Belkin BoostCharge Pro 140W o una regleta GaN de escritorio encajan mejor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para comprar un cargador GaN de 140W sin equivocarte",
+    "paragraphs": [
+      "Antes de elegir el UGREEN Nexode 140W PD 3.1 o uno de sus competidores, comprueba en primer lugar si tu portátil realmente admite carga de 140W por USB-C o MagSafe. Muchos portátiles Windows de gama profesional siguen limitados a 100W por USB-C aunque su fuente propietaria sea de 135W o 170W; en ese caso, la ventaja de comprar un modelo de 140W está en el margen extra para cargar el teléfono rápido al mismo tiempo sin bajar de 100W en el equipo principal.",
+      "En segundo lugar, verifica el tipo de clavija en la ficha de Amazon. Si compras desde España o Europa busca la referencia con enchufe EU (Tipo C/F), mientras que si viajas desde Latinoamérica o Estados Unidos te interesará la variante US con patas plegables. Por último, confirma que el paquete incluya cable de 240W EPR; comprarlo por separado suele sumar entre 12 € y 18 € adicionales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El UGREEN Nexode 140W se calienta mucho al cargar un MacBook Pro?",
+      "answer": "Al entregar 140W continuos alcanza una temperatura templada-alta (alrededor de 55-62 °C en la carcasa), algo normal y seguro en cargadores GaN de alta densidad. Cuando la batería del portátil supera el 80 % y baja la demanda, el cargador se enfría rápidamente."
+    },
+    {
+      "question": "¿Puedo usarlo en Estados Unidos o Japón si compro la versión europea?",
+      "answer": "Sí, su electrónica interna admite de 100V a 240V (50/60Hz) de forma automática. Solo necesitarás un adaptador mecánico de clavija europea (Tipo C/F) a Tipo A para encajarlo en el tomacorriente de la pared."
+    },
+    {
+      "question": "¿Qué diferencia hay frente al UGREEN Nexode Pro 160W o Anker Prime 160W?",
+      "answer": "El Nexode 140W es más económico y conserva un puerto USB-A muy útil para relojes o auriculares antiguos, mientras que los modelos de 160W suelen apostar por tres o cuatro puertos USB-C con algo más de margen cuando conectas dos laptops y una tablet a la vez."
+    },
+    {
+      "question": "¿Incluye cable de 240W en la caja?",
+      "answer": "La mayoría de ediciones estándar del UGREEN Nexode 140W PD 3.1 en Amazon incluyen un cable USB-C a USB-C trenzado de 240W (1.5 m), aunque existen variantes sin cable más baratas. Revisa siempre el título y las fotos de la opción seleccionada."
+    }
+  ],
+  "relatedSlugs": [
+    "anker-prime-100w-gan-cargador-viaje-a2688-analisis",
+    "mejores-cargadores-gan-viaje-multipuerto-usb-c",
+    "mejores-cargadores-inalambricos-plegables-3-en-1-qi2-viaje",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

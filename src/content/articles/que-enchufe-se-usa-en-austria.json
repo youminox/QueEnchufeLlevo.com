@@ -1,0 +1,197 @@
+{
+  "id": 84,
+  "slug": "que-enchufe-se-usa-en-austria",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Austria y Viena: Tipo F Schuko y C (230V)",
+  "metaDescription": "Descubre que enchufe se usa en austria: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en austria",
+  "secondaryKeywords": [
+    "adaptador enchufe austria",
+    "voltaje en austria",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en austria con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Europa Tipo E/F",
+    "SKROSS PRO Light USB"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo F (Schuko) y Tipo C (Europlug)",
+    "voltage": "230V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "No necesitas adaptador; los enchufes de España encajan directamente en Austria.",
+    "adapterNeededFromLatamUS": "Sí necesitas adaptador Tipo F/C desde EE. UU., México, Colombia, Perú, Argentina (Tipo I) y Chile (Tipo L en aparatos de 3 patas).",
+    "keyAlert": "La red eléctrica es de 230V. Secadores o planchas de pelo de 110-120V (comprados en EE. UU., México o Colombia) se quemarán si no son bivoltaje."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1304,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Austria (incluida Viena, Salzburgo e Innsbruck) se utilizan enchufes Tipo F (Schuko) y Tipo C, exactamente los mismos que en España y Alemania, con un voltaje de 230V y frecuencia de 50 Hz. Si viajas desde España no necesitas adaptador; desde México, Colombia, Estados Unidos, Argentina, Chile o Perú sí requerirás adaptador físico y revisar el voltaje de secadores.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica en Austria según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Clavija de tu aparato",
+      "Voltaje origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F (Schuko)",
+        "230V 50Hz",
+        "No, encaja directo",
+        "No"
+      ],
+      [
+        "México / Colombia / Perú / EE. UU.",
+        "Tipo A / B (patas planas)",
+        "110-127V (220V en Perú)",
+        "Sí, adaptador a Tipo F/C",
+        "Solo en aparatos de 110V (no en cargadores 100-240V)"
+      ],
+      [
+        "Argentina",
+        "Tipo I (patas oblicuas) / Tipo C",
+        "220V 50Hz",
+        "Sí si es Tipo I; no si es Tipo C",
+        "No (el voltaje es compatible)"
+      ],
+      [
+        "Chile",
+        "Tipo C / L (3 patas en línea)",
+        "220V 50Hz",
+        "No para Tipo C; sí para Tipo L",
+        "No (el voltaje es compatible)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador de Viaje Europa Tipo E/F con USB",
+      "badge": "Recomendado Latam / EE. UU.",
+      "bestFor": "Viajeros desde México, Colombia, EE. UU. o Argentina que necesitan enchufar laptop y móviles en Austria",
+      "plugStandard": "Entrada universal / Salida Tipo E/F (Schuko europeo)",
+      "voltage": "100-250V (solo adaptador pasivo, no convierte voltaje)",
+      "powerOrCapacity": "Hasta 2500W en toma AC + 2x USB-A y 1x USB-C",
+      "priceRange": "15-22 € / $16-24 USD",
+      "keySpecs": [
+        "Compatible con tomas Tipo F de Austria, Alemania y España",
+        "Incluye 1 toma AC frontal + puertos USB integrados (hasta 15W-20W)",
+        "Tamaño compacto sin cables, ideal para mesitas de noche en hoteles de Viena"
+      ],
+      "pros": [
+        "Encaja con firmeza en el hueco profundo del Schuko austriaco sin quedar suelto",
+        "Permite cargar el móvil por USB sin ocupar la toma principal de corriente",
+        "Soporta clavijas americanas Tipo A/B, australianas/argentinas Tipo I y británicas"
+      ],
+      "cons": [
+        "No convierte de 230V a 110V (prohibido para planchas o secadores monovoltaje)",
+        "La carga por USB-C es básica y no sustituye a un cargador rápido GaN para portátil"
+      ],
+      "analysis": "Si vuelas hacia Viena o Salzburgo desde América, el adaptador TESSAN Tipo E/F resuelve de un plumazo el problema de las clavijas planas o inclinadas. Su cuerpo circular está diseñado específicamente para introducirse en el receptáculo empotrado del enchufe Schuko austriaco, evitando ese molesto balanceo que sufren los adaptadores planos genéricos. Al sumar puertos USB frontales y una toma AC de hasta 2500W, puedes conectar el cargador de tu laptop y dejar cargando el celular y el reloj inteligente en el mismo tomacorriente del hotel.",
+      "queryES": "TESSAN adaptador enchufe Europa Tipo F",
+      "queryUS": "TESSAN European travel plug adapter Type E F"
+    },
+    {
+      "name": "SKROSS PRO Light USB (Adaptador Universal)",
+      "badge": "Para Rutas Multipaís",
+      "bestFor": "Quienes combinan Austria con Suiza, Reino Unido o Estados Unidos en el mismo viaje",
+      "plugStandard": "Deslizador multipaís (Europa Tipo C, UK Tipo G, USA Tipo A, AUS/ARG Tipo I)",
+      "voltage": "100-250V (adaptador pasivo sin conversión de voltaje)",
+      "powerOrCapacity": "Hasta 1575W a 230V (fusible 7A) + USB dual",
+      "priceRange": "32-42 € / $35-45 USD",
+      "keySpecs": [
+        "Diseño suizo con mecanismo de bloqueo de seguridad infantil",
+        "Compatible con Tipo C en Austria (no tiene toma de tierra Schuko en salida)",
+        "Fusible reemplazable de 7A integrado"
+      ],
+      "pros": [
+        "Cubre más de 200 destinos si haces escala en Londres, Zúrich o Nueva York",
+        "Calidad de construcción muy superior a los cubos universales baratos",
+        "Mecanismo deslizante suave que no se atasca en el equipaje"
+      ],
+      "cons": [
+        "Al salir por clavija Tipo C plana de 2 polos, no sirve para aparatos con toma de tierra obligatoria",
+        "Más caro que un adaptador dedicado únicamente a Europa"
+      ],
+      "analysis": "Para itinerarios por Europa Central donde además de Austria visitas Suiza (Tipo J), Reino Unido (Tipo G) o regresas con escala en Norteamérica, el SKROSS PRO Light USB evita llevar tres adaptadores distintos. En Austria encaja sin problemas gracias a su clavija Tipo C compatible con las tomas F del país. Solo ten presente su límite de 7 amperios (1575W a 230V), perfecto para electrónica de viaje, cámaras y portátiles, aunque pensado para evitar electrodomésticos de alto consumo.",
+      "queryES": "SKROSS PRO Light USB adaptador universal",
+      "queryUS": "SKROSS PRO Light USB world travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-clavija-austria",
+      "heading": "Tipos de clavija que encontrarás en hoteles y trenes de Austria",
+      "paragraphs": [
+        "Austria utiliza el estándar europeo continental: las tomas de pared son prácticamente todas de Tipo F (conocidas como Schuko), caracterizadas por un hueco circular profundo con dos orificios redondos de 4.8 mm y dos clips metálicos de toma de tierra en los bordes superior e inferior. De forma complementaria, también encontrarás enchufes Tipo C (Europlug) en lámparas o tomas antiguas, aunque las clavijas planas Tipo C de cargadores de móvil encajan perfectamente en cualquier toma Tipo F.",
+        "En trenes modernos de la compañía ÖBB (como los Railjet que conectan Viena, Salzburgo y Múnich) y en cafeterías vienesas, las tomas debajo de los asientos son también Tipo F estándar, acompañadas en ocasiones por puertos USB-A integrados."
+      ]
+    },
+    {
+      "id": "voltaje-frecuencia-riesgos",
+      "heading": "Voltaje de 230V y frecuencia de 50Hz: riesgos reales",
+      "paragraphs": [
+        "La red eléctrica austriaca opera a 230 voltios y 50 hercios, con tolerancias europeas estándar. Para viajeros procedentes de España, Argentina, Chile o Perú (que trabajan entre 220V y 230V), no existe ningún riesgo eléctrico por diferencia de tensión: tus equipos funcionarán tal cual los usas en casa.",
+        "El peligro real afecta a quienes viajan desde Estados Unidos, Canadá, México, Colombia o Centroamérica (redes de 110-127V). Si conectas un aparato diseñado únicamente para 120V mediante un simple adaptador de plástico, recibirá casi el doble de tensión, se sobrecalentará en segundos y quedará inservible, además de poder disparar el diferencial de la habitación del hotel."
+      ],
+      "callout": {
+        "label": "Cómo comprobar tus cargadores antes de volar",
+        "text": "Busca la etiqueta impresa en el bloque de alimentación. Si pone 'INPUT: 100-240V ~ 50/60Hz', es multivoltaje y solo necesitas un adaptador físico de clavija. Si pone únicamente '120V ~ 60Hz', NO lo enchufes en Austria sin transformador."
+      }
+    },
+    {
+      "id": "matriz-espana-latam",
+      "heading": "Qué llevar según viajes desde España o Latinoamérica",
+      "paragraphs": [
+        "Si sales desde España, puedes viajar completamente tranquilo: no necesitas comprar ningún adaptador para Austria. Tanto las clavijas redondas finas de dos patas (Tipo C) de tu móvil como los enchufes gruesos con toma de tierra de tu ordenador portátil (Tipo F) son idénticos a los austriacos.",
+        "Desde México, Colombia, Perú o Estados Unidos necesitarás al menos un adaptador de clavija plana (Tipo A/B) a clavija europea Tipo F o Tipo C. En el caso de Argentina (clavija Tipo I de patas en V) y Chile (clavija Tipo L de tres patas en línea), los cargadores pequeños de dos patas redondas (Tipo C) entran directo en Austria, pero cualquier portátil o regleta con tercera pata de tierra requerirá un adaptador específico a Tipo F."
+      ],
+      "bullets": [
+        "España: 0 adaptadores necesarios, compatibilidad del 100 %",
+        "México, Colombia, EE. UU.: adaptador obligatorio Tipo A/B a Tipo F/C",
+        "Argentina y Chile: adaptador necesario para enchufes de 3 patas (Tipo I / Tipo L)"
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles",
+      "heading": "Secadores de pelo, planchas Dyson/GHD y portátiles",
+      "paragraphs": [
+        "Los ordenadores portátiles, tabletas, cámaras fotográficas y teléfonos móviles modernos cuentan con fuentes de alimentación conmutadas de 100-240V. Esto quiere decir que un MacBook, un iPhone o un portátil Windows comprado en México o Colombia cargará en Viena sin problemas usando únicamente un adaptador de clavija.",
+        "La historia cambia por completo con los aparatos de calor. Las planchas de pelo GHD modernas suelen ser multivoltaje (110-240V), pero los secadores Dyson Supersonic y los moldeadores Dyson Airwrap NO son bivoltaje: una unidad comprada en EE. UU. o México (120V) no funcionará en Austria (230V) y un convertidor portátil de viaje suele quedarse corto para sus 1600W de consumo. En esos casos, lo más seguro y práctico es usar el secador que proporcionan los hoteles austriacos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El enchufe de España vale en Austria y Viena?",
+      "answer": "Sí, vale exactamente el mismo. Tanto España como Austria utilizan el estándar Tipo F (Schuko) y Tipo C a 230V y 50 Hz, por lo que no necesitas ningún adaptador."
+    },
+    {
+      "question": "¿Necesito convertidor de voltaje en Austria si viajo desde México o Colombia?",
+      "answer": "No para celulares, laptops, cámaras o cargadores USB, porque ya soportan 100-240V de fábrica. Solo necesitarías convertidor para secadores, planchas o cafeteras que indiquen exclusivamente 110V-120V."
+    },
+    {
+      "question": "¿Sirve un adaptador Tipo C simple para enchufar un portátil con 3 patas en Austria?",
+      "answer": "Si tu cargador viene de EE. UU. o México con toma de tierra (Tipo B de 3 patas), asegúrate de comprar un adaptador a Tipo F (Schuko) con toma de tierra, no un adaptador Tipo C básico de 2 polos que impide conectar la tercera pata."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": 148,
+  "slug": "que-enchufe-se-usa-en-maldivas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Maldivas: Tipo G y D en Resorts (230V)",
+  "metaDescription": "Descubre que enchufe se usa en maldivas: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en maldivas",
+  "secondaryKeywords": [
+    "adaptador enchufe maldivas",
+    "voltaje en maldivas",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en maldivas con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN Adaptador Tipo G UK",
+    "EPICKA TA-105 Universal"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipo G (principal en resorts) · Tipo D (islas locales antiguas)",
+    "voltage": "230V",
+    "frequency": "50Hz",
+    "adapterNeededFromSpain": "Sí, necesitas adaptador Tipo G (el voltaje de 230V es idéntico)",
+    "adapterNeededFromLatamUS": "Sí, adaptador Tipo G; si llevas aparatos de 110V–127V no duales necesitas convertidor",
+    "keyAlert": "Aunque muchos resorts de lujo instalan tomas universales junto a la cama, el estándar oficial en Maldivas es el Tipo G británico a 230V."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1186,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Maldivas se usa principalmente el enchufe Tipo G (tres clavijas rectangulares de estándar británico), con un voltaje de 230V y frecuencia de 50Hz. En edificios antiguos de Malé o islas locales también aparece el Tipo D. Si viajas desde España o Latinoamérica necesitas adaptador físico Tipo G, y solo convertidor para equipos exclusivos de 110V–127V.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica para viajar a Maldivas (230V / 50Hz / Tipo G y D) según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe y voltaje origen",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipo C / F · 230V · 50Hz",
+        "Sí, adaptador a Tipo G",
+        "No (voltaje y frecuencia idénticos)"
+      ],
+      [
+        "México",
+        "Tipo A / B · 127V · 60Hz",
+        "Sí, adaptador a Tipo G",
+        "No en electrónica 100–240V; sí en secadores/planchas de 127V"
+      ],
+      [
+        "Colombia",
+        "Tipo A / B · 110V · 60Hz",
+        "Sí, adaptador a Tipo G",
+        "No en electrónica 100–240V; sí en aparatos de un solo voltaje 110V"
+      ],
+      [
+        "Argentina",
+        "Tipo I / C · 220V · 50Hz",
+        "Sí, adaptador a Tipo G",
+        "No (220V es compatible con 230V y 50Hz)"
+      ],
+      [
+        "Chile",
+        "Tipo C / L · 220V · 50Hz",
+        "Sí, adaptador a Tipo G",
+        "No (220V es compatible con 230V y 50Hz)"
+      ],
+      [
+        "Perú",
+        "Tipo A / B / C · 220V · 60Hz",
+        "Sí, adaptador a Tipo G",
+        "No en cargadores; vigila equipos con motor/reloj sensibles a 50Hz"
+      ],
+      [
+        "Estados Unidos",
+        "Tipo A / B · 120V · 60Hz",
+        "Sí, adaptador a Tipo G",
+        "No en electrónica 100–240V; sí en equipos de 120V fijos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN Adaptador Tipo G UK",
+      "badge": "Mejor para resorts en Maldivas",
+      "bestFor": "Viajeros que buscan un adaptador compacto con tomas USB para cargar móvil, cámara y dron en la villa",
+      "plugStandard": "Tipo G (BS 1363 británico con fusible)",
+      "voltage": "100V–250V (solo adaptador físico)",
+      "powerOrCapacity": "Hasta 3.250W (13A) + puertos USB-A/USB-C según variante",
+      "priceRange": "13 € – 20 € / $14 – $22 USD",
+      "keySpecs": [
+        "Clavija Tipo G con fusible interno de protección de 13A",
+        "Toma AC compatible con enchufes de España, Latinoamérica y EE. UU.",
+        "Puertos USB integrados para cargar sin añadir cargadores extra",
+        "Diseño compacto que no bloquea el interruptor de pared típico británico"
+      ],
+      "pros": [
+        "Ajuste perfecto y seguro en las tomas Tipo G de los resorts maldivos",
+        "Incluye fusible reemplazable exigido por el estándar británico",
+        "Muy ligero para equipaje de mano o hidroavión con límite de peso"
+      ],
+      "cons": [
+        "No cubre el antiguo estándar Tipo D de algunas islas locales",
+        "No convierte el voltaje de 230V a 110V"
+      ],
+      "analysis": "El TESSAN Tipo G es ideal para resorts o hoteles de Malé. Al replicar la clavija británica BS 1363 con fusible, ofrece conexión sólida sin desconexiones y añade puertos USB para cámaras acuáticas, relojes y móviles, ocupando muy poco peso en hidroavión.",
+      "queryES": "TESSAN adaptador Tipo G UK",
+      "queryUS": "TESSAN UK Type G travel adapter"
+    },
+    {
+      "name": "EPICKA TA-105 Universal",
+      "badge": "Ideal si haces escala en Dubái o Doha",
+      "bestFor": "Viajeros con escalas largas o combinados Maldivas + Sri Lanka / India / Europa",
+      "plugStandard": "Universal (Tipos A, C, G, I)",
+      "voltage": "100V–240V (solo adaptador, no transformador)",
+      "powerOrCapacity": "Hasta 1.840W a 230V (8A) + 4 USB-A y 1 USB-C",
+      "priceRange": "20 € – 26 € / $19 – $25 USD",
+      "keySpecs": [
+        "Clavijas deslizantes Tipo G para Maldivas y Dubái/Qatar",
+        "Hasta 5 puertos USB integrados además de la toma frontal",
+        "Fusible de 8A integrado más fusible de repuesto en la carcasa",
+        "Bloqueo mecánico de seguridad para evitar sacar dos enchufes a la vez"
+      ],
+      "pros": [
+        "Sirve tanto en Maldivas como en escalas por Oriente Medio o Asia",
+        "Permite cargar hasta 6 dispositivos desde un único tomacorriente",
+        "Fácil de guardar y muy popular entre viajeros frecuentes"
+      ],
+      "cons": [
+        "Límite de 8A (1.840W a 230V): no apto para secadores de pelo muy potentes",
+        "No incluye clavijas Tipo D para islas locales muy antiguas"
+      ],
+      "analysis": "El EPICKA TA-105 brilla cuando tu ruta incluye escalas en Dubái o Doha o combinas varios países. Su clavija deslizante Tipo G encaja en las villas sobre el agua y sus puertos USB reducen cargadores en la maleta, aunque su fusible de 8A lo limita a electrónica.",
+      "queryES": "EPICKA TA-105 adaptador universal",
+      "queryUS": "EPICKA TA-105 universal travel adapter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Tipos de enchufe en Maldivas: por qué manda el Tipo G y cuándo aparece el Tipo D",
+      "paragraphs": [
+        "La red eléctrica de Maldivas usa el estándar Tipo G (BS 1363), el enchufe británico de tres clavijas rectangulares con interruptor basculante en la placa de pared que debes encender para dar paso a la corriente.",
+        "En hoteles antiguos de Malé o islas locales (Maafushi, Thulusdhoo) aún aparecen tomas Tipo D (tres clavijas redondas en triángulo). Los resorts de lujo suelen añadir enchufes universales junto a la cama, pero el resto de la villa sigue siendo Tipo G."
+      ],
+      "callout": {
+        "label": "Consejo de aeropuerto e hidroavión",
+        "text": "Los vuelos en hidroavión hacia los atolones suelen limitar el equipaje facturado a 20 kg y el de mano a 5 kg. Llevar un adaptador Tipo G con puertos USB integrados ahorra peso frente a varios cargadores sueltos."
+      }
+    },
+    {
+      "heading": "Voltaje (230V) y frecuencia (50Hz): qué debes revisar antes de volar",
+      "paragraphs": [
+        "Maldivas opera a 230 voltios y 50 hercios. Esta cifra coincide exactamente con la red de España y resulta totalmente compatible con los 220V de Argentina, Chile o Perú (con tolerancia estándar en electrodomésticos). En todos estos casos, el único accesorio necesario es el adaptador de clavija.",
+        "Si viajas desde Estados Unidos (120V), México (127V) o Colombia (110V), la electricidad maldiva tiene casi el doble de tensión. Antes de enchufar cualquier aparato, busca en su etiqueta la inscripción «INPUT: 100–240V ~ 50/60Hz». Si aparece ese rango, solo necesitas el adaptador Tipo G; si únicamente indica 110V o 120V, conectarlo sin transformador lo quemará al instante."
+      ]
+    },
+    {
+      "heading": "Qué ocurre con secadores, planchas de pelo, portátiles y cámaras acuáticas",
+      "paragraphs": [
+        "Los cargadores de portátil (laptop), teléfonos móviles, cámaras GoPro, drones y baterías externas (power banks) son prácticamente siempre multivoltaje (100–240V). Funcionarán sin problemas en Maldivas con un simple adaptador Tipo G, e incluso muchos resorts ya ofrecen puertos USB-A o USB-C en las mesillas de noche.",
+        "Con el cuidado del cabello conviene ser previsor: casi todos los resorts y hoteles boutique incluyen secador de pelo en el baño. Si viajas desde América con un secador de 110V–127V de un solo voltaje, déjalo en casa. En cambio, las planchas modernas con voltaje universal (como ghd o modelos dual voltage) sí trabajan a 230V con un adaptador Tipo G."
+      ],
+      "bullets": [
+        "Para cargar dron, cámara submarina, reloj y dos móviles a la vez en una habitación con pocas tomas libres, lleva una pequeña regleta de viaje sin supresor de picos o un cargador GaN multipuerto.",
+        "Recuerda que las baterías de litio y power banks (<100Wh) deben viajar siempre en tu equipaje de mano, nunca en la maleta facturada en el hidroavión o vuelo internacional."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador en un resort de lujo de Maldivas si tiene enchufes universales?",
+      "answer": "Es muy recomendable llevar al menos un adaptador Tipo G. Aunque las villas renovadas suelen tener una o dos tomas universales junto a la cama, el resto de enchufes de la habitación, el baño o las zonas comunes siguen siendo exclusivamente Tipo G."
+    },
+    {
+      "question": "¿Puedo usar mi cargador español o latinoamericano en el interruptor del baño en Maldivas?",
+      "answer": "Los baños en Maldivas suelen tener una toma de baja potencia exclusiva para maquinillas de afeitar (shaver socket) marcada como 115V/230V donde a veces entra una clavija europea fina Tipo C, pero no tiene potencia para secadores ni carga rápida. Usa los enchufes Tipo G del dormitorio."
+    },
+    {
+      "question": "¿Sirve un adaptador universal barato en Maldivas?",
+      "answer": "Sí, siempre que incluya la clavija Tipo G británica y un fusible integrado de buena calidad. Evita adaptadores muy holgados o sin toma de tierra simulada, ya que los obturadores de las tomas Tipo G solo se abren al introducir primero la clavija superior de tierra."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

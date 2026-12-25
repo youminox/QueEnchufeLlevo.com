@@ -1,0 +1,220 @@
+{
+  "id": 204,
+  "slug": "que-enchufe-se-usa-en-camboya",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "enchufes-por-pais",
+  "title": "Qué Enchufe Se Usa en Camboya: Tomas A, C y G (230V 50Hz)",
+  "metaDescription": "Descubre que enchufe se usa en camboya: tipo de clavija IEC, voltaje exacto, frecuencia y matriz rápida según viajes desde España, México, Colombia, Argentina, Chile o Perú.",
+  "primaryKeyword": "que enchufe se usa en camboya",
+  "secondaryKeywords": [
+    "adaptador enchufe camboya",
+    "voltaje en camboya",
+    "necesito adaptador o convertidor"
+  ],
+  "searchIntentSummary": "Intención informativa de viaje sobre que enchufe se usa en camboya con tabla de compatibilidad desde España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TESSAN TS-WTA02 35W Universal",
+    "EPICKA TA-105 Universal"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Tipos A, C y G",
+    "voltage": "230 V",
+    "frequency": "50 Hz",
+    "adapterNeededFromSpain": "Recomendado (obligatorio para tomas G/A y clavija Schuko F)",
+    "adapterNeededFromLatamUS": "Sí (salvo clavija plana Tipo A en tomas híbridas; revisar 230V)",
+    "keyAlert": "Red de 230V: aparatos de 110V–120V sin doble voltaje se quemarán al instante."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1566,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Camboya se utilizan principalmente enchufes de tipo A, C y G, con una red eléctrica de 230 V y 50 Hz. Si viajas desde España, tus cargadores finos tipo C encajarán en muchos tomacorrientes híbridos, pero necesitarás adaptador para clavijas Schuko (tipo F) o tomas tipo G. Desde México, Colombia, Perú o EE. UU. debes verificar que tus equipos soporten 100–240 V.",
+  "comparisonTable": {
+    "caption": "Compatibilidad eléctrica en Camboya (230V / 50Hz) según tu país de origen",
+    "headers": [
+      "País de origen",
+      "Enchufe y red local",
+      "¿Necesitas adaptador?",
+      "¿Necesitas convertidor de voltaje?"
+    ],
+    "rows": [
+      [
+        "España",
+        "Tipos C y F (230V, 50Hz)",
+        "Recomendado para tomas G y clavijas F gruesas",
+        "No (mismo voltaje 230V y frecuencia 50Hz)"
+      ],
+      [
+        "México",
+        "Tipos A y B (127V, 60Hz)",
+        "Sí, para tomas C/G y clavijas de 3 patas (Tipo B)",
+        "Solo en aparatos monovoltaje de 110–127V"
+      ],
+      [
+        "Colombia",
+        "Tipos A y B (110V, 60Hz)",
+        "Sí, salvo clavijas planas Tipo A en tomas mixtas",
+        "Solo en aparatos monovoltaje de 110V"
+      ],
+      [
+        "Argentina",
+        "Tipo I (220V, 50Hz)",
+        "Sí, obligatorio (clavija I incompatible con A/C/G)",
+        "No (compatible con 230V / 50Hz)"
+      ],
+      [
+        "Chile",
+        "Tipos C y L (220V, 50Hz)",
+        "Recomendado (Tipo C fino entra; Tipo L de 3 pines no)",
+        "No (compatible con 230V / 50Hz)"
+      ],
+      [
+        "Perú",
+        "Tipos A, B y C (220V, 60Hz)",
+        "Recomendado para tomas G o clavijas Tipo B con tierra",
+        "No (220V es compatible; revisar motores 60Hz)"
+      ],
+      [
+        "EE. UU. / Canadá",
+        "Tipos A y B (120V, 60Hz)",
+        "Sí, obligatorio para Tipo B con tierra y tomas G/C",
+        "Sí en secadores o planchas de 120V fijos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TESSAN TS-WTA02 35W Universal",
+      "badge": "Más equilibrado para Asia",
+      "bestFor": "Viajeros que buscan cubrir tomas A, C y G en Camboya con carga USB-C rápida incluida",
+      "plugStandard": "Deslizadores integrados US (A), EU (C), UK (G) y AUS (I)",
+      "voltage": "100–250 V (hasta 2500 W en toma AC)",
+      "powerOrCapacity": "35W USB-C PD + 2 puertos USB-A + 1 toma AC universal",
+      "priceRange": "22–28 € / USD",
+      "keySpecs": [
+        "Cubre tipos A, C y G usados en hoteles y guesthouses de Camboya",
+        "Puerto USB-C PD de 35W apto para móvil, tablet y ultrabook ligero",
+        "Doble fusible de 10 A reemplazable integrado",
+        "Peso compacto de ~150 g para mochila o equipaje de mano"
+      ],
+      "pros": [
+        "Permite cargar 4 dispositivos simultáneos desde una sola toma de hotel",
+        "Mecanismo deslizante firme que no se hunde al conectar clavijas",
+        "Acepta enchufes españoles Schuko, americanos tipo A/B y argentinos tipo I"
+      ],
+      "cons": [
+        "No convierte el voltaje de 230V a 110V",
+        "Su toma AC frontal no ofrece conexión a tierra real para clavijas de 3 pines"
+      ],
+      "analysis": "En un recorrido por Phnom Penh, Siem Reap y la costa de Koh Rong es habitual encontrarse con paredes que combinan tomas híbridas A/C en alojamientos antiguos y bloques británicos tipo G en hoteles modernos. El TESSAN TS-WTA02 resuelve esa mezcla con un único bloque ligero. Sus 35W por USB-C permiten recargar un teléfono al 50% en media hora y mantener con vida un portátil ligero durante la noche, mientras la toma AC frontal queda libre para el cargador de la cámara o un segundo equipo. Su doble fusible de 10 A aporta un extra de seguridad frente a picos en redes rurales.",
+      "queryES": "TESSAN TS-WTA02 35W adaptador viaje universal",
+      "queryUS": "TESSAN 35W universal travel adapter TS-WTA02"
+    },
+    {
+      "name": "EPICKA TA-105 Universal",
+      "badge": "Favorito en Amazon",
+      "bestFor": "Quienes viajan con varios USB-C y necesitan un adaptador robusto para todo el Sudeste Asiático",
+      "plugStandard": "Universal (US/A, EU/C, UK/G, AUS/I)",
+      "voltage": "100–240 V (hasta 2400 W a 240 V)",
+      "powerOrCapacity": "3 USB-C + 2 USB-A + toma AC frontal (hasta 30W–35W según versión)",
+      "priceRange": "20–26 € / USD",
+      "keySpecs": [
+        "Compatibilidad total con tomas A, C y G en Camboya, Tailandia y Vietnam",
+        "Fusible de 10 A con repuesto incluido en el cuerpo",
+        "Obturadores de seguridad infantil en la toma frontal",
+        "Indicador LED discreto de corriente activa"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio y gran disponibilidad en Amazon ES y US",
+        "Cinco puertos USB que evitan llevar regletas adicionales",
+        "Encaje sólido en enchufes desgastados gracias a sus pines estables"
+      ],
+      "cons": [
+        "No incluye conversión de voltaje",
+        "Algo más voluminoso si se conecta en tomas muy pegadas al cabecero"
+      ],
+      "analysis": "El EPICKA TA-105 es una apuesta segura si combinas Camboya con otros países del Sudeste Asiático como Tailandia o Vietnam. Su principal ventaja práctica es la cantidad de puertos USB integrados, ideal cuando compartes habitación y solo hay un tomacorriente disponible junto a la cama. Aunque no sustituye a un cargador GaN de 65W o 100W para portátiles exigentes, cumple sobradamente para móviles, relojes, baterías externas y cámaras sin espejo.",
+      "queryES": "EPICKA TA-105 adaptador viaje universal",
+      "queryUS": "EPICKA universal travel adapter TA-105"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-clavija-camboya",
+      "heading": "Tipos de clavija exactos que encontrarás en Camboya (A, C y G)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de países europeos o norteamericanos con un único estándar rígido, la infraestructura eléctrica camboyana convive con tres formatos distintos: Tipo A (dos clavijas planas paralelas), Tipo C (dos pines redondos finos de 4,0 mm) y Tipo G (tres pines rectangulares en triángulo de origen británico). En la práctica, muchos hoteles económicos y cafeterías instalan tomacorrientes híbridos capaces de aceptar tanto clavijas planas A como redondas C en el mismo hueco.",
+        "Sin embargo, esta aparente flexibilidad tiene trampa. Los hoteles de cuatro y cinco estrellas en Siem Reap o Phnom Penh suelen montar enchufes Tipo G puros con interruptor lateral, donde ni la clavija europea ni la americana entran sin adaptador. Además, el desgaste de las tomas híbridas hace que los cargadores pesados tipo C tiendan a descolgarse si no cuentan con un adaptador de cuerpo ancho o un ajuste firme."
+      ],
+      "bullets": [
+        "Tipo A: dos patillas planas sin toma de tierra, frecuente en edificios antiguos y regletas locales.",
+        "Tipo C (Europlug): dos pines redondos de 4,0 mm; compatible con la mayoría de tomas mixtas, pero no con tomas G.",
+        "Tipo G (estándar británico): tres clavijas rectangulares con fusible; muy extendido en hoteles renovados y aeropuertos."
+      ]
+    },
+    {
+      "id": "voltaje-frecuencia-riesgos",
+      "heading": "Voltaje (230V), frecuencia (50Hz) y riesgos eléctricos reales",
+      "level": 2,
+      "paragraphs": [
+        "La red eléctrica de Camboya opera nominalmente a 230 voltios y 50 hercios. Esto sitúa al país en el mismo rango que España, Argentina, Chile o gran parte de Europa, pero al doble de tensión que Estados Unidos, México o Colombia. Antes de conectar cualquier aparato, revisa la etiqueta técnica impresa junto al cable o cargador: si indica 'INPUT: 100-240V ~ 50/60Hz', es multivoltaje y solo requerirá un adaptador físico de clavija.",
+        "Más allá del voltaje nominal, el mayor riesgo en zonas fuera de las grandes ciudades o en islas como Koh Rong son las microcaídas de tensión y los cortes breves cuando entran en funcionamiento generadores diésel locales. Conectar un ordenador portátil o una cámara directamente durante una tormenta monzónica sin protección básica puede acortar la vida de la fuente de alimentación, por lo que conviene desconectar equipos sensibles si notas parpadeos en la iluminación."
+      ],
+      "callout": {
+        "label": "Alerta de voltaje para viajeros de América",
+        "text": "Aunque una clavija americana Tipo A encaje físicamente en una toma híbrida camboyana, la corriente que sale de la pared es de 230V. Si enchufas un aparato diseñado solo para 110V–120V, se quemará de inmediato."
+      }
+    },
+    {
+      "id": "matriz-espana-latam",
+      "heading": "Qué llevar según viajes desde España o Latinoamérica y EE. UU.",
+      "level": 2,
+      "paragraphs": [
+        "Si sales desde España, tus cargadores de móvil de clavija fina Tipo C funcionarán directamente en muchos alojamientos, pero llevar un adaptador universal es imprescindible si viajas con el cargador de un portátil con clavija Schuko gruesa (Tipo F, pines de 4,8 mm) o si te alojas en hoteles con tomas británicas Tipo G. En cuanto a tensión, no necesitas transformador alguno.",
+        "Para quienes viajan desde México, Colombia, Perú o Estados Unidos, el escenario cambia: casi todos los cargadores de portátil, móvil y cámara modernos son 100–240V y funcionarán sin problemas con un simple adaptador físico a Tipo C o G. Los viajeros de Argentina (Tipo I) y Chile (Tipo L de tres pines) deben llevar adaptador sí o sí, ya que sus clavijas con toma de tierra no encajan en ningún enchufe camboyano."
+      ]
+    },
+    {
+      "id": "secadores-planchas-portatiles",
+      "heading": "Secadores de pelo, planchas Dyson/GHD y portátiles en Camboya",
+      "level": 2,
+      "paragraphs": [
+        "Los dispositivos de calor como secadores de pelo, rizadores y planchas Dyson Airwrap o GHD son el punto crítico en cualquier viaje internacional. Si compraste tu plancha o secador en España, Argentina o Chile (220–240V), funcionará con normalidad en Camboya usando únicamente un adaptador de clavija que soporte al menos 10 A (unos 2.300 W), evitando regletas baratas sin certificación.",
+        "Por el contrario, una Dyson Airwrap o un secador adquirido en Estados Unidos o México (120V) NO es compatible con los 230V de Camboya, y los convertidores pequeños de viaje no soportan los 1.300 W–1.800 W que demandan estos motores. En ese caso, la única opción segura es usar el secador del hotel o adquirir un modelo de viaje multivoltaje real. Con portátiles (MacBook, Dell XPS, Lenovo ThinkPad) y cargadores GaN, el funcionamiento es seguro al 100% en cualquier toma camboyana."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito adaptador de enchufe en Camboya si viajo desde España?",
+      "answer": "Sí es muy recomendable. Aunque los cargadores finos Tipo C encajan en muchas tomas híbridas locales, los hoteles modernos usan enchufes Tipo G británicos y las clavijas españolas Schuko (Tipo F) con pines gruesos de 4,8 mm no entran en tomas A ni G."
+    },
+    {
+      "question": "¿Puedo conectar un cargador de México, Colombia o EE. UU. directamente en Camboya?",
+      "answer": "Solo si el enchufe de la pared es Tipo A o híbrido y además confirmas en la etiqueta del cargador que soporta '100-240V'. Si el equipo es exclusivamente de 110V o 120V, se dañará al conectarlo a la red camboyana de 230V."
+    },
+    {
+      "question": "¿Qué voltaje hay en Camboya y hace falta convertidor de corriente?",
+      "answer": "Camboya funciona a 230V y 50Hz. No hace falta convertidor para móviles, portátiles o cámaras multivoltaje (100-240V), ni para aparatos de España, Argentina o Chile. Solo necesitarías convertidor para electrodomésticos monovoltaje de 110-120V."
+    },
+    {
+      "question": "¿Qué pasa si quiero usar una plancha de pelo o secador en Phnom Penh o Siem Reap?",
+      "answer": "Si tu plancha o secador es europeo o sudamericano de 220-240V, bastará un adaptador físico robusto de 10 A o más. Si es de 110-120V (comprado en EE. UU. o México), no lo conectes ni con adaptador: usa el secador del alojamiento."
+    }
+  ],
+  "relatedSlugs": [
+    "que-enchufe-se-usa-en-argentina",
+    "que-enchufe-se-usa-en-brasil",
+    "que-enchufe-se-usa-en-dubai-emiratos-arabes",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ]
+}

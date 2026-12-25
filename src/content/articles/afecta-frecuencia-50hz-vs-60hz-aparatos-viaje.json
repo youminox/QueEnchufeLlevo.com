@@ -1,0 +1,212 @@
+{
+  "id": 158,
+  "slug": "afecta-frecuencia-50hz-vs-60hz-aparatos-viaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "guias-electricidad-viaje",
+  "title": "¿Afecta la Frecuencia 50 Hz vs 60 Hz a Motores, Relojes, Afeitadoras y Consolas?",
+  "metaDescription": "Guía técnica clara y verificada sobre afecta frecuencia 50hz vs 60hz aparatos electricos viaje: explicación práctica, tabla de referencia rápida y recomendaciones para viajar sin dañar tus equipos.",
+  "primaryKeyword": "afecta frecuencia 50hz vs 60hz aparatos electricos viaje",
+  "secondaryKeywords": [
+    "afecta frecuencia 50hz vs",
+    "guia electricidad viaje",
+    "consejos viajeros enchufes voltaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica en tendencia sobre afecta frecuencia 50hz vs 60hz aparatos electricos viaje con explicación práctica y solución segura.",
+  "amazonBrandsModels": [
+    "BESTEK MRJ201GU 300W Pure Sine Wave",
+    "Anker Prime 100W GaN"
+  ],
+  "plugSpecBadge": {
+    "plugTypes": "Global (50 Hz en Europa/Asia/Latam Sur vs 60 Hz en Norteamérica/Centroamérica)",
+    "voltage": "100V–127V vs 220V–240V (verificar etiqueta 50/60Hz)",
+    "frequency": "50 Hz vs 60 Hz",
+    "adapterNeededFromSpain": "España usa 50 Hz; al viajar a EE. UU., México o Japón (60 Hz) revisa motores AC",
+    "adapterNeededFromLatamUS": "EE. UU., México y Colombia usan 60 Hz; al viajar a Europa o Argentina (50 Hz) vigila relojes y motores",
+    "keyAlert": "Un transformador convencional cambia el voltaje, pero NO altera la frecuencia de 50 Hz a 60 Hz"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "readTime": "8 min de lectura",
+  "wordCount": 1649,
+  "relatedSlugs": [
+    "como-saber-si-mi-aparato-es-dual-voltage-100-240v",
+    "diferencia-adaptador-enchufe-vs-convertidor-voltaje",
+    "normativa-baterias-externas-power-bank-avion-100wh",
+    "anker-nano-travel-adapter-5-en-1-analisis"
+  ],
+  "directAnswer": "La diferencia entre 50 Hz y 60 Hz no afecta a cargadores de móvil, ordenadores portátiles, consolas modernas ni fuentes conmutadas etiquetadas como 50/60 Hz. Sin embargo, sí altera la velocidad de motores de corriente alterna sin escobillas, ventiladores, secadores antiguos y relojes despertadores sincronizados a la red eléctrica, pudiendo provocar sobrecalentamiento si funcionan a una frecuencia distinta.",
+  "comparisonTable": {
+    "caption": "Impacto real de conectar un equipo de 50 Hz a 60 Hz (o viceversa)",
+    "headers": [
+      "Tipo de aparato",
+      "Sensibilidad a 50/60 Hz",
+      "Qué ocurre si cambia la frecuencia",
+      "Recomendación de viaje"
+    ],
+    "rows": [
+      [
+        "Cargadores GaN, portátiles y móviles",
+        "Nula (50/60 Hz)",
+        "Rectifican la corriente a continua (DC); funcionan igual.",
+        "Usa solo adaptador físico de clavija."
+      ],
+      [
+        "Consolas (PS5, Xbox, Switch)",
+        "Nula (50/60 Hz)",
+        "Fuente interna conmutada universal 100-240V ~ 50/60Hz.",
+        "Cable de alimentación local o adaptador con toma de tierra."
+      ],
+      [
+        "Afeitadoras y cepillos recargables",
+        "Nula o baja",
+        "Si cargan por USB-C o fuente 50/60Hz no hay riesgo; modelos AC antiguos vibran distinto.",
+        "Prioriza modelos con carga USB-C o batería interna."
+      ],
+      [
+        "Secadores, planchas y motores AC simples",
+        "Media / Alta",
+        "A 60 Hz giran un 20% más rápido; un motor de 60 Hz en red de 50 Hz se calienta más.",
+        "Usa equipos dual voltage o compra un modelo local."
+      ],
+      [
+        "Relojes despertadores de enchufe y tocadiscos",
+        "Alta",
+        "Los relojes síncronos atrasan o adelantan 10 minutos cada hora.",
+        "No los lleves de viaje; usa alarma de celular."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BESTEK MRJ201GU 300W Pure Sine Wave",
+      "badge": "Convertidor onda pura",
+      "bestFor": "Equipos de 110V–120V sensibles en países de 220V–240V",
+      "plugStandard": "Entrada universal EU/UK/AU/US, salida 2 tomas USA Tipo B + 4 USB",
+      "voltage": "Convierte 220V–240V a 110V–120V (salida regulada 60 Hz)",
+      "powerOrCapacity": "300W continuos",
+      "priceRange": "55 € – 70 € / $55 – $70 USD",
+      "keySpecs": [
+        "Onda sinusoidal pura estable",
+        "Regulación interna que entrega 60 Hz estables en salida AC",
+        "4 puertos USB-A con carga inteligente",
+        "Ventilador silencioso y protección contra sobrecarga"
+      ],
+      "pros": [
+        "A diferencia de un transformador pasivo, su inversor interno entrega 60 Hz reales",
+        "Seguro para máquinas CPAP, afeitadoras de motor y electrónica delicada",
+        "Incluye cables intercambiables para Europa, Reino Unido y Australia"
+      ],
+      "cons": [
+        "Limitado a 300W; no sirve para secadores de pelo ni cafeteras",
+        "Más voluminoso que un adaptador pasivo convencional"
+      ],
+      "analysis": "El BESTEK MRJ201GU destaca porque no es un simple autotransformador de bobina que deja pasar los 50 Hz de Europa sin alterarlos. Al rectificar la corriente alterna y reconstruirla mediante un inversor de onda sinusoidal pura, entrega 110V a 60 Hz estables. Esto lo convierte en una solución fiable cuando viajas desde Norteamérica o Colombia hacia Europa o Argentina con una maquinilla de afeitar de cable, un equipo médico CPAP o un pequeño motor diseñado estrictamente para 60 Hz y menos de 300W.",
+      "queryES": "BESTEK convertidor voltaje 220v a 110v onda pura 300w",
+      "queryUS": "BESTEK MRJ201GU 300W pure sine wave voltage converter"
+    },
+    {
+      "name": "Anker Prime 100W GaN",
+      "badge": "Multivoltaje 50/60 Hz",
+      "bestFor": "Cargar laptop, tablet y móvil en cualquier frecuencia mundial",
+      "plugStandard": "Clavija EU o US según versión (compatible 100-240V 50/60Hz)",
+      "voltage": "100V–240V ~ 50/60 Hz automático",
+      "powerOrCapacity": "100W totales (2x USB-C + 1x USB-A)",
+      "priceRange": "65 € – 85 € / $60 – $80 USD",
+      "keySpecs": [
+        "Rango eléctrico universal 100–240V y 50/60 Hz",
+        "Tecnología GaN de alta eficiencia térmica",
+        "Hasta 100W por un solo puerto USB-C PD",
+        "Sistema ActiveShield 2.0 de control de temperatura"
+      ],
+      "pros": [
+        "Elimina por completo cualquier preocupación sobre 50 Hz o 60 Hz",
+        "Sustituye tres cargadores independientes en un bloque compacto",
+        "Carga un MacBook Pro o portátil Windows exigente a máxima velocidad"
+      ],
+      "cons": [
+        "En destinos con clavija distinta requiere un adaptador físico sencillo",
+        "No incluye cable USB-C de 100W en todas las ediciones"
+      ],
+      "analysis": "La forma más inteligente de esquivar el problema de la frecuencia eléctrica al viajar es reemplazar cargadores antiguos por una fuente conmutada GaN moderna como el Anker Prime 100W. Su circuito interno convierte primero la corriente alterna de entrada (sea de 50 Hz en Madrid o Buenos Aires, o de 60 Hz en Ciudad de México o Nueva York) en corriente continua regulada antes de entregarla por USB-C. Con un único adaptador físico de clavija podrás alimentar ordenador portátil, smartphone, cámara y consola portátil sin pérdida de rendimiento ni ruidos eléctricos.",
+      "queryES": "Anker Prime 100W GaN cargador viaje",
+      "queryUS": "Anker Prime 100W GaN USB C charger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-frecuencia-electrica",
+      "heading": "Qué significan exactamente los 50 Hz y 60 Hz en un enchufe",
+      "paragraphs": [
+        "La frecuencia eléctrica, medida en hercios (Hz), indica cuántas veces por segundo cambia de dirección la corriente alterna (AC) en el tomacorriente de la pared. En una red de 50 Hz —estándar en España, Reino Unido, casi toda Asia, Argentina, Chile y Uruguay— la polaridad se invierte 100 veces por segundo (50 ciclos completos). En cambio, en redes de 60 Hz —habituales en Estados Unidos, Canadá, México, Colombia, Perú y Japón oriental— ocurren 60 ciclos por segundo.",
+        "Mientras el voltaje representa la presión eléctrica y puede quemar un aparato en cuestión de segundos si no coincide, la frecuencia actúa como el ritmo de trabajo de la red. Un equipo moderno con fuente conmutada ignora ese ritmo porque transforma la corriente alterna en corriente continua nada más entrar al circuito. Sin embargo, los aparatos que dependen directamente de la onda senoidal de la pared sí notan ese cambio del 20% en la velocidad de oscilación."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Mira la etiqueta trasera de tu cargador o electrodoméstico: si pone '50/60 Hz' o '50-60Hz', el fabricante certifica que funciona sin problemas en ambos sistemas."
+      }
+    },
+    {
+      "id": "motores-afeitadoras-y-ventiladores",
+      "heading": "Cómo afecta a motores de corriente alterna, afeitadoras y secadores",
+      "paragraphs": [
+        "Los motores de inducción y los motores síncronos de corriente alterna ajustan sus revoluciones por minuto (RPM) directamente a la frecuencia de entrada. Si llevas un ventilador pequeño o una afeitadora de cable diseñada exclusivamente para 50 Hz a Estados Unidos o México (60 Hz), el motor girará aproximadamente un 20% más rápido. En periodos cortos puede parecer inofensivo, pero genera mayor desgaste mecánico y ruido adicional.",
+        "El escenario inverso es más peligroso: llevar un motor de 60 Hz a una red de 50 Hz en Europa o Sudamérica. Al recibir menos ciclos por segundo, el motor gira más lento y ofrece menor reactancia inductiva, lo que provoca que absorba más corriente de la prevista y se caliente en exceso. Con las afeitadoras recargables actuales o cepillos eléctricos con batería de litio este riesgo desaparece casi por completo, porque el motor interno funciona en corriente continua alimentado por la batería."
+      ],
+      "bullets": [
+        "Afeitadoras con batería Li-Ion o carga USB-C: 100% inmunes al cambio de 50/60 Hz.",
+        "Afeitadoras de cable sin transformador interno: vibran a distinta velocidad y pueden sobrecalentarse.",
+        "Secadores de pelo de viaje: la resistencia térmica no depende de los Hz, pero el motor del ventilador sí varía su flujo de aire."
+      ]
+    },
+    {
+      "id": "consolas-portatiles-y-electronica",
+      "heading": "Consolas de videojuegos, laptops y televisores: por qué ya no sufren",
+      "paragraphs": [
+        "Hace dos décadas, importar una consola de Estados Unidos a España implicaba lidiar con transformadores pesados y problemas de sincronización de vídeo NTSC a 60 Hz frente a PAL a 50 Hz. Hoy esa barrera técnica ha desaparecido por completo. PlayStation 5, Xbox Series X/S, Nintendo Switch y la práctica totalidad de ordenadores portátiles utilizan fuentes de alimentación conmutadas universales (SMPS) certificadas para 100–240V y 50/60 Hz.",
+        "En estos dispositivos, el puente rectificador convierte la corriente alterna de entrada en corriente continua de alta tensión y después un oscilador propio trabaja a decenas de kilohercios, totalmente aislado de la frecuencia del tomacorriente del hotel. Incluso si llevas una consola comprada en México a Europa, solo necesitarás un adaptador físico de clavija o un cable de alimentación tipo 'ocho' (IEC C7) local."
+      ]
+    },
+    {
+      "id": "relojes-y-equipos-sincronos",
+      "heading": "El caso de los relojes despertadores, microondas y tocadiscos",
+      "paragraphs": [
+        "Los únicos aparatos domésticos que fallan de forma visible aunque coincida el voltaje son aquellos que utilizan los ciclos de la red eléctrica como referencia de tiempo o velocidad exacta. Un reloj despertador antiguo de enchufe diseñado para 60 Hz que se conecte a una toma de 50 Hz contará cada segundo un 20% más lento, acumulando un retraso de 12 minutos por cada hora transcurrida.",
+        "Algo idéntico ocurre con los tocadiscos de tracción directa antigua o correa sin control por cuarzo: un disco de vinilo reproducido a la frecuencia equivocada sonará notablemente más lento o más agudo. En cambio, los relojes digitales con oscilador de cuarzo interno y cualquier aparato alimentado por USB mantienen la hora exacta sin importar si el país opera a 50 Hz o 60 Hz."
+      ]
+    },
+    {
+      "id": "soluciones-practicas-viajeros",
+      "heading": "Qué hacer si tu equipo solo admite 50 Hz o solo 60 Hz",
+      "paragraphs": [
+        "Antes de meter cualquier aparato en la maleta, revisa la placa de características técnicas impresa en la carcasa o en el bloque de alimentación. Si indica 'INPUT: 100-240V ~ 50/60Hz', puedes viajar tranquilo con un simple adaptador de enchufe pasivo. Si, por el contrario, solo especifica '60Hz' junto a '120V', un transformador de bobina tradicional reducirá el voltaje a 120V pero mantendrá intactos los 50 Hz de la red local.",
+        "Para alimentar un equipo sensible de menos de 300W que exija estrictamente 60 Hz en Europa, necesitas un convertidor electrónico con inversor de onda sinusoidal pura, capaz de regenerar tanto el voltaje como la frecuencia. Para aparatos de alto consumo térmico como planchas o cafeteras exclusivas de una sola frecuencia y voltaje, la opción más segura y económica sigue siendo utilizar los del alojamiento o adquirir una versión multivoltaje."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un cargador de móvil de 60 Hz en un país de 50 Hz?",
+      "answer": "Sí, siempre que la etiqueta del cargador indique '50/60 Hz' y '100-240V', lo cual ocurre en el 99% de los cargadores de móvil, tablet y portátil actuales. La electrónica interna rectifica la corriente a continua, por lo que no nota la diferencia de frecuencia."
+    },
+    {
+      "question": "¿Un convertidor de voltaje normal cambia de 50 Hz a 60 Hz?",
+      "answer": "No. Los autotransformadores de bobina y los adaptadores pasivos solo modifican o dejan pasar el voltaje, manteniendo la misma frecuencia de la pared. Solo los convertidores electrónicos con etapa rectificadora e inversor de onda pura generan una frecuencia fija."
+    },
+    {
+      "question": "¿Se estropea una PlayStation 5 o Nintendo Switch por la frecuencia eléctrica?",
+      "answer": "No. Tanto PS5 como Nintendo Switch y Xbox Series X/S integran fuentes de alimentación universales 100–240V y 50/60 Hz. Funcionan con total normalidad en Europa, América y Asia utilizando únicamente un adaptador físico para el enchufe."
+    },
+    {
+      "question": "¿Por qué un secador de pelo suena diferente en otro país?",
+      "answer": "Si el secador es multivoltaje pero su motor AC depende de la frecuencia de red, girará ligeramente más rápido a 60 Hz y algo más lento a 50 Hz. Mientras el voltaje coincida, no suele dañarse en usos breves, aunque conviene vigilar la temperatura."
+    }
+  ]
+}
