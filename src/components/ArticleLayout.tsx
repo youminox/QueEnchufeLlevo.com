@@ -1,6 +1,6 @@
 import Link from "next/link";
 import ReadingProgress from "@/components/ReadingProgress";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import { getClusterById, LEGAL_OWNER, SITE_NAME, SITE_URL } from "@/lib/site";
 import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData } from "@/lib/types";
 
@@ -327,18 +327,16 @@ export default function ArticleLayout({
 
             {/* Amazon Products Section (For Transactional articles above body, for Informational contextual) */}
             {article.type === "transactional" && article.products && article.products.length > 0 && (
-              <section id="modelos-analizados" className="scroll-mt-24 space-y-5">
-                <h2 className="font-display text-2xl font-black tracking-tight text-[#162130] sm:text-3xl">
-                  {article.transactionalSubtype === "single-product"
+              <AmazonLiveComparisonBlock
+                products={article.products}
+                sectionId="modelos-analizados"
+                showIndex
+                heading={
+                  article.transactionalSubtype === "single-product"
                     ? "Análisis del Modelo y Alternativas Directas en Amazon"
-                    : "Modelos Analizados y Recomendados en Amazon"}
-                </h2>
-                <div className="space-y-5">
-                  {article.products.map((prod, idx) => (
-                    <AmazonProductCard key={prod.name} product={prod} index={idx} />
-                  ))}
-                </div>
-              </section>
+                    : "Modelos Analizados y Recomendados en Amazon"
+                }
+              />
             )}
 
             {/* Editorial Sections */}
@@ -414,16 +412,11 @@ export default function ArticleLayout({
 
             {/* Contextual Amazon Products for Informational Guides */}
             {article.type === "informational" && article.products && article.products.length > 0 && (
-              <section id="modelos-analizados" className="scroll-mt-24 space-y-5">
-                <h2 className="font-display text-2xl font-black tracking-tight text-[#162130]">
-                  Adaptadores y Equipos Recomendados en Amazon
-                </h2>
-                <div className="space-y-5">
-                  {article.products.map((prod) => (
-                    <AmazonProductCard key={prod.name} product={prod} />
-                  ))}
-                </div>
-              </section>
+              <AmazonLiveComparisonBlock
+                products={article.products}
+                sectionId="modelos-analizados"
+                heading="Adaptadores y Equipos Recomendados en Amazon"
+              />
             )}
 
             {/* Buyer's Guide (Transactional) */}

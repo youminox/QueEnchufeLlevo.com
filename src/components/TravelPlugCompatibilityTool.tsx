@@ -12,6 +12,12 @@ import {
   type PlugCode,
 } from "@/lib/plug-finder-data";
 import { PREFILL_CALC_EVENT, openChat } from "@/lib/chat-constants";
+import { detectUserAmazonRegion, type AmazonStoreRegion } from "@/lib/amazon";
+import {
+  fetchAmazonSearch,
+  formatAmazonFetchedAt,
+  type AmazonLiveItem,
+} from "@/lib/amazon-creators-client";
 import AmazonButton from "@/components/AmazonButton";
 
 function PlugSocketSvg({ code }: { code: PlugCode }) {
@@ -167,6 +173,18 @@ export default function TravelPlugCompatibilityTool({
   const [destCode, setDestCode] = useState("US");
   const [device, setDevice] = useState<DeviceCategory>("usb-electronics");
   const [destSearch, setDestSearch] = useState("");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
+  const [liveRec, setLiveRec] = useState<AmazonLiveItem | null>(null);
+
+  useEffect(() => {
+    setRegion(detectUserAmazonRegion());
+    const onRegion = (ev: Event) => {
+      const detail = (ev as CustomEvent<AmazonStoreRegion>).detail;
+      if (detail === "ES" || detail === "US") setRegion(detail);
+    };
+    window.addEventListener("qell-region-change", onRegion);
+    return () => window.removeEventListener("qell-region-change", onRegion);
+  }, []);
 
   useEffect(() => {
     const handler = (ev: Event) => {
@@ -195,6 +213,24 @@ export default function TravelPlugCompatibilityTool({
     () => evaluateTripCompatibility(originCode, destCode, device),
     [originCode, destCode, device]
   );
+
+  useEffect(() => {
+    if (region !== "ES" || !result.recommendedQueryES) {
+      setLiveRec(null);
+      return;
+    }
+    let active = true;
+    const timer = setTimeout(() => {
+      fetchAmazonSearch(result.recommendedQueryES, "ES").then((items) => {
+        if (!active) return;
+        setLiveRec(items.find((x) => x.in_stock) || items[0] || null);
+      });
+    }, 200);
+    return () => {
+      active = false;
+      clearTimeout(timer);
+    };
+  }, [region, result.recommendedQueryES]);
 
   const publishedSet = useMemo(() => new Set(publishedSlugs), [publishedSlugs]);
   const destArticlePublished =
@@ -483,25 +519,74 @@ export default function TravelPlugCompatibilityTool({
               {/* Recommended Amazon Product Box */}
               <div className="rounded-3xl bg-[#162130] p-5 text-[#faf5ee] sm:p-6">
                 <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-                  <div>
-                    <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#f2c598]">
-                      Recomendación Exacta para {result.origin.name.split(" (")[0]} →{" "}
-                      {result.destination.name.split(" (")[0]}
-                    </span>
-                    <h4 className="mt-1 font-display text-lg font-black text-white">
-                      {result.recommendedTitle}
-                    </h4>
-                    <p className="mt-1 text-xs leading-relaxed text-[#d9e1eb]/85">
-                      {result.recommendedSubtitle}
-                    </p>
+                  <div className="flex items-start gap-3.5 min-w-0">
+                    {region === "ES" && (liveRec?.image_medium_url || liveRec?.image_large_url) && (
+                      <div className="hidden h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-white p-1.5 sm:flex">
+                        <img
+                          src={liveRec.image_medium_url || liveRec.image_large_url || ""}
+                          alt={result.recommendedTitle}
+                          loading="lazy"
+                          className="max-h-full max-w-full object-contain"
+                        />
+                      </div>
+                    )}
+                    <div className="min-w-0">
+                      <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#f2c598]">
+                        Recomendación Exacta para {result.origin.name.split(" (")[0]} →{" "}
+                        {result.destination.name.split(" (")[0]}
+                      </span>
+                      <h4 className="mt-1 font-display text-lg font-black text-white">
+                        {result.recommendedTitle}
+                      </h4>
+                      <p className="mt-1 text-xs leading-relaxed text-[#d9e1eb]/85">
+                        {result.recommendedSubtitle}
+                      </p>
+                      {region === "ES" && liveRec && liveRec.price_display && !liveRec.is_out_of_stock && (
+                        <div className="mt-2 flex flex-wrap items-center gap-2">
+                          <span className="font-display text-base font-black text-[#f2c598]">
+                            {liveRec.price_display}
+                          </span>
+                          {liveRec.list_price_display &&
+                            liveRec.list_price_display !== liveRec.price_display && (
+                              <span className="font-mono text-[11px] text-[#d9e1eb]/65 line-through">
+                                {liveRec.list_price_display}
+                              </span>
+                            )}
+                          {liveRec.savings_percentage && liveRec.savings_percentage > 0 && (
+                            <span className="rounded-full bg-emerald-500 px-1.5 py-0.5 font-mono text-[10px] font-extrabold text-white">
+                              -{liveRec.savings_percentage}%
+                            </span>
+                          )}
+                          {liveRec.in_stock && (
+                            <span className="rounded-full bg-emerald-500/20 px-2 py-0.5 text-[10px] font-extrabold text-emerald-300">
+                              ✓ En stock
+                            </span>
+                          )}
+                        </div>
+                      )}
+                    </div>
                   </div>
                   <AmazonButton
                     queryES={result.recommendedQueryES}
                     queryUS={result.recommendedQueryUS}
-                    label="Ver en Amazon"
+                    asinES={region === "ES" ? liveRec?.asin : undefined}
+                    liveUrl={region === "ES" ? liveRec?.detail_page_url || null : null}
+                    priceDisplay={region === "ES" ? liveRec?.price_display || null : null}
+                    live={region === "ES" && Boolean(liveRec)}
+                    isOutOfStock={Boolean(region === "ES" && liveRec?.is_out_of_stock)}
+                    label={
+                      region === "ES" && liveRec?.price_display && !liveRec?.is_out_of_stock
+                        ? `Ver en Amazon.es · ${liveRec.price_display}`
+                        : "Ver en Amazon"
+                    }
                     className="!bg-[#f2c598] !text-[#162130] hover:!bg-white shrink-0"
                   />
                 </div>
+                {region === "ES" && liveRec?.price_display && liveRec?.fetched_at && (
+                  <p className="mt-2 text-[10px] text-[#d9e1eb]/65">
+                    Precio en Amazon.es actualizado el {formatAmazonFetchedAt(liveRec.fetched_at)}. Sujeto a cambios.
+                  </p>
+                )}
 
                 <div className="mt-4 flex flex-wrap items-center gap-3 border-t border-white/10 pt-3.5 text-xs">
                   {destArticlePublished && (

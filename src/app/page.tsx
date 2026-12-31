@@ -12,6 +12,7 @@ import CurvedMarqueeDivider from "@/components/home/CurvedMarqueeDivider";
 import TravelPlugCompatibilityTool from "@/components/TravelPlugCompatibilityTool";
 import StickyAdapterScrollSection from "@/components/home/StickyAdapterScrollSection";
 import TravelPowerLineupShowcase from "@/components/home/TravelPowerLineupShowcase";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 
 export const revalidate = 86400;
 
@@ -110,6 +111,9 @@ export default function HomePage() {
 
       {/* 5. Juno 3-Pillar Travel Power Showcase */}
       <TravelPowerLineupShowcase />
+
+      {/* 5b. Live Amazon ES / Hybrid Star Products Showcase */}
+      <AmazonHomeShowcase />
 
       {/* 6. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (
